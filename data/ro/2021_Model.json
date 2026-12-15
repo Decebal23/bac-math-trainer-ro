@@ -1,0 +1,95 @@
+{
+ "paper": "2021 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Scriem $N=\\log_2 6-\\log_2 9+\\log_2 24=\\log_2\\frac{6\\cdot 24}{9}$, folosind $2\\log_2 3=\\log_2 9$. Simplificăm fracția la $\\frac{144}{9}=16$. Atunci $N=\\log_2 16=4$, care este număr natural.",
+   "trap_ro": "Utilizarea greșită a relației $2\\log_2 3=\\log_2 3^2$ sau omiterea factorului 2 din logaritmul lui 3.",
+   "barem_ro": "3p: $N=\\log_2 6-\\log_2 9+\\log_2 24=\\log_2\\frac{6\\cdot 24}{9}$; 2p: $\\log_2 16=4$, număr natural"
+  },
+  "I.2": {
+   "solution_ro": "Punctele de intersecție verifică $f(x)=2$, adică $x^2-x+2=2$, deci $x^2-x=0$. Aceasta dă $x(x-1)=0$, cu rădăcinile $x=0$ și $x=1$. Ambele rădăcini sunt reale și distincte, deci dreapta intersectează graficul în două puncte distincte.",
+   "trap_ro": "Enunțarea ecuației fără a arăta discriminantul sau faptul că cele două rădăcini sunt distincte.",
+   "barem_ro": "2p: $f(x)=2 \\Leftrightarrow x^2-x=0$; 3p: ecuația are două soluții reale distincte, deci dreapta intersectează graficul în două puncte distincte"
+  },
+  "I.3": {
+   "solution_ro": "Ridicăm ambii membri la pătrat și obținem $x^2-5=3x-1$, deci $x^2-3x-4=0$, cu rădăcinile $x=-1$ și $x=4$. Verificăm domeniul: pentru $x=-1$ avem $3x-1<0$, deci este respinsă. Pentru $x=4$, $x^2-5=11$ și $3x-1=11$, deci este validă.",
+   "trap_ro": "Uitarea verificării condiției de existență $3x-1\\ge 0$ și păstrarea soluției $x=-1$.",
+   "barem_ro": "2p: $x^2-5=3x-1 \\Rightarrow x^2-3x-4=0$; 3p: $x=-1$ respinsă, $x=4$ acceptată"
+  },
+  "I.4": {
+   "solution_ro": "Dacă $A$ are $n$ elemente, numărul submulțimilor sale cu două elemente este $C_n^2=\\frac{n(n-1)}{2}$. Impunem $\\frac{n(n-1)}{2}=15$, deci $n(n-1)=30$, de unde $n=6$.",
+   "trap_ro": "Rezolvarea ecuației $n(n-1)=15$ în loc de $n(n-1)=30$.",
+   "barem_ro": "2p: numărul submulțimilor cu două elemente este $C_n^2$ și $C_n^2=15$; 3p: $\\frac{n(n-1)}{2}=15$, deci $A$ are 6 elemente"
+  },
+  "I.5": {
+   "solution_ro": "Deoarece $M$ este mijlocul lui $BC$, $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$. Deoarece $M$ este mijlocul lui $NP$, $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AN}+\\overrightarrow{AP})$, deci $\\overrightarrow{AN}+\\overrightarrow{AP}=2\\overrightarrow{AM}$. Prin urmare $\\overrightarrow{AM}+\\overrightarrow{AN}+\\overrightarrow{AP}=3\\overrightarrow{AM}=\\frac{3}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$.",
+   "trap_ro": "Folosirea relației de mijloc pentru $NP$ fără a justifica faptul că $M$ este mijlocul lui $NP$.",
+   "barem_ro": "2p: $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$ și $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AN}+\\overrightarrow{AP})$; 3p: suma este egală cu $3\\overrightarrow{AM}=\\frac{3}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$"
+  },
+  "I.6": {
+   "solution_ro": "Folosim $\\sin 2x=2\\sin x\\cos x$ și obținem $2\\sin x\\cos x+2\\sin^2 x=0$, adică $2\\sin x(\\cos x+\\sin x)=0$. Deoarece $x\\in(0,\\pi)$, avem $\\sin x\\neq 0$, deci $\\cos x+\\sin x=0$, adică $\\tan x=-1$. În intervalul $(0,\\pi)$ rezultă $x=\\frac{3\\pi}{4}$.",
+   "trap_ro": "Împărțirea la $\\sin x$ fără a verifica $\\sin x\\neq 0$ pe $(0,\\pi)$, sau pierderea factorului $\\sin x$, ceea ce duce la pierderea unei soluții.",
+   "barem_ro": "2p: $2\\sin x(\\cos x+\\sin x)=0$; 3p: $x=\\frac{3\\pi}{4}$, deoarece $x\\in(0,\\pi)$"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim $a=0$, $b=1$, $c=2$ și obținem $A(0,1,2)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & 1 & 2 \\\\ 2 & 0 & 0 \\end{pmatrix}$. Dezvoltăm determinantul (regula lui Sarrus sau complemenți algebrici) și obținem $0+0+4-2-0-0=2$.",
+   "trap_ro": "Erori de semn în dezvoltarea determinantului $3\\times 3$.",
+   "barem_ro": "2p: matricea corectă $A(0,1,2)$ și determinantul scris corect; 3p: $0+0+4-2-0-0=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Scădem prima coloană din coloanele 2 și 3 și obținem $\\begin{vmatrix} 1 & 0 & 0 \\\\ a & b-a & c-a \\\\ bc & ac-bc & ab-bc \\end{vmatrix}$. Dezvoltând după prima linie, se obține minorul $2\\times 2$ $(b-a)(ab-bc)-(c-a)(ac-bc)=(b-a)\\,b(a-c)-(c-a)\\,c(a-b)$. Scoatem factor comun $(c-a)(b-a)$ și obținem $(b-a)(c-a)(c-b)$.",
+   "trap_ro": "Pierderea unui semn la scoaterea factorului $c-b$ din $ab-bc$ sau $ac-bc$ în minorul final.",
+   "barem_ro": "2p: operații pe coloane care dau $\\begin{vmatrix} 1 & 0 & 0 \\\\ a & b-a & c-a \\\\ bc & ac-bc & ab-bc \\end{vmatrix}$; 3p: scoaterea factorului comun $(b-a)(c-a)$ și obținerea $(b-a)(c-a)(c-b)$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului b), $\\det A(m,n,p)=(n-m)(p-m)(p-n)$. Deoarece $m<n<p$, factorii $n-m$ și $p-n$ sunt numere întregi pozitive, iar $p-m>n-m\\ge 1$ și $p-m>p-n\\ge 1$. Un produs de trei numere întregi pozitive este număr prim doar dacă doi dintre factori sunt egali cu 1, iar al treilea este prim. Deoarece $p-m$ este cel mai mare factor, el este numărul prim, deci $n-m=1$ și $p-n=1$. Prin urmare, $m$, $n$, $p$ sunt termeni consecutivi ai unei progresii aritmetice cu rația 1.",
+   "trap_ro": "Uitarea faptului că $n-m$ și $p-n$ trebuie să fie ambii egali cu 1, deoarece determinantul este număr prim, nu doar un produs de doi factori.",
+   "barem_ro": "3p: $\\det A(m,n,p)=(n-m)(p-m)(p-n)$ și $p-m>p-n>0$, $p-m>n-m>0$; 2p: $p-n=n-m=1$, deci $m$, $n$, $p$ sunt termeni consecutivi ai unei progresii aritmetice"
+  },
+  "II.2a": {
+   "solution_ro": "Pentru $a=\\hat{1}$ și $b=\\hat{2}$, avem $f=X^4+X^3+\\hat{2}X+\\hat{2}$. Atunci $f(\\hat{0})=\\hat{2}$. De asemenea, $f(\\hat{2})=\\hat{2}^4+\\hat{2}^3+\\hat{2}\\cdot\\hat{2}+\\hat{2}=\\hat{1}+\\hat{2}+\\hat{1}+\\hat{2}=\\hat{0}$. Deci $f(\\hat{0})+f(\\hat{2})=\\hat{2}+\\hat{0}=\\hat{2}$.",
+   "trap_ro": "Calcularea incorectă a puterilor lui $\\hat{2}$ în $\\mathbb{Z}_3$, de exemplu $\\hat{2}^4=\\hat{2}$ în loc de $\\hat{1}$.",
+   "barem_ro": "3p: $f=X^4+X^3+\\hat{2}X+\\hat{2}$, $f(\\hat{0})=\\hat{2}$ și $f(\\hat{2})=\\hat{0}$; 2p: $f(\\hat{0})+f(\\hat{2})=\\hat{2}+\\hat{0}=\\hat{2}$"
+  },
+  "II.2b": {
+   "solution_ro": "$f$ este divizibil cu $X+\\hat{2}=X-\\hat{1}$ dacă și numai dacă $f(\\hat{1})=\\hat{0}$. Calculăm $f(\\hat{1})=\\hat{1}+a+\\hat{2}+b=a+b$ (deoarece $\\hat{1}+\\hat{2}=\\hat{0}$), deci $a+b=\\hat{0}$. În $\\mathbb{Z}_3$, perechile cu $a+b=\\hat{0}$ sunt $(\\hat{0},\\hat{0})$, $(\\hat{1},\\hat{2})$ și $(\\hat{2},\\hat{1})$.",
+   "trap_ro": "Folosirea lui $f(-\\hat{2})$ cu semnul greșit sau listarea perechilor cu $a+b=\\hat{1}$ sau $\\hat{2}$.",
+   "barem_ro": "3p: $f$ este divizibil cu $X+\\hat{2}$ dacă și numai dacă $f(\\hat{1})=\\hat{0}$, deci $a+b=\\hat{0}$; 2p: perechile $(\\hat{0},\\hat{0})$, $(\\hat{1},\\hat{2})$, $(\\hat{2},\\hat{1})$"
+  },
+  "II.2c": {
+   "solution_ro": "Observăm că $f(\\hat{0})+f(\\hat{1})+f(\\hat{2})=\\hat{2}$ pentru orice $a,b$, deoarece $\\mathbb{Z}_3$ are trei elemente. Dacă $f(\\hat{0})$, $f(\\hat{1})$ și $f(\\hat{2})$ ar fi distincte două câte două, suma lor ar fi $\\hat{0}+\\hat{1}+\\hat{2}=\\hat{0}\\neq\\hat{2}$, o contradicție. Prin urmare, două dintre valori coincid, deci există $x\\neq y$ în $\\mathbb{Z}_3$ cu $f(x)=f(y)$.",
+   "trap_ro": "Verificarea doar a câtorva valori ale lui $a,b$ în loc de a argumenta pentru toate perechile.",
+   "barem_ro": "3p: $f(\\hat{0})+f(\\hat{1})+f(\\hat{2})=\\hat{2}$ pentru orice $a,b$; 2p: dacă cele trei valori ar fi distincte, suma lor ar fi $\\hat{0}\\neq\\hat{2}$, deci două dintre ele coincid"
+  },
+  "III.1a": {
+   "solution_ro": "Aplicăm regula câtului, cu numărătorul $u=xe^x$, $u'=e^x(x+1)$, și numitorul $v=e^x+2$, $v'=e^x$. Atunci $f'(x)=\\frac{e^x(x+1)(e^x+2)-xe^{2x}}{(e^x+2)^2}$. Dezvoltăm numărătorul și obținem $e^{2x}+2e^x+2xe^x=e^x(e^x+2x+2)$.",
+   "trap_ro": "Uitarea faptului că $(xe^x)'=e^x(x+1)$, și nu $e^x$.",
+   "barem_ro": "3p: regula câtului cu $\\left(xe^x\\right)'=e^x(x+1)$ și numărătorul corect; 2p: simplificarea la $\\frac{e^x(e^x+2x+2)}{(e^x+2)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "Calculăm $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\frac{e^x}{e^x+2}=1$. Apoi $n=\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)=\\lim_{x\\to+\\infty}\\frac{-2x}{e^x+2}=0$. Deoarece $m=1$ și $n=0$, dreapta $y=x$ este asimptotă oblică spre $+\\infty$.",
+   "trap_ro": "Împărțirea greșită la $e^x$ sau oprirea după ce s-a obținut $m=1$, fără a calcula $n=0$.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$; 3p: $\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)=\\lim_{x\\to+\\infty}\\frac{-2x}{e^x+2}=0$, deci $y=x$ este asimptotă oblică"
+  },
+  "III.1c": {
+   "solution_ro": "Fie $g(x)=e^x+2x+2$. Funcția $g$ este strict crescătoare și continuă, cu $\\lim_{x\\to-\\infty}g(x)=-\\infty$ și $\\lim_{x\\to+\\infty}g(x)=+\\infty$, deci există un unic $c$ cu $g(c)=0$. Deoarece $f'(x)=\\frac{e^x g(x)}{(e^x+2)^2}$, avem $f'<0$ pe $(-\\infty,c)$ și $f'>0$ pe $(c,+\\infty)$. Deci $f$ este strict descrescătoare, apoi strict crescătoare, și are exact un punct de extrem, un minim în $c$.",
+   "trap_ro": "Nejustificarea existenței și unicității rădăcinii $c$ a lui $g$ (prin monotonie strictă și limite).",
+   "barem_ro": "3p: $g(x)=e^x+2x+2$ este strict crescătoare, cu limitele $-\\infty$ și $+\\infty$, deci există un unic $c$ cu $g(c)=0$; 2p: semnul lui $f'$ pe $(-\\infty,c)$ și $(c,+\\infty)$, deci $f$ are un unic punct de extrem"
+  },
+  "III.2a": {
+   "solution_ro": "Integrandul se simplifică: $f(x)\\sqrt{x^2+4x+5}=2(x+3)$. Deci $\\int_0^1 2(x+3)\\,dx=\\left(x^2+6x\\right)\\Big|_0^1=1+6=7$.",
+   "trap_ro": "Încercarea de a integra separat $f$ și radicalul, în loc de a simplifica mai întâi produsul.",
+   "barem_ro": "3p: $f(x)\\sqrt{x^2+4x+5}=2(x+3)$ și $\\int_0^1 2(x+3)\\,dx=\\left(x^2+6x\\right)\\Big|_0^1$; 2p: $=1+6-0-0=7$"
+  },
+  "III.2b": {
+   "solution_ro": "Calculăm $f^2(x)-4=\\frac{4(x+3)^2-4(x^2+4x+5)}{x^2+4x+5}=\\frac{4(2x+4)}{x^2+4x+5}$. Deci integrala este egală cu $4\\int_0^1\\frac{2x+4}{x^2+4x+5}\\,dx$. Deoarece $(x^2+4x+5)'=2x+4$, aceasta este egală cu $4\\ln(x^2+4x+5)\\Big|_0^1=4(\\ln 10-\\ln 5)=4\\ln 2$.",
+   "trap_ro": "Dezvoltarea incorectă a lui $4(x+3)^2$ sau uitarea factorului 4 din fața logaritmului.",
+   "barem_ro": "2p: $f^2(x)-4=\\frac{4(2x+4)}{x^2+4x+5}$ și integrala $=4\\int_0^1\\frac{2x+4}{x^2+4x+5}\\,dx$; 3p: $=4\\ln\\left(x^2+4x+5\\right)\\Big|_0^1=4\\ln 2$"
+  },
+  "III.2c": {
+   "solution_ro": "Din $f^2(x)-4\\ge 0$ și $f(x)\\ge 0$ pentru $x\\ge 0$, rezultă $f(x)\\ge 2$ pe $[0,+\\infty)$. Deci $f^n(x)\\ge 2^n$ pentru $x\\ge 0$ și orice număr natural $n\\ge 1$. Prin urmare $I_n\\ge 2^n(b-a)$, cu $b-a>0$, și, deoarece $2^n\\to+\\infty$, avem $\\lim_{n\\to+\\infty}I_n=+\\infty$.",
+   "trap_ro": "Afirmarea că $f(x)\\ge 2$ fără a verifica $f(x)\\ge 0$ pe $[0,+\\infty)$, sau neobservarea faptului că $b-a>0$ este necesar.",
+   "barem_ro": "2p: $f^2(x)-4=\\frac{4(2x+4)}{x^2+4x+5}\\ge 0$ și $f(x)\\ge 2$ pe $[0,+\\infty)$, deci $f^n(x)\\ge 2^n$; 3p: $I_n\\ge 2^n(b-a)$ și $\\lim 2^n=+\\infty$, deci $\\lim I_n=+\\infty$"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2020 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Într-o progresie aritmetică $a_2=\\frac{a_1+a_3}{2}$, deci $a_1+a_3=2a_2$. Atunci $a_1+a_2+a_3=3a_2=30$, de unde $a_2=10$.",
+   "trap_ro": "Folosirea relației $a_1+a_2+a_3=30$ într-un mod greșit, cu $a_2$ necunoscut, sau confundarea lui $a_2$ cu rația progresiei.",
+   "barem_ro": "3p: $a_2=\\frac{a_1+a_3}{2}\\Rightarrow 2a_2=a_1+a_3$; 2p: $a_1+a_2+a_3=3a_2=30$, deci $a_2=10$"
+  },
+  "I.2": {
+   "solution_ro": "Mai întâi $f(3)=9-18+9=0$. Apoi $(f\\circ f)(3)=f(f(3))=f(0)=9$.",
+   "trap_ro": "Calcularea lui $f(f(3))$ cu o valoare greșită a lui $f(3)$ sau evaluarea lui $(f\\circ f)(3)$ ca $f(3)^2$.",
+   "barem_ro": "2p: $f(3)=0$; 3p: $(f\\circ f)(3)=f(f(3))=f(0)=9$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul de existență: $x>6$. Ecuația devine $\\log_2\\left((x-6)(x+6)\\right)=6$, deci $x^2-36=64$, adică $x^2=100$ și $x=\\pm10$. Doar $x=10$ verifică $x>6$.",
+   "trap_ro": "Uitarea condiției de existență $x>6$ și păstrarea lui $x=-10$.",
+   "barem_ro": "3p: $(x-6)(x+6)=2^6\\Rightarrow x^2-100=0$; 2p: $x=-10$ este respins și $x=10$ este acceptat"
+  },
+  "I.4": {
+   "solution_ro": "Cifra zecilor este nenulă, deci are 5 alegeri. Cifra unităților trebuie să fie diferită de cifra zecilor, deci are 5 alegeri dintre cifrele rămase (inclusiv 0). Total $5\\cdot5=25$.",
+   "trap_ro": "Permiterea lui 0 ca cifră a zecilor sau numărarea cifrei unităților cu 4 alegeri.",
+   "barem_ro": "2p: cifra zecilor (nenulă) are 5 alegeri; 3p: cifra unităților are 5 alegeri, deci $5\\cdot5=25$ de numere"
+  },
+  "I.5": {
+   "solution_ro": "Deoarece $E$ este mijlocul segmentului $BD$, $\\overrightarrow{CE}=\\frac12\\overrightarrow{CD}+\\frac12\\overrightarrow{CB}$. Deoarece $D$ este mijlocul lui $AC$, $\\overrightarrow{CD}=\\frac12\\overrightarrow{CA}$. Deci $\\overrightarrow{CE}=\\frac14\\overrightarrow{CA}+\\frac12\\overrightarrow{CB}=\\frac14\\overrightarrow{CA}-\\frac12\\overrightarrow{BC}$.",
+   "trap_ro": "Confundarea lui $\\overrightarrow{CB}$ cu $\\overrightarrow{BC}$, ceea ce schimbă semnul ultimului termen.",
+   "barem_ro": "3p: $\\overrightarrow{CE}=\\frac12\\overrightarrow{CD}+\\frac12\\overrightarrow{CB}$; 2p: $\\overrightarrow{CD}=\\frac12\\overrightarrow{CA}$ dă $\\frac14\\overrightarrow{CA}-\\frac12\\overrightarrow{BC}$"
+  },
+  "I.6": {
+   "solution_ro": "$C=\\pi-\\left(A+B\\right)=\\frac{\\pi}{3}$, deci $\\sin C=\\frac{\\sqrt3}{2}$. Conform teoremei sinusurilor, $\\frac{AB}{\\sin C}=2R$, deci $2R=\\frac{2\\sqrt3}{\\sqrt3/2}=4$ și $R=2$.",
+   "trap_ro": "Folosirea lui $R=\\frac{AB}{\\sin C}$ în loc de $\\frac{AB}{2\\sin C}$, ceea ce dă $R=4$.",
+   "barem_ro": "3p: $C=\\pi-(A+B)=\\frac{\\pi}{3}$, $\\sin C=\\frac{\\sqrt3}{2}$; 2p: $\\frac{AB}{\\sin C}=2R$ dă $R=2$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix}1&2&1\\\\1&4&1\\\\1&-1&1\\end{pmatrix}$. Dezvoltând: $\\det(A(1))=1(4+1)-2(1-1)+1(-1-4)=5-0-5=0$. (Dezvoltarea din barem: $4+(-1)+2-4-(-1)-2=0$.)",
+   "trap_ro": "Copierea greșită a elementelor lui $A(a)$ la înlocuirea lui $a=1$, de exemplu punerea lui $1$ pe o poziție greșită în linia a doua.",
+   "barem_ro": "2p: $\\det(A(1))=\\begin{vmatrix}1&2&1\\\\1&4&1\\\\1&-1&1\\end{vmatrix}$; 3p: dezvoltarea dă $4+(-1)+2-4-(-1)-2=0$"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând, $\\det(A(a))=a(4a+1)-2(a^2-1)+(-a-4)=2a^2-2=2(a^2-1)$. Minorul $\\begin{vmatrix}2&1\\\\4&1\\end{vmatrix}=-2\\neq0$, deci rangul este cel puțin 2 pentru orice $a$; este egal cu 2 exact când $\\det(A(a))=0$, adică $a=-1$ sau $a=1$.",
+   "trap_ro": "Uitarea verificării minorului nenul de ordinul 2 sau rezolvarea greșită a ecuației $2(a^2-1)=0$.",
+   "barem_ro": "2p: $\\det(A(a))=2(a^2-1)$ și minorul $\\begin{vmatrix}2&1\\\\4&1\\end{vmatrix}\\neq0$; 3p: rangul 2 $\\Leftrightarrow\\det(A(a))=0$, deci $a=-1$ sau $a=1$"
+  },
+  "II.1c": {
+   "solution_ro": "Soluție unică există dacă $\\det(A(a))\\neq0$, adică $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$. Rezolvând sistemul prin regula lui Cramer se obține $(x_0,y_0,z_0)=\\left(\\frac{2}{a+1},1,\\frac{2}{a+1}\\right)$. Atunci $\\frac{8}{(a+1)^2}+1=3$, deci $(a+1)^2=4$, adică $a=1$ sau $a=-3$. Deoarece $a\\neq1$, rezultă $a=-3$.",
+   "trap_ro": "Uitarea excluderii lui $a=1$ din soluțiile ecuației $(a+1)^2=4$.",
+   "barem_ro": "3p: soluție unică pentru $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$ și $(x_0,y_0,z_0)=\\left(\\frac{2}{a+1},1,\\frac{2}{a+1}\\right)$; 2p: $\\left(\\frac{2}{a+1}\\right)^2+1+\\left(\\frac{2}{a+1}\\right)^2=3$ și $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$ dau $a=-3$"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm produsul: $\\left(x-\\frac12\\right)\\left(y-\\frac12\\right)+\\frac12=xy-\\frac12x-\\frac12y+\\frac14+\\frac12=xy-\\frac12(x+y)+\\frac34=x*y$.",
+   "trap_ro": "Greșirea constantei: $\\frac14+\\frac12=\\frac34$, nu $\\frac14$ sau $\\frac12$.",
+   "barem_ro": "2p: $x*y=xy-\\frac x2-\\frac y2+\\frac14+\\frac12$; 3p: $=x\\left(y-\\frac12\\right)-\\frac12\\left(y-\\frac12\\right)+\\frac12=\\left(x-\\frac12\\right)\\left(y-\\frac12\\right)+\\frac12$"
+  },
+  "II.2b": {
+   "solution_ro": "Folosind asociativitatea și forma de la a), ambii membri se reduc la un produs de factori de forma $(\\frac1x-\\frac12)$, $(x-\\frac12)$ și $(\\frac1x-x)$: ecuația devine $\\left(\\frac1x-\\frac12\\right)\\left(x-\\frac12\\right)\\left(\\frac1x-x\\right)=0$. Deci $\\frac1x=\\frac12$ dă $x=2$; $x=\\frac12$; iar $\\frac1x-x=0$ dă $x=\\pm1$, cu $x=-1$ și $x=1$ ambele valide. Soluțiile sunt $x\\in\\{-1,\\frac12,1,2\\}$.",
+   "trap_ro": "Eliminarea lui $x=-1$ (considerând doar rădăcina pozitivă a lui $x^2=1$) sau omiterea uneia dintre soluțiile produsului de factori.",
+   "barem_ro": "1p: ecuația se reduce la $\\left(\\frac1x-\\frac12\\right)\\left(x-\\frac12\\right)\\left(\\frac1x-x\\right)=0$; 1p: $\\frac1x-\\frac12=0\\Rightarrow x=2$; 1p: $x-\\frac12=0\\Rightarrow x=\\frac12$; 2p: $\\frac1x-x=0\\Rightarrow x=-1$ sau $x=1$"
+  },
+  "II.2c": {
+   "solution_ro": "Presupunem $x*y=e=\\frac32$ cu $x,y$ întregi. Conform a), $\\left(x-\\frac12\\right)\\left(y-\\frac12\\right)+\\frac12=\\frac32$, deci $\\left(x-\\frac12\\right)\\left(y-\\frac12\\right)=1$, adică $(2x-1)(2y-1)=4$. Factorii $2x-1$ și $2y-1$ sunt numere întregi impare, deci produsul lor este impar, în timp ce $4$ este par. Contradicție.",
+   "trap_ro": "Scrierea lui $(2x-1)(2y-1)=4$ fără a argumenta prin paritate (impar $\\cdot$ impar este impar), astfel încât contradicția nu este justificată.",
+   "barem_ro": "2p: $x*y=e$ dă $\\left(x-\\frac12\\right)\\left(y-\\frac12\\right)+\\frac12=\\frac32$; 3p: $(2x-1)(2y-1)=4$, imposibil pentru $x,y$ întregi deoarece $4$ este par"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=2x-8+\\frac8x=\\frac{2x^2-8x+8}{x}=\\frac{2(x^2-4x+4)}{x}=\\frac{2(x-2)^2}{x}$ pentru $x>0$.",
+   "trap_ro": "Pierderea factorului $\\frac8x$ din derivata lui $8\\ln x$ sau descompunerea greșită a lui $2x^2-8x+8$ în factori.",
+   "barem_ro": "3p: $f'(x)=2x-8+\\frac8x$; 2p: $=\\frac{2x^2-8x+8}{x}=\\frac{2(x-2)^2}{x}$"
+  },
+  "III.1b": {
+   "solution_ro": "Dreapta cerută are panta $f'(2)$. Din a), $f'(2)=0$, deci panta este 0. O dreaptă orizontală prin $A(3,3)$ este $y=3$.",
+   "trap_ro": "Folosirea unei pante greșite (de exemplu $f(2)$ în loc de $f'(2)$), care nu dă o dreaptă orizontală.",
+   "barem_ro": "2p: panta este egală cu $f'(2)$; 3p: $f'(2)=0$, deci dreapta este $y=3$"
+  },
+  "III.1c": {
+   "solution_ro": "$b=g(a)$ și $c=h(a)$, deci $b-c=g(a)-h(a)=a^2-8a+8\\ln a+12-8\\ln2=f(a)$. Deoarece $f'(x)=\\frac{2(x-2)^2}{x}\\ge0$, $f$ este crescătoare pe $(0,+\\infty)$, iar $f(2)=0$. Deci $f(a)\\ge0$ pentru $a\\ge2$, prin urmare $b\\ge c$.",
+   "trap_ro": "Nerecunoașterea faptului că $b-c=f(a)$ sau uitarea verificării lui $f(2)=0$ ca bază a argumentului de monotonie.",
+   "barem_ro": "3p: $f'(x)\\ge0$ pe $(0,+\\infty)$, deci $f$ este crescătoare, iar $f(2)=0$ dă $f(a)\\ge0$ pentru $a\\ge2$; 2p: $f(a)\\ge0\\Rightarrow g(a)\\ge h(a)\\Rightarrow b\\ge c$"
+  },
+  "III.2a": {
+   "solution_ro": "$\\left(x^2+4\\right)f(x)=x^2-4$, deci integrala este $\\int_0^1\\left(x^2-4\\right)dx=\\left.\\left(\\frac{x^3}{3}-4x\\right)\\right|_0^1=\\frac13-4=-\\frac{11}{3}$.",
+   "trap_ro": "Uitarea termenului $-4$ din primitivă sau o greșeală de semn la evaluarea în 0.",
+   "barem_ro": "3p: $\\int_0^1\\left(x^2-4\\right)dx=\\left.\\left(\\frac{x^3}{3}-4x\\right)\\right|_0^1$; 2p: $=\\frac13-4=-\\frac{11}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "Fie $F$ o primitivă oarecare a lui $f$. Atunci $F'=f$ și $F''=f'(x)=\\frac{16x}{(x^2+4)^2}$. Pentru $x\\le0$, $F''(x)\\le0$, deci $F$ este concavă pe $(-\\infty,0]$.",
+   "trap_ro": "Calculul lui $f'(x)$ cu un numărător greșit (de exemplu $8x$ în loc de $16x$), care nu schimbă semnul, dar arată o eroare de calcul.",
+   "barem_ro": "3p: $F'(x)=f(x)$ și $F''(x)=f'(x)=\\frac{16x}{(x^2+4)^2}$; 2p: $F''(x)\\le0$ pentru $x\\in(-\\infty,0]$, deci $F$ este concavă pe $(-\\infty,0]$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\in[1,2]$, $x^2-4\\le0$ și $\\frac{1}{x^2+4}\\ge\\frac18$, deci $x^nf(x)\\le\\frac18x^n(x^2-4)$. Integrând, $I_n\\le\\frac18\\int_1^2x^n(x^2-4)\\,dx=\\frac18\\left(\\frac{2^{n+3}}{n+3}-\\frac{2^{n+3}}{n+1}-\\frac{1}{n+3}+\\frac{4}{n+1}\\right)=\\frac18\\left(-\\frac{2^{n+4}}{(n+1)(n+3)}-\\frac{1}{n+3}+\\frac{4}{n+1}\\right)$, iar membrul din dreapta tinde la $-\\infty$ deoarece $\\frac{2^{n+4}}{(n+1)(n+3)}\\to+\\infty$. Deci $\\lim_{n\\to+\\infty}I_n=-\\infty$.",
+   "trap_ro": "Folosirea inegalității $\\frac{1}{x^2+4}\\le\\frac14$ (sens greșit) sau neevaluarea corectă a limitei majorantei, cu factorul $2^{n+4}$.",
+   "barem_ro": "2p: $x^n(x^2-4)\\le0$ și $\\frac{1}{x^2+4}\\ge\\frac18$ pe $[1,2]$, deci $x^nf(x)\\le\\frac18x^n(x^2-4)$; 2p: $I_n\\le\\frac18\\left[\\frac{x^{n+3}}{n+3}-\\frac{4x^{n+1}}{n+1}\\right]_1^2$; 1p: $\\lim\\frac{2^{n+4}}{(n+3)(n+1)}=+\\infty$, deci $\\lim I_n=-\\infty$"
+  }
+ }
+}

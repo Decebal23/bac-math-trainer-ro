@@ -1,0 +1,95 @@
+{
+ "paper": "2022 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Se înmulțesc primul și al treilea termen: $(6-3\\sqrt{3})(2+\\sqrt{3})=3$. Deoarece $3=(\\sqrt{3})^2$, cele trei numere sunt termeni consecutivi ai unei progresii geometrice.",
+   "trap_ro": "Verificarea doar a raportului, fără a arăta identitatea pătratului termenului din mijloc, pierde punctele de justificare.",
+   "barem_ro": "3p: $(6-3\\sqrt{3})(2+\\sqrt{3})=3(2-\\sqrt{3})(2+\\sqrt{3})=3=(\\sqrt{3})^2$; 2p: concluzia că numerele sunt termeni consecutivi ai unei progresii geometrice"
+  },
+  "I.2": {
+   "solution_ro": "Axa $Ox$ este tangentă graficului atunci când discriminantul este nul: $\\Delta=m^2-4=0$. Deci $m^2=4$, adică $m=\\pm 2$.",
+   "trap_ro": "Uitarea faptului că tangența înseamnă rădăcină dublă ($\\Delta = 0$), nu doar intersecție.",
+   "barem_ro": "3p: axa $Ox$ tangentă $\\Leftrightarrow\\Delta=0\\Leftrightarrow m^2-4=0$; 2p: $m=-2$ sau $m=2$"
+  },
+  "I.3": {
+   "solution_ro": "Se rescrie $5^{x+2}=25\\cdot 5^x$, deci $25\\cdot 5^x-5^x=24$, adică $24\\cdot 5^x=24$. Rezultă $5^x=1$ și $x=0$.",
+   "trap_ro": "Scrierea incorectă a lui $5^{x+2}$ ca $5^x+2$ sau ca $25^x$.",
+   "barem_ro": "3p: $25\\cdot 5^x-5^x=24$, deci $5^x=1$; 2p: $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Există 81 de numere naturale de două cifre distincte. Cifra zecilor în {3,6,9} dă $3\\cdot 9=27$ cazuri favorabile (cifra unităților are 9 alegeri, diferite de cifra zecilor). Deci $p=27/81=1/3$.",
+   "trap_ro": "Numărarea cifrei zecilor 0 sau folosirea lui 90 în loc de 81 ca număr de numere de două cifre distincte.",
+   "barem_ro": "2p: 81 de elemente, deci 81 de cazuri posibile; 2p: $3\\cdot 9=27$ cazuri favorabile; 1p: $p=\\frac{27}{81}=\\frac{1}{3}$"
+  },
+  "I.5": {
+   "solution_ro": "Deoarece D este mijlocul lui AC, $\\overrightarrow{MA}+\\overrightarrow{MC}=2\\overrightarrow{MD}$. Folosind $2\\overrightarrow{MB}=2\\overrightarrow{MA}+2\\overrightarrow{AB}$, condiția devine $3(\\overrightarrow{MA}+\\overrightarrow{MC})+2\\overrightarrow{AB}=\\vec{0}$, adică $6\\overrightarrow{MD}+2\\overrightarrow{AB}=\\vec{0}$, deci $\\overrightarrow{MD}=-\\frac{1}{3}\\overrightarrow{AB}$. Prin urmare vectorii $\\overrightarrow{MD}$ și $\\overrightarrow{AB}$ sunt coliniari, iar dreptele sunt paralele.",
+   "trap_ro": "Pierderea factorului 2 la rescrierea $\\overrightarrow{MA}+\\overrightarrow{MC}=2\\overrightarrow{MD}$ sau oprirea înainte de concluzia de coliniaritate.",
+   "barem_ro": "3p: $\\overrightarrow{MD}=-\\frac{1}{3}\\overrightarrow{AB}$; 2p: vectorii sunt coliniari, deci dreptele sunt paralele"
+  },
+  "I.6": {
+   "solution_ro": "Unghiul $C=180^\\circ-30^\\circ-60^\\circ=90^\\circ$, deci triunghiul este dreptunghic în C. Atunci $\\sin B=\\frac{AC}{AB}$, deci $\\sin 60^\\circ=\\frac{\\sqrt{3}}{2}=\\frac{3}{AB}$ și $AB=2\\sqrt{3}$.",
+   "trap_ro": "Folosirea laturii greșite în raportul sinusului, de exemplu $\\sin B = AB/AC$.",
+   "barem_ro": "2p: $\\angle C=90^\\circ$, triunghi dreptunghic în C; 3p: $\\sin B=\\frac{\\sqrt{3}}{2}$ și $AB=2\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "Se dezvoltă după a doua linie: $\\det B=i\\cdot\\det\\begin{pmatrix} 1 & 1 \\\\ -2 & -1 \\end{pmatrix}=i\\cdot(-1+2)=i$.",
+   "trap_ro": "Greșeli de semn în dezvoltarea după o linie, mai ales la intrarea $(-2)$.",
+   "barem_ro": "3p: dezvoltarea care dă $1\\cdot i\\cdot(-1)-(-2)\\cdot i\\cdot 1$; 2p: $-i+2i=i$"
+  },
+  "II.1b": {
+   "solution_ro": "Se folosește $B^2=-I_3$. Se dezvoltă $(aI_3+bB)(cI_3+dB)=(ac-bd)I_3+(ad+bc)B$, care este egal cu $A(z_1z_2)$, deoarece $(a+ib)(c+id)=(ac-bd)+i(ad+bc)$.",
+   "trap_ro": "Uitarea relației $B^2=-I_3$, ceea ce produce semnul greșit al termenului în $bd$.",
+   "barem_ro": "3p: $B\\cdot B=-I_3$ și dezvoltarea produsului $(ac-bd)I_3+(ad+bc)B$; 2p: identificarea cu $A(z_1z_2)$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului b, produsul este egal cu $A\\big((1+i)(2+i)(3+i)(1-i)(2-i)(3-i)\\big)$. Se grupează conjugatele: $(1+i)(1-i)=2$, $(2+i)(2-i)=5$, $(3+i)(3-i)=10$, iar produsul este $100$. Deci produsul este $A(100)=100I_3$, de unde $n=100$.",
+   "trap_ro": "Efectuarea directă a înmulțirii celor șase numere complexe în loc de gruparea conjugatelor, ceea ce duce la erori de calcul.",
+   "barem_ro": "2p: gruparea în $A(\\ldots)$ prin punctul b; 3p: $A(2\\cdot 5\\cdot 10)=100I_3$, deci $n=100$"
+  },
+  "II.2a": {
+   "solution_ro": "Se dezvoltă $(2^x-2)(2^y-2)+2=2^{x+y}-2^{x+1}-2^{y+1}+4+2=2^{x+y}-2^{x+1}-2^{y+1}+6$. Aceasta este expresia de sub logaritm din definiția lui $*$.",
+   "trap_ro": "Pierderea termenului constant la dezvoltarea lui $(2^x-2)(2^y-2)$, ceea ce dă $4$ în loc de $6$ după adunarea lui $2$.",
+   "barem_ro": "3p: $\\log_2(2^x(2^y-2)-2^{y+1}+4+2)$; 2p: $\\log_2\\left((2^x-2)(2^y-2)+2\\right)$"
+  },
+  "II.2b": {
+   "solution_ro": "Trebuie $x*e=x$ pentru orice $x\\in M$, adică $(2^x-2)(2^e-3)=0$ pentru orice $x$, deci $2^e=3$, de unde $e=\\log_2 3\\in M$. Verificare: $(\\log_2 3)*x=x$ este de asemenea adevărat.",
+   "trap_ro": "Uitarea verificării faptului că $e=\\log_2 3$ aparține lui $M=[1,+\\infty)$ sau verificarea doar a unei singure părți.",
+   "barem_ro": "3p: $x*e=x \\Rightarrow (2^x-2)(2^e-3)=0 \\Rightarrow e=\\log_2 3\\in M$; 2p: verificarea că $\\log_2 3$ este elementul neutru"
+  },
+  "II.2c": {
+   "solution_ro": "Conform punctului a, $x*x*x=\\log_2\\left((2^x-2)^3+2\\right)$. Apoi $(x*x*x)-3x=\\log_2\\frac{(2^x-2)^3+2}{2^{3x}}$, iar fracția este egală cu $1-\\frac{6(2^x-1)^2}{2^{3x}}$, care este mai mică decât 1 pentru $x\\in M$, deci logaritmul este negativ.",
+   "trap_ro": "Erori de calcul la dezvoltarea lui $(2^x-2)^3$ sau uitarea arătării că argumentul logaritmului este mai mic decât 1.",
+   "barem_ro": "3p: $x*x*x=\\log_2\\left((2^x-2)^3+2\\right)$; 2p: $(x*x*x)-3x=\\log_2\\left(1-\\frac{6(2^x-1)^2}{2^{3x}}\\right)<0$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula produsului: $f'(x)=(3x^2+3)e^{-x}-(x^3+3x+1)e^{-x}=(-x^3+3x^2-3x+2)e^{-x}$. Factorizare: $-x^3+3x^2-3x+2=(2-x)(x^2-x+1)$.",
+   "trap_ro": "Greșeală de semn în termenul $-(x^3+3x+1)e^{-x}$ sau factorizare greșită a polinomului de gradul trei.",
+   "barem_ro": "3p: regula produsului care dă $(3x^2+3)e^{-x}-(x^3+3x+1)e^{-x}$; 2p: $(-x^3+3x^2-3x+2)e^{-x}=(2-x)(x^2-x+1)e^{-x}$"
+  },
+  "III.1b": {
+   "solution_ro": "Se observă $f(x)e^x=x^3+3x+1$ și $\\frac{f(x)-e^{-x}}{f(x)+e^{-x}}=\\frac{x^3+3x}{x^3+3x+2}=1+\\frac{-2}{x^3+3x+2}$. Limita are forma $\\left(1+u\\right)^{v}$ cu $u\\to 0$, iar $u\\cdot v=\\frac{-2(x^3+3x+1)}{x^3+3x+2}\\to -2$. Deci limita este $e^{-2}$.",
+   "trap_ro": "Nerecunoașterea formei $1^\\infty$ și trecerea incorectă la limită a exponentului.",
+   "barem_ro": "3p: scrierea bazei ca $\\frac{x^3+3x}{x^3+3x+2}=1+\\frac{-2}{x^3+3x+2}$ și folosirea formei $1+u$; 2p: limita exponentului $\\lim_{x\\to+\\infty}\\frac{-2(x^3+3x+1)}{x^3+3x+2}=-2$, dând $e^{-2}$"
+  },
+  "III.1c": {
+   "solution_ro": "Deoarece $\\frac{f(x)}{e^{-x}}-1=x^3+3x$, avem $g(x)=|x^3+3x|$, care este egală cu $-x^3-3x$ pe $(-\\infty,0)$ și cu $x^3+3x$ pe $[0,+\\infty)$. Pe $(-\\infty,0)$, $g'(x)=-3x^2-3<0$, deci g este strict descrescătoare; pe $(0,+\\infty)$, $g'(x)=3x^2+3>0$, deci g este strict crescătoare. Rezultă că $x=0$ este singurul punct de extrem (un minim).",
+   "trap_ro": "Uitarea faptului că $g$ este definită cu modul, deci forma pe porțiuni trebuie tratată înainte de derivare.",
+   "barem_ro": "2p: forma pe porțiuni $g(x)=|x^3+3x|$ și continuitatea; 3p: monotonia pe $(-\\infty,0)$ și $(0,+\\infty)$, deci exact un punct de extrem"
+  },
+  "III.2a": {
+   "solution_ro": "Se simplifică integrandul: $\\frac{f(x)}{\\ln(x-1)}=x$ (valabil deoarece $\\ln(x-1)\\neq 0$ pe $[4,6]$). Apoi $\\int_4^6 x\\,dx=\\left.\\frac{x^2}{2}\\right|_4^6=18-8=10$.",
+   "trap_ro": "Neefectuarea simplificării integrandului înainte de calcul sau calcularea greșită a valorilor lui $\\frac{x^2}{2}$.",
+   "barem_ro": "3p: $\\int_4^6 x\\,dx=\\left.\\frac{x^2}{2}\\right|_4^6$; 2p: $18-8=10$"
+  },
+  "III.2b": {
+   "solution_ro": "$F'(x)=f(x)=x\\ln(x-1)$. Pentru $x>2$, $x>0$ și $\\ln(x-1)>0$, deci $F'(x)>0$, iar F este strict crescătoare pe $(2,+\\infty)$. Deoarece $2<\\sqrt{7}<3$, rezultă $F(\\sqrt{7})<F(3)$.",
+   "trap_ro": "Alegerea intervalului greșit de semn; $\\ln(x-1)$ este pozitiv doar pentru $x>2$.",
+   "barem_ro": "3p: $F'(x)=f(x)>0$ pentru $x\\in(2,+\\infty)$, deci F este strict crescătoare acolo; 2p: $2<\\sqrt{7}<3$ dă $F(\\sqrt{7})<F(3)$"
+  },
+  "III.2c": {
+   "solution_ro": "Integrare prin părți cu $u=\\ln(x-1)$, $dv=x\\,dx$: $\\int_3^5 x\\ln(x-1)dx=\\left.\\frac{x^2-1}{2}\\ln(x-1)\\right|_3^5-\\frac{1}{2}\\int_3^5\\frac{(x-1)(x+1)}{x-1}dx$. Aceasta se evaluează la $12\\ln 4-4\\ln 2-\\frac{1}{2}\\left(\\frac{x^2}{2}+x\\right)\\Big|_3^5=20\\ln 2-5=5(4\\ln 2-1)$, deci $m=5$.",
+   "trap_ro": "Folosirea primitivei $\\frac{x^2}{2}\\ln(x-1)$ fără termenul de corecție sau un semn greșit în formula integrării prin părți.",
+   "barem_ro": "3p: integrarea prin părți care dă $\\left.\\frac{x^2-1}{2}\\ln(x-1)\\right|_3^5-\\frac{1}{2}\\int_3^5(x+1)dx$; 2p: valoarea $20\\ln 2-5=5(4\\ln 2-1)$, deci $m=5$"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2027 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Calculăm $z_3=a(1+i)+i(3-2i)=a+2+(a+3)i$. Numărul este real când partea imaginară se anulează: $a+3=0$, deci $a=-3$. Atunci $z_3=-3+2=-1$.",
+   "trap_ro": "Uitarea faptului că $i z_2=i(3-2i)=3i+2$ (factorul $i$ înmulțește $z_2$), ceea ce dă partea reală greșită.",
+   "barem_ro": "3p: z_3=a+ai+3i-2i^2=a+2+(a+3)i; 2p: a+3=0, deci a=-3 și z_3=-1"
+  },
+  "I.2": {
+   "solution_ro": "$f^{-1}(t)=0$ înseamnă $f(0)=t$. Calculăm $f(0)=2^0+3=4$, deci $t=4$. Această valoare aparține intervalului $(3,+\\infty)$.",
+   "trap_ro": "Încercarea de a calcula explicit $f^{-1}$ în loc să folosim direct $f(0)=t$.",
+   "barem_ro": "3p: f(0)=t; 2p: t=2^0+3, deci t=4"
+  },
+  "I.3": {
+   "solution_ro": "Ridicăm la pătrat ambii membri: $2x^2-4x+2=x^2+2$, deci $x^2-4x=0$, de unde $x=0$ sau $x=4$. Membrul stâng trebuie să fie nenegativ, adică $x\\sqrt{2}\\ge\\sqrt{2}$, adică $x\\ge 1$. Prin urmare $x=0$ se respinge, iar $x=4$ este soluția (verificare: $3\\sqrt{2}=\\sqrt{18}$).",
+   "trap_ro": "Păstrarea lui $x=0$ fără a o verifica în ecuația inițială.",
+   "barem_ro": "2p: 2x^2-4x+2=x^2+2, deci x^2-4x=0; 2p: x=0 nu verifică, x=4 verifică"
+  },
+  "I.4": {
+   "solution_ro": "Submulțimi cu un element: $\\binom{4}{1}=4$. Submulțimi cu două elemente: $\\binom{4}{2}=6$. Mulțimea vidă este exclusă. Total: $4+6=10$.",
+   "trap_ro": "Includerea mulțimii vide, ceea ce dă 11.",
+   "barem_ro": "2p: 4 submulțimi cu un element; 3p: 6 submulțimi cu două elemente, total 4+6=10"
+  },
+  "I.5": {
+   "solution_ro": "Fie $M$ mijlocul lui $BC$, deci $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$. Centrul de greutate dă $\\overrightarrow{GM}=\\frac{1}{3}\\overrightarrow{AM}=\\frac{1}{6}(\\overrightarrow{AB}+\\overrightarrow{AC})$. Apoi $\\overrightarrow{MD}=\\overrightarrow{AD}-\\overrightarrow{AM}=\\frac{1}{6}(\\overrightarrow{AB}+\\overrightarrow{AC})$. Deci $\\overrightarrow{GM}=\\overrightarrow{MD}$, adică $M$ este mijlocul lui $GD$. Deoarece $M$ este și mijlocul lui $BC$, diagonalele $GD$ și $BC$ ale patrulaterului $CGBD$ se înjumătățesc reciproc, deci acesta este paralelogram.",
+   "trap_ro": "Afirmarea proprietății de paralelogram fără a arăta că diagonalele au același mijloc $M$.",
+   "barem_ro": "2p: GM=1/3 AM=1/6(AB+AC), cu M mijlocul lui BC; 3p: MD=AD-AM=1/6(AB+AC), deci M este mijlocul lui GD, prin urmare CGBD este paralelogram"
+  },
+  "I.6": {
+   "solution_ro": "Din teorema sinusurilor, $BC=2R\\sin A=2\\cdot 2\\cdot\\sin\\frac{2\\pi}{3}=2\\sqrt{3}$. Deoarece $AB=AC$, unghiul de la bază este $C=\\frac{\\pi}{6}$. Fie $D$ piciorul perpendicularei din $B$ pe $AC$. În triunghiul dreptunghic $BDC$, $BD=BC\\sin C=2\\sqrt{3}\\cdot\\frac{1}{2}=\\sqrt{3}$.",
+   "trap_ro": "Folosirea lui $A$ în loc de $C$ în triunghiul dreptunghic, ceea ce dă înălțimea greșită.",
+   "barem_ro": "2p: BC=2R sin(2pi/3)=2sqrt(3); 3p: C=pi/6, triunghiul BDC dreptunghic în D, BD=BC/2=sqrt(3)"
+  },
+  "II.1a": {
+   "solution_ro": "Substituim $x=3$: $A(3)=\\begin{pmatrix} -2 & 3 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 11 & -2 \\end{pmatrix}$. Dezvoltăm după linia a doua, care este $(0,1,0)$: $\\det A(3)=1\\cdot(-1)^{2+2}\\cdot\\det\\begin{pmatrix} -2 & 0 \\\\ 0 & -2 \\end{pmatrix}=1\\cdot 4=4$.",
+   "trap_ro": "Erori de semn la dezvoltarea determinantului de ordin $3\\times 3$. Observați că $3x+2=11$ pentru $x=3$.",
+   "barem_ro": "2p: A(3)=(-2 3 0; 0 1 0; 0 11 -2), determinantul ca dezvoltare; 3p: det=4+0+0-0-0-0=4"
+  },
+  "II.1b": {
+   "solution_ro": "Înmulțim matricele: $A(x)A(y)=\\begin{pmatrix} 4 & x-2y & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x-6y-2 & 4 \\end{pmatrix}$. Apoi $A(x)A(y)-A(x)+2A(y)=\\begin{pmatrix} 4 & x-2y & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x-6y-2 & 4 \\end{pmatrix}-\\begin{pmatrix} -2 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x+2 & -2 \\end{pmatrix}+\\begin{pmatrix} -4 & 2y & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 6y+4 & -4 \\end{pmatrix}$. Fiecare element se însumează la elementele corespunzătoare, obținând $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}=2I_3$.",
+   "trap_ro": "Greșeli la calculul produsului $A(x)A(y)$ element cu element; elementele $(2,3)$ și $(3,2)$ sunt cele mai ușor de greșit.",
+   "barem_ro": "3p: produsul și combinația liniară scrise element cu element; 2p: rezultatul este egal cu 2I_3 pentru orice x,y"
+  },
+  "II.1c": {
+   "solution_ro": "Din II.1b cu $y=x$: $A(x)^2=2I_3-A(x)$. Atunci $A(x)^3=A(x)\\cdot A(x)^2=2A(x)-A(x)^2=2A(x)-(2I_3-A(x))=3A(x)-2I_3$. Comparând cu $aA(x)+bI_3$ pentru orice număr real $x$, rezultă $a=3$ și $b=-2$.",
+   "trap_ro": "Eliminarea termenului $-2I_3$ la rescrierea lui $A(x)^3$, ceea ce dă $b=2$ în loc de $b=-2$.",
+   "barem_ro": "2p: A(x)^2=2I_3-A(x) și A(x)^3=3A(x)-2I_3; 3p: (3-a)A(x)=(b+2)I_3 pentru orice x, deci a=3 și b=-2"
+  },
+  "II.2a": {
+   "solution_ro": "Substituim $x=3$, $y=4$: $3*4=2(3-1)(4-2)+2=2\\cdot 2\\cdot 2+2=8+2=10$.",
+   "trap_ro": "Eroare de calcul la $2(3-1)(4-2)$; calculați mai întâi cele două paranteze.",
+   "barem_ro": "3p: 3*4=2(3-1)(4-2)+2; 2p: =8+2=10"
+  },
+  "II.2b": {
+   "solution_ro": "$a*x=2(a-1)(x-2)+2=x$ pentru orice $x$. Developând: $x(2a-3)-4a+6=0$ pentru orice $x$. Deci $2a-3=0$ și $-4a+6=0$, de unde $a=\\frac{3}{2}$.",
+   "trap_ro": "Compararea doar a coeficientului lui $x$, fără verificarea termenului liber.",
+   "barem_ro": "2p: 2(a-1)(x-2)+2=x, deci x(2a-3)-4a+6=0 pentru orice x; 3p: a=3/2"
+  },
+  "II.2c": {
+   "solution_ro": "Obținem $n*p=2(n-1)(p-2)+2$ și $m*(n*p)=4(m-1)(n-1)(p-2)+2$. Egalând cu 26 rezultă $(m-1)(n-1)(p-2)=6$. Cu $m\\le n\\le p$ și $m\\ge 2$: pentru $m=2$, $(n-1)(p-2)=6$ dă $(n,p)=(2,8),(3,5),(4,4)$; pentru $m\\ge 3$ nu există triplet valid, deoarece $n\\ge m$ și $p\\ge n$ fac produsul să depășească 6 sau să încalce $n\\le p$. Soluțiile: $(2,2,8)$, $(2,3,5)$, $(2,4,4)$.",
+   "trap_ro": "Omiterea unuia dintre triplete sau ignorarea constrângerii $m\\le n\\le p$, listând permutările.",
+   "barem_ro": "3p: 4(m-1)(n-1)(p-2)+2=26, deci (m-1)(n-1)(p-2)=6; 2p: tripletele (2,2,8), (2,3,5), (2,4,4)"
+  },
+  "III.1a": {
+   "solution_ro": "Scriem $f(x)=\\frac{x^2+4x-1}{x^{3/2}}$. Atunci $f'(x)=\\frac{(2x+4)x^{3/2}-\\frac{3}{2}\\sqrt{x}\\,(x^2+4x-1)}{x^3}$. Scoatem factorul $\\sqrt{x}$ din numărător și simplificăm: $\\sqrt{x}\\,(x^2-4x+3)/(2x^3)$, iar $x^2-4x+3=(x-1)(x-3)$.",
+   "trap_ro": "Scrierea lui $x\\sqrt{x}$ ca $x^{1/2}$ în loc de $x^{3/2}$ înainte de derivare, ceea ce modifică exponentul.",
+   "barem_ro": "3p: regula câtului aplicată, numărător (2x+4)x sqrt(x) - (x^2+4x-1)*3sqrt(x)/2 pe x^3; 2p: se simplifică la sqrt(x)(x-1)(x-3)/(2x^3)"
+  },
+  "III.1b": {
+   "solution_ro": "Tangenta este paralelă cu $Ox$ când $f'(a)=0$. Din III.1a, $f'(a)=\\frac{\\sqrt{a}(a-1)(a-3)}{2a^3}=0$. Deoarece $a>0$, factorul $\\sqrt{a}/(2a^3)$ este nenul, deci $a=1$ sau $a=3$.",
+   "trap_ro": "Uitarea folosirii condiției $a>0$ sau eliminarea uneia dintre cele două rădăcini.",
+   "barem_ro": "3p: tangenta este paralelă cu Ox dacă și numai dacă f'(a)=0; 2p: sqrt(a)(a-1)(a-3)/(2a^3)=0 cu a>0, deci a=1 sau a=3"
+  },
+  "III.1c": {
+   "solution_ro": "Din III.1a, $f$ este crescătoare pe $(0,1]$, descrescătoare pe $[1,3]$ și crescătoare pe $[3,+\\infty)$. Pentru $x\\in(0,1]$, $f'(x)\\ge 0$, deci $f(x)\\le f(1)=4$. Apoi $\\frac{1}{4x}\\in[\\frac14,+\\infty)$, iar $f\\left(\\frac14\\right)=\\frac12$ și $f(3)=\\frac{20}{3\\sqrt{3}}>\\frac12$, deci $f\\left(\\frac{1}{4x}\\right)\\ge\\frac12$. Prin urmare $f(x)-4f\\left(\\frac{1}{4x}\\right)\\le 4-4\\cdot\\frac12=2$.",
+   "trap_ro": "Nedemonstrarea că $f\\left(\\frac{1}{4x}\\right)\\ge\\frac12$ pe întregul interval $\\frac{1}{4x}\\ge\\frac14$, ceea ce cere minimul pe $[1/4,+\\infty)$.",
+   "barem_ro": "2p: monotonia lui f pe (0,1], [1,3], [3,+inf); 3p: f(x)<=4=f(1), iar 1/(4x) in [1/4,+inf) cu f(1/4)=1/2 și f(3)>1/2, deci f(1/(4x))>=1/2, de unde inegalitatea"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-x=x^3+1$, deci $\\int_0^2(x^3+1)\\,dx=\\left.\\left(\\frac{x^4}{4}+x\\right)\\right|_0^2=4+2=6$.",
+   "trap_ro": "Integrarea lui $f(x)$ fără a scădea mai întâi $x$.",
+   "barem_ro": "3p: f(x)-x=x^3+1, integrala = (x^4/4+x) de la 0 la 2; 2p: =4+2=6"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-x^3=x+1$, deci integrala este $\\int_0^1(x+1)e^{-x}\\,dx$. O primitivă a lui $(x+1)e^{-x}$ este $-(x+2)e^{-x}$ (verificare: derivata sa este $-e^{-x}+(x+2)e^{-x}=(x+1)e^{-x}$). Deci $\\left.-(x+2)e^{-x}\\right|_0^1=-\\frac{3}{e}+2=2-\\frac{3}{e}$.",
+   "trap_ro": "Eroare de semn în $\\int(-e^{-x})\\,dx$ la integrarea prin părți.",
+   "barem_ro": "3p: f(x)-x^3=x+1 și integrare prin părți, dând -2/e+1-1/e+1; 2p: =2-3/e"
+  },
+  "III.2c": {
+   "solution_ro": "$I_n-I_{n+4}=\\int_0^1\\frac{x^n-x^{n+4}}{x^3+x^2+x+1}\\,dx$. Deoarece $x^3+x^2+x+1=(x+1)(x^2+1)$ și $x^n-x^{n+4}=x^n(1-x)(1+x)(1+x^2)$, funcția de integrat se simplifică la $x^n(1-x)$. Apoi $\\int_0^1 x^n(1-x)\\,dx=\\frac{1}{n+1}-\\frac{1}{n+2}=\\frac{1}{(n+1)(n+2)}$.",
+   "trap_ro": "Nerecunoașterea faptului că $x^3+x^2+x+1$ se factorizează ca $(x+1)(x^2+1)$, necesar pentru a simplifica termenii.",
+   "barem_ro": "2p: I_n-I_{n+4} = integrala lui x^n(1-x^4)/((x+1)(x^2+1)); 3p: se simplifică la x^n(1-x) și este egal cu 1/(n+1)-1/(n+2)=1/((n+1)(n+2))"
+  }
+ }
+}

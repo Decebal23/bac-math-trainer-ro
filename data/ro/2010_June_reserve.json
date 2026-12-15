@@ -1,0 +1,95 @@
+{
+ "paper": "2010 June reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "Fie $z=i\\sqrt{2}-1$. Atunci $z^2=(i\\sqrt2-1)^2=-2-2i\\sqrt2+1=-1-2i\\sqrt2$ și $2z=2i\\sqrt2-2$. Deci $z^2+2z+3=-1-2i\\sqrt2+2i\\sqrt2-2+3=0$.",
+   "trap_ro": "Folosirea lui $i^2=1$ în loc de $i^2=-1$ la dezvoltarea pătratului.",
+   "barem_ro": "1p: $(i\\sqrt2-1)^2+2(i\\sqrt2-1)+3$; 2p: dezvoltarea $2i^2-2i\\sqrt2+1+2i\\sqrt2-2+3$; 2p: rezultatul $0$"
+  },
+  "I.2": {
+   "solution_ro": "$(f\\circ g)(x)=f(x^2-a)=2(x^2-a)+a=2x^2-a$. Trebuie ca $2x^2-a>0$ pentru orice $x$, ceea ce are loc dacă și numai dacă $-a>0$ (minimul lui $2x^2$ este $0$), adică $a<0$.",
+   "trap_ro": "Uitarea faptului că $2x^2\\geq0$ ia valoarea $0$ pentru $x=0$, deci inegalitatea strictă cere $-a>0$ (nu $-a\\geq 0$).",
+   "barem_ro": "2p: $(f\\circ g)(x)=2(x^2-a)+a$; 1p: $(f\\circ g)(x)=2x^2-a$; 2p: $2x^2-a>0$ pentru orice $x$ dacă și numai dacă $a<0$"
+  },
+  "I.3": {
+   "solution_ro": "$\\sqrt{(x-1)^2}=|x-1|$, deci ecuația devine $|x-1|=x+1$, care cere $x+1\\geq 0$. Dacă $x\\geq1$: $x-1=x+1$ este imposibil. Dacă $x<1$: $1-x=x+1$ dă $x=0$, care verifică $x<1$. Deci $x=0$.",
+   "trap_ro": "Scrierea lui $\\sqrt{(x-1)^2}=x-1$ fără modul, ceea ce dă o soluție falsă.",
+   "barem_ro": "2p: $\\sqrt{(x-1)^2}=x+1$, adică $|x-1|=x+1$; 1p: discuție pe cazuri; 2p: $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Exponenții $0,3,6,\\dots,2010$ formează o progresie aritmetică cu rația $3$. Numărul de termeni este $\\frac{2010-0}{3}+1=671$. Deoarece puterile lui $3$ sunt distincte, $A$ are $671$ de elemente.",
+   "trap_ro": "Răspunsul $670$ (uitând termenul $1=3^0$), sau $2010$.",
+   "barem_ro": "2p: $0,3,6,9,\\dots,2010$ este o progresie aritmetică de rație $3$; 3p: $671$ elemente"
+  },
+  "I.5": {
+   "solution_ro": "Mijlocul lui $[BC]$ este $M\\left(\\frac{-2+6}{2},\\frac{5-3}{2}\\right)=M(2,1)$. Mediana este dreapta $AM$, cu panta $\\frac{5-1}{3-2}=4$. Prin $M(2,1)$: $y-1=4(x-2)$, adică $y=4x-7$.",
+   "trap_ro": "Folosirea mijlocului lui $[AB]$ sau $[AC]$ în loc de $[BC]$, sau panta greșită.",
+   "barem_ro": "2p: mijlocul $M(2,1)$ al lui $[BC]$; 3p: ecuația dreptei $AM$: $y=4x-7$"
+  },
+  "I.6": {
+   "solution_ro": "Scriem $\\frac{\\pi}{12}=\\frac{\\pi}{3}-\\frac{\\pi}{4}$. Atunci $\\sin\\frac{\\pi}{12}=\\sin\\frac{\\pi}{3}\\cos\\frac{\\pi}{4}-\\cos\\frac{\\pi}{3}\\sin\\frac{\\pi}{4}=\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt2}{2}-\\frac12\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt6-\\sqrt2}{4}$.",
+   "trap_ro": "Folosirea lui $\\sin\\frac{\\pi}{4}-\\sin\\frac{\\pi}{6}$, sau scăderea directă a sinusurilor.",
+   "barem_ro": "2p: $\\frac{\\pi}{12}=\\frac{\\pi}{3}-\\frac{\\pi}{4}$; 3p: $\\sin\\frac{\\pi}{12}=\\frac{\\sqrt6-\\sqrt2}{4}$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=0$ sistemul este $x+y=1$, $x+z=-1$, $y+z=0$. Adunând și rezolvând: $x+y+z=0$, deci $z=-1$, $y=1$, $x=0$. Verificare: $0+1=1$, $0-1=-1$, $1-1=0$.",
+   "trap_ro": "Erori de semn la adunarea sau scăderea ecuațiilor.",
+   "barem_ro": "2p: sistemul $x+y=1$, $x+z=-1$, $y+z=0$; 3p: $S=\\{(0,1,-1)\\}$"
+  },
+  "II.1b": {
+   "solution_ro": "Pentru $a=-1$ matricea este $A=\\begin{pmatrix}1&1&-1\\\\1&-2&1\\\\-2&1&0\\end{pmatrix}$, cu $\\det A=0$ (de exemplu $1(0-1)-1(0+2)+(-1)(1-4)=-1-2+3=0$). Minorul $\\begin{vmatrix}1&1\\\\1&-2\\end{vmatrix}=-3\\neq0$, deci $\\operatorname{rang}A=2$. Matricea extinsă $\\overline{A}=\\begin{pmatrix}1&1&-1&1\\\\1&-2&1&-1\\\\-2&1&0&0\\end{pmatrix}$ are toți minorii de ordinul trei nuli (coloanele $\\{1,2,4\\}$, $\\{1,3,4\\}$, $\\{2,3,4\\}$ dau $0$, iar $\\{1,2,3\\}$ dă $\\det A=0$), deci $\\operatorname{rang}\\overline{A}=2$ și, conform teoremei lui Kronecker–Capelli, sistemul este compatibil.",
+   "trap_ro": "Concluzia că sistemul este incompatibil din $\\det A=0$, fără verificarea rangului matricei extinse.",
+   "barem_ro": "3p: $\\det A=0$ pentru $a=-1$; 1p: $\\operatorname{rang}A=2$; 1p: $\\operatorname{rang}\\overline{A}=2$, deci sistemul este compatibil"
+  },
+  "II.1c": {
+   "solution_ro": "Determinantul sistemului este $\\Delta=\\begin{vmatrix}1&1&a\\\\1&2a&1\\\\2a&1&a+1\\end{vmatrix}=-2(2a-1)(a-1)(a+1)$. O soluție unică cere $\\Delta\\neq0$, deci $a\\neq-1$, $a\\neq\\frac12$, $a\\neq1$.",
+   "trap_ro": "Uitarea uneia dintre rădăcinile lui $\\Delta$, de exemplu $a=\\frac12$ din factorul $2a-1$.",
+   "barem_ro": "3p: $\\Delta=-2(2a-1)(a-1)(a+1)$; 2p: $a\\in\\mathbb{R}\\setminus\\left\\{\\pm1,\\frac12\\right\\}$ (așa cum apare în barem)"
+  },
+  "II.2a": {
+   "solution_ro": "Deoarece $f$ are coeficienți reali, $x_2=\\overline{x_1}=2-i$. Conform relațiilor lui Viète, $x_3=3-x_1-x_2=-1$. Apoi $m=x_1x_2+x_1x_3+x_2x_3=5-4=1$ și $n=x_1x_2x_3=-5$.",
+   "trap_ro": "Eroare de semn la $n$: relațiile lui Viète dau $x_1x_2x_3=n$ pentru $f=X^3-3X^2+mX-n$.",
+   "barem_ro": "1p: $x_2=2-i$; 2p: $x_3=3-x_1-x_2=-1$; 2p: $m=1$, $n=-5$"
+  },
+  "II.2b": {
+   "solution_ro": "Împărțim: $f=(X-1)^2\\cdot q+r$ cu $r=\\alpha X+\\beta$. Atunci $r=X(m-3)+1-n$. $r=0$ dacă și numai dacă $m-3=0$ și $1-n=0$, deci $m=3$ și $n=1$. Verificare: $f=X^3-3X^2+3X-1=(X-1)^3$.",
+   "trap_ro": "Calculul greșit al restului modulo $(X-1)^2$ (de exemplu folosind doar $(X-1)$).",
+   "barem_ro": "3p: restul $r=X(m-3)+1-n$; 2p: $r=0$ dacă și numai dacă $m=3$ și $n=1$"
+  },
+  "II.2c": {
+   "solution_ro": "Presupunem că o rădăcină $x_1\\leq0$. Atunci $x_1^3\\leq0$, $-3x_1^2\\leq0$, $mx_1\\leq0$ (deoarece $m>0$) și $-n<0$. Adunând: $f(x_1)=x_1^3-3x_1^2+mx_1-n<0$, ceea ce contrazice $f(x_1)=0$. Deci fiecare rădăcină este strict pozitivă.",
+   "trap_ro": "Uitarea faptului că suma trebuie să fie strict negativă, ceea ce cere $n>0$.",
+   "barem_ro": "3p: presupunând $x_1\\leq0$ rezultă $x_1^3\\leq0$, $-3x_1^2\\leq0$, $mx_1\\leq0$, $-n<0$; 2p: adunând rezultă $0=f(x_1)<0$, o contradicție"
+  },
+  "III.1a": {
+   "solution_ro": "$m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$. De asemenea, $n=\\lim_{x\\to+\\infty}(f(x)-x)=\\lim_{x\\to+\\infty}\\frac{x^3-3x+2-x^3}{\\sqrt[3]{(x^3-3x+2)^2}+x\\sqrt[3]{x^3-3x+2}+x^2}=0$. Deci $y=x$ este asimptotă oblică pentru $x\\to+\\infty$.",
+   "trap_ro": "Folosirea incorectă a factorizării $a^3-b^3$ cu radicali de ordinul trei, sau oprirea după calculul lui $m$.",
+   "barem_ro": "2p: $m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=1$; 2p: $n=\\lim_{x\\to\\infty}(f(x)-x)=0$ (prin factorizarea $a^3-b^3$); 1p: $y=x$ este asimptota"
+  },
+  "III.1b": {
+   "solution_ro": "$x^3-3x+2=(x-1)^2(x+2)$, deci $f(x)=\\sqrt[3]{(x-1)^2(x+2)}$ și $f(-2)=0$. Apoi $\\frac{f(x)-f(-2)}{x+2}=\\sqrt[3]{\\frac{(x-1)^2}{(x+2)^2}}$, care tinde la $+\\infty$ când $x\\to-2$. Deci derivata nu există (tangentă verticală), iar $f$ nu este derivabilă în $-2$.",
+   "trap_ro": "Concluzia că $f$ este derivabilă din $f(-2)=0$ sau din existența limitelor laterale.",
+   "barem_ro": "1p: $x^3-3x+2=(x-1)^2(x+2)$; 2p: $\\frac{f(x)-f(-2)}{x+2}=\\sqrt[3]{\\frac{(x-1)^2}{(x+2)^2}}$; 1p: $\\lim_{x\\to-2}\\frac{f(x)-f(-2)}{x+2}=\\infty$, deci $f$ nu este derivabilă în $-2$"
+  },
+  "III.1c": {
+   "solution_ro": "$\\ln f(x)=\\frac{1}{3}\\ln(x^3-3x+2)$ și $\\ln x^3=3\\ln x$. Raportul este $\\frac{\\ln(x^3-3x+2)}{\\ln x^3}$. Deoarece $\\frac{\\ln(x^3-3x+2)}{\\ln(x^3)}\\to1$ când $x\\to+\\infty$ (pentru că $x^3-3x+2\\sim x^3$), limita este $1$.",
+   "trap_ro": "Scrierea lui $f(x)$ ca $x$ sub logaritm fără a verifica faptul că factorul $\\frac{1}{3}$ se reduce, sau plasarea greșită a lui $-3x^2$ în loc de $-3x$.",
+   "barem_ro": "2p: rescrierea $\\lim\\frac{\\ln(x^3-3x^2+2)}{\\ln x^3}$; 3p: limita este $1$"
+  },
+  "III.2a": {
+   "solution_ro": "Substituim $\\sin x=t$, deci $\\cos x\\,dx=dt$, iar $2-\\cos^2x=1+\\sin^2x=1+t^2$. Limitele devin $0$ și $1$: $\\int_0^1\\frac{dt}{1+t^2}=\\operatorname{arctg}t\\Big|_0^1=\\frac{\\pi}{4}$.",
+   "trap_ro": "Uitarea schimbării limitelor de integrare la substituție.",
+   "barem_ro": "3p: substituția $\\sin x=t$ care dă $\\int_0^1\\frac{dt}{1+t^2}$; 2p: $\\operatorname{arctg}1=\\frac{\\pi}{4}$"
+  },
+  "III.2b": {
+   "solution_ro": "Fie $F$ o primitivă a lui $f$. Atunci $F'(x)=f(x)=\\frac{\\cos x}{2-\\cos^2x}$. Pe $\\left[0,\\frac{\\pi}{2}\\right]$, $\\cos x\\geq0$ și $2-\\cos^2x\\geq1>0$, deci $F'(x)\\geq0$, cu $F'(x)>0$ pentru $x\\in\\left(0,\\frac{\\pi}{2}\\right)$. Prin urmare $F$ este strict crescătoare pe $\\left[0,\\frac{\\pi}{2}\\right]$.",
+   "trap_ro": "Afirmarea că $F'\\geq 0$ pe $\\left[0,\\frac\\pi2\\right]$ doar din $\\cos x\\in[-1,1]$ (această margine nu dă semnul; pe acest interval se folosește $\\cos x\\geq0$).",
+   "barem_ro": "2p: $F'(x)=f(x)=\\frac{\\cos x}{2-\\cos^2x}$; 2p: $F'(x)\\geq0$ pe $\\left[0,\\frac{\\pi}{2}\\right]$; 1p: $F$ strict crescătoare"
+  },
+  "III.2c": {
+   "solution_ro": "Fie $I=\\int_0^{2\\pi}xf(x)\\,dx$. Deoarece $f$ este pară față de $0$ și $2\\pi$-periodică, $f(2\\pi-y)=f(y)$. Substituind $x=2\\pi-y$: $I=\\int_0^{2\\pi}(2\\pi-y)f(y)\\,dy=2\\pi\\int_0^{2\\pi}f(y)\\,dy-I$. De asemenea, $\\int_0^{2\\pi}f=0$, deoarece $f(x+\\pi)=-f(x)$. Deci $2I=0$ și $I=0$.",
+   "trap_ro": "Presupunerea că $f$ este impară pe $[0,2\\pi]$ și calculul greșit al lui $\\int_0^{2\\pi}x f(x)\\,dx$, sau uitarea factorului $2\\pi$.",
+   "barem_ro": "1p: substituția $x=2\\pi-y$, $f(2\\pi-y)=f(y)$; 1p: $I=2\\pi\\int_0^{2\\pi}f(y)\\,dy-I$; 1p: $\\int_0^{2\\pi}f(y)\\,dy=0$; 1p: $I=0$"
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "paper": "2014 Simulation XI",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați $z+\\overline{z}$, știind că $z=3+4i$ și $\\overline{z}$ este conjugatul numărului complex $z$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "$\\overline{z}=3-4i$, so $z+\\overline{z}=6$.",
+   "barem": "2p: conjugate z̄=3-4i; 3p: z+z̄=6",
+   "trap": "Getting 2z-type results such as 6+8i by adding the imaginary parts."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați numărul real pozitiv $m$ pentru care dreapta $x=2$ este axă de simetrie a graficului funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x^2-\\left(m^2-1\\right)x+3$.",
+   "kind": "answer",
+   "answer": "m=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "The axis of symmetry is $x=\\frac{m^2-1}{4}=2$, so $m^2=9$, giving $m=\\pm 3$. Since $m$ is positive, $m=3$.",
+   "barem": "3p: (m^2-1)/4=2 iff m^2-9=0; 2p: m=3 (m=-3 rejected)",
+   "trap": "Forgetting the positivity condition and keeping m=-3."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x-1)=2\\log_2 x$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Domain: $x>\\frac12$. Then $2\\log_2 x=\\log_2 x^2$, so $2x-1=x^2$, i.e. $(x-1)^2=0$, giving $x=1$, which lies in the domain.",
+   "barem": "2p: 2x-1=x^2; 3p: x=1 satisfies the conditions",
+   "trap": "Writing 2log2 x as log2(2x), which changes the equation."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale $\\overline{abc}$, cu $a$, $b$ și $c$ nenule, au suma cifrelor egală cu $5$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "Nonzero digits with sum 5: $\\{1,1,3\\}$ or $\\{1,2,2\\}$. The multiset $\\{1,1,3\\}$ gives 3 numbers (113, 131, 311) and $\\{1,2,2\\}$ gives 3 numbers (122, 212, 221), total 6.",
+   "barem": "2p: a+b+c=5 with digits {1,1,3} or {1,2,2}; 1p: 113, 131, 311; 2p: total 6 numbers",
+   "trap": "Missing the permutations of the digit multisets, e.g. counting only 113, 122."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$ și punctul $D$ astfel încât $\\overrightarrow{DB}+\\overrightarrow{DC}=\\vec{0}$. Determinați numărul real $p$ pentru care $\\overrightarrow{AD}=p\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$.",
+   "kind": "answer",
+   "answer": "p=\\frac{1}{2}",
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
+   "solution": "$\\overrightarrow{DB}+\\overrightarrow{DC}=\\vec 0$ means $D$ is the midpoint of $BC$, so $\\overrightarrow{AD}=\\frac12\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$, giving $p=\\frac12$.",
+   "barem": "3p: D is the midpoint of BC; 2p: AD = (1/2)(AB+AC), p=1/2",
+   "trap": "Answering p=1 by forgetting that D is the midpoint, not the sum point."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $AC=6$ și $\\cos B=\\frac{4}{5}$.",
+   "kind": "answer",
+   "answer": "R=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "$\\sin B=\\sqrt{1-\\cos^2 B}=\\frac35$. By the extended law of sines, $\\frac{AC}{\\sin B}=2R$, so $2R=\\frac{6}{3/5}=10$ and $R=5$.",
+   "barem": "2p: sin B=3/5; 3p: AC/sin B=2R, R=5",
+   "trap": "Using cos B instead of sin B in the law of sines."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(x,y)=\\begin{vmatrix} 1 & 1 & 1 \\\\ x & y & 2 \\\\ x^2+1 & y^2+1 & 5 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Calculați $D(1,-1)$.",
+   "kind": "answer",
+   "answer": "-6",
+   "accepted": [
+    "-6"
+   ],
+   "solution": "For $x=1$, $y=-1$: $D=\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & -1 & 2 \\\\ 2 & 2 & 5 \\end{vmatrix}=1(-5-4)-1(5-4)+1(2+2)=-6$.",
+   "barem": "2p: substituted determinant; 3p: D(1,-1)=-6",
+   "trap": "Sign errors in the cofactor expansion."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(x,y)=\\begin{vmatrix} 1 & 1 & 1 \\\\ x & y & 2 \\\\ x^2+1 & y^2+1 & 5 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Arătați că $D(x,y)=(x-2)(y-2)(y-x)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Replace columns 2 and 3 by $C_2-C_1$ and $C_3-C_1$, then expand along the first row: $D=\\begin{vmatrix} y-x & 2-x \\\\ y^2-x^2 & 4-x^2 \\end{vmatrix}=(y-x)(2-x)(2+x)-(2-x)(y-x)(y+x)=(y-x)(2-x)(2-y)=(x-2)(y-2)(y-x)$.",
+   "barem": "2p: column operations C_2-C_1, C_3-C_1 and expansion; 3p: factorization D=(x-2)(y-2)(y-x)",
+   "trap": "Dropping the factor (y-x) or getting the sign of (y-x) reversed."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră determinantul $D(x,y)=\\begin{vmatrix} 1 & 1 & 1 \\\\ x & y & 2 \\\\ x^2+1 & y^2+1 & 5 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Determinați numerele reale $x$ pentru care $D\\left(2^x,4^x\\right)=0$.",
+   "kind": "answer",
+   "answer": "S=\\{0,\\frac{1}{2},1\\}",
+   "accepted": [
+    "{0,1/2,1}",
+    "0,1/2,1"
+   ],
+   "solution": "$D(2^x,4^x)=(2^x-2)(4^x-2)(4^x-2^x)=0$. This gives $2^x=2$ (x=1), $4^x=2$ (x=1/2), or $4^x=2^x$ (x=0).",
+   "barem": "2p: D(2^x,4^x)=(2^x-2)(4^x-2)(4^x-2^x); 1p: x=1; 1p: x=1/2; 1p: x=0",
+   "trap": "Missing one of the three factor equations, often x=0 from 4^x=2^x."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 1 & x \\\\ 1 & x & 1 \\\\ x & 1 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Calculați $A(1)-A(-2)$.",
+   "kind": "answer",
+   "answer": "\\begin{pmatrix} 0 & 0 & 3 \\\\ 0 & 3 & 0 \\\\ 3 & 0 & 0 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}$ and $A(-2)=\\begin{pmatrix} 1 & 1 & -2 \\\\ 1 & -2 & 1 \\\\ -2 & 1 & 1 \\end{pmatrix}$, so the difference is $\\begin{pmatrix} 0 & 0 & 3 \\\\ 0 & 3 & 0 \\\\ 3 & 0 & 0 \\end{pmatrix}$.",
+   "barem": "3p: A(1) and A(-2) computed; 2p: difference matrix",
+   "trap": "Sign errors in A(-2), where the x entries become -2."
+  },
+  "II.2b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 1 & x \\\\ 1 & x & 1 \\\\ x & 1 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că $A(n)$ este inversabilă pentru orice număr natural $n$, $n\\neq 1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\det A(n)=-n^3+3n-2=-(n+2)(n-1)^2$. For natural $n\\neq 1$, $n+2>0$ and $(n-1)^2>0$, so $\\det A(n)\\neq 0$ and $A(n)$ is invertible.",
+   "barem": "3p: det A(n) = -(n+2)(n-1)^2; 2p: det nonzero for n natural, n != 1, so invertible",
+   "trap": "Expanding the determinant with a sign error, which gives a different factorization."
+  },
+  "II.2c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 1 & x \\\\ 1 & x & 1 \\\\ x & 1 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați inversa matricei $A(0)$.",
+   "kind": "answer",
+   "answer": "A^{-1}(0)=\\begin{pmatrix} \\frac{1}{2} & \\frac{1}{2} & -\\frac{1}{2} \\\\ \\frac{1}{2} & -\\frac{1}{2} & \\frac{1}{2} \\\\ -\\frac{1}{2} & \\frac{1}{2} & \\frac{1}{2} \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 1 \\end{pmatrix}$ has $\\det A(0)=-2\\neq 0$. The adjugate divided by the determinant gives the inverse above, which can be checked by multiplication.",
+   "barem": "2p: det A(0)=-2; 3p: inverse matrix",
+   "trap": "Dividing by the determinant but transposing the cofactor matrix incorrectly."
+  },
+  "III.1a": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră șirul de numere reale $(a_n)_{n\\geq 1}$, $a_n=\\frac{n+1}{n^2}$.",
+   "statement": "Arătați că $\\frac{a_{n+1}}{a_n}<1$ pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{a_{n+1}}{a_n}=\\frac{n+2}{(n+1)^2}\\cdot\\frac{n^2}{n+1}=\\frac{n^2(n+2)}{(n+1)^3}=\\frac{n^3+2n^2}{n^3+3n^2+3n+1}<1$, since the numerator is smaller than the denominator.",
+   "barem": "2p: ratio a_{n+1}/a_n written as n^2(n+2)/(n+1)^3; 3p: the fraction is < 1",
+   "trap": "Algebra slip when expanding (n+1)^3."
+  },
+  "III.1b": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră șirul de numere reale $(a_n)_{n\\geq 1}$, $a_n=\\frac{n+1}{n^2}$.",
+   "statement": "Demonstrați că șirul $(a_n)_{n\\geq 1}$ este mărginit.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$a_n>0$ for all $n\\geq 1$, and $a_n=\\frac{n+1}{n^2}\\leq\\frac{n+n}{n^2}=\\frac{2}{n}\\leq 2$. So $0<a_n\\leq 2$ and the sequence is bounded.",
+   "barem": "2p: a_n>0; 3p: a_n<=2/n<=2, bounded",
+   "trap": "Proving only one bound, usually forgetting the lower bound 0."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră șirul de numere reale $(a_n)_{n\\geq 1}$, $a_n=\\frac{n+1}{n^2}$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}\\left(na_n\\right)^{\\sqrt{n^2+2}}$.",
+   "kind": "answer",
+   "answer": "e",
+   "accepted": [
+    "e"
+   ],
+   "solution": "$na_n=\\frac{n+1}{n}=1+\\frac1n$, so the limit is $\\lim_{n\\to\\infty}\\left(1+\\frac1n\\right)^{\\sqrt{n^2+2}}=\\lim_{n\\to\\infty}\\left[\\left(1+\\frac1n\\right)^{n}\\right]^{\\sqrt{n^2+2}/n}=e^1=e$.",
+   "barem": "2p: rewrite as ((n+1)/n)^{sqrt(n^2+2)}; 3p: limit = e",
+   "trap": "Treating the 1^infinity form as 1 instead of rewriting it with the exponential limit."
+  },
+  "III.2a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} 2x+a, & x<2 \\\\ 0, & x=2 \\\\ \\frac{x-b}{2x+1}, & x>2 \\end{cases}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=\\frac{1}{2}",
+   "accepted": [
+    "y=1/2"
+   ],
+   "solution": "For $x>2$, $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-b}{2x+1}=\\frac12$, so the horizontal asymptote is $y=\\frac12$.",
+   "barem": "3p: lim f(x) = 1/2; 2p: asymptote y=1/2",
+   "trap": "Using the limit of (x-b)/x instead of (x-b)/(2x+1), which gives 1."
+  },
+  "III.2b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} 2x+a, & x<2 \\\\ 0, & x=2 \\\\ \\frac{x-b}{2x+1}, & x>2 \\end{cases}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Determinați numerele reale $a$ și $b$ pentru care funcția $f$ este continuă pe $\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "a=-4,\\ b=2",
+   "accepted": [
+    "-4,2"
+   ],
+   "solution": "$f$ is continuous on $(-\\infty,2)$ and $(2,+\\infty)$. Continuity at $x=2$ requires $\\lim_{x\\to2^-}f(x)=4+a=f(2)=0$, so $a=-4$, and $\\lim_{x\\to2^+}f(x)=\\frac{2-b}{5}=0$, so $b=2$.",
+   "barem": "2p: f continuous on (-inf,2) and (2,inf); 3p: limits at 2 equal f(2)=0, a=-4, b=2",
+   "trap": "Forgetting to match the value f(2)=0 with both one-sided limits."
+  },
+  "III.2c": {
+   "category": "Exponentials and logarithms",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} 2x+a, & x<2 \\\\ 0, & x=2 \\\\ \\frac{x-b}{2x+1}, & x>2 \\end{cases}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Pentru $b=2$, rezolvați în mulțimea $(2,+\\infty)$ inecuația $\\left(7\\cdot f(x)-1\\right)\\left(2^x-16\\right)\\le 0$.",
+   "kind": "answer",
+   "answer": "[3,4]",
+   "accepted": [
+    "[3,4]"
+   ],
+   "solution": "For $x>2$, $f(x)=\\frac{x-2}{2x+1}$. $7f(x)-1=0$ gives $x=3$, and $2^x-16=0$ gives $x=4$. On $(2,+\\infty)$ the product is $\\le 0$ exactly on $[3,4]$ by sign analysis, since $f$ is continuous there.",
+   "barem": "2p: roots x=3 and x=4; 3p: solution set [3,4] from sign analysis",
+   "trap": "Giving the solution set as the complement of [3,4] within (2,+infinity)."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2018 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "$\\sqrt[3]{125}=5$, deci $a=5+\\sqrt{5}$. Deoarece $2<\\sqrt{5}<3$, avem $[\\sqrt{5}]=2$. Prin urmare $[a]=5+[\\sqrt{5}]=7$.",
+   "trap_ro": "Uitarea faptului că radicalul de ordinul trei din 125 este exact 5, sau luarea lui $[\\sqrt{5}]$ ca 2{,}236 în loc de partea întreagă 2.",
+   "barem_ro": "2p: $a=5+\\sqrt{5}$; 3p: $[a]=5+[\\sqrt{5}]=7$"
+  },
+  "I.2": {
+   "solution_ro": "$(f\\circ f)(x)=f(x+m)=x+2m$. Pe de altă parte, $f(x+1)=x+1+m$. Egalând, obținem $x+2m=x+1+m$, deci $m=1$.",
+   "trap_ro": "Calcularea greșită a lui $f\\circ f$ ca $x+m^2$ sau confundarea lui $f(x+1)$ cu $f(x)+1$.",
+   "barem_ro": "2p: $(f\\circ f)(x)=x+2m$ și $f(x+1)=x+1+m$; 3p: $m=1$"
+  },
+  "I.3": {
+   "solution_ro": "Baza $\\frac{2}{3}$ se află în $(0,1)$, deci exponențiala este descrescătoare și inegalitatea se schimbă: $4x+1\\ge 3x+5$. Rezultă $x\\ge 4$, adică $x\\in[4,+\\infty)$.",
+   "trap_ro": "Neschimbarea sensului inegalității la trecerea de la puteri la exponenți, ceea ce dă $x\\le 4$.",
+   "barem_ro": "3p: $4x+1\\ge 3x+5$ (inegalitate între exponenți, cu baza în $(0,1)$); 2p: $x\\in[4,+\\infty)$"
+  },
+  "I.4": {
+   "solution_ro": "$A$ are 10 elemente. Submulțimile cu cel puțin 3 elemente sunt toate submulțimile minus cele cu 0, 1 sau 2 elemente: $2^{10}-C_{10}^0-C_{10}^1-C_{10}^2=1024-1-10-45=968$.",
+   "trap_ro": "Uitarea scăderii mulțimii vide sau scăderea doar a submulțimilor cu 1 și 2 elemente.",
+   "barem_ro": "3p: $C_{10}^3+C_{10}^4+\\cdots+C_{10}^{10}=2^{10}-C_{10}^0-C_{10}^1-C_{10}^2$; 2p: $=1024-1-10-45=968$"
+  },
+  "I.5": {
+   "solution_ro": "Fie $Q$ al patrulea vârf al paralelogramului $MNQP$, deci $\\vec u=\\overrightarrow{MQ}$. Unghiul $M$ este drept, deci $MNQP$ este dreptunghi cu diagonala $MQ=NP=\\sqrt{6^2+8^2}=10$.",
+   "trap_ro": "Calculul $|MN|+|MP|=14$ în loc de lungimea sumei vectoriale, sau calculul greșit al lui $\\sqrt{6^2+8^2}$ ca 14.",
+   "barem_ro": "2p: $\\vec u=\\overrightarrow{MN}+\\overrightarrow{MP}=\\overrightarrow{MQ}$, $MNQP$ paralelogram; 3p: $MNQP$ dreptunghi, $MQ=NP=10$"
+  },
+  "I.6": {
+   "solution_ro": "Scriem $\\operatorname{ctg}x=\\frac{1}{\\operatorname{tg}x}$, deci $\\operatorname{tg}x+\\frac{1}{\\operatorname{tg}x}+2=\\frac{(\\operatorname{tg}x+1)^2}{\\operatorname{tg}x}=0$. Rezultă $\\operatorname{tg}x=-1$. Pe intervalul $(\\frac{\\pi}{2},\\pi)$ rezultă $x=\\frac{3\\pi}{4}$.",
+   "trap_ro": "Obținerea corectă $\\operatorname{tg}x=-1$, dar scrierea lui $x=-\\frac{\\pi}{4}$ sau $\\frac{7\\pi}{4}$ fără verificarea intervalului.",
+   "barem_ro": "2p: $\\frac{(\\operatorname{tg}x+1)^2}{\\operatorname{tg}x}=0$; 3p: $\\operatorname{tg}x=-1$ și $x=\\frac{3\\pi}{4}$"
+  },
+  "II.1a": {
+   "solution_ro": "Dezvoltând, $\\det A(x)=\\frac{1}{2}\\left(x^2-(2x-1)^2\\right)=\\frac{-3x^2+4x-1}{2}$. Egalând cu zero, obținem $3x^2-4x+1=0$, deci $x=1$ sau $x=\\frac{1}{3}$.",
+   "trap_ro": "Eliminarea factorului $\\frac{1}{2}$ din elementul central sau dezvoltarea greșită a lui $(2x-1)^2$, ceea ce dă rădăcini greșite.",
+   "barem_ro": "3p: $\\det A(x)=\\frac{-3x^2+4x-1}{2}$; 2p: $x=\\frac{1}{3}$ sau $x=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculăm $A(1-x)$: elementele de pe diagonală sunt $1-x$, iar elementele de colț sunt $1-2x$. Adunând $A(x)$ element cu element, colțurile dau $(2x-1)+(1-2x)=0$, diagonala dă $x+(1-x)=1$, iar elementul central dă $\\frac{1}{2}+\\frac{1}{2}=1$. Deci suma este $I_3$. Pe de altă parte, $2A\\left(\\frac{1}{2}\\right)=2\\cdot\\frac{1}{2}I_3=I_3$.",
+   "trap_ro": "Greșeală de semn în elementele de colț ale lui $A(1-x)$, de exemplu scrierea $2x-1$ în loc de $1-2x$.",
+   "barem_ro": "3p: $A(x)+A(1-x)=I_3$; 2p: $I_3=2A\\left(\\frac{1}{2}\\right)$"
+  },
+  "II.1c": {
+   "solution_ro": "Produsul $A(x)A(1-x)$ are elementele de pe diagonală egale cu $-5x^2+5x-1$ (elementele de colț sunt $-4x^2+4x-1$ în afara diagonalei), iar $\\frac{1}{2}A\\left(\\frac{1}{2}\\right)=\\operatorname{diag}\\left(\\frac{1}{4},\\frac{1}{4},\\frac{1}{4}\\right)$. Identificând elementele, obținem $-4x^2+4x-1=0$, deci $x=\\frac{1}{2}$.",
+   "trap_ro": "Verificarea doar a elementelor de pe diagonală, fără a observa că elementele de colț impun aceeași valoare.",
+   "barem_ro": "3p: produsul este egal cu $\\operatorname{diag}\\left(\\frac{1}{4},\\frac{1}{4},\\frac{1}{4}\\right)$, element cu element (sistem); 2p: $x=\\frac{1}{2}$"
+  },
+  "II.2a": {
+   "solution_ro": "Scriem $x\\circ y=xy+\\hat{3}x+\\hat{3}y+\\hat{9}=x(y+\\hat{3})+\\hat{3}(y+\\hat{3})$, deoarece $\\hat{3}\\cdot\\hat{3}=\\hat{9}$. Dând factor comun $(y+\\hat{3})$, obținem $(x+\\hat{3})(y+\\hat{3})$.",
+   "trap_ro": "Uitarea că $\\hat{3}\\cdot\\hat{3}=\\hat{9}$ este termenul liber necesar pentru descompunerea în produs.",
+   "barem_ro": "2p: $x\\circ y=(xy+\\hat{3}x)+(\\hat{3}y+\\hat{9})$; 3p: $=(x+\\hat{3})(y+\\hat{3})$"
+  },
+  "II.2b": {
+   "solution_ro": "Conform punctului II.2a, $a\\circ x=(a+\\hat{3})(x+\\hat{3})$. Acesta este $\\hat{0}$ pentru orice $x$ exact când $a+\\hat{3}=\\hat{0}$, deci $a=\\hat{17}$.",
+   "trap_ro": "Luarea lui $a=\\hat{0}$ sau $a=\\hat{3}$ fără verificarea produsului pentru orice $x$.",
+   "barem_ro": "2p: $(a+\\hat{3})(x+\\hat{3})=\\hat{0}$ pentru orice $x$; 3p: $a+\\hat{3}=\\hat{0}$, $a=\\hat{17}$"
+  },
+  "II.2c": {
+   "solution_ro": "Conform punctului II.2a, $a\\circ b=(a+\\hat{3})(b+\\hat{3})$. Luăm $a=\\hat{1}$, $b=\\hat{2}$: $\\hat{4}\\cdot\\hat{5}=\\hat{20}=\\hat{0}$, iar niciunul dintre numere nu este egal cu $\\hat{17}$.",
+   "trap_ro": "Alegerea lui $a$ sau $b$ egal cu $\\hat{17}$, exclus de enunț, sau alegerea unei perechi pentru care $a+\\hat{3}$ și $b+\\hat{3}$ nu au produsul multiplu de 20.",
+   "barem_ro": "2p: $(a+\\hat{3})(b+\\hat{3})=\\hat{0}$; 3p: exemplul $a=\\hat{1}$, $b=\\hat{2}$, cu $a+\\hat{3}=\\hat{4}$ și $b+\\hat{3}=\\hat{5}$"
+  },
+  "III.1a": {
+   "solution_ro": "Deoarece $f(1)=1$, limita este $\\lim_{x\\to1}\\frac{f(x)-f(1)}{x-1}=f'(1)$. Cu $f'(x)=4x-\\frac{1}{2\\sqrt{x}}$, obținem $f'(1)=4-\\frac{1}{2}=\\frac{7}{2}$.",
+   "trap_ro": "Uitarea că $f(1)=1$, deci numărătorul este chiar raportul incremental în punctul 1.",
+   "barem_ro": "2p: $f'(x)=4x-\\frac{1}{2\\sqrt{x}}$; 3p: limita este egală cu $f'(1)=\\frac{7}{2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=0$ dă $x=\\frac{1}{4}$. Funcția $f$ descrește pe $(0,\\frac{1}{4}]$ și crește pe $[\\frac{1}{4},+\\infty)$, deci $f(x)\\ge f(\\frac{1}{4})=-\\frac{3}{8}$. De asemenea, $\\lim_{x\\to0}f(x)=0$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$, iar $f$ este continuă, deci imaginea este $[-\\frac{3}{8},+\\infty)$.",
+   "trap_ro": "Scrierea imaginii ca interval deschis $(-\\frac{3}{8},+\\infty)$, deși valoarea minimă este atinsă în $x=\\frac{1}{4}$.",
+   "barem_ro": "1p: $f'(x)=0\\Leftrightarrow x=\\frac{1}{4}$; 2p: monotonia pe ambele intervale; 2p: limitele, $f\\left(\\frac{1}{4}\\right)=-\\frac{3}{8}$, $\\operatorname{Im}f=\\left[-\\frac{3}{8},+\\infty\\right)$"
+  },
+  "III.1c": {
+   "solution_ro": "Deoarece $e^x>0$, punctul b) dă $f(e^x)\\ge-\\frac{3}{8}$. Acum $f(e^x)=2(e^x)^2-\\sqrt{e^x}=2e^{2x}-e^{\\frac{x}{2}}$, deci $2e^{2x}-e^{\\frac{x}{2}}+\\frac{3}{8}\\ge0$.",
+   "trap_ro": "Nefolosirea imaginii de la III.1 b) sau scrierea lui $\\sqrt{e^x}$ ca $e^x$.",
+   "barem_ro": "3p: $e^x>0$, deci $f(e^x)\\ge-\\frac{3}{8}$; 2p: $2(e^x)^2-\\sqrt{e^x}\\ge-\\frac{3}{8}$, deci inegalitatea cerută"
+  },
+  "III.2a": {
+   "solution_ro": "Pentru $x\\in[0,1]\\subset(-\\frac{\\pi}{2},\\frac{\\pi}{2})$ avem $\\operatorname{arctg}(\\operatorname{tg}x)=x$. Deci $\\int_0^1 f(\\operatorname{tg}x)\\,dx=\\int_0^1 x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^1=\\frac{1}{2}$.",
+   "trap_ro": "Folosirea egalității $\\operatorname{arctg}(\\operatorname{tg}x)=x$ fără verificarea faptului că $x$ se află în $(-\\frac{\\pi}{2},\\frac{\\pi}{2})$.",
+   "barem_ro": "3p: $\\int_0^1\\operatorname{arctg}(\\operatorname{tg}x)\\,dx=\\int_0^1 x\\,dx$; 2p: $=\\frac{1}{2}$"
+  },
+  "III.2b": {
+   "solution_ro": "Deoarece $\\frac{1}{x^2+1}=(\\operatorname{arctg}x)'$, funcția de integrat este $(\\operatorname{arctg}x)'\\operatorname{arctg}x$. O primitivă a ei este $\\frac{1}{2}\\operatorname{arctg}^2x$, deci integrala este $\\frac{1}{2}\\left(\\frac{\\pi}{4}\\right)^2=\\frac{\\pi^2}{32}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din primitivă, ceea ce dublează răspunsul la $\\frac{\\pi^2}{16}$.",
+   "barem_ro": "3p: $\\int_0^1(\\operatorname{arctg}x)'\\operatorname{arctg}x\\,dx=\\left.\\frac{1}{2}\\operatorname{arctg}^2x\\right|_0^1$; 2p: $=\\frac{1}{2}\\left(\\frac{\\pi}{4}\\right)^2=\\frac{\\pi^2}{32}$"
+  },
+  "III.2c": {
+   "solution_ro": "Integrăm prin părți cu $(x^{n+1})'=(n+1)x^n$: $(n+1)\\int_0^1x^nf(x)\\,dx=\\frac{\\pi}{4}-\\int_0^1\\frac{x^{n+1}}{x^2+1}\\,dx$. Pentru $x\\in[0,1]$, $\\frac{1}{2}\\le\\frac{1}{x^2+1}\\le1$, deci $\\frac{1}{2}\\int_0^1x^{n+1}\\,dx\\le\\int_0^1\\frac{x^{n+1}}{x^2+1}\\,dx\\le\\int_0^1x^{n+1}\\,dx$. Cum $\\int_0^1x^{n+1}\\,dx=\\frac{1}{n+2}$, afirmația rezultă.",
+   "trap_ro": "Inversarea celor două margini sau folosirea inegalității $\\frac{1}{x^2+1}\\ge\\frac{1}{2}$ cu sensul greșit al inegalității.",
+   "barem_ro": "2p: integrarea prin părți care dă $\\frac{\\pi}{4}-\\int_0^1\\frac{x^{n+1}}{x^2+1}\\,dx$; 3p: marginile $\\frac{1}{2}\\le\\frac{1}{x^2+1}\\le1$ pe $[0,1]$ și $\\int_0^1x^{n+1}\\,dx=\\frac{1}{n+2}$"
+  }
+ }
+}

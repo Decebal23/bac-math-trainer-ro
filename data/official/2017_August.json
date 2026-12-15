@@ -1,0 +1,221 @@
+{
+ "paper": "2017 August",
+ "no_barem": false,
+ "notes": "Paper is Varianta 10 (Subiect_10 / Barem_10). Barem II.1c matrix result checked by multiplication and consistent. No inconsistencies found.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numerele complexe $z_1=2+3i$ și $z_2=1+2i$. Arătați că $2z_1-3z_2=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$2z_1=4+6i$ and $3z_2=3+6i$. So $2z_1-3z_2=(4+6i)-(3+6i)=1$.",
+   "barem": "2p: $2(2+3i)-3(1+2i)$; 3p: $4+6i-3-6i=1$",
+   "trap": "Sign errors when subtracting the imaginary parts, e.g. getting $1+12i$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-3mx+2=0$, unde $m$ este număr real. Determinați numărul real $m$, știind că $x_1+x_2+x_1x_2+1=0$.",
+   "kind": "answer",
+   "answer": "m=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "By Vieta, $x_1+x_2=3m$ and $x_1x_2=2$. The condition becomes $3m+2+1=0$, i.e. $3m+3=0$, so $m=-1$.",
+   "barem": "3p: $x_1+x_2=3m$, $x_1x_2=2$, so $3m+3=0$; 2p: $m=-1$",
+   "trap": "Using $x_1x_2=-2$ (wrong sign from the constant term) or forgetting the $+1$ in the condition."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_4(x+3)+\\log_4(x-3)=2$.",
+   "kind": "answer",
+   "answer": "x=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "Domain: $x>3$. Combining logarithms, $\\log_4\\left((x+3)(x-3)\\right)=2$, so $x^2-9=16$, i.e. $x^2=25$. Then $x=-5$ (not in the domain) or $x=5$, which is valid.",
+   "barem": "3p: $(x+3)(x-3)=4^2\\Rightarrow x^2-25=0$; 2p: $x=5$ (and $x=-5$ rejected)",
+   "trap": "Keeping $x=-5$ without checking the domain $x>3$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $6$.",
+   "kind": "answer",
+   "answer": "\\frac{2}{45}",
+   "accepted": [
+    "2/45"
+   ],
+   "solution": "There are $90$ two-digit numbers. The ones with digit product $6$ are $16,23,32,61$, so there are $4$ favorable cases. Thus $p=\\frac{4}{90}=\\frac{2}{45}$.",
+   "barem": "2p: $90$ possible cases; 2p: the favorable numbers $16,23,32,61$ (4 cases); 1p: $p=\\frac{4}{90}=\\frac{2}{45}$",
+   "trap": "Missing one of the four numbers, e.g. forgetting $61$ or $16$ (only the ordered pairs count)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Determinați numărul real $a$, pentru care vectorii $\\vec{u}=a\\vec{i}+2\\vec{j}$ și $\\vec{v}=3\\vec{i}-3\\vec{j}$ sunt coliniari.",
+   "kind": "answer",
+   "answer": "a=-2",
+   "accepted": [
+    "-2"
+   ],
+   "solution": "Vectors are collinear iff $\\frac{a}{3}=\\frac{2}{-3}$, so $a=-2$.",
+   "barem": "3p: $\\frac{a}{3}=\\frac{2}{-3}$; 2p: $a=-2$",
+   "trap": "Mixing up the coordinates when writing the proportion, e.g. $\\frac{a}{2}=\\frac{3}{-3}$, which gives $a=-2$ only by accident; the correct proportion is $\\frac{a}{3}=\\frac{2}{-3}$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\left(\\sin x-\\cos x\\right)^2+\\sin 2x=1$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $(\\sin x-\\cos x)^2=\\sin^2 x-2\\sin x\\cos x+\\cos^2 x=1-\\sin 2x$. Adding $\\sin 2x$ gives $1$.",
+   "barem": "3p: $\\sin^2 x-2\\sin x\\cos x+\\cos^2 x+\\sin 2x$; 2p: $=\\sin^2 x+\\cos^2 x=1$",
+   "trap": "Using $\\sin 2x=2\\sin x\\cos x$ with the wrong sign in the expansion."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & 1 & 1 \\\\ x+1 & 1 & 1 \\\\ 1 & x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(0)\\right)=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 0 & 1 \\end{pmatrix}$. Expanding: $\\det A(0)=0+0+1-1-0-1=-1$.",
+   "barem": "2p: $\\det A(0)=\\begin{vmatrix} 0 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 0 & 1 \\end{vmatrix}$; 3p: $0+0+1-1-0-1=-1$",
+   "trap": "Sign error in the rule of Sarrus, e.g. getting $+1$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & 1 & 1 \\\\ x+1 & 1 & 1 \\\\ 1 & x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$ pentru care $\\det\\left(A(x)\\right)\\cdot\\det\\left(A(x+1)\\right)=12$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-3,4\\}",
+   "accepted": [
+    "-3,4"
+   ],
+   "solution": "$\\det A(x)=x-1$ and $\\det A(x+1)=x$. So $x(x-1)=12$, i.e. $x^2-x-12=0$, giving $(x-4)(x+3)=0$, so $x=4$ or $x=-3$.",
+   "barem": "3p: $\\det A(x)=x-1$, $\\det A(x+1)=x$ and $x(x-1)=12$; 2p: $x=-3$ or $x=4$",
+   "trap": "Using $\\det A(x+1)=x+1$ instead of $x$, or dropping one of the two roots."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & 1 & 1 \\\\ x+1 & 1 & 1 \\\\ 1 & x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați matricea $X\\in\\mathcal{M}_3(\\mathbb{R})$ pentru care $A(2)\\cdot X=A(0)$.",
+   "kind": "answer",
+   "answer": "X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & -1 & 0 \\\\ -4 & 2 & 1 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(2)=\\begin{pmatrix} 2 & 1 & 1 \\\\ 3 & 1 & 1 \\\\ 1 & 2 & 1 \\end{pmatrix}$ has $\\det A(2)=1\\neq 0$, with inverse $\\begin{pmatrix} -1 & 1 & 0 \\\\ -2 & 1 & 1 \\\\ 5 & -3 & -1 \\end{pmatrix}$. Then $X=A(2)^{-1}A(0)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & -1 & 0 \\\\ -4 & 2 & 1 \\end{pmatrix}$.",
+   "barem": "3p: $\\det A(2)=1\\neq 0$ and $A(2)^{-1}=\\begin{pmatrix} -1 & 1 & 0 \\\\ -2 & 1 & 1 \\\\ 5 & -3 & -1 \\end{pmatrix}$; 2p: $X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & -1 & 0 \\\\ -4 & 2 & 1 \\end{pmatrix}$",
+   "trap": "Computing $A(0)\\cdot A(2)^{-1}$ instead of $A(2)^{-1}\\cdot A(0)$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-(m+2)X^2+\\left(m^2+2\\right)X-1$, unde $m$ este număr real.",
+   "statement": "Arătați că $f(0)=-1$, pentru orice număr real $m$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substituting $X=0$ kills all terms except the constant: $f(0)=0-0+0-1=-1$, for every real $m$.",
+   "barem": "2p: $f(0)=0^3-(m+2)\\cdot 0^2+(m^2+2)\\cdot 0-1$; 3p: $=-1$ for every real $m$",
+   "trap": "Trying to expand $f$ in $m$ when the constant term is independent of $m$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-(m+2)X^2+\\left(m^2+2\\right)X-1$, unde $m$ este număr real.",
+   "statement": "Demonstrați că $(x_1-x_2)^2+(x_2-x_3)^2+(x_3-x_1)^2=-4(m-1)^2$, pentru orice număr real $m$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By Vieta: $x_1+x_2+x_3=m+2$ and $x_1x_2+x_1x_3+x_2x_3=m^2+2$. Then $x_1^2+x_2^2+x_3^2=(m+2)^2-2(m^2+2)=-m^2+4m$. The left side equals $2(x_1^2+x_2^2+x_3^2)-2(x_1x_2+x_2x_3+x_3x_1)=2(-m^2+4m)-2(m^2+2)=-4m^2+8m-4=-4(m-1)^2$.",
+   "barem": "3p: $x_1+x_2+x_3=m+2$, $x_1x_2+x_1x_3+x_2x_3=m^2+2$, $x_1^2+x_2^2+x_3^2=-m^2+4m$; 2p: $2(-m^2+4m)-2(m^2+2)=-4(m-1)^2$",
+   "trap": "Using $(m+2)^2$ for the sum of squares without subtracting twice the pairwise sum, or a sign slip in $-m^2+4m$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-(m+2)X^2+\\left(m^2+2\\right)X-1$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$ pentru care toate rădăcinile polinomului $f$ sunt numere reale.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "The three differences of squares sum to $-4(m-1)^2$, but a sum of squares of real numbers is $\\geq 0$. So $-4(m-1)^2\\geq 0$, which forces $m=1$. For $m=1$ the polynomial is $X^3-3X^2+3X-1=(X-1)^3$, whose roots $1,1,1$ are real.",
+   "barem": "2p: $(x_1-x_2)^2+(x_2-x_3)^2+(x_3-x_1)^2\\geq 0$ so $(m-1)^2\\leq 0$; 3p: $m=1$, and all roots are real",
+   "trap": "Forgetting to verify that the roots are real for the value of $m$ found."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2e^x-x^2-2x-2$.",
+   "statement": "Arătați că $f'(x)=2\\left(e^x-x-1\\right)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=2e^x-2x-2=2(e^x-x-1)$ for every real $x$.",
+   "barem": "2p: $\\left(2e^x\\right)'-\\left(x^2\\right)'-\\left(2x\\right)'-\\left(2\\right)'$; 3p: $=2e^x-2x-2=2(e^x-x-1)$",
+   "trap": "Forgetting that $(2)'=0$ or differentiating $2x$ as $2$ inconsistently."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2e^x-x^2-2x-2$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$, în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0"
+   ],
+   "solution": "$f(0)=2-0-0-2=0$ and $f'(0)=2(1-0-1)=0$. The tangent at $x=0$ is $y-f(0)=f'(0)(x-0)$, i.e. $y=0$.",
+   "barem": "2p: $f(0)=0$, $f'(0)=0$; 3p: tangent equation $y-f(0)=f'(0)(x-0)$, i.e. $y=0$",
+   "trap": "Writing $f'(0)=2$ by mistakenly dropping the $-x-1$ terms in $f'$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2e^x-x^2-2x-2$.",
+   "statement": "Demonstrați că funcția $f$ este crescătoare pe $\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f''(x)=2(e^x-1)$, which is $\\leq 0$ on $(-\\infty,0]$ and $\\geq 0$ on $[0,+\\infty)$. So $f'$ is decreasing on $(-\\infty,0]$ and increasing on $[0,+\\infty)$, hence $f'(x)\\geq f'(0)=0$ for all $x$. Therefore $f$ is increasing on $\\mathbb{R}$.",
+   "barem": "1p: $f''(x)=2(e^x-1)$; 1p: $f''\\leq 0$ on $(-\\infty,0]$, so $f'$ is decreasing there; 1p: $f''\\geq 0$ on $[0,+\\infty)$, so $f'$ is increasing there; 2p: $f'(x)\\geq f'(0)=0$, so $f$ is increasing on $\\mathbb{R}$",
+   "trap": "Concluding from $f'(0)=0$ alone without showing $f'\\geq 0$ everywhere."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x+2)^n$, unde $n$ este număr natural nenul.",
+   "statement": "Arătați că $\\int_{-2}^{1}(x+2)^2\\,dx=9$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\int_{-2}^1(x+2)^2dx=\\left[\\frac{(x+2)^3}{3}\\right]_{-2}^{1}=\\frac{27}{3}-0=9$.",
+   "barem": "3p: $\\left.\\frac{(x+2)^3}{3}\\right|_{-2}^{1}$; 2p: $\\frac{3^3}{3}-0=9$",
+   "trap": "Using $\\frac{(x+2)^2}{2}$ as the antiderivative, which gives the wrong power."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x+2)^n$, unde $n$ este număr natural nenul.",
+   "statement": "Pentru $n=1$, arătați că $\\int_0^1 f(x)e^x\\,dx=2e-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $n=1$, $f(x)=x+2$. Integrate by parts with $u=x+2$, $dv=e^x dx$: $\\int_0^1(x+2)e^x dx=\\left[(x+2)e^x\\right]_0^1-\\int_0^1 e^x dx=3e-2-(e-1)=2e-1$.",
+   "barem": "3p: $\\left[(x+2)e^x\\right]_0^1-\\int_0^1 e^x\\,dx$; 2p: $3e-2-e+1=2e-1$",
+   "trap": "Evaluating $[(x+2)e^x]_0^1$ incorrectly as $3e-2$ and then dropping the $+1$ from $\\int_0^1 e^x dx=e-1$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x+2)^n$, unde $n$ este număr natural nenul.",
+   "statement": "Determinați numărul natural nenul $n$ pentru care suprafața plană delimitată de graficul funcției $f$, axa $Ox$ și dreptele de ecuații $x=-1$ și $x=1$ are aria egală cu $\\frac{242}{n+1}$.",
+   "kind": "answer",
+   "answer": "n=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "On $[-1,1]$, $x+2>0$, so $f\\geq 0$ and the area is $\\int_{-1}^1(x+2)^n dx=\\left[\\frac{(x+2)^{n+1}}{n+1}\\right]_{-1}^1=\\frac{3^{n+1}-1}{n+1}$. Setting this equal to $\\frac{242}{n+1}$ gives $3^{n+1}=243=3^5$, so $n=4$.",
+   "barem": "3p: $\\mathcal{A}=\\frac{3^{n+1}-1}{n+1}$; 2p: $3^{n+1}=243\\Leftrightarrow 3^{n+1}=3^5\\Leftrightarrow n=4$",
+   "trap": "Forgetting that $f\\geq 0$ on $[-1,1]$, so the area is the integral with no absolute value, or evaluating the lower bound $(-1+2)^{n+1}$ as $3^{n+1}$ instead of $1$."
+  }
+ }
+}

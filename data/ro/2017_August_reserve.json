@@ -1,0 +1,95 @@
+{
+ "paper": "2017 August reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "Dezvoltăm: $(5-4i)^2=25-40i+16i^2$ și $(5+4i)^2=25+40i+16i^2$. Adunând se obține $50+32i^2=50-32=18$.",
+   "trap_ro": "Uitarea că $i^2=-1$, deci $16i^2=-16$ și nu $+16$.",
+   "barem_ro": "3p: $25-40i+16i^2+25+40i+16i^2$; 2p: $50+32i^2=50-32=18$"
+  },
+  "I.2": {
+   "solution_ro": "Intersecția cu $Ox$ presupune $f(x)=0$, adică $x^2-6x+8=0$. Atunci $(x-2)(x-4)=0$, deci $x=2$ sau $x=4$.",
+   "trap_ro": "Indicarea ordonatei la origine $(0,8)$ în loc de abscisele punctelor de pe $Ox$.",
+   "barem_ro": "3p: $f(x)=0\\Leftrightarrow x^2-6x+8=0$; 2p: $x=2$ și $x=4$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicând la pătrat: $x^2-x-2=(x-2)^2=x^2-4x+4$, deci $3x=6$ și $x=2$. Verificare: $\\sqrt{4-2-2}=0=x-2$, deci $x=2$ este valid.",
+   "trap_ro": "Uitarea verificării $x-2\\geq 0$ și a domeniului $x^2-x-2\\geq 0$ după ridicarea la pătrat.",
+   "barem_ro": "3p: $x^2-x-2=(x-2)^2\\Rightarrow 3x=6$; 2p: $x=2$, care verifică ecuația"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere de două cifre. Cele cu produsul cifrelor egal cu $9$ sunt $19$, $33$ și $91$, deci există $3$ cazuri favorabile. Astfel $p=\\frac{3}{90}=\\frac{1}{30}$.",
+   "trap_ro": "Omiterea unuia dintre $19$, $33$, $91$, sau includerea lui $9$ însuși, care nu este număr de două cifre.",
+   "barem_ro": "2p: $90$ de cazuri posibile; 2p: $19,33,91$ (3 cazuri); 1p: $p=\\frac{3}{90}=\\frac{1}{30}$"
+  },
+  "I.5": {
+   "solution_ro": "Formula mijlocului: $x_B=\\frac{x_A+x_M}{2}$ dă $2=\\frac{2+x_M}{2}$, deci $x_M=2$. Analog, $y_B=\\frac{y_A+y_M}{2}$ dă $3=\\frac{1+y_M}{2}$, deci $y_M=5$.",
+   "trap_ro": "Folosirea lui $\\frac{x_A+x_B}{2}$ sau $\\frac{y_A+y_B}{2}$ în loc de condiția de mijloc cu $M$, ceea ce dă coordonate greșite.",
+   "barem_ro": "3p: $x_B=\\frac{x_A+x_M}{2}\\Rightarrow x_M=2$; 2p: $y_B=\\frac{y_A+y_M}{2}\\Rightarrow y_M=5$"
+  },
+  "I.6": {
+   "solution_ro": "Aria paralelogramului: $\\mathcal{A}=AB\\cdot BC\\cdot\\sin(\\sphericalangle ABC)=6\\cdot 3\\cdot\\sin 30^\\circ=18\\cdot\\frac{1}{2}=9$.",
+   "trap_ro": "Folosirea lui $\\cos 30^\\circ$ în loc de $\\sin 30^\\circ$ în formula ariei.",
+   "barem_ro": "3p: $\\mathcal{A}_{ABCD}=AB\\cdot BC\\cdot\\sin(\\sphericalangle ABC)=6\\cdot 3\\cdot\\sin 30^\\circ$; 2p: $=18\\cdot\\frac{1}{2}=9$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 0 \\end{pmatrix}$. Dezvoltând, $\\det A(1)=0+0+1\\cdot 1\\cdot 1-0-0-0=1$.",
+   "trap_ro": "Erori de semn la dezvoltarea $3\\times 3$, deoarece această matrice de permutare are semnul $+1$.",
+   "barem_ro": "2p: $\\det A(1)=\\begin{vmatrix} 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 0 \\end{vmatrix}$; 3p: $0+0+1-0-0-0=1$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(x)A(y)=\\begin{pmatrix} 0 & xy & 0 \\\\ 0 & 0 & xy \\\\ xy & 0 & 0 \\end{pmatrix}$, iar înmulțind cu $A(z)$ se obține $\\begin{pmatrix} xyz & 0 & 0 \\\\ 0 & xyz & 0 \\\\ 0 & 0 & xyz \\end{pmatrix}=xyz\\,I_3$.",
+   "trap_ro": "Înmulțirea incorectă a elementelor la produsul a două matrice cu câte un singur element nenul pe fiecare linie.",
+   "barem_ro": "3p: $A(x)A(y)A(z)=\\begin{pmatrix} 0 & xy & 0 \\\\ 0 & 0 & xy \\\\ xy & 0 & 0 \\end{pmatrix}\\cdot A(z)$; 2p: $=xyz\\,I_3$"
+  },
+  "II.1c": {
+   "solution_ro": "$A(n)^2=\\begin{pmatrix} 0 & n^2 & 0 \\\\ 0 & 0 & n^2 \\\\ n^2 & 0 & 0 \\end{pmatrix}$, deci $A(n)^2+A(n)+I_3=\\begin{pmatrix} 1 & n^2 & n \\\\ n & 1 & n^2 \\\\ n^2 & n & 1 \\end{pmatrix}$. Determinantul său este $n^6-2n^3+1=(n^3-1)^2$. Deoarece $n\\geq 1$, $n^3-1$ este număr natural, deci determinantul este pătratul unui număr natural.",
+   "trap_ro": "Uitarea arătării că $n^3-1$ este număr natural (este, deoarece $n\\geq 1$).",
+   "barem_ro": "2p: $A(n)A(n)+A(n)+I_3=\\begin{pmatrix} 1 & n^2 & n \\\\ n & 1 & n^2 \\\\ n^2 & n & 1 \\end{pmatrix}$; 3p: $\\det=n^6-2n^3+1=(n^3-1)^2$, pătratul unui număr natural"
+  },
+  "II.2a": {
+   "solution_ro": "$f(2)=2^4+a\\cdot 2^2+4=16+4a+4=4a+20$. Din $4a+20=0$ rezultă $a=-5$.",
+   "trap_ro": "Calculul lui $2^2$ ca $4$ și apoi eliminarea termenului $4$ din termenul liber.",
+   "barem_ro": "3p: $f(2)=2^4+a\\cdot 2^2+4=0\\Leftrightarrow 4a+20=0$; 2p: $a=-5$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $a=-5$, $f=X^4-5X^2+4$. Deoarece $(X^2+X-2)(X^2-X-2)=X^4-5X^2+4$, împărțirea dă câtul $X^2-X-2$ și restul $0$.",
+   "trap_ro": "Dezvoltarea incorectă a produsului $(X^2+X-2)(X^2-X-2)$, care pierde termenul $-5X^2$.",
+   "barem_ro": "3p: $f=X^4-5X^2+4$; 2p: câtul $X^2-X-2$ și restul $0$"
+  },
+  "II.2c": {
+   "solution_ro": "$f(i)=i^4+a i^2+4=1-a+4=5-a=0$ dă $a=5$. Atunci $f=X^4+5X^2+4=(X^2+1)(X^2+4)$, ale cărui rădăcini sunt $X=\\pm i$ și $X=\\pm 2i$.",
+   "trap_ro": "Folosirea lui $i^4=-1$ în loc de $i^4=1$, ceea ce dă o valoare greșită a lui $a$.",
+   "barem_ro": "2p: $f(i)=1-a+4=0\\Rightarrow a=5$; 3p: $f=(X^2+1)(X^2+4)$, deci rădăcinile sunt $i,-i,2i,-2i$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=\\frac{1}{\\sqrt{x^2+1}+x}\\cdot\\left(\\frac{x}{\\sqrt{x^2+1}}+1\\right)=\\frac{1}{\\sqrt{x^2+1}+x}\\cdot\\frac{x+\\sqrt{x^2+1}}{\\sqrt{x^2+1}}=\\frac{1}{\\sqrt{x^2+1}}$, deoarece $\\sqrt{x^2+1}+x>0$ pentru orice $x$ real.",
+   "trap_ro": "Derivarea incorectă a lui $\\sqrt{x^2+1}$ sau uitarea simplificării factorului comun $\\sqrt{x^2+1}+x$.",
+   "barem_ro": "3p: $f'(x)=\\frac{1}{\\sqrt{x^2+1}+x}\\cdot\\left(\\frac{x}{\\sqrt{x^2+1}}+1\\right)$; 2p: simplificarea la $\\frac{1}{\\sqrt{x^2+1}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=\\ln(1+0)=0$ și $f'(0)=\\frac{1}{\\sqrt{1}}=1$. Tangenta este $y-f(0)=f'(0)(x-0)$, adică $y=x$.",
+   "trap_ro": "Scrierea tangentei cu $f'(0)=0$ din greșeală, ceea ce dă $y=0$.",
+   "barem_ro": "2p: $f(0)=0$, $f'(0)=1$; 3p: $y=x$"
+  },
+  "III.1c": {
+   "solution_ro": "Raționalizăm: $\\sqrt{x^2+1}+x=\\frac{x^2+1-x^2}{\\sqrt{x^2+1}-x}=\\frac{1}{\\sqrt{x^2+1}-x}$. Când $x\\to-\\infty$, $\\sqrt{x^2+1}-x\\to+\\infty$, deci $\\sqrt{x^2+1}+x\\to 0^+$. Prin urmare $\\ln(\\sqrt{x^2+1}+x)\\to-\\infty$.",
+   "trap_ro": "Evaluarea lui $\\sqrt{x^2+1}+x$ ca $\\infty-\\infty$ fără raționalizare, sau concluzia că limita este $0$ în loc de $-\\infty$.",
+   "barem_ro": "3p: $\\lim_{x\\to-\\infty}\\left(\\sqrt{x^2+1}+x\\right)=\\lim_{x\\to-\\infty}\\frac{1}{\\sqrt{x^2+1}-x}=0$; 2p: $\\lim_{x\\to-\\infty}f(x)=-\\infty$"
+  },
+  "III.2a": {
+   "solution_ro": "$(e^x+1)f(x)=(e^x+1)-1=e^x$, deci $\\int_0^1(e^x+1)f(x)dx=\\int_0^1 e^x dx=e^1-e^0=e-1$.",
+   "trap_ro": "Nesimplificarea lui $(e^x+1)f(x)$ mai întâi, ceea ce face integrala mai grea decât este nevoie.",
+   "barem_ro": "3p: $\\int_0^1 e^x\\,dx=e^x\\Big|_0^1$; 2p: $e-1$"
+  },
+  "III.2b": {
+   "solution_ro": "Deoarece $\\frac{1}{e^x+1}+\\frac{1}{e^{-x}+1}=\\frac{1}{e^x+1}+\\frac{e^x}{e^x+1}=1$, obținem $f(x)+f(-x)=2-1=1$. Deci integrala este $\\int_{-1}^1 x\\,dx=\\left[\\frac{x^2}{2}\\right]_{-1}^1=0$.",
+   "trap_ro": "Nerecunoașterea faptului că $\\frac{1}{e^x+1}+\\frac{1}{e^{-x}+1}=1$, ceea ce face integrandul să pară complicat.",
+   "barem_ro": "2p: $f(x)+f(-x)=2-\\frac{1}{e^x+1}-\\frac{1}{e^{-x}+1}$ și $\\frac{1}{e^x+1}+\\frac{1}{e^{-x}+1}=1$; 3p: $\\int_{-1}^1 x\\,dx=\\frac{x^2}{2}\\Big|_{-1}^1=0$"
+  },
+  "III.2c": {
+   "solution_ro": "Pe $[0,1]$, $f(x)=\\frac{e^x}{e^x+1}>0$, deci aria este $\\mathcal{A}=\\int_0^1\\frac{e^x}{e^x+1}dx=\\left[\\ln(e^x+1)\\right]_0^1=\\ln\\frac{e+1}{2}$. Deoarece $e<3$, $\\frac{e+1}{2}<2$, deci $\\mathcal{A}<\\ln 2$.",
+   "trap_ro": "Uitarea că $f\\geq 0$ pe $[0,1]$, sau majorarea $\\frac{e+1}{2}<2$ fără justificarea lui $e<3$.",
+   "barem_ro": "3p: $\\mathcal{A}=\\int_0^1\\frac{e^x}{e^x+1}dx=\\ln\\frac{e+1}{2}$; 2p: $e<3\\Rightarrow\\frac{e+1}{2}<2$, deci $\\mathcal{A}<\\ln 2$"
+  }
+ }
+}

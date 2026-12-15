@@ -1,0 +1,95 @@
+{
+ "paper": "2019 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Deoarece $\\frac{3}{x+1}\\in\\mathbb{N}$, $x+1$ trebuie să fie un divizor al lui $3$ cu cât pozitiv: $x+1\\in\\{1,3\\}$. Deci $x\\in\\{0,2\\}$. Verificare: $\\frac{3}{1}=3$ și $\\frac{3}{3}=1$, ambele numere naturale.",
+   "trap_ro": "Uitarea verificării faptului că $\\frac{3}{x+1}$ trebuie să fie număr natural (divizorii negativi, precum $x=-2$ sau $x=-4$, dau valori negative).",
+   "barem_ro": "3p: $x+1=1$ sau $x+1=3$; 2p: elementele mulțimii $M$ sunt $0$ și $2$"
+  },
+  "I.2": {
+   "solution_ro": "Relațiile lui Viète: $x_1+x_2=m$, $x_1x_2=-1$. Din ecuație, $x_i^2-1=mx_i$, deci $\\frac{x_i^2-1}{x_i}=m$. Suma este $m+m=2m$. Impunând $2m=2$ rezultă $m=1$.",
+   "trap_ro": "Încercarea de a calcula explicit $x_1,x_2$ cu radicali în loc să se folosească $x_i^2-1=mx_i$.",
+   "barem_ro": "2p: $x_1^2-1=mx_1$, $x_2^2-1=mx_2$; 3p: $\\frac{mx_1}{x_1}+\\frac{mx_2}{x_2}=2$, deci $m=1$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $\\sqrt{2-x}=x$, ceea ce cere $x\\ge 0$ și $2-x=x^2$, adică $x^2+x-2=0$. Rădăcinile sunt $x=-2$ și $x=1$. Doar $x=1$ satisface $x\\ge 0$ (verificare: $\\sqrt{1}=1$); $x=-2$ se respinge.",
+   "trap_ro": "Păstrarea lui $x=-2$ fără verificarea condiției de semn: $\\sqrt{2-x}\\ge 0$ trebuie să fie egal cu $x$.",
+   "barem_ro": "3p: $2-x=x^2$, $x^2+x-2=0$; 2p: $x=-2$ nu convine, $x=1$ convine"
+  },
+  "I.4": {
+   "solution_ro": "Mulțimea $A$ are $20$ de elemente (câte unul pentru fiecare $n\\in\\{1,\\dots,20\\}$), deci există $20$ de cazuri posibile. $\\log_2 n\\in\\mathbb{N}$ pentru $n\\in\\{1,2,4,8,16\\}$, adică $5$ cazuri favorabile. Deci $p=\\frac{5}{20}=\\frac{1}{4}$.",
+   "trap_ro": "Numărarea valorilor $\\log_2 n$ ca fiind distincte în mod greșit sau omiterea lui $n=1$ (care dă $\\log_2 1=0$).",
+   "barem_ro": "1p: $A$ are 20 de elemente, deci 20 de cazuri posibile; 2p: $n\\in\\{1,2,4,8,16\\}$, deci 5 cazuri favorabile; 2p: $p=\\frac{5}{20}=\\frac{1}{4}$"
+  },
+  "I.5": {
+   "solution_ro": "Panta lui $MP$ este $m_{MP}=\\frac{1-2}{1-0}=-1$, deci mediatoarea are panta $1$. Mijlocul segmentului este $Q\\left(\\frac{1}{2},\\frac{3}{2}\\right)$. Ecuația: $y-\\frac{3}{2}=x-\\frac{1}{2}$, adică $y=x+1$.",
+   "trap_ro": "Folosirea pantei lui $MP$ în loc de inversul ei opus sau folosirea unui mijloc greșit.",
+   "barem_ro": "2p: $m_{MP}=-1$, deci panta mediatoarei este $m=1$; 3p: $Q\\left(\\frac{1}{2},\\frac{3}{2}\\right)$ și ecuația $y=x+1$"
+  },
+  "I.6": {
+   "solution_ro": "Conform teoremei sinusurilor, $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$. Deci $BC=\\frac{AB\\sin A}{\\sin C}=\\frac{5\\sqrt{2}\\cdot\\frac{\\sqrt{2}}{2}}{\\frac{1}{2}}=\\frac{5\\cdot 1}{\\frac{1}{2}}=10$.",
+   "trap_ro": "Confundarea laturii opuse cu fiecare unghi în teorema sinusurilor.",
+   "barem_ro": "3p: $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$ cu valorile înlocuite; 2p: $BC=10$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $m=0$, $M(0)=\\begin{pmatrix} 1 & 2 & 4 \\\\ -1 & 0 & -1 \\\\ 0 & 1 & 3 \\end{pmatrix}$. Dezvoltăm după regula lui Sarrus: $1\\cdot0\\cdot3+2\\cdot(-1)\\cdot0+4\\cdot(-1)\\cdot1-4\\cdot0\\cdot0-1\\cdot(-1)\\cdot1-2\\cdot(-1)\\cdot3=0+0-4-0+1+6=3$.",
+   "trap_ro": "Erori de semn în dezvoltarea după regula lui Sarrus, mai ales cu elementele negative de pe linia a doua.",
+   "barem_ro": "2p: $M(0)=\\begin{pmatrix} 1 & 2 & 4 \\\\ -1 & 0 & -1 \\\\ 0 & 1 & 3 \\end{pmatrix}$ și determinantul scris explicit; 3p: $=0+(-4)+0-0-(-6)-(-1)=3$"
+  },
+  "II.1b": {
+   "solution_ro": "Sistemul are soluție unică dacă și numai dacă $\\det M(m)\\neq 0$. Dezvoltând, $\\det M(m)=-4m^2+m+3$. Rădăcinile sale sunt $m=1$ și $m=-\\frac{3}{4}$. Deci soluția unică există pentru $m\\in\\mathbb{R}\\setminus\\left\\{-\\frac{3}{4},1\\right\\}$.",
+   "trap_ro": "Uitarea excluderii lui $m=-\\frac{3}{4}$ sau indicarea lui $m=1$ ca singură excludere.",
+   "barem_ro": "2p: $\\det M(m)=-4m^2+m+3$; 3p: $\\det M(m)=0\\Leftrightarrow m=-\\frac{3}{4}$ sau $m=1$, deci $m\\in\\mathbb{R}\\setminus\\left\\{-\\frac{3}{4},1\\right\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $m=1$ sistemul este compatibil nedeterminat, cu soluția generală $(3-2\\alpha,1-\\alpha,\\alpha)$. Înlocuind în $4y_0^2=(x_0+z_0)^2$ rezultă $4(1-\\alpha)^2=(3-\\alpha)^2$, deci $\\alpha=-1$ sau $\\alpha=\\frac{5}{3}$. Soluțiile sunt $(5,2,-1)$ și $\\left(-\\frac{1}{3},-\\frac{2}{3},\\frac{5}{3}\\right)$.",
+   "trap_ro": "Eliminarea uneia dintre cele două soluții sau uitarea parametrizării soluției generale înainte.",
+   "barem_ro": "3p: soluțiile sistemului sunt $(3-2\\alpha,1-\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{C}$; 2p: $4(1-\\alpha)^2=(3-\\alpha)^2$, $\\alpha=-1$ sau $\\alpha=\\frac{5}{3}$, deci soluțiile $(5,2,-1)$ sau $\\left(-\\frac{1}{3},-\\frac{2}{3},\\frac{5}{3}\\right)$"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm membrul drept: $\\frac{1}{3}\\left(xy-\\frac{3}{2}x-\\frac{3}{2}y+\\frac{9}{4}\\right)+\\frac{3}{2}=\\frac{1}{3}xy-\\frac{1}{2}x-\\frac{1}{2}y+\\frac{3}{4}+\\frac{3}{2}=\\frac{1}{3}xy-\\frac{1}{2}(x+y)+\\frac{9}{4}$, care este egal cu $x*y$.",
+   "trap_ro": "Erori de calcul la dezvoltarea lui $\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)$, mai ales la constanta $\\frac{9}{4}\\cdot\\frac{1}{3}=\\frac{3}{4}$.",
+   "barem_ro": "2p: $x*y=\\frac{1}{3}xy-\\frac{1}{2}x-\\frac{1}{2}y+\\frac{3}{4}+\\frac{6}{4}$; 3p: forma factorizată $\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)+\\frac{3}{2}$ pentru orice numere reale $x,y$"
+  },
+  "II.2b": {
+   "solution_ro": "Folosind partea a), $x*x=\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)^2+\\frac{3}{2}$ și $x*x*x=\\frac{1}{9}\\left(x-\\frac{3}{2}\\right)^3+\\frac{3}{2}$. Egalând cu $x$ și notând $t=x-\\frac{3}{2}$ se obține $\\frac{1}{9}t^3+\\frac{3}{2}=t+\\frac{3}{2}$, adică $t(t^2-9)=0$. Deci $t\\in\\{0,\\pm3\\}$, de unde $x\\in\\left\\{\\frac{3}{2},-\\frac{3}{2},\\frac{9}{2}\\right\\}$.",
+   "trap_ro": "Pierderea uneia dintre cele trei rădăcini, de obicei $x=\\frac{3}{2}$, la rezolvarea ecuației de gradul trei.",
+   "barem_ro": "2p: $x*x=\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)^2+\\frac{3}{2}$, $x*x*x=\\frac{1}{9}\\left(x-\\frac{3}{2}\\right)^3+\\frac{3}{2}$; 3p: $x=-\\frac{3}{2}$ sau $x=\\frac{3}{2}$ sau $x=\\frac{9}{2}$"
+  },
+  "II.2c": {
+   "solution_ro": "Elementul neutru este $e=\\frac{9}{2}$ (deoarece $x*\\frac{9}{2}=x$). Dacă $n'$ este simetricul lui $n$, atunci $n*n'=\\frac{9}{2}$, ceea ce dă $4nn'-6n-6n'=27$. Membrul stâng $4nn'-6n-6n'$ este par, iar $27$ este impar, deci nu există $n'$ natural.",
+   "trap_ro": "Uitarea demonstrării faptului că simetricul trebuie să fie natural sau nejustificarea parității lui $4nn'-6n-6n'$.",
+   "barem_ro": "2p: $e=\\frac{9}{2}$; 3p: $n*n'=n'*n=\\frac{9}{2}\\Leftrightarrow 4nn'-6n-6n'=27$, iar membrul stâng este par, deci nu există simetric natural"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=1-\\frac{2x+1}{x^2+x+1}=\\frac{x^2+x+1-2x-1}{x^2+x+1}=\\frac{x^2-x}{x^2+x+1}=\\frac{x(x-1)}{x^2+x+1}$, pentru orice $x$ real, deoarece $x^2+x+1>0$.",
+   "trap_ro": "Eroare de semn în $-\\frac{2x+1}{x^2+x+1}$ la reducerea cu $1$.",
+   "barem_ro": "3p: $f'(x)=1-\\frac{2x+1}{x^2+x+1}$; 2p: $=\\frac{x^2-x}{x^2+x+1}=\\frac{x(x-1)}{x^2+x+1}$, $x\\in\\mathbb{R}$"
+  },
+  "III.1b": {
+   "solution_ro": "Tangenta paralelă cu dreapta dată înseamnă $f'(a)=-\\frac{1}{7}$. Deci $\\frac{a(a-1)}{a^2+a+1}=-\\frac{1}{7}$, de unde $7a^2-7a=-a^2-a-1$, adică $8a^2-6a+1=0$. Rădăcinile: $a=\\frac{1}{4}$ și $a=\\frac{1}{2}$.",
+   "trap_ro": "Egalarea pantei cu $\\frac{1}{7}$ în loc de $-\\frac{1}{7}$.",
+   "barem_ro": "2p: $f'(a)=-\\frac{1}{7}$, $\\frac{a(a-1)}{a^2+a+1}=-\\frac{1}{7}$; 3p: $8a^2-6a+1=0$, $a=\\frac{1}{4}$ sau $a=\\frac{1}{2}$"
+  },
+  "III.1c": {
+   "solution_ro": "$f$ este continuă, $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $f(0)=0$, $f(1)=1-\\ln 3\\in(-1,0)$. Pe $(0,1)$ $f$ este strict descrescătoare, iar pe $(1,\\infty)$ strict crescătoare, cu $f\\ge f(1)>-1\\ge -n$ pe $[0,\\infty)$, deci $f(x)+n=0$ nu are soluții în $[0,\\infty)$. Pe $(-\\infty,0)$ $f$ este strict crescătoare de la $-\\infty$ la $0$, deci există exact o soluție acolo.",
+   "trap_ro": "Verificarea doar a monotoniei pe $(-\\infty,0)$ și uitarea arătării că nu există soluție în $[0,\\infty)$.",
+   "barem_ro": "3p: $f$ continuă, $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $f(0)=0$, $f(1)=1-\\ln 3\\in(-1,0)$ și monotonia pe $(0,1)$ și $(1,\\infty)$, fără soluții în $[0,\\infty)$; 1p: strict crescătoare pe $(-\\infty,0)$; 1p: soluție unică în $(-\\infty,0)$"
+  },
+  "III.2a": {
+   "solution_ro": "$e^x f(x)=e^x\\cdot\\frac{x}{e^x}=x$, deci $\\int_0^2 e^x f(x)\\,dx=\\int_0^2 x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^2=2-0=2$.",
+   "trap_ro": "Nesimplificarea lui $e^x\\cdot\\frac{x}{e^x}$ înainte de integrare.",
+   "barem_ro": "3p: $\\int_0^2 e^x\\cdot\\frac{x}{e^x}\\,dx=\\int_0^2 x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^2$; 2p: $=2-0=2$"
+  },
+  "III.2b": {
+   "solution_ro": "Semnul lui $f$ se schimbă în $x=0$: $f\\le 0$ pe $[-1,0]$ și $f\\ge 0$ pe $[0,1]$. Deci $\\mathcal{A}=\\int_{-1}^{0}(-xe^{-x})\\,dx+\\int_0^1 xe^{-x}\\,dx$. O primitivă a lui $xe^{-x}$ este $-(x+1)e^{-x}$. Prima integrală este egală cu $\\left[(x+1)e^{-x}\\right]_{-1}^{0}=1$, iar a doua cu $\\left[-(x+1)e^{-x}\\right]_0^1=1-\\frac{2}{e}$. Total: $\\mathcal{A}=2-\\frac{2}{e}$.",
+   "trap_ro": "Uitarea modulului pe $[-1,0]$, unde $f\\le 0$, ceea ce dă un semn greșit pe această porțiune.",
+   "barem_ro": "3p: $\\mathcal{A}=\\int_{-1}^{0}(-xe^{-x})\\,dx+\\int_0^1 xe^{-x}\\,dx$ cu primitiva $-(x+1)e^{-x}$ evaluată în capete; 2p: $=1-\\frac{2}{e}+1=2-\\frac{2}{e}$"
+  },
+  "III.2c": {
+   "solution_ro": "Scriem $(n+2)I_n=\\int_0^1 (x^{n+2})'e^{-x}\\,dx=\\left.x^{n+2}e^{-x}\\right|_0^1+\\int_0^1 x^{n+2}e^{-x}\\,dx=\\frac{1}{e}+\\int_0^1 x^{n+2}e^{-x}\\,dx$. Deoarece $0\\le e^{-x}\\le 1$ pe $[0,1]$, $0\\le\\int_0^1 x^{n+2}e^{-x}\\,dx\\le\\int_0^1 x^{n+2}\\,dx=\\frac{1}{n+3}\\to 0$. Deci $\\lim_{n\\to+\\infty}(n+2)I_n=\\frac{1}{e}$.",
+   "trap_ro": "Integrarea prin părți cu o primitivă greșită a lui $e^{-x}$ sau marginirea greșită a lui $e^{-x}$.",
+   "barem_ro": "2p: $(n+2)I_n=\\frac{1}{e}+\\int_0^1 x^{n+2}e^{-x}\\,dx$; 1p: $0\\le\\int_0^1 x^{n+2}e^{-x}\\,dx\\le\\int_0^1 x^{n+2}\\,dx$; 2p: $\\lim_{n\\to+\\infty}\\int_0^1 x^{n+2}\\,dx=0$, deci $\\lim_{n\\to+\\infty}(n+2)I_n=\\frac{1}{e}$"
+  }
+ }
+}

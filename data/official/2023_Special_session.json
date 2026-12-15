@@ -1,0 +1,224 @@
+{
+ "paper": "2023 Special session",
+ "no_barem": false,
+ "notes": "Paper is Varianta 6 of the 2023 special session (Subiect 06 / Barem 06). Barem I.1 writes 4-4i+i^2+4i+i^2 with i^2=-1, consistent with the statement; no unreadable parts.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $\\left(2-i\\right)^2+i\\left(4+i\\right)=2$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand $(2-i)^2=4-4i+i^2=3-4i$ and $i(4+i)=4i+i^2=-1+4i$. Adding gives $(3-4i)+(-1+4i)=2$.",
+   "barem": "3p: $4-4i+i^2+4i+i^2$ expanded; 2p: $=4-1-1=2$",
+   "trap": "Forgetting that $i^2=-1$ in both products, so that the constant term is $4$ instead of $2$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+3$. Determinați numărul real $m$ pentru care $(f\\circ f)(m)=2m$.",
+   "kind": "answer",
+   "answer": "m=6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "Compute $(f\\circ f)(x)=f(x+3)=x+6$. So $(f\\circ f)(m)=m+6$, and $m+6=2m$ gives $m=6$.",
+   "barem": "3p: $(f\\circ f)(m)=m+6$; 2p: $m+6=2m$, so $m=6$",
+   "trap": "Computing $f(f(m))$ as $f(m)+3$ incorrectly or as $f(m)\\cdot f(m)$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $5^{x+1}-3\\cdot5^x=10$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Write $5^{x+1}=5\\cdot5^x$, so the equation becomes $5\\cdot5^x-3\\cdot5^x=2\\cdot5^x=10$. Thus $5^x=5$, and $x=1$.",
+   "barem": "3p: $5\\cdot5^x-3\\cdot5^x=10$, so $2\\cdot5^x=10$ and $5^x=5$; 2p: $x=1$",
+   "trap": "Writing $5^{x+1}=5^x+1$ instead of $5\\cdot5^x$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele mai mari sau egale cu $7$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{10}",
+   "accepted": [
+    "1/10"
+   ],
+   "solution": "There are $90$ two-digit natural numbers. Both digits must be in $\\{7,8,9\\}$, giving $3\\cdot3=9$ favourable numbers: $77,78,79,87,88,89,97,98,99$. So $p=\\frac{9}{90}=\\frac{1}{10}$.",
+   "barem": "2p: $90$ possible cases; 3p: $3\\cdot3=9$ favourable cases and $p=\\frac{9}{90}=\\frac{1}{10}$",
+   "trap": "Counting numbers with at least one digit $\\geq7$ instead of both digits $\\geq7$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,4)$, $B(3,-2)$ și $C(2a,a)$, unde $a$ este număr real nenul. Arătați că dreptele $AB$ și $OC$ sunt perpendiculare, pentru orice număr real nenul $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The slope of $AB$ is $m_{AB}=\\frac{-2-4}{3-0}=-2$. The slope of $OC$ is $m_{OC}=\\frac{a}{2a}=\\frac{1}{2}$. Since $m_{AB}\\cdot m_{OC}=-2\\cdot\\frac{1}{2}=-1$, the lines are perpendicular for every nonzero $a$.",
+   "barem": "2p: $m_{AB}=-2$; 3p: $m_{OC}=\\frac{1}{2}$ for every nonzero $a$, and $m_{AB}\\cdot m_{OC}=-1$",
+   "trap": "Computing $m_{OC}$ with a wrong sign or without cancelling $a$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră expresia $E(x)=\\sin x+4\\cos\\frac{x}{3}\\sin\\frac{2x}{3}$, unde $x$ este număr real. Arătați că $E\\left(\\frac{\\pi}{2}\\right)=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $x=\\frac{\\pi}{2}$: $\\sin\\frac{\\pi}{2}=1$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$ and $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$. So $E\\left(\\frac{\\pi}{2}\\right)=1+4\\cdot\\frac{\\sqrt{3}}{2}\\cdot\\frac{\\sqrt{3}}{2}=1+4\\cdot\\frac{3}{4}=4$.",
+   "barem": "3p: $\\sin\\frac{\\pi}{2}=1$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$, $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$; 2p: $E\\left(\\frac{\\pi}{2}\\right)=1+4\\cdot\\frac{3}{4}=4$",
+   "trap": "Using $\\cos\\frac{\\pi}{3}$ instead of $\\cos\\frac{\\pi}{6}$ when evaluating $\\cos\\frac{x}{3}$ at $x=\\frac{\\pi}{2}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & -1 & 2a \\\\ 1 & -2 & a \\\\ 1 & 1 & 1-a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax-y+2az=0 \\\\ x-2y+az=0 \\\\ x+y+(1-a)z=0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det(A(0))=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $a=0$: $A(0)=\\begin{pmatrix}0&-1&0\\\\1&-2&0\\\\1&1&1\\end{pmatrix}$. Expanding along the first row: $\\det A(0)=-(-1)\\cdot(1\\cdot1-0\\cdot1)=1$.",
+   "barem": "2p: $\\det(A(0))=\\begin{vmatrix}0&-1&0\\\\1&-2&0\\\\1&1&1\\end{vmatrix}$ expanded; 3p: $=0+0+0-0-0-(-1)=1$",
+   "trap": "Sign error in the expansion along the first row, since the only nonzero entry is $-1$."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & -1 & 2a \\\\ 1 & -2 & a \\\\ 1 & 1 & 1-a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax-y+2az=0 \\\\ x-2y+az=0 \\\\ x+y+(1-a)z=0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați mulțimea numerelor reale $a$ pentru care sistemul de ecuații are soluție unică.",
+   "kind": "answer",
+   "answer": "a\\in\\mathbb{R}\\setminus\\{-1\\}",
+   "accepted": [
+    "R-{-1}",
+    "(-inf,-1)U(-1,inf)",
+    "R\\{-1}"
+   ],
+   "solution": "A homogeneous system has a unique solution exactly when $\\det A(a)\\neq0$. Expanding, $\\det A(a)=(a+1)^2$. This is zero only for $a=-1$, so the set is $\\mathbb{R}\\setminus\\{-1\\}$.",
+   "barem": "2p: $\\det(A(a))=(a+1)^2$ for every real $a$; 3p: $\\det(A(a))=0\\Leftrightarrow a=-1$, so the unique solution holds for $a\\in\\mathbb{R}\\setminus\\{-1\\}$",
+   "trap": "Expanding the determinant incorrectly, which gives a different square; or excluding $a=1$ by mistake."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & -1 & 2a \\\\ 1 & -2 & a \\\\ 1 & 1 & 1-a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax-y+2az=0 \\\\ x-2y+az=0 \\\\ x+y+(1-a)z=0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=-1$, determinați soluțiile $(x_0,y_0,z_0)$ ale sistemului pentru care $x_0^2+y_0^2+z_0^2=3$.",
+   "kind": "answer",
+   "answer": "(x_0,y_0,z_0)\\in\\{(1,1,-1),(-1,-1,1)\\}",
+   "accepted": [
+    "(1,1,-1),(-1,-1,1)"
+   ],
+   "solution": "For $a=-1$ the equations are $-x-y-2z=0$, $x-2y-z=0$, $x+y+2z=0$. The first and third coincide, and solving gives $y=-z$, $x=-z$. So the solutions are $(-\\alpha,-\\alpha,\\alpha)$. Then $x_0^2+y_0^2+z_0^2=3\\alpha^2=3$ gives $\\alpha=\\pm1$, so the solutions are $(1,1,-1)$ and $(-1,-1,1)$.",
+   "barem": "2p: solutions $(-\\alpha,-\\alpha,\\alpha)$; 3p: $3\\alpha^2=3$ gives $\\alpha=-1$ or $\\alpha=1$, so the solutions are $(1,1,-1)$ and $(-1,-1,1)$",
+   "trap": "Forgetting that the first and third equations are the same, or taking only one of the two signs for $\\alpha$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=x^2y^2-4\\left(x+y\\right)^2+1$.",
+   "statement": "Arătați că $0*1=-3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$0*1=0^2\\cdot1^2-4(0+1)^2+1=0-4+1=-3$.",
+   "barem": "3p: $0*1=0^2\\cdot1^2-4(0+1)^2+1$; 2p: $=0-4+1=-3$",
+   "trap": "Sign error on the $-4(x+y)^2$ term, or taking $(x+y)^2$ as $x^2+y^2$ for general $x,y$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=x^2y^2-4\\left(x+y\\right)^2+1$.",
+   "statement": "Arătați că $x*\\left(-1\\right)\\leq2x$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*(-1)=x^2-4(x-1)^2+1=-3x^2+8x-3$. Then $2x-x*(-1)=3x^2-6x+3=3(x-1)^2\\geq0$, so $x*(-1)\\leq2x$ for all real $x$.",
+   "barem": "2p: $x*(-1)=-3x^2+8x-3$; 3p: $=-3(x-1)^2+2x\\leq2x$ for every real $x$",
+   "trap": "Expanding $-4(x-1)^2$ with a sign error, which breaks the final square."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=x^2y^2-4\\left(x+y\\right)^2+1$.",
+   "statement": "Determinați perechile $(m,n)$ de numere naturale nenule, cu $m\\leq n$, pentru care $m*n=1$.",
+   "kind": "answer",
+   "answer": "(m,n)\\in\\{(3,6),(4,4)\\}",
+   "accepted": [
+    "(3,6),(4,4)"
+   ],
+   "solution": "The condition $m*n=1$ gives $m^2n^2=4(m+n)^2$, so $mn=2(m+n)$ (both sides are nonnegative). This is $(m-2)(n-2)=4$. With $m\\leq n$ and $m,n\\geq1$, the factor pairs are $(1,4)$ and $(2,2)$, giving $(m,n)=(3,6)$ and $(4,4)$.",
+   "barem": "2p: $m^2n^2-4(m+n)^2+1=1$, so $mn-2m-2n=0$; 3p: $(m-2)(n-2)=4$, so $(m,n)=(3,6)$ and $(4,4)$",
+   "trap": "Dropping the pair $(4,4)$ because only $m<n$ was considered."
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{5}-\\ln\\left(x^2+x+5\\right)$.",
+   "statement": "Arătați că $f'(x)=\\frac{x^2-9x}{5\\left(x^2+x+5\\right)}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Differentiate: $f'(x)=\\frac{1}{5}-\\frac{2x+1}{x^2+x+5}=\\frac{x^2+x+5-5(2x+1)}{5(x^2+x+5)}=\\frac{x^2-9x}{5(x^2+x+5)}$.",
+   "barem": "3p: $f'(x)=\\frac{1}{5}-\\frac{2x+1}{x^2+x+5}$; 2p: $=\\frac{x^2+x+5-10x-5}{5(x^2+x+5)}=\\frac{x^2-9x}{5(x^2+x+5)}$",
+   "trap": "Forgetting the factor $5$ in the common denominator when combining the two terms."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{5}-\\ln\\left(x^2+x+5\\right)$.",
+   "statement": "Determinați abscisele punctelor situate pe graficul funcției $f$ în care tangenta la graficul funcției $f$ este paralelă cu axa $Ox$.",
+   "kind": "answer",
+   "answer": "x\\in\\{0,9\\}",
+   "accepted": [
+    "0,9",
+    "9,0"
+   ],
+   "solution": "The tangent at $(a,f(a))$ is parallel to $Ox$ when $f'(a)=0$, i.e. $\\frac{a^2-9a}{5(a^2+a+5)}=0$. Since the denominator is positive, $a(a-9)=0$, so $a=0$ or $a=9$.",
+   "barem": "3p: the tangent is parallel to $Ox$ iff $f'(a)=0$; 2p: $a^2-9a=0$, so $a=0$ or $a=9$",
+   "trap": "Using $f(a)=0$ as the condition instead of $f'(a)=0$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{5}-\\ln\\left(x^2+x+5\\right)$.",
+   "statement": "Demonstrați că ecuația $f(x)=0$ are soluție unică.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From $f'(x)\\geq0$ on $(-\\infty,0]$, $f$ increases there. From $f'(x)\\leq0$ on $[0,9]$, $f$ decreases there. So $f(x)\\leq f(0)=-\\ln5<0$ for $x\\in(-\\infty,9]$, and $f$ has no zero there. On $(9,+\\infty)$, $f'(x)>0$, so $f$ is strictly increasing, with $f(9)<0$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$. By continuity and strict monotonicity there is exactly one zero in $(9,+\\infty)$.",
+   "barem": "2p: sign of $f'$ gives $f(x)\\leq f(0)=-\\ln5<0$ on $(-\\infty,9]$; 3p: $f$ strictly increasing on $(9,+\\infty)$ with $\\lim_{x\\to+\\infty}f(x)=+\\infty$, so the equation has a unique solution",
+   "trap": "Checking only that $f$ changes sign without using monotonicity to show uniqueness."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\left(-2,+\\infty\\right)\\to\\mathbb{R}$, $f(x)=\\frac{4x}{x^3+8}$.",
+   "statement": "Arătați că $\\int_0^2\\left(x^3+8\\right)f(x)\\,dx=8$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $(x^3+8)f(x)=4x$, the integral is $\\int_0^2 4x\\,dx=\\left.2x^2\\right|_0^2=8-0=8$.",
+   "barem": "3p: $\\int_0^2 4x\\,dx=\\left.2x^2\\right|_0^2$; 2p: $=8-0=8$",
+   "trap": "Using $\\int_0^2 4x\\,dx=4x^2$ instead of $2x^2$ as the primitive."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\left(-2,+\\infty\\right)\\to\\mathbb{R}$, $f(x)=\\frac{4x}{x^3+8}$.",
+   "statement": "Arătați că $\\int_1^4 xf(x)\\,dx=4\\ln2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We have $xf(x)=\\frac{4x^2}{x^3+8}=\\frac{4}{3}\\cdot\\frac{(x^3+8)'}{x^3+8}$. So $\\int_1^4xf(x)\\,dx=\\left.\\frac{4}{3}\\ln(x^3+8)\\right|_1^4=\\frac{4}{3}\\left(\\ln72-\\ln9\\right)=\\frac{4}{3}\\ln8=4\\ln2$.",
+   "barem": "3p: $\\int_1^4\\frac{4x^2}{x^3+8}\\,dx=\\frac{4}{3}\\left.\\ln(x^3+8)\\right|_1^4$; 2p: $=\\frac{4}{3}\\ln8=4\\ln2$",
+   "trap": "Forgetting the factor $\\frac{1}{3}$ from the derivative of $x^3+8$, which gives $4\\ln8$ instead of $4\\ln2$."
+  },
+  "III.2c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\left(-2,+\\infty\\right)\\to\\mathbb{R}$, $f(x)=\\frac{4x}{x^3+8}$.",
+   "statement": "Calculați $\\lim_{x\\to0}\\left(\\frac{1}{x^3}\\int_0^x t\\cdot f(t)\\,dt\\right)$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{6}",
+   "accepted": [
+    "1/6"
+   ],
+   "solution": "The limit has the form $\\frac{0}{0}$. By l'Hospital's rule, it equals $\\lim_{x\\to0}\\frac{x\\cdot f(x)}{3x^2}=\\lim_{x\\to0}\\frac{f(x)}{3x}=\\lim_{x\\to0}\\frac{4}{3(x^3+8)}=\\frac{4}{24}=\\frac{1}{6}$.",
+   "barem": "3p: l'Hospital gives $\\lim_{x\\to0}\\frac{x\\cdot f(x)}{3x^2}$; 2p: $=\\lim_{x\\to0}\\frac{4}{3(x^3+8)}=\\frac{1}{6}$",
+   "trap": "Differentiating the numerator as $f(x)$ instead of $x\\cdot f(x)$, or applying l'Hospital without checking that the limit is $\\frac{0}{0}$."
+  }
+ }
+}

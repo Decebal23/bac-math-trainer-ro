@@ -1,0 +1,224 @@
+{
+ "paper": "2026 August",
+ "no_barem": false,
+ "notes": "Item I.4 counts numbers with repeated digits allowed (barem: 4 choices for units times 5 for tens = 20). Item I.6 is a proof of E(pi/2)=1 and uses tg(pi/6)=1/sqrt(3). Item III.2c answer m=4 is the barem value.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați termenul $b_3$ al progresiei geometrice $(b_n)_{n\\ge1}$, în care $b_1=2$ și $b_2=10$.",
+   "kind": "answer",
+   "answer": "b_3=50",
+   "accepted": [
+    "50"
+   ],
+   "solution": "The ratio is $q=\\frac{b_2}{b_1}=5$. Then $b_3=b_1q^2=2\\cdot25=50$.",
+   "barem": "3p: $q=\\frac{b_2}{b_1}=5$; 2p: $b_3=b_1q^2=50$",
+   "trap": "Computing $b_3=b_2\\cdot q$ with the wrong ratio, or using $b_3=b_1\\cdot q$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-5$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=ax-1$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(f\\circ g)(2)=2$.",
+   "kind": "answer",
+   "answer": "a=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$g(2)=2a-1$, so $(f\\circ g)(2)=f(2a-1)=2a-6$. Setting $2a-6=2$ gives $a=4$.",
+   "barem": "3p: $g(2)=2a-1$, $(f\\circ g)(2)=2a-6$; 2p: $2a-6=2$, de unde $a=4$",
+   "trap": "Computing $(g\\circ f)(2)$ instead of $(f\\circ g)(2)$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_8 x+\\log_8(8-x)=\\log_8(6+x)$.",
+   "kind": "answer",
+   "answer": "S=\\{1,6\\}",
+   "accepted": [
+    "1,6",
+    "6,1"
+   ],
+   "solution": "Domain: $0<x<8$. The equation is $\\log_8\\left(x(8-x)\\right)=\\log_8(6+x)$, so $8x-x^2=6+x$, i.e. $x^2-7x+6=0$, giving $x=1$ or $x=6$. Both lie in the domain and satisfy the equation.",
+   "barem": "2p: $\\log_8\\left(8x-x^2\\right)=\\log_8(6+x)$, de unde $x^2-7x+6=0$; 3p: $x=1$ sau $x=6$, care convin",
+   "trap": "Forgetting to check the domain conditions $0<x<8$ and $6+x>0$, or dropping one root."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale pare, de două cifre, se pot forma cu cifre din mulțimea $A=\\{1,2,4,6,8\\}$.",
+   "kind": "answer",
+   "answer": "20",
+   "accepted": [
+    "20"
+   ],
+   "solution": "The units digit must be even: $2,4,6,8$ gives $4$ choices. The tens digit can be any of the $5$ digits of $A$, so there are $4\\cdot5=20$ numbers.",
+   "barem": "2p: cifra unităților se poate alege în 4 moduri; 3p: cifra zecilor se poate alege în 5 moduri, deci se pot forma $4\\cdot5=20$ de numere",
+   "trap": "Including the digit $1$ as a units digit (odd), or forbidding repeated digits, which the barem does not do."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,3)$, $B(2,2)$ și $C(4,6)$. Determinați ecuația dreptei $d$ ce trece prin punctul $B$ și este paralelă cu dreapta $AC$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x",
+    "x-y=0",
+    "y-x=0"
+   ],
+   "solution": "$m_{AC}=\\frac{6-3}{4-1}=1$, so $m_d=1$. The line through $B(2,2)$ with slope $1$ is $y-2=x-2$, i.e. $y=x$.",
+   "barem": "3p: $m_{AC}=1$, deci $m_d=1$; 2p: ecuația dreptei $d$ este $y-2=x-2$, adică $y=x$",
+   "trap": "Using the slope of $AB$ instead of $AC$, or writing the line through $B$ with the point $A$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră expresia $E(x)=3\\,\\mathrm{tg}\\frac{x}{3}+\\sin x-2\\sin\\frac{2x}{3}$, unde $x\\in\\left(0,\\frac{3\\pi}{2}\\right)$. Arătați că $E\\left(\\frac{\\pi}{2}\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$E\\left(\\frac{\\pi}{2}\\right)=3\\,\\mathrm{tg}\\frac{\\pi}{6}+\\sin\\frac{\\pi}{2}-2\\sin\\frac{\\pi}{3}=3\\cdot\\frac{1}{\\sqrt{3}}+1-2\\cdot\\frac{\\sqrt{3}}{2}=\\sqrt{3}+1-\\sqrt{3}=1$.",
+   "barem": "3p: $\\mathrm{tg}\\frac{\\pi}{6}=\\frac{1}{\\sqrt{3}}$, $\\sin\\frac{\\pi}{2}=1$, $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$; 2p: $E\\left(\\frac{\\pi}{2}\\right)=3\\cdot\\frac{1}{\\sqrt{3}}+1-2\\cdot\\frac{\\sqrt{3}}{2}=\\sqrt{3}+1-\\sqrt{3}=1$",
+   "trap": "Using $\\mathrm{tg}\\frac{\\pi}{6}=\\sqrt{3}$ or $\\sin\\frac{\\pi}{3}=\\frac{1}{2}$ (wrong standard values)."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & a & -2a \\\\ 2 & -1 & -a \\\\ 1 & -a & 0 \\end{pmatrix}$ și sistemul de ecuații liniare $\\begin{cases} x+ay-2az=-1 \\\\ 2x-y-az=a \\\\ x-ay=a \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(2)\\right)=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(2)=\\begin{pmatrix} 1 & 2 & -4 \\\\ 2 & -1 & -2 \\\\ 1 & -2 & 0 \\end{pmatrix}$. Expanding along the first row: $\\det A(2)=1\\cdot(0-4)-2\\cdot(0+2)+(-4)\\cdot(-4+1)=-4-4+12=4$.",
+   "barem": "2p: $\\det A(2)=\\begin{vmatrix} 1 & 2 & -4 \\\\ 2 & -1 & -2 \\\\ 1 & -2 & 0 \\end{vmatrix}$; 3p: $=0+16-4-4-0-0=4$",
+   "trap": "Sign error in the term $(-4)$ times the $2\\times2$ minor, or in $(-2)(-2)$ within the minor."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & a & -2a \\\\ 2 & -1 & -a \\\\ 1 & -a & 0 \\end{pmatrix}$ și sistemul de ecuații liniare $\\begin{cases} x+ay-2az=-1 \\\\ 2x-y-az=a \\\\ x-ay=a \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=1$, arătați că sistemul de ecuații are o infinitate de soluții.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=1$ the system matrix has $\\det=0$, while the minor $\\begin{vmatrix} 1 & 1 \\\\ 2 & -1 \\end{vmatrix}=-3\\neq0$, so the rank is $2$. The determinant of the augmented matrix $\\begin{vmatrix} 1 & 1 & -1 \\\\ 2 & -1 & 1 \\\\ 1 & -1 & 1 \\end{vmatrix}$ is also $0$, so the system is compatible with rank $2$ and has infinitely many solutions (indeed $y=x-1$, $z=x$).",
+   "barem": "2p: $\\begin{vmatrix} 1 & 1 & -2 \\\\ 2 & -1 & -1 \\\\ 1 & -1 & 0 \\end{vmatrix}=0$; 3p: $\\begin{vmatrix} 1 & 1 \\\\ 2 & -1 \\end{vmatrix}\\neq0$ și $\\begin{vmatrix} 1 & 1 & -1 \\\\ 2 & -1 & 1 \\\\ 1 & -1 & 1 \\end{vmatrix}=0$, deci sistemul are o infinitate de soluții",
+   "trap": "Checking only the determinant of the system matrix and not the augmented determinant, which is needed to conclude that the system is compatible."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & a & -2a \\\\ 2 & -1 & -a \\\\ 1 & -a & 0 \\end{pmatrix}$ și sistemul de ecuații liniare $\\begin{cases} x+ay-2az=-1 \\\\ 2x-y-az=a \\\\ x-ay=a \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că, pentru orice $a\\in\\mathbb{R}\\setminus\\{0,1\\}$, sistemul de ecuații are soluție unică $(x_0,y_0,z_0)$ și $4x_0z_0=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\det A(a)=2a^2-2a=2a(a-1)\\neq0$ for $a\\notin\\{0,1\\}$, so the system (Cramer) has a unique solution. Checking $x_0=\\frac{a}{2}$, $y_0=-\\frac{1}{2}$, $z_0=\\frac{1}{2a}$ in the three equations gives identities, so $4x_0z_0=4\\cdot\\frac{a}{2}\\cdot\\frac{1}{2a}=1$.",
+   "barem": "2p: $\\det A(a)=2a^2-2a$, deoarece $a\\in\\mathbb{R}\\setminus\\{0,1\\}$, $\\det A(a)\\neq0$, soluție unică; 3p: $x_0=\\frac{a}{2}$, $z_0=\\frac{1}{2a}$, deci $4x_0z_0=1$",
+   "trap": "Computing $z_0$ incorrectly, for example as $\\frac{1}{a}$, which gives $4x_0z_0=2$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2+aX+8$, unde $a$ este număr real.",
+   "statement": "Arătați că $f(0)=8$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(0)=0^3+0^2+a\\cdot0+8=8$ for every real $a$.",
+   "barem": "3p: $f(0)=0^3+0^2+a\\cdot0+8$; 2p: $=8$",
+   "trap": "Mixing up $f(0)$ with the constant coefficient of $X$ (which is $a$)."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2+aX+8$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care polinomul $f$ este divizibil cu polinomul $g=X+2$.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$g=X+2$ divides $f$ iff $f(-2)=0$. $f(-2)=-8+4-2a+8=4-2a=0$, so $a=2$.",
+   "barem": "3p: $f(-2)=4-2a$; 2p: $4-2a=0$, de unde $a=2$",
+   "trap": "Evaluating at $x=2$ instead of $x=-2$, which is the root of $X+2$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2+aX+8$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care raportul a două dintre rădăcinile polinomului $f$ este egal cu $2$.",
+   "kind": "answer",
+   "answer": "a=-10",
+   "accepted": [
+    "-10"
+   ],
+   "solution": "Let the roots be $x_1,x_2=2x_1,x_3$. Vieta gives $x_1+x_2+x_3=-1$ and $x_1x_2x_3=-8$, hence $3x_1^3+x_1^2-4=0$, i.e. $(x_1-1)(3x_1^2+4x_1+4)=0$. The quadratic factor has no real roots, so $x_1=1$ (real since $f$ has real coefficients and $x_2=2x_1$ must be real). Then $f(1)=0$ gives $a=-10$. Check: $f=(X-1)(X-2)(X+4)$, and $\\frac{2}{1}=2$.",
+   "barem": "3p: $\\frac{x_2}{x_1}=2$, $x_1+x_2+x_3=-1$, $x_1x_2x_3=-8$, de unde $3x_1^3+x_1^2-4=0$; 2p: $(x_1-1)(3x_1^2+4x_1+4)=0$, deci $x_1=1$, $f(1)=0$, $a=-10$",
+   "trap": "Ignoring the Vieta relations and only matching one root, or failing to check that the remaining quadratic factor has no real roots."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x^2-4x-3-(2x-3)e^{2x}$.",
+   "statement": "Arătați că $f'(x)=4(x-1)\\left(1-e^{2x}\\right)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=4x-4-2e^{2x}-2(2x-3)e^{2x}=4(x-1)-e^{2x}(4x-4)=4(x-1)\\left(1-e^{2x}\\right)$.",
+   "barem": "3p: $f'(x)=4x-4-2e^{2x}-(2x-3)\\cdot2e^{2x}$; 2p: $=4(x-1)-4(x-1)e^{2x}=4(x-1)\\left(1-e^{2x}\\right)$",
+   "trap": "Forgetting the factor $2$ from the derivative of $e^{2x}$ in the product term."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x^2-4x-3-(2x-3)e^{2x}$.",
+   "statement": "Arătați că $\\lim_{x\\to0}\\frac{f(x)}{x^2}=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(0)=0$ and the limit is of type $\\frac{0}{0}$. By l'Hôpital, $\\lim_{x\\to0}\\frac{f(x)}{x^2}=\\lim_{x\\to0}\\frac{4(x-1)\\left(1-e^{2x}\\right)}{2x}=4\\cdot(-1)\\cdot(-1)=4$, since $\\lim_{x\\to0}\\frac{1-e^{2x}}{2x}=-1$.",
+   "barem": "3p: $\\lim_{x\\to0}\\frac{f(x)}{x^2}=\\lim_{x\\to0}\\frac{f'(x)}{(x^2)'}=\\lim_{x\\to0}\\frac{4(x-1)(1-e^{2x})}{2x}$; 2p: $\\lim_{x\\to0}\\frac{1-e^{2x}}{2x}=-1$, deci limita este $4(-1)(-1)=4$",
+   "trap": "Forgetting to verify $f(0)=0$ before applying l'Hôpital, or differentiating $x^2$ as $x$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x^2-4x-3-(2x-3)e^{2x}$.",
+   "statement": "Demonstrați că ecuația $f(x)+n=0$ are soluție unică, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=0$ iff $x=0$ or $x=1$. $f$ is decreasing on $(-\\infty,0]$, increasing on $[0,1]$ and decreasing on $[1,+\\infty)$. Since $f(0)=0$ and $f(1)=e^2-5>0$: on $(-\\infty,0]$ and on $[0,1]$ the values of $f$ are all $\\ge0$, so $f(x)=-n<0$ has no solution there. On $[1,+\\infty)$, $f$ decreases from $f(1)>0$ to $\\lim_{x\\to+\\infty}f(x)=-\\infty$, hence $f(x)=-n$ has exactly one solution.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=0$ sau $x=1$, monotonia lui $f$; 3p: $f(0)=0$, $\\lim_{x\\to+\\infty}f(x)=-\\infty$ și $f$ continuă, deci ecuația $f(x)+n=0$ are soluție unică",
+   "trap": "Claiming a solution exists on $(-\\infty,0]$ without noting that $f\\ge0$ there, or ignoring the sign of $f(1)$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x-2}{\\sqrt{x^2-4x+5}}$.",
+   "statement": "Arătați că $\\int_2^4f(x)\\sqrt{x^2-4x+5}\\,dx=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)\\sqrt{x^2-4x+5}=x-2$, so $\\int_2^4(x-2)\\,dx=\\left.\\left(\\frac{x^2}{2}-2x\\right)\\right|_2^4=0-(-2)=2$.",
+   "barem": "3p: $\\int_2^4(x-2)\\,dx=\\left.\\left(\\frac{x^2}{2}-2x\\right)\\right|_2^4$; 2p: $=0-(-2)=2$",
+   "trap": "Arithmetic slip at the endpoints: $\\frac{16}{2}-8=0$ and $\\frac{4}{2}-4=-2$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x-2}{\\sqrt{x^2-4x+5}}$.",
+   "statement": "Arătați că $\\int_1^3f(x)\\,dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)=\\frac{1}{2}\\cdot\\frac{\\left(x^2-4x+5\\right)'}{\\sqrt{x^2-4x+5}}$, which is $\\frac{1}{2}\\cdot\\frac{(\\cdot)'}{\\sqrt{\\cdot}}$ with antiderivative $\\sqrt{x^2-4x+5}$. So $\\int_1^3f(x)\\,dx=\\left.\\sqrt{x^2-4x+5}\\right|_1^3=\\sqrt{2}-\\sqrt{2}=0$.",
+   "barem": "3p: $\\int_1^3\\frac{\\left(x^2-4x+5\\right)'}{2\\sqrt{x^2-4x+5}}\\,dx=\\left.\\sqrt{x^2-4x+5}\\right|_1^3$; 2p: $=\\sqrt{2}-\\sqrt{2}=0$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ needed to recognise the form $\\frac{u'}{2\\sqrt{u}}$ with $u=x^2-4x+5$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x-2}{\\sqrt{x^2-4x+5}}$.",
+   "statement": "Determinați numărul real nenul $m$ pentru care volumul corpului obținut prin rotația graficului funcției $g:[2,3]\\to\\mathbb{R}$, $g(x)=f(x)$, în jurul axei $Ox$ este egal cu $\\pi\\left(1-\\frac{\\pi}{m}\\right)$.",
+   "kind": "answer",
+   "answer": "m=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$f^2(x)=\\frac{(x-2)^2}{(x-2)^2+1}=1-\\frac{1}{(x-2)^2+1}$. So $V=\\pi\\int_2^3f^2(x)\\,dx=\\pi\\left(x-\\arctan(x-2)\\right)\\Big|_2^3=\\pi\\left(1-\\frac{\\pi}{4}\\right)$. Comparing with $\\pi\\left(1-\\frac{\\pi}{m}\\right)$ gives $m=4$.",
+   "barem": "3p: $V=\\pi\\int_2^3f^2(x)\\,dx=\\pi\\int_2^3\\left(1-\\frac{1}{(x-2)^2+1}\\right)dx=\\pi\\left(x-\\arctan(x-2)\\right)\\Big|_2^3$; 2p: $=\\pi\\left(1-\\frac{\\pi}{4}\\right)$, deci $m=4$",
+   "trap": "Integrating $f^2$ incorrectly by dropping the $-1$ term, or taking $\\arctan(1)=\\frac{\\pi}{2}$ instead of $\\frac{\\pi}{4}$."
+  }
+ }
+}

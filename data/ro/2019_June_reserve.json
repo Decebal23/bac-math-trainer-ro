@@ -1,0 +1,95 @@
+{
+ "paper": "2019 June reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "Raportul este $q=\\frac{b_2}{b_1}=3$, deci $b_3=b_2\\cdot q=9$. Suma este $b_1+b_2+b_3=1+3+9=13$.",
+   "trap_ro": "Adunarea doar a lui $b_1+b_2$ sau folosirea lui $q=2$ din indici.",
+   "barem_ro": "3p: $q=3$, $b_3=9$; 2p: $b_1+b_2+b_3=1+3+9=13$"
+  },
+  "I.2": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1+x_2=-m$ și $x_1x_2=7$. Atunci $2x_1+2x_2+3x_1x_2=-2m+21=1$, deci $m=10$.",
+   "trap_ro": "Folosirea lui $x_1x_2=-7$ sau a lui $x_1+x_2=m$ din semnul coeficientului.",
+   "barem_ro": "2p: $x_1+x_2=-m$, $x_1x_2=7$; 3p: $-2m+21=1$, deci $m=10$"
+  },
+  "I.3": {
+   "solution_ro": "Condiție de existență: $x>2$. Atunci $\\log_2\\left((x-2)(x+2)\\right)=5$, deci $x^2-4=32$, adică $x^2-36=0$. Rezultă $x=\\pm6$, iar numai $x=6$ verifică $x>2$.",
+   "trap_ro": "Păstrarea lui $x=-6$ fără verificarea condiției de existență $x>2$.",
+   "barem_ro": "3p: $(x-2)(x+2)=2^5\\Rightarrow x^2-36=0$; 2p: $x=-6$ nu convine, $x=6$ convine"
+  },
+  "I.4": {
+   "solution_ro": "Prima cifră are 5 alegeri, a doua are 4, iar a treia are 3, deci există $5\\cdot4\\cdot3=60$ de numere.",
+   "trap_ro": "Admiterea cifrelor repetate, ceea ce dă $125$ în loc de $60$.",
+   "barem_ro": "1p: prima cifră în 5 moduri; 1p: a doua cifră în 4 moduri; 3p: $5\\cdot4\\cdot3=60$ de numere"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AM}=\\overrightarrow{MB}$ înseamnă că $M$ este mijlocul segmentului $AB$: $M=\\left(\\frac{2+6}{2},\\frac{6+2}{2}\\right)=(4,4)$.",
+   "trap_ro": "Calculul greșit al mijlocului ca $(3,3)$, prin împărțirea sumei la 4.",
+   "barem_ro": "3p: $M$ este mijlocul lui $AB$; 2p: $x_M=4$, $y_M=4$"
+  },
+  "I.6": {
+   "solution_ro": "$\\mathcal{A}_{ABC}=\\frac{AB\\cdot AC\\cdot\\sin A}{2}=\\frac{3\\sqrt{3}\\cdot4\\cdot\\frac{\\sqrt{3}}{2}}{2}=\\frac{36/2}{2}=9$, folosind $\\sin\\frac{2\\pi}{3}=\\frac{\\sqrt{3}}{2}$.",
+   "trap_ro": "Folosirea lui $\\sin\\frac{2\\pi}{3}=-\\frac{\\sqrt{3}}{2}$ cu semnul greșit, ceea ce dă o arie negativă.",
+   "barem_ro": "3p: $\\mathcal{A}_{ABC}=\\frac{AB\\cdot AC\\cdot\\sin\\frac{2\\pi}{3}}{2}=\\frac{3\\sqrt{3}\\cdot4\\cdot\\frac{\\sqrt{3}}{2}}{2}$; 2p: $=\\frac{12\\cdot3}{4}=9$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & -1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Dezvoltând după prima linie, $\\det A(0)=0-1\\cdot(0+1)+1\\cdot(1-0)=-1+1=0$.",
+   "trap_ro": "Greșeală de semn în dezvoltarea după cofactori, care dă $\\pm2$ în loc de $0$.",
+   "barem_ro": "2p: $\\det A(0)$ scris explicit; 3p: $=0+1+(-1)-0-0-0=0$"
+  },
+  "II.1b": {
+   "solution_ro": "$\\det A(a)=a(-a^2+1)-1\\cdot(a+1)+1\\cdot(1+a)=-a^3+a=a(1-a^2)=a(1-a)(1+a)$.",
+   "trap_ro": "Pierderea semnului unui cofactor, ceea ce dă $a^3-a$ în loc de $-a^3+a$.",
+   "barem_ro": "3p: $\\det A(a)=-a^3+a$; 2p: $=a(1-a^2)=a(1-a)(1+a)$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=0$, sistemul este $y+z=1$, $x-z=1$, $x+y=2$. Din a doua ecuație $x=1+z$, iar din prima $y=1-z$; a treia ecuație $x+y=2$ este atunci verificată identic. Deci soluțiile sunt $(1+\\alpha,1-\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$. Pentru $\\alpha\\in\\mathbb{Z}$ toate coordonatele sunt numere întregi, iar există o infinitate de astfel de $\\alpha$.",
+   "trap_ro": "Eliminarea variabilei greșite, ceea ce dă o parametrizare care nu are valori întregi.",
+   "barem_ro": "3p: sistemul este compatibil nedeterminat, cu soluțiile $(1+\\alpha,1-\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$; 2p: pentru $\\alpha\\in\\mathbb{Z}$, $x_0=1+\\alpha$, $y_0=1-\\alpha$, $z_0=\\alpha$ sunt numere întregi"
+  },
+  "II.2a": {
+   "solution_ro": "$x*2019=(x-2019)(2019-2019)+2019=(x-2019)\\cdot0+2019=2019$.",
+   "trap_ro": "Dezvoltarea în loc de observarea faptului că factorul $2019-2019$ este zero.",
+   "barem_ro": "3p: $x*2019=(x-2019)(2019-2019)+2019$; 2p: $=0+2019=2019$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*x=(x-2019)^2+2019$, iar $(x*x)*x=(x-2019)^3+2019$. Ecuația $(x-2019)^3+2019=x$ devine $(x-2019)\\left((x-2019)^2-1\\right)=0$, deci $x=2019$ sau $x-2019=\\pm1$, adică $x\\in\\{2018,2019,2020\\}$.",
+   "trap_ro": "Omiterea uneia dintre cele trei rădăcini, de obicei $x=2019$ din factorul $x-2019$.",
+   "barem_ro": "2p: $x*x=(x-2019)^2+2019$ și $(x*x)*x=(x-2019)^3+2019$; 3p: $(x-2019)\\left((x-2019)^2-1\\right)=0$, deci $x=2018$, $x=2019$ sau $x=2020$"
+  },
+  "II.2c": {
+   "solution_ro": "$m*n=2020$ dă $(m-2019)(n-2019)+2019=2020$, deci $(m-2019)(n-2019)=1$. Cu $m,n$ numere întregi, ambii factori sunt $1$ sau ambii sunt $-1$. Prin urmare $(m,n)=(2020,2020)$ sau $(2018,2018)$.",
+   "trap_ro": "Uitarea perechii în care ambii factori sunt egali cu $-1$, care dă $(2018,2018)$.",
+   "barem_ro": "2p: $(m-2019)(n-2019)=1$; 3p: soluțiile întregi $m=n=2018$ sau $m=n=2020$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=\\frac{1}{2\\sqrt{x}}-\\frac{1}{x}=\\frac{\\sqrt{x}}{2x}-\\frac{2}{2x}=\\frac{\\sqrt{x}-2}{2x}$.",
+   "trap_ro": "Scrierea lui $\\frac{1}{2\\sqrt{x}}$ ca $\\frac{1}{2x}$ la aducerea la același numitor.",
+   "barem_ro": "3p: $f'(x)=\\frac{1}{2\\sqrt{x}}-\\frac{1}{x}$; 2p: $=\\frac{\\sqrt{x}-2}{2x}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(1)=1$ și $f'(1)=\\frac{1-2}{2}=-\\frac{1}{2}$. Tangenta este $y-f(1)=f'(1)(x-1)$, adică $y-1=-\\frac{1}{2}(x-1)$, deci $y=-\\frac{1}{2}x+\\frac{3}{2}$.",
+   "trap_ro": "Folosirea lui $f'(1)=\\frac{1}{2}$ doar din primul termen și uitarea termenului $-\\frac{1}{x}$.",
+   "barem_ro": "2p: $f(1)=1$, $f'(1)=-\\frac{1}{2}$; 3p: $y-f(1)=f'(1)(x-1)$, deci $y=-\\frac{1}{2}x+\\frac{3}{2}$"
+  },
+  "III.1c": {
+   "solution_ro": "$\\sqrt{x}-\\ln\\frac{x}{4}=f(x)+\\ln4$. Din III.1a, $f'(x)\\le0$ pe $(0,4]$ și $f'(x)\\ge0$ pe $[4,+\\infty)$, deci $f$ are minimul $f(4)=2-\\ln4$. Prin urmare $f(x)+\\ln4\\ge2$ pentru orice $x>0$.",
+   "trap_ro": "Folosirea lui $f$ direct și uitarea constantei $\\ln4$ care transformă $\\ln x$ în $\\ln\\frac{x}{4}$.",
+   "barem_ro": "1p: $f'(x)=0\\Leftrightarrow x=4$; 2p: $f$ descrescătoare pe $(0,4]$ și crescătoare pe $[4,+\\infty)$; 2p: $f(x)\\ge f(4)=2-\\ln4$, deci $\\sqrt{x}-\\ln\\frac{x}{4}\\ge2$"
+  },
+  "III.2a": {
+   "solution_ro": "$(x^2+9)f(x)=x^2$, deci $\\int_0^1x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_0^1=\\frac{1}{3}$.",
+   "trap_ro": "Necancelarea factorului $x^2+9$ înainte de integrare.",
+   "barem_ro": "3p: $\\int_0^1x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_0^1$; 2p: $=\\frac{1}{3}-0=\\frac{1}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "Fie $F$ o primitivă a lui $f$. Atunci $F''=f'=\\frac{18x}{(x^2+9)^2}$. $F''(x)=0$ doar pentru $x=0$, cu $F''<0$ pe $(-\\infty,0)$ și $F''>0$ pe $(0,+\\infty)$. Deci $F$ are exact un punct de inflexiune, în $x=0$.",
+   "trap_ro": "Calculul greșit al lui $f'$ prin regula câtului, cu un numărător diferit de $18x$.",
+   "barem_ro": "2p: $F'=f$, $F''=f'=\\frac{18x}{(x^2+9)^2}$; 1p: $F''(x)=0\\Leftrightarrow x=0$; 2p: $F''$ își schimbă semnul în $0$, deci un punct de inflexiune"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\in[0,1]$, $0\\le f(x)\\le1$, deci $0\\le x^{2n}f(x)\\le x^{2n}$. Integrând, $0\\le I_n\\le\\int_0^1x^{2n}\\,dx=\\frac{1}{2n+1}$. Deoarece $\\frac{1}{2n+1}\\to0$, rezultă $I_n\\to0$.",
+   "trap_ro": "Folosirea lui $f(x)\\le1$ fără verificarea faptului că $f(x)\\ge0$ pe $[0,1]$, necesar pentru marginea inferioară.",
+   "barem_ro": "2p: $0\\le x^{2n}f(x)\\le x^{2n}$ pe $[0,1]$; 3p: $0\\le I_n\\le\\frac{1}{2n+1}$, deci $\\lim_{n\\to+\\infty}I_n=0$"
+  }
+ }
+}

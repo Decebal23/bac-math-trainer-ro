@@ -1,0 +1,95 @@
+{
+ "paper": "2013 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$3(3-2i)=9-6i$ și $2(5+3i)=10+6i$. Adunând, $a=19\\in\\mathbb{R}$.",
+   "trap_ro": "Greșeală de semn la părțile imaginare, astfel încât termenii cu $i$ nu se reduc.",
+   "barem_ro": "2p: $3(3-2i)=9-6i$; 2p: $2(5+3i)=10+6i$; 1p: $a=19\\in\\mathbb{R}$"
+  },
+  "I.2": {
+   "solution_ro": "$f(1)+\\ldots+f(10)=4(1+2+\\ldots+10)-10=4\\cdot 55-10=210$.",
+   "trap_ro": "Uitarea scăderii lui $10$ (câte un $-1$ pentru fiecare termen) după însumarea lui $4x$.",
+   "barem_ro": "3p: $4(1+2+\\ldots+10)-10$; 2p: $210$"
+  },
+  "I.3": {
+   "solution_ro": "Bazele egale dau $2x=1+x$, deci $x=1$. Verificare: $2x=2>0$ și $1+x=2>0$, deci $x=1$ este valid.",
+   "trap_ro": "Uitarea verificării faptului că ambii argumenți ai logaritmilor sunt pozitivi.",
+   "barem_ro": "3p: $2x=1+x$; 2p: $x=1$ (verificat)"
+  },
+  "I.4": {
+   "solution_ro": "Fie $x$ prețul inițial. Atunci $x+10\\%\\cdot x=1.1x=2200$, deci $x=2000$ lei.",
+   "trap_ro": "Calcularea lui $10\\%$ din $2200$ și scăderea lui, ceea ce dă $1980$ în loc de $2000$.",
+   "barem_ro": "2p: $x+10\\%\\cdot x=2200$; 3p: $x=2000$ lei"
+  },
+  "I.5": {
+   "solution_ro": "Coliniaritatea dă $\\frac{1}{2}=\\frac{4}{a+1}$, deci $a+1=8$ și $a=7$.",
+   "trap_ro": "Inversarea proporției (scrierea $\\frac{1}{2}=\\frac{a+1}{4}$ cu ordinea greșită a coordonatelor).",
+   "barem_ro": "3p: $\\frac{2}{1}=\\frac{a+1}{4}$ (proporționalitatea coordonatelor); 2p: $a=7$"
+  },
+  "I.6": {
+   "solution_ro": "$3\\sin x+\\cos x=4\\sin x$ dă $\\sin x=\\cos x$. Pe $\\left(0,\\frac{\\pi}{2}\\right)$ aceasta înseamnă $x=\\frac{\\pi}{4}$.",
+   "trap_ro": "Uitarea faptului că $\\sin x\\neq 0$ pe interval, deci împărțirea la $\\sin x$ este permisă.",
+   "barem_ro": "3p: $\\sin x=\\cos x$; 2p: $x=\\frac{\\pi}{4}$"
+  },
+  "II.1a": {
+   "solution_ro": "$D(2,3)=\\begin{vmatrix} 1&1&1\\\\2&4&1\\\\3&9&1\\end{vmatrix}$. Dezvoltând se obține $2$.",
+   "trap_ro": "Eroare de semn în dezvoltarea după cofactori a determinantului de ordinul $3\\times 3$.",
+   "barem_ro": "2p: determinantul $D(2,3)$ scris cu elementele; 3p: $D(2,3)=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Scădem prima coloană din celelalte: $D(a,b)=\\begin{vmatrix}0&0&1\\\\a-1&a^2-1&1\\\\b-1&b^2-1&1\\end{vmatrix}$. Factorizăm $(a-1)(b-1)$ din primele două coloane, obținând $(a-1)(b-1)\\begin{vmatrix}1&a+1\\\\1&b+1\\end{vmatrix}=(a-1)(b-1)(b-a)$.",
+   "trap_ro": "Uitarea factorului $(b-a)$ din determinantul de ordinul $2\\times 2$ $\\begin{vmatrix}1&a+1\\\\1&b+1\\end{vmatrix}$.",
+   "barem_ro": "2p: operații pe coloane care dau linia $0,0,1$; 2p: factorizarea $(a-1)(b-1)\\begin{vmatrix}1&a+1\\\\1&b+1\\end{vmatrix}$; 1p: $=(a-1)(b-1)(b-a)$"
+  },
+  "II.1c": {
+   "solution_ro": "Aria $=\\frac{1}{2}|\\Delta|$ cu $\\Delta=\\begin{vmatrix}1&1&1\\\\2&4&1\\\\n&n^2&1\\end{vmatrix}=(n-1)(n-2)$. Impunând aria egală cu $1$ rezultă $(n-1)(n-2)=2$, deci $n=3$ (deoarece $n\\geq 3$).",
+   "trap_ro": "Folosirea formulei ariei fără factorul $\\frac{1}{2}$, ceea ce dă $(n-1)(n-2)=1$ în loc de $2$.",
+   "barem_ro": "2p: $\\Delta=(n-1)(n-2)$; 3p: $\\frac{1}{2}|\\Delta|=1 \\Leftrightarrow (n-1)(n-2)=2 \\Leftrightarrow n=3$"
+  },
+  "II.2a": {
+   "solution_ro": "Pentru $m=4$, $f=X^3-4X^2+3X-4$. Apoi $f(4)=64-64+12-4=8$.",
+   "trap_ro": "Eroare de semn la înlocuirea lui $X=4$ în $3X-4$.",
+   "barem_ro": "2p: $f=X^3-4X^2+3X-4$; 3p: $f(4)=4^3-4\\cdot 4^2+3\\cdot 4-4=8$"
+  },
+  "II.2b": {
+   "solution_ro": "Din relațiile lui Viète, $x_1+x_2+x_3=4$. Cu $x_1+x_2=x_3$ rezultă $x_3=2$. Deoarece $f(2)=0$, obținem $8-16+6-m=0$, deci $m=-2$.",
+   "trap_ro": "Folosirea relațiilor lui Viète cu semnul greșit pentru termenul liber ($x_1x_2x_3=m$).",
+   "barem_ro": "1p: $x_1+x_2+x_3=4$; 2p: $x_3=2$; 2p: $f(2)=0 \\Leftrightarrow m=-2$"
+  },
+  "II.2c": {
+   "solution_ro": "Relațiile lui Viète dau $x_1+x_2+x_3=4$, $x_1x_2+x_2x_3+x_3x_1=3$, $x_1x_2x_3=m$. Apoi $x_1^3+x_2^3+x_3^3=4^3-3\\cdot 4\\cdot 3+3m=28+3m$. Condiția $28+3m=28$ dă $m=0$. Atunci $f(3)=0$, deci $f$ se divide cu $X-3$.",
+   "trap_ro": "Folosirea unei identități greșite pentru suma cuburilor (omiterea termenului $-3e_1e_2$).",
+   "barem_ro": "2p: $x_1^3+x_2^3+x_3^3=3m+28$; 1p: $m=0$; 2p: $f(3)=0$, deci $f$ se divide cu $X-3$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=-\\sin x+2\\cdot\\frac{x}{2}=x-\\sin x$.",
+   "trap_ro": "Uitarea faptului că derivata lui $\\cos x$ este $-\\sin x$ (nu $\\sin x$).",
+   "barem_ro": "2p: $(\\cos x)'+\\left(\\frac{x^2}{2}\\right)'$; 3p: $f'(x)=x-\\sin x$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=1$ și $f'(0)=0$. Ecuația tangentei $y-f(0)=f'(0)(x-0)$ dă $y=1$.",
+   "trap_ro": "Folosirea lui $f'(0)=1$ (semnul lui $\\sin$ încurcat) în loc de $0$.",
+   "barem_ro": "2p: $y-f(0)=f'(0)(x-0)$; 2p: $f(0)=1$, $f'(0)=0$; 1p: $y=1$"
+  },
+  "III.1c": {
+   "solution_ro": "$f''(x)=-\\cos x+1\\geq 0$, deci $f'$ este crescătoare pe $\\mathbb{R}$. Cum $f'(0)=0$, avem $f'(x)\\leq 0$ pentru $x\\leq 0$ și $f'(x)\\geq 0$ pentru $x\\geq 0$. Deci $f$ are minimul în $x=0$, cu $f(0)=1$, prin urmare $f(x)\\geq 1$.",
+   "trap_ro": "Oprirea după arătarea faptului că $f'$ este crescătoare, fără concluzia privind minimul în $x=0$.",
+   "barem_ro": "2p: $f''(x)=-\\cos x+1\\geq 0$; 2p: semnul lui $f'$ cu $f'(0)=0$; 1p: $f(x)\\geq f(0)=1$"
+  },
+  "III.2a": {
+   "solution_ro": "Integrare prin părți: $I_1=\\left.xe^x\\right|_0^1-\\int_0^1 e^x\\,dx=e-\\left.e^x\\right|_0^1=e-(e-1)=1$.",
+   "trap_ro": "Omiterea semnului minus din formula integrării prin părți.",
+   "barem_ro": "3p: $I_1=\\left.xe^x\\right|_0^1-\\int_0^1 e^x\\,dx$; 2p: $I_1=e-(e-1)=1$"
+  },
+  "III.2b": {
+   "solution_ro": "Integrare prin părți cu $u=x^{n+1}$, $dv=e^x dx$: $I_{n+1}=\\left.x^{n+1}e^x\\right|_0^1-(n+1)\\int_0^1 x^ne^x\\,dx=e-(n+1)I_n$. Deci $I_{n+1}+(n+1)I_n=e$.",
+   "trap_ro": "Evaluarea termenului de frontieră $\\left.x^{n+1}e^x\\right|_0^1$ ca $0$ în loc de $e$.",
+   "barem_ro": "3p: integrare prin părți cu $\\left.x^{n+1}e^x\\right|_0^1-(n+1)I_n$; 2p: $I_{n+1}=e-(n+1)I_n$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\in[0,1]$, $1\\leq e^x\\leq e$ și $x^n\\geq 0$, deci $x^n\\leq x^ne^x\\leq ex^n$. Integrând pe $[0,1]$: $\\frac{1}{n+1}\\leq I_n\\leq\\frac{e}{n+1}$, adică $1\\leq(n+1)I_n\\leq e$.",
+   "trap_ro": "Integrarea greșită a lui $x^n$ ca $x^n$ în loc de $\\frac{1}{n+1}$.",
+   "barem_ro": "2p: $1\\leq e^x\\leq e$ și $x^n\\leq x^ne^x\\leq ex^n$ pe $[0,1]$; 3p: integrarea dă $1\\leq(n+1)I_n\\leq e$"
+  }
+ }
+}

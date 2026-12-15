@@ -1,0 +1,225 @@
+{
+ "paper": "2017 August reserve",
+ "no_barem": false,
+ "notes": "Paper is Varianta 7 (Subiect_07 / Barem_07). Barem II.1c determinant verified: det = n^6-2n^3+1 = (n^3-1)^2. Barem III.2c uses ln((e+1)/2) < ln 2 since e+1<4. No inconsistencies found.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $(5-4i)^2+(5+4i)^2=18$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $(5-4i)^2=25-40i+16i^2$ and $(5+4i)^2=25+40i+16i^2$. Adding gives $50+32i^2=50-32=18$.",
+   "barem": "3p: $25-40i+16i^2+25+40i+16i^2$; 2p: $50+32i^2=50-32=18$",
+   "trap": "Forgetting that $i^2=-1$, so $16i^2=-16$ and not $+16$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-6x+8$. Determinați abscisele punctelor de intersecție a graficului funcției $f$ cu axa $Ox$.",
+   "kind": "answer",
+   "answer": "x_1=2,\\ x_2=4",
+   "accepted": [
+    "2,4",
+    "4,2"
+   ],
+   "solution": "The intersection with $Ox$ requires $f(x)=0$, i.e. $x^2-6x+8=0$. Then $(x-2)(x-4)=0$, so $x=2$ or $x=4$.",
+   "barem": "3p: $f(x)=0\\Leftrightarrow x^2-6x+8=0$; 2p: $x=2$ and $x=4$",
+   "trap": "Giving the $y$-intercept $(0,8)$ instead of the abscissas on $Ox$."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2-x-2}=x-2$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Squaring gives $x^2-x-2=(x-2)^2=x^2-4x+4$, so $3x=6$ and $x=2$. Check: $\\sqrt{4-2-2}=0=x-2$, so $x=2$ is valid.",
+   "barem": "3p: $x^2-x-2=(x-2)^2\\Rightarrow 3x=6$; 2p: $x=2$, which satisfies the equation",
+   "trap": "Forgetting to check $x-2\\geq 0$ and the domain $x^2-x-2\\geq 0$ after squaring."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $9$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{30}",
+   "accepted": [
+    "1/30"
+   ],
+   "solution": "There are $90$ two-digit numbers. Those with digit product $9$ are $19$, $33$ and $91$, so $3$ favorable cases. Thus $p=\\frac{3}{90}=\\frac{1}{30}$.",
+   "barem": "2p: $90$ possible cases; 2p: $19,33,91$ (3 cases); 1p: $p=\\frac{3}{90}=\\frac{1}{30}$",
+   "trap": "Missing one of $19$, $33$, $91$, or including $9$ itself, which is not a two-digit number."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,1)$ și $B(2,3)$. Determinați coordonatele punctului $M$, știind că punctul $B$ este mijlocul segmentului $AM$.",
+   "kind": "answer",
+   "answer": "M(2,5)",
+   "accepted": [
+    "(2,5)",
+    "2,5"
+   ],
+   "solution": "Midpoint formula: $x_B=\\frac{x_A+x_M}{2}$ gives $2=\\frac{2+x_M}{2}$, so $x_M=2$. Similarly $y_B=\\frac{y_A+y_M}{2}$ gives $3=\\frac{1+y_M}{2}$, so $y_M=5$.",
+   "barem": "3p: $x_B=\\frac{x_A+x_M}{2}\\Rightarrow x_M=2$; 2p: $y_B=\\frac{y_A+y_M}{2}\\Rightarrow y_M=5$",
+   "trap": "Using $\\frac{x_A+x_B}{2}$ or $\\frac{y_A+y_B}{2}$ instead of the midpoint condition with $M$, which gives the wrong coordinates."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați aria paralelogramului $ABCD$, știind că $AB=6$, $BC=3$ și $m(\\sphericalangle ABC)=30^\\circ$.",
+   "kind": "answer",
+   "answer": "9",
+   "accepted": [
+    "9"
+   ],
+   "solution": "Area of a parallelogram: $\\mathcal{A}=AB\\cdot BC\\cdot\\sin(\\sphericalangle ABC)=6\\cdot 3\\cdot\\sin 30^\\circ=18\\cdot\\frac{1}{2}=9$.",
+   "barem": "3p: $\\mathcal{A}_{ABCD}=AB\\cdot BC\\cdot\\sin(\\sphericalangle ABC)=6\\cdot 3\\cdot\\sin 30^\\circ$; 2p: $=18\\cdot\\frac{1}{2}=9$",
+   "trap": "Using $\\cos 30^\\circ$ instead of $\\sin 30^\\circ$ in the area formula."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 0 & 0 & x \\\\ x & 0 & 0 \\\\ 0 & x & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 0 \\end{pmatrix}$. Expanding gives $\\det A(1)=0+0+1\\cdot 1\\cdot 1-0-0-0=1$.",
+   "barem": "2p: $\\det A(1)=\\begin{vmatrix} 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 0 \\end{vmatrix}$; 3p: $0+0+1-0-0-0=1$",
+   "trap": "Sign errors in the $3\\times 3$ expansion, since this permutation matrix has sign $+1$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 0 & 0 & x \\\\ x & 0 & 0 \\\\ 0 & x & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că $A(x)A(y)A(z)=xyz\\,I_3$, pentru orice numere reale $x$, $y$ și $z$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(x)A(y)=\\begin{pmatrix} 0 & xy & 0 \\\\ 0 & 0 & xy \\\\ xy & 0 & 0 \\end{pmatrix}$, and multiplying by $A(z)$ gives $\\begin{pmatrix} xyz & 0 & 0 \\\\ 0 & xyz & 0 \\\\ 0 & 0 & xyz \\end{pmatrix}=xyz\\,I_3$.",
+   "barem": "3p: $A(x)A(y)A(z)=\\begin{pmatrix} 0 & xy & 0 \\\\ 0 & 0 & xy \\\\ xy & 0 & 0 \\end{pmatrix}\\cdot A(z)$; 2p: $=xyz\\,I_3$",
+   "trap": "Multiplying entries incorrectly when computing the product of two matrices with only one nonzero entry per row."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 0 & 0 & x \\\\ x & 0 & 0 \\\\ 0 & x & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că, pentru orice număr natural nenul $n$, numărul $\\det\\left(A(n)A(n)+A(n)+I_3\\right)$ este pătratul unui număr natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(n)^2=\\begin{pmatrix} 0 & n^2 & 0 \\\\ 0 & 0 & n^2 \\\\ n^2 & 0 & 0 \\end{pmatrix}$, so $A(n)^2+A(n)+I_3=\\begin{pmatrix} 1 & n^2 & n \\\\ n & 1 & n^2 \\\\ n^2 & n & 1 \\end{pmatrix}$. Its determinant is $n^6-2n^3+1=(n^3-1)^2$. Since $n\\geq 1$, $n^3-1$ is a natural number, so the determinant is the square of a natural number.",
+   "barem": "2p: $A(n)A(n)+A(n)+I_3=\\begin{pmatrix} 1 & n^2 & n \\\\ n & 1 & n^2 \\\\ n^2 & n & 1 \\end{pmatrix}$; 3p: $\\det=n^6-2n^3+1=(n^3-1)^2$, a square of a natural number",
+   "trap": "Forgetting to show that $n^3-1$ is a natural number (it is, since $n\\geq 1$)."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+aX^2+4$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$, știind că $f(2)=0$.",
+   "kind": "answer",
+   "answer": "a=-5",
+   "accepted": [
+    "-5"
+   ],
+   "solution": "$f(2)=2^4+a\\cdot 2^2+4=16+4a+4=4a+20$. Setting $4a+20=0$ gives $a=-5$.",
+   "barem": "3p: $f(2)=2^4+a\\cdot 2^2+4=0\\Leftrightarrow 4a+20=0$; 2p: $a=-5$",
+   "trap": "Computing $2^2$ as $4$ and then dropping the term $4$ from the constant."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+aX^2+4$, unde $a$ este număr real.",
+   "statement": "Pentru $a=-5$, determinați câtul și restul împărțirii polinomului $f$ la polinomul $X^2+X-2$.",
+   "kind": "answer",
+   "answer": "\\text{cat}=X^2-X-2,\\ \\text{rest}=0",
+   "accepted": [],
+   "solution": "With $a=-5$, $f=X^4-5X^2+4$. Since $(X^2+X-2)(X^2-X-2)=X^4-5X^2+4$, dividing gives quotient $X^2-X-2$ and remainder $0$.",
+   "barem": "3p: $f=X^4-5X^2+4$; 2p: quotient $X^2-X-2$ and remainder $0$",
+   "trap": "Expanding $(X^2+X-2)(X^2-X-2)$ incorrectly, which loses the $-5X^2$ term."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+aX^2+4$, unde $a$ este număr real.",
+   "statement": "Determinați rădăcinile polinomului $f$, știind că $f(i)=0$, unde $i^2=-1$.",
+   "kind": "answer",
+   "answer": "\\{i,-i,2i,-2i\\}",
+   "accepted": [
+    "i,-i,2i,-2i"
+   ],
+   "solution": "$f(i)=i^4+a i^2+4=1-a+4=5-a=0$ gives $a=5$. Then $f=X^4+5X^2+4=(X^2+1)(X^2+4)$, whose roots are $X=\\pm i$ and $X=\\pm 2i$.",
+   "barem": "2p: $f(i)=1-a+4=0\\Rightarrow a=5$; 3p: $f=(X^2+1)(X^2+4)$, so the roots are $i,-i,2i,-2i$",
+   "trap": "Using $i^4=-1$ instead of $i^4=1$, which gives a wrong value of $a$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\ln\\left(\\sqrt{x^2+1}+x\\right)$.",
+   "statement": "Arătați că $f'(x)=\\frac{1}{\\sqrt{x^2+1}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{1}{\\sqrt{x^2+1}+x}\\cdot\\left(\\frac{x}{\\sqrt{x^2+1}}+1\\right)=\\frac{1}{\\sqrt{x^2+1}+x}\\cdot\\frac{x+\\sqrt{x^2+1}}{\\sqrt{x^2+1}}=\\frac{1}{\\sqrt{x^2+1}}$, since $\\sqrt{x^2+1}+x>0$ for all real $x$.",
+   "barem": "3p: $f'(x)=\\frac{1}{\\sqrt{x^2+1}+x}\\cdot\\left(\\frac{x}{\\sqrt{x^2+1}}+1\\right)$; 2p: simplification to $\\frac{1}{\\sqrt{x^2+1}}$",
+   "trap": "Differentiating $\\sqrt{x^2+1}$ incorrectly, or forgetting to cancel the common factor $\\sqrt{x^2+1}+x$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\ln\\left(\\sqrt{x^2+1}+x\\right)$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$, în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x"
+   ],
+   "solution": "$f(0)=\\ln(1+0)=0$ and $f'(0)=\\frac{1}{\\sqrt{1}}=1$. The tangent is $y-f(0)=f'(0)(x-0)$, i.e. $y=x$.",
+   "barem": "2p: $f(0)=0$, $f'(0)=1$; 3p: $y=x$",
+   "trap": "Writing the tangent with $f'(0)=0$ by mistake, which gives $y=0$."
+  },
+  "III.1c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\ln\\left(\\sqrt{x^2+1}+x\\right)$.",
+   "statement": "Calculați $\\lim_{x\\to-\\infty}f(x)$.",
+   "kind": "answer",
+   "answer": "-\\infty",
+   "accepted": [
+    "-inf"
+   ],
+   "solution": "Rationalize: $\\sqrt{x^2+1}+x=\\frac{x^2+1-x^2}{\\sqrt{x^2+1}-x}=\\frac{1}{\\sqrt{x^2+1}-x}$. As $x\\to-\\infty$, $\\sqrt{x^2+1}-x\\to+\\infty$, so $\\sqrt{x^2+1}+x\\to 0^+$. Hence $\\ln(\\sqrt{x^2+1}+x)\\to-\\infty$.",
+   "barem": "3p: $\\lim_{x\\to-\\infty}\\left(\\sqrt{x^2+1}+x\\right)=\\lim_{x\\to-\\infty}\\frac{1}{\\sqrt{x^2+1}-x}=0$; 2p: $\\lim_{x\\to-\\infty}f(x)=-\\infty$",
+   "trap": "Evaluating $\\sqrt{x^2+1}+x$ as $\\infty-\\infty$ without rationalizing, or concluding the limit is $0$ instead of $-\\infty$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1-\\frac{1}{e^x+1}$.",
+   "statement": "Arătați că $\\int_0^1\\left(e^x+1\\right)f(x)\\,dx=e-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(e^x+1)f(x)=(e^x+1)-1=e^x$, so $\\int_0^1(e^x+1)f(x)dx=\\int_0^1 e^x dx=e^1-e^0=e-1$.",
+   "barem": "3p: $\\int_0^1 e^x\\,dx=e^x\\Big|_0^1$; 2p: $e-1$",
+   "trap": "Not simplifying $(e^x+1)f(x)$ first, which makes the integral harder than needed."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1-\\frac{1}{e^x+1}$.",
+   "statement": "Arătați că $\\int_{-1}^1 x\\left(f(x)+f(-x)\\right)dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $\\frac{1}{e^x+1}+\\frac{1}{e^{-x}+1}=\\frac{1}{e^x+1}+\\frac{e^x}{e^x+1}=1$, we get $f(x)+f(-x)=2-1=1$. So the integral is $\\int_{-1}^1 x\\,dx=\\left[\\frac{x^2}{2}\\right]_{-1}^1=0$.",
+   "barem": "2p: $f(x)+f(-x)=2-\\frac{1}{e^x+1}-\\frac{1}{e^{-x}+1}$ and $\\frac{1}{e^x+1}+\\frac{1}{e^{-x}+1}=1$; 3p: $\\int_{-1}^1 x\\,dx=\\frac{x^2}{2}\\Big|_{-1}^1=0$",
+   "trap": "Not recognizing that $\\frac{1}{e^x+1}+\\frac{1}{e^{-x}+1}=1$, which makes the integrand look complicated."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1-\\frac{1}{e^x+1}$.",
+   "statement": "Demonstrați că suprafața plană delimitată de graficul funcției $f$, axa $Ox$ și dreptele de ecuații $x=0$ și $x=1$ are aria mai mică decât $\\ln 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "On $[0,1]$, $f(x)=\\frac{e^x}{e^x+1}>0$, so the area is $\\mathcal{A}=\\int_0^1\\frac{e^x}{e^x+1}dx=\\left[\\ln(e^x+1)\\right]_0^1=\\ln\\frac{e+1}{2}$. Since $e<3$, $\\frac{e+1}{2}<2$, hence $\\mathcal{A}<\\ln 2$.",
+   "barem": "3p: $\\mathcal{A}=\\int_0^1\\frac{e^x}{e^x+1}dx=\\ln\\frac{e+1}{2}$; 2p: $e<3\\Rightarrow\\frac{e+1}{2}<2$, so $\\mathcal{A}<\\ln 2$",
+   "trap": "Forgetting that $f\\geq 0$ on $[0,1]$, or bounding $\\frac{e+1}{2}<2$ without justifying $e<3$."
+  }
+ }
+}

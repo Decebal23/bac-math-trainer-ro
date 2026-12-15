@@ -1,0 +1,227 @@
+{
+ "paper": "2013 June reserve",
+ "no_barem": false,
+ "notes": "Varianta 6, M_mate-info, 2013 Proba E. c) reserve session (S1R). Barem read from pages 1-2. Item I.1 (radical simplification) has no dedicated category; assigned Functions. Item II.1 and II.2 and III.1, III.2 stems are shared across sub-items.",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Arătați că numărul $n=\\left(\\sqrt{3}-1\\right)^2+2\\sqrt{3}$ este natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\left(\\sqrt{3}-1\\right)^2=3-2\\sqrt{3}+1=4-2\\sqrt{3}$. Adding $2\\sqrt{3}$ gives $n=4\\in\\mathbb{N}$.",
+   "barem": "3p: $\\left(\\sqrt{3}-1\\right)^2=4-2\\sqrt{3}$; 2p: $n=4\\in\\mathbb{N}$",
+   "trap": "Expanding $\\left(\\sqrt{3}-1\\right)^2$ as $3-1$ and forgetting the cross term $-2\\sqrt{3}$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați coordonatele punctului de intersecție a graficelor funcțiilor $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+1$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=2x-1$.",
+   "kind": "answer",
+   "answer": "(2,3)",
+   "accepted": [
+    "(2,3)"
+   ],
+   "solution": "Set $f(x)=g(x)$: $x+1=2x-1$, so $x=2$. Then $y=f(2)=3$, so the point is $(2,3)$.",
+   "barem": "2p: $f(x)=g(x)\\Leftrightarrow x+1=2x-1$; 3p: $x=2$, $y=3$",
+   "trap": "Giving only the x-coordinate instead of the full point $(2,3)$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{6-x^2}=2^x$.",
+   "kind": "answer",
+   "answer": "S=\\{-3,2\\}",
+   "accepted": [
+    "-3,2"
+   ],
+   "solution": "Equal bases give $6-x^2=x$, i.e. $x^2+x-6=0$. The roots are $x=-3$ and $x=2$.",
+   "barem": "3p: $6-x^2=x \\Leftrightarrow x^2+x-6=0$; 2p: $x=-3$ sau $x=2$",
+   "trap": "Solving $x^2+x-6=0$ with a sign error in the roots (for example $x=3$ or $x=-2$)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de trei cifre, suma cifrelor acestuia să fie egală cu 2.",
+   "kind": "answer",
+   "answer": "p=\\frac{1}{300}",
+   "accepted": [
+    "1/300"
+   ],
+   "solution": "Three-digit numbers $\\overline{abc}$ with $a+b+c=2$ and $a\\geq 1$ are $101$, $110$ and $200$, so 3 favourable cases. There are $900$ three-digit numbers, hence $p=\\frac{3}{900}=\\frac{1}{300}$.",
+   "barem": "2p: 3 favourable cases (101, 110, 200); 1p: 900 possible cases; 2p: $p=\\frac{1}{300}$",
+   "trap": "Forgetting that the first digit must be nonzero, or missing one of the three numbers."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,3)$ și $B(3,1)$. Determinați ecuația mediatoarei segmentului $AB$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x"
+   ],
+   "solution": "The midpoint of $AB$ is $M(2,2)$ and the slope of $AB$ is $m_{AB}=\\frac{1-3}{3-1}=-1$. The perpendicular bisector has slope $1$ through $M$, so $y-2=x-2$, i.e. $y=x$.",
+   "barem": "2p: midpoint $M(2,2)$; 2p: slope of $AB$ is $-1$, so the bisector has slope $1$; 1p: $y=x$",
+   "trap": "Using the slope of $AB$ instead of its negative reciprocal for the perpendicular bisector."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați raza cercului circumscris triunghiului $ABC$ dreptunghic în $A$, știind că $BC=8$.",
+   "kind": "answer",
+   "answer": "R=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "In a right triangle the hypotenuse is a diameter of the circumscribed circle. So $R=\\frac{BC}{2}=4$.",
+   "barem": "3p: $R=\\frac{BC}{2}$ (hypotenuse is a diameter); 2p: $R=4$",
+   "trap": "Using $R=BC$ (the diameter) instead of half of it."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $x$ se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & 1 \\\\ 1 & -1 & 1 \\\\ x & -1 & 1 \\end{pmatrix}$.",
+   "statement": "Calculați $A(0)\\cdot A(1)$.",
+   "kind": "answer",
+   "answer": "\\begin{pmatrix} 2 & 0 & 2 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix}1&0&1\\\\1&-1&1\\\\0&-1&1\\end{pmatrix}$ and $A(1)=\\begin{pmatrix}1&1&1\\\\1&-1&1\\\\1&-1&1\\end{pmatrix}$. Row-by-column multiplication gives $\\begin{pmatrix}2&0&2\\\\1&1&1\\\\0&0&0\\end{pmatrix}$.",
+   "barem": "2p: product of the two matrices set up; 3p: $\\begin{pmatrix}2&0&2\\\\1&1&1\\\\0&0&0\\end{pmatrix}$",
+   "trap": "Multiplying rows of $A(0)$ by rows (not columns) of $A(1)$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $x$ se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & 1 \\\\ 1 & -1 & 1 \\\\ x & -1 & 1 \\end{pmatrix}$.",
+   "statement": "Arătați că $\\det(A(x))=x^2-1$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expanding along the first row: $\\det(A(x))=1\\cdot(-1+1)-x\\cdot(1-x)+1\\cdot(-1+x)=x^2-x+x-1=x^2-1$.",
+   "barem": "3p: cofactor expansion $-1+1+x^2+x-x+1$ (expanded terms); 2p: $=x^2-1$",
+   "trap": "Sign error on the middle cofactor, which contributes $-x(1-x)$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $x$ se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & 1 \\\\ 1 & -1 & 1 \\\\ x & -1 & 1 \\end{pmatrix}$.",
+   "statement": "Determinați numerele întregi $x$ pentru care inversa matricei $A(x)$ are elementele numere întregi.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "If $A(x)^{-1}$ has integer entries, then $\\det(A(x))$ and $\\det(A(x)^{-1})$ are integers with product $1$, so $\\det(A(x))=\\pm 1$. Since $\\det(A(x))=x^2-1$ and $x\\in\\mathbb{Z}$, $x^2-1=\\pm 1$ gives $x=0$. Check: $A(0)^{-1}$ has integer entries.",
+   "barem": "1p: $\\det(A(x))\\cdot\\det(A(x)^{-1})=1$; 1p: $\\det(A(x))\\in\\mathbb{Z}$; 1p: $\\det(A(x)^{-1})\\in\\mathbb{Z}$; 2p: $\\det(A(x))=\\pm 1 \\Rightarrow x=0$",
+   "trap": "Forgetting the converse check that $A(0)^{-1}$ really has integer entries."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă dată de $x\\circ y=\\sqrt{x^2y^2+x^2+y^2}$.",
+   "statement": "Calculați $2\\circ 3$.",
+   "kind": "answer",
+   "answer": "7",
+   "accepted": [
+    "7"
+   ],
+   "solution": "$2\\circ 3=\\sqrt{4\\cdot 9+4+9}=\\sqrt{49}=7$.",
+   "barem": "3p: $\\sqrt{4\\cdot 9+4+9}$; 2p: $7$",
+   "trap": "Adding the terms under the root incorrectly (for example $4\\cdot 9$ as $36$ but forgetting $+4$ or $+9$)."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă dată de $x\\circ y=\\sqrt{x^2y^2+x^2+y^2}$.",
+   "statement": "Arătați că $x\\circ y=\\sqrt{\\left(x^2+1\\right)\\left(y^2+1\\right)-1}$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $x^2y^2+x^2+y^2=x^2(y^2+1)+(y^2+1)-1=(x^2+1)(y^2+1)-1$. So $x\\circ y=\\sqrt{(x^2+1)(y^2+1)-1}$.",
+   "barem": "2p: $x^2(y^2+1)+y^2$ rewritten with $(y^2+1)-1$; 3p: $\\sqrt{(x^2+1)(y^2+1)-1}$",
+   "trap": "Expanding $(x^2+1)(y^2+1)$ without subtracting the constant $1$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă dată de $x\\circ y=\\sqrt{x^2y^2+x^2+y^2}$.",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $x\\circ x\\circ x=x$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "By II.2b, $x\\circ x\\circ x=\\sqrt{(x^2+1)^3-1}$. Setting this equal to $x$ and squaring gives $(x^2+1)^3-1=x^2$. Since $x\\geq 0$ and the left side is at least $(x^2+1)^3-1\\geq x^2$ with equality only at $x=0$, the only solution is $x=0$.",
+   "barem": "2p: $x\\circ x\\circ x=\\sqrt{(x^2+1)^3-1}$; 3p: $\\sqrt{(x^2+1)^3-1}=x\\Rightarrow x=0$, which verifies the equation",
+   "trap": "Not checking that $x=0$ satisfies the original equation, or missing the sign condition $x\\geq 0$ introduced by the square root."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x^2+2x+2$.",
+   "statement": "Calculați $g'(2)$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "$g'(x)=2x+2$, so $g'(2)=2\\cdot 2+2=6$.",
+   "barem": "3p: $g'(x)=2x+2$; 2p: $g'(2)=6$",
+   "trap": "Evaluating $g(2)$ instead of $g'(2)$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x^2+2x+2$.",
+   "statement": "Arătați că $\\lim_{x\\to 0}\\frac{2f(x)-g(x)}{2x^3}=\\frac{1}{6}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The numerator $2e^x-x^2-2x-2$ and denominator $2x^3$ both tend to $0$. Applying L'Hôpital twice: $\\lim_{x\\to 0}\\frac{2e^x-2x-2}{6x^2}=\\lim_{x\\to 0}\\frac{2e^x-2}{12x}=\\lim_{x\\to 0}\\frac{e^x-1}{6x}=\\frac{1}{6}$.",
+   "barem": "2p: $\\lim_{x\\to 0}\\frac{2e^x-2x-2}{6x^2}$; 3p: $\\lim_{x\\to 0}\\frac{e^x-1}{6x}=\\frac{1}{6}$",
+   "trap": "Applying L'Hôpital without checking the $\\frac{0}{0}$ form at each step, or differentiating the denominator wrong ($2x^3$ gives $6x^2$)."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x^2+2x+2$.",
+   "statement": "Demonstrați că $2f(x)\\geq g(x)$, pentru orice $x\\in[0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $h(x)=2f(x)-g(x)=2e^x-x^2-2x-2$ on $[0,+\\infty)$. Then $h'(x)=2e^x-2x-2$ and $h''(x)=2e^x-2\\geq 0$ for $x\\geq 0$. So $h'$ is increasing and $h'(x)\\geq h'(0)=0$. Hence $h$ is increasing and $h(x)\\geq h(0)=0$, i.e. $2f(x)\\geq g(x)$.",
+   "barem": "2p: $h''(x)=2e^x-2\\geq 0$; 1p: $h'$ increasing so $h'(x)\\geq h'(0)=0$; 2p: $h(x)\\geq h(0)=0$",
+   "trap": "Checking $h'(0)$ incorrectly (it should be $0$) so the monotonicity argument fails."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcțiile $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=x+2+\\frac{1}{x+2}$ și $F:(-2,+\\infty)\\to\\mathbb{R}$, $F(x)=\\frac{x^2}{2}+2x+\\ln(x+2)$.",
+   "statement": "Calculați $\\int_0^1 (x+2)f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{22}{3}",
+   "accepted": [
+    "22/3"
+   ],
+   "solution": "$(x+2)f(x)=x^2+4x+5$. Then $\\int_0^1(x^2+4x+5)\\,dx=\\left.\\left(\\frac{x^3}{3}+2x^2+5x\\right)\\right|_0^1=\\frac{1}{3}+2+5=\\frac{22}{3}$.",
+   "barem": "1p: $(x+2)f(x)=x^2+4x+5$; 2p: antiderivative $\\frac{x^3}{3}+2x^2+5x$; 2p: $\\frac{22}{3}$",
+   "trap": "Computing $(x+2)f(x)$ incorrectly; the constant term is $5$, not $4$."
+  },
+  "III.2b": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcțiile $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=x+2+\\frac{1}{x+2}$ și $F:(-2,+\\infty)\\to\\mathbb{R}$, $F(x)=\\frac{x^2}{2}+2x+\\ln(x+2)$.",
+   "statement": "Verificați dacă funcția $F$ este o primitivă a funcției $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$F'(x)=x+2+\\frac{1}{x+2}=f(x)$ for all $x\\in(-2,+\\infty)$. So $F$ is an antiderivative of $f$.",
+   "barem": "3p: $F'(x)=x+2+\\frac{1}{x+2}$; 2p: $F'(x)=f(x)$, so $F$ is a primitive of $f$",
+   "trap": "Dropping the term $\\frac{1}{x+2}$ when differentiating $\\ln(x+2)$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcțiile $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=x+2+\\frac{1}{x+2}$ și $F:(-2,+\\infty)\\to\\mathbb{R}$, $F(x)=\\frac{x^2}{2}+2x+\\ln(x+2)$.",
+   "statement": "Calculați $\\int_{-1}^0 F(x)f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}\\left(\\ln^2 2-\\frac{9}{4}\\right)",
+   "accepted": [
+    "ln(2)^2/2-9/8"
+   ],
+   "solution": "Since $f=F'$, $\\int_{-1}^0 F(x)f(x)\\,dx=\\left.\\frac{F^2(x)}{2}\\right|_{-1}^0=\\frac{F^2(0)-F^2(-1)}{2}$. Here $F(0)=\\ln 2$ and $F(-1)=-\\frac{3}{2}$, so the result is $\\frac{1}{2}\\left(\\ln^2 2-\\frac{9}{4}\\right)$.",
+   "barem": "2p: $\\int_{-1}^0 F(x)F'(x)\\,dx$ and $\\left.\\frac{F^2(x)}{2}\\right|_{-1}^0$; 3p: $\\frac{1}{2}\\left(\\ln^2 2-\\frac{9}{4}\\right)$",
+   "trap": "Miscomputing $F(-1)=\\frac{1}{2}-2+\\ln 1=-\\frac{3}{2}$ or squaring it incorrectly."
+  }
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "paper": "2014 June reserve",
+ "no_barem": false,
+ "notes": "Varianta 5 (reserve session, Proba E. c) 2 iulie 2014), Filiera teoretica profil real. Barem pages 1-2 read.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați numărul real $x$ știind că numerele $2$, $4$ și $x+5$ sunt termeni consecutivi ai unei progresii geometrice.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "In a geometric progression the square of the middle term equals the product of its neighbours: $4^2=2(x+5)$. So $2(x+5)=16$, giving $x+5=8$ and $x=3$.",
+   "barem": "2p: $2\\cdot(x+5)=4^2$; 3p: $x=3$",
+   "trap": "Using the arithmetic-progression mean condition instead of $b^2=ac$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Arătați că parabola asociată funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+x+4$ este situată deasupra axei $Ox$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The discriminant is $\\Delta=1^2-4\\cdot 1\\cdot 4=-15<0$. Since $a=1>0$, the parabola opens upward and has no real roots, so $f(x)>0$ for all $x$. The parabola lies above $Ox$.",
+   "barem": "2p: $\\Delta=1-16=-15$; 3p: $a=1>0$ și $\\Delta<0\\Rightarrow$ parabola este situată deasupra axei $Ox$",
+   "trap": "Forgetting to check the sign of $a$, which is needed to conclude the parabola lies above the axis."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt[3]{x^2-1}=2$.",
+   "kind": "answer",
+   "answer": "S=\\{-3,3\\}",
+   "accepted": [
+    "-3,3"
+   ],
+   "solution": "Cube both sides: $x^2-1=8$, so $x^2=9$ and $x\\in\\{-3,3\\}$. Both values satisfy the equation.",
+   "barem": "3p: $x^2-1=8\\Leftrightarrow x^2-9=0$; 2p: $x_1=-3$ și $x_2=3$",
+   "trap": "Keeping only $x=3$ and forgetting $x=-3$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă suma cifrelor egală cu $7$.",
+   "kind": "answer",
+   "answer": "\\frac{7}{90}",
+   "accepted": [
+    "7/90"
+   ],
+   "solution": "The two-digit numbers with digit sum 7 are $16,25,34,43,52,61,70$, so there are 7 favourable cases. There are $90$ two-digit numbers, so $p=\\frac{7}{90}$.",
+   "barem": "2p: 7 numere de două cifre cu suma cifrelor egală cu 7; 1p: 90 de cazuri posibile; 2p: $p=\\frac{7}{90}$",
+   "trap": "Including $70$ or $07$ incorrectly, or miscounting the total of two-digit numbers."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,4)$ și $B(1,2)$. Determinați lungimea vectorului $\\overrightarrow{OM}$, unde punctul $M$ este mijlocul segmentului $AB$.",
+   "kind": "answer",
+   "answer": "3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "The midpoint is $M\\left(\\frac{-1+1}{2},\\frac{4+2}{2}\\right)=M(0,3)$. Then $OM=\\sqrt{0^2+3^2}=3$.",
+   "barem": "2p: $M(0,3)$; 3p: $OM=3$",
+   "trap": "Averaging the coordinates incorrectly, for example $M(0,2)$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Știind că $x\\in\\left(0,\\frac{\\pi}{2}\\right)$ și $\\cos x=\\frac{\\sqrt{3}}{2}$, calculați $\\sin 2x$.",
+   "kind": "answer",
+   "answer": "\\frac{\\sqrt{3}}{2}",
+   "accepted": [
+    "sqrt(3)/2"
+   ],
+   "solution": "On $\\left(0,\\frac{\\pi}{2}\\right)$, $\\cos x=\\frac{\\sqrt{3}}{2}$ gives $x=\\frac{\\pi}{6}$. Then $\\sin 2x=\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$.",
+   "barem": "2p: $x=\\frac{\\pi}{6}$; 3p: $\\sin 2x=\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$",
+   "trap": "Computing $\\sin 2x=2\\sin x\\cos x$ with the wrong value of $\\sin x$, or using $\\sin 2x=\\sin x$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 2x & 0 \\\\ 0 & 4x+1 & 0 \\\\ 0 & 3x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det(A(0))=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Set $x=0$: $A(0)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}=I_3$, so $\\det A(0)=1$.",
+   "barem": "2p: determinantul lui $A(0)$ scris; 3p: $\\det(A(0))=1+0+0-0-0-0=1$",
+   "trap": "Making sign errors when expanding a matrix that is just $I_3$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 2x & 0 \\\\ 0 & 4x+1 & 0 \\\\ 0 & 3x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(x)\\cdot A(y)=A(x+y+4xy)$ pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiply the matrices. The $(1,2)$ entry is $2x+2y+8xy=2(x+y+4xy)$. The $(2,2)$ entry is $4x+4y+16xy+1=4(x+y+4xy)+1$. The $(3,2)$ entry is $3x+3y+12xy=3(x+y+4xy)$. These are the entries of $A(x+y+4xy)$.",
+   "barem": "3p: produsul $A(x)\\cdot A(y)=\\begin{pmatrix} 1 & 2x+2y+8xy & 0 \\\\ 0 & 4x+4y+16xy+1 & 0 \\\\ 0 & 3x+3y+12xy & 1 \\end{pmatrix}$; 2p: $=A(x+y+4xy)$",
+   "trap": "Dropping the $8xy$ or $16xy$ cross terms when multiplying."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 2x & 0 \\\\ 0 & 4x+1 & 0 \\\\ 0 & 3x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$, $x\\neq-\\frac{1}{4}$, pentru care matricea $A(x)$ este egală cu inversa ei.",
+   "kind": "answer",
+   "answer": "x\\in\\left\\{0,-\\frac{1}{2}\\right\\}",
+   "accepted": [
+    "0,-1/2"
+   ],
+   "solution": "$A(x)=A(x)^{-1}$ means $A(x)\\cdot A(x)=I_3$. By part b), $A(x)\\cdot A(x)=A(2x+4x^2)$, so $A(2x+4x^2)=A(0)=I_3$. Then $2x+4x^2=0$, i.e. $2x(2x+1)=0$, so $x=0$ or $x=-\\frac{1}{2}$. Both satisfy $x\\neq-\\frac{1}{4}$.",
+   "barem": "3p: $A(x)\\cdot A(x)=I_3\\Rightarrow A\\left(2x+4x^2\\right)=A(0)\\Rightarrow 2x+4x^2=0$; 2p: $x_1=0$ și $x_2=-\\frac{1}{2}$",
+   "trap": "Solving $A(x)=A(x)^{-1}$ without first converting it to $A(x)\\cdot A(x)=I_3$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2-4X+2a$, unde $a$ este număr real.",
+   "statement": "Calculați $f(0)$.",
+   "kind": "answer",
+   "answer": "2a",
+   "accepted": [
+    "2a",
+    "2*a"
+   ],
+   "solution": "$f(0)=0^3+0^2-4\\cdot 0+2a=2a$.",
+   "barem": "2p: $f(0)=0^3+0^2-4\\cdot 0+2a$; 3p: $f(0)=2a$",
+   "trap": "Dropping the constant term $2a$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2-4X+2a$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ știind că $1+i$ este rădăcină a polinomului $f$.",
+   "kind": "answer",
+   "answer": "a=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Since $f$ has real coefficients, $1-i$ is also a root. Let $x_3$ be the third root. From Viète, $(1+i)+(1-i)+x_3=-1$, so $x_3=-3$. Also $x_1x_2x_3=-2a$, and $(1+i)(1-i)=2$, so $2\\cdot(-3)=-2a$, giving $a=3$.",
+   "barem": "1p: $x_1=1+i\\Rightarrow x_2=1-i$; 2p: $x_1+x_2+x_3=-1\\Rightarrow x_3=-3$; 2p: $x_1x_2x_3=-2a\\Rightarrow a=3$",
+   "trap": "Forgetting that the conjugate $1-i$ is also a root, or using the wrong sign in the product of roots."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2-4X+2a$, unde $a$ este număr real.",
+   "statement": "Pentru $a=3$, arătați că $x_1^3+x_2^3+x_3^3=-31$, unde $x_1,x_2,x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $a=3$ the roots are $x_1=1+i$, $x_2=1-i$, $x_3=-3$. Then $(1+i)^3=-2+2i$ and $(1-i)^3=-2-2i$, and $(-3)^3=-27$. The sum is $(-2+2i)+(-2-2i)-27=-31$.",
+   "barem": "3p: $x_1^3+x_2^3+x_3^3=(1+i)^3+(1-i)^3+(-3)^3$; 2p: $=(2i-2)+(-2i-2)-27=-31$",
+   "trap": "Arithmetic slip in expanding $(1+i)^3$, for example writing $2+2i$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(2,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{x-2}$.",
+   "statement": "Arătați că $f'(x)=\\frac{x(x-4)}{(x-2)^2}$, $x\\in(2,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Quotient rule: $f'(x)=\\frac{2x(x-2)-x^2}{(x-2)^2}=\\frac{x^2-4x}{(x-2)^2}=\\frac{x(x-4)}{(x-2)^2}$.",
+   "barem": "2p: $f'(x)=\\frac{(x^2)'(x-2)-x^2(x-2)'}{(x-2)^2}$; 3p: $f'(x)=\\frac{x(x-4)}{(x-2)^2}$",
+   "trap": "Sign error in $2x(x-2)-x^2$, which gives $x^2-4x$ only if computed correctly."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(2,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{x-2}$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x_0=4$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=8",
+   "accepted": [
+    "y=8",
+    "8"
+   ],
+   "solution": "$f(4)=\\frac{16}{2}=8$ and $f'(4)=\\frac{4\\cdot 0}{4}=0$. The tangent line is $y-f(4)=f'(4)(x-4)$, i.e. $y=8$.",
+   "barem": "2p: $y-f(4)=f'(4)(x-4)$; 3p: $f(4)=8$, $f'(4)=0$, deci $y=8$",
+   "trap": "Miscalculating $f'(4)$ and getting a non-horizontal tangent."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(2,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{x-2}$.",
+   "statement": "Determinați intervalele de monotonie ale funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ descrescătoare pe } (2,4],\\ f \\text{ crescătoare pe } [4,+\\infty)",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{x(x-4)}{(x-2)^2}$. On $(2,4]$, $f'(x)\\leq 0$, so $f$ is decreasing. On $[4,+\\infty)$, $f'(x)\\geq 0$, so $f$ is increasing.",
+   "barem": "1p: $f'(x)=0\\Leftrightarrow x=4$; 2p: $f'(x)\\leq 0$ pentru orice $x\\in(2,4]\\Rightarrow f$ descrescătoare pe $(2,4]$; 2p: $f'(x)\\geq 0$ pentru orice $x\\in[4,+\\infty)\\Rightarrow f$ crescătoare pe $[4,+\\infty)$",
+   "trap": "Using the closed interval $[2,4]$ or wrong direction on one of the intervals; the domain starts at $2$ and is open there."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1\\frac{x^n}{x^3+1}\\,dx$.",
+   "statement": "Arătați că $I_2=\\frac{1}{3}\\ln 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $(x^3+1)'=3x^2$, we have $\\frac{x^2}{x^3+1}=\\frac{1}{3}\\cdot\\frac{3x^2}{x^3+1}$. Its antiderivative is $\\frac{1}{3}\\ln(x^3+1)$, so $I_2=\\left.\\frac{1}{3}\\ln(x^3+1)\\right|_0^1=\\frac{1}{3}\\ln 2$.",
+   "barem": "2p: $I_2=\\frac{1}{3}\\int_0^1\\frac{3x^2}{x^3+1}\\,dx$; 3p: $I_2=\\left.\\frac{1}{3}\\ln(x^3+1)\\right|_0^1=\\frac{1}{3}\\ln 2$",
+   "trap": "Forgetting the factor $\\frac{1}{3}$ when recognising the logarithmic antiderivative."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1\\frac{x^n}{x^3+1}\\,dx$.",
+   "statement": "Arătați că $I_{n+3}+I_n=\\frac{1}{n+1}$ pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$I_{n+3}+I_n=\\int_0^1\\frac{x^{n+3}+x^n}{x^3+1}\\,dx=\\int_0^1\\frac{x^n(x^3+1)}{x^3+1}\\,dx=\\int_0^1 x^n\\,dx=\\frac{1}{n+1}$.",
+   "barem": "3p: $I_{n+3}+I_n=\\int_0^1\\frac{x^n(x^3+1)}{x^3+1}\\,dx$; 2p: $=\\int_0^1 x^n\\,dx=\\frac{1}{n+1}$",
+   "trap": "Failing to combine the two integrals over a common denominator."
+  },
+  "III.2c": {
+   "category": "Sequences and their limits",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1\\frac{x^n}{x^3+1}\\,dx$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty} I_n$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "For $x\\in[0,1]$, $x^n\\geq 0$ and $x^3+1>0$, so $I_n\\geq 0$. From part b), $I_{n+3}+I_n=\\frac{1}{n+1}$ and $I_{n+3}\\geq 0$, so $0\\leq I_n\\leq\\frac{1}{n+1}$. Since $\\frac{1}{n+1}\\to 0$, the squeeze theorem gives $\\lim I_n=0$.",
+   "barem": "2p: $I_n\\geq 0$ pentru orice $n$; 3p: $0\\leq I_n\\leq\\frac{1}{n+1}\\Rightarrow\\lim_{n\\to+\\infty}I_n=0$",
+   "trap": "Claiming the limit without bounding $I_n$ between $0$ and a term tending to $0$."
+  }
+ }
+}

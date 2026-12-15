@@ -1,0 +1,234 @@
+{
+ "paper": "2011 Special session",
+ "no_barem": true,
+ "notes": "No barem for this paper (Varianta 7, sesiunea speciala). All 18 items were solved independently; the barem fields are left empty on purpose. I.6 (triangle inradius) is placed under Vectors and analytic geometry as the closest category. The page carries watermarks, which do not affect the text. Item II.1c 'Determinați valorile întregi' asks for a result, so it is kind answer.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați modulul numărului complex $z=\\left(3+4i\\right)\\left(5-12i\\right)$.",
+   "kind": "answer",
+   "answer": "65",
+   "accepted": [
+    "65"
+   ],
+   "solution": "$|z|=|3+4i|\\cdot|5-12i|=\\sqrt{9+16}\\cdot\\sqrt{25+144}=5\\cdot13=65$. Check: $z=63-16i$ and $\\sqrt{63^2+16^2}=\\sqrt{4225}=65$.",
+   "barem": "",
+   "trap": "Expanding the product wrongly and taking the modulus of an incorrect $z$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Punctul $V(2,3)$ este vârful parabolei asociate funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+ax+b$. Calculați $f(3)$.",
+   "kind": "answer",
+   "answer": "4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "The vertex abscissa is $-\\frac{a}{2}=2$, so $a=-4$. Then $f(2)=4-8+b=3$ gives $b=7$. So $f(x)=x^2-4x+7$ and $f(3)=9-12+7=4$.",
+   "barem": "",
+   "trap": "Using $x=\\frac{a}{2}$ for the vertex, which flips the sign of $a$."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\left|\\sqrt{x}-1\\right|=2$.",
+   "kind": "answer",
+   "answer": "x=9",
+   "accepted": [
+    "9"
+   ],
+   "solution": "We need $\\sqrt{x}\\ge0$. The equation gives $\\sqrt{x}-1=2$ or $\\sqrt{x}-1=-2$. The second gives $\\sqrt{x}=-1$, which is impossible. The first gives $\\sqrt{x}=3$, so $x=9$.",
+   "barem": "",
+   "trap": "Keeping the root $\\sqrt{x}=-1$ and getting a second, invalid solution."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numerele naturale $n$, $n\\ge2$, pentru care $C_n^2\\le4\\cdot A_n^1$.",
+   "kind": "answer",
+   "answer": "n\\in\\{2,3,4,5,6,7,8,9\\}",
+   "accepted": [
+    "2,3,4,5,6,7,8,9",
+    "2..9"
+   ],
+   "solution": "$C_n^2=\\frac{n(n-1)}{2}$ and $A_n^1=n$. The inequality is $\\frac{n(n-1)}{2}\\le4n$. Dividing by $\\frac{n}{2}>0$ gives $n-1\\le8$, so $n\\le9$. With $n\\ge2$, the solutions are $n=2,\\dots,9$. Check: $n=9$ gives $36\\le36$, and $n=10$ gives $45\\not\\le40$.",
+   "barem": "",
+   "trap": "Dropping the equality case $n=9$ or forgetting the constraint $n\\ge2$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Fie $G(1,0)$ centrul de greutate al triunghiului $ABC$, unde $A(2,5)$ și $B(-1,-3)$. Determinați coordonatele punctului $C$.",
+   "kind": "answer",
+   "answer": "C(2,-2)",
+   "accepted": [
+    "(2,-2)",
+    "2,-2"
+   ],
+   "solution": "For the centroid, $x_G=\\frac{x_A+x_B+x_C}{3}$ and $y_G=\\frac{y_A+y_B+y_C}{3}$. So $3=2-1+x_C$, giving $x_C=2$, and $0=5-3+y_C$, giving $y_C=-2$. So $C(2,-2)$.",
+   "barem": "",
+   "trap": "Using the midpoint formula instead of the centroid formula."
+  },
+  "I.6": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Calculați raza cercului înscris în triunghiul $ABC$ știind că $AB=AC=5$ și $BC=8$.",
+   "kind": "answer",
+   "answer": "\\frac{4}{3}",
+   "accepted": [
+    "4/3"
+   ],
+   "solution": "The altitude from $A$ to $BC$ is $\\sqrt{5^2-4^2}=3$, so the area is $\\frac{8\\cdot3}{2}=12$. The semiperimeter is $s=\\frac{5+5+8}{2}=9$. The inradius is $r=\\frac{\\text{Area}}{s}=\\frac{12}{9}=\\frac{4}{3}$.",
+   "barem": "",
+   "trap": "Using the circumradius formula or the wrong semiperimeter."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix} 1 & 2 & -1 \\\\ a & 1 & 1 \\\\ 3 & 0 & 2 \\end{pmatrix}$, unde $a\\in\\mathbb{Z}$.",
+   "statement": "Calculați $\\det A$.",
+   "kind": "answer",
+   "answer": "11-4a",
+   "accepted": [
+    "11-4a",
+    "-4a+11"
+   ],
+   "solution": "Expand along the first row: $\\det A=1\\cdot(1\\cdot2-1\\cdot0)-2\\cdot(a\\cdot2-1\\cdot3)+(-1)\\cdot(a\\cdot0-1\\cdot3)=2-(4a-6)+3=11-4a$. Check: for $a=0$ the determinant is $11$.",
+   "barem": "",
+   "trap": "Sign error in the cofactor expansion along the first row."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix} 1 & 2 & -1 \\\\ a & 1 & 1 \\\\ 3 & 0 & 2 \\end{pmatrix}$, unde $a\\in\\mathbb{Z}$.",
+   "statement": "Arătați că $\\operatorname{rang}A=3$, oricare ar fi $a\\in\\mathbb{Z}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From part a), $\\det A=11-4a$. This is zero only if $a=\\frac{11}{4}$, which is not an integer. So $\\det A\\neq0$ for every $a\\in\\mathbb{Z}$, the matrix is invertible, and its rank is $3$.",
+   "barem": "",
+   "trap": "Forgetting that the rank argument needs $\\det A\\neq0$ for every integer $a$, not just for some."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix} 1 & 2 & -1 \\\\ a & 1 & 1 \\\\ 3 & 0 & 2 \\end{pmatrix}$, unde $a\\in\\mathbb{Z}$.",
+   "statement": "Determinați valorile întregi ale lui $a$ știind că matricea $A^{-1}$ are toate elementele numere întregi.",
+   "kind": "answer",
+   "answer": "a=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "If $A^{-1}$ has integer entries, then $\\det A$ and $\\det A^{-1}$ are integers with product $1$, so $\\det A=\\pm1$. This gives $11-4a=1$ (no integer solution) or $11-4a=-1$, so $a=3$. Conversely, for $a=3$, $\\det A=-1$ and $A^{-1}=\\frac{1}{\\det A}\\operatorname{adj}(A)$ has integer entries because $\\operatorname{adj}(A)$ has integer entries.",
+   "barem": "",
+   "trap": "Requiring $\\det A=\\pm1$ but not checking that $a$ must be an integer."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră numerele reale $a,b,c$ și polinomul $f=X^4+aX^3+bX^2+cX+36\\in\\mathbb{R}[X]$, cu rădăcinile $x_1,x_2,x_3,x_4\\in\\mathbb{C}$.",
+   "statement": "Calculați $a+b+c$ în cazul în care restul împărțirii lui $f$ la $X-1$ este $40$.",
+   "kind": "answer",
+   "answer": "3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "By the remainder theorem, $f(1)=40$. So $1+a+b+c+36=40$, which gives $a+b+c=3$.",
+   "barem": "",
+   "trap": "Forgetting the constant term $36$ when evaluating $f(1)$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră numerele reale $a,b,c$ și polinomul $f=X^4+aX^3+bX^2+cX+36\\in\\mathbb{R}[X]$, cu rădăcinile $x_1,x_2,x_3,x_4\\in\\mathbb{C}$.",
+   "statement": "Determinați $c\\in\\mathbb{R}$ astfel încât $\\frac{1}{x_1}+\\frac{1}{x_2}+\\frac{1}{x_3}+\\frac{1}{x_4}=\\frac{1}{3}$.",
+   "kind": "answer",
+   "answer": "c=-12",
+   "accepted": [
+    "-12"
+   ],
+   "solution": "By Viete, $x_1x_2x_3x_4=36$ and $x_1x_2x_3+x_1x_2x_4+x_1x_3x_4+x_2x_3x_4=-c$. Then $\\sum\\frac{1}{x_i}=\\frac{-c}{36}$. Setting $\\frac{-c}{36}=\\frac{1}{3}$ gives $c=-12$.",
+   "barem": "",
+   "trap": "Using the sign of $e_3$ wrongly: the coefficient $c$ equals $-e_3$, not $e_3$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră numerele reale $a,b,c$ și polinomul $f=X^4+aX^3+bX^2+cX+36\\in\\mathbb{R}[X]$, cu rădăcinile $x_1,x_2,x_3,x_4\\in\\mathbb{C}$.",
+   "statement": "Arătați că dacă $a=6$ și $b=18$, atunci polinomul $f$ nu are toate rădăcinile reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Suppose all roots are real. Then $\\sum x_i^2\\ge0$, with equality only if all $x_i=0$. By Viete, $\\sum x_i^2=\\left(\\sum x_i\\right)^2-2\\sum_{i<j}x_ix_j=a^2-2b=36-36=0$. So all roots are $0$, which contradicts $x_1x_2x_3x_4=36\\neq0$. Hence not all roots are real, whatever the value of $c$.",
+   "barem": "",
+   "trap": "Trying to find $c$ explicitly, when the argument works for every $c$ through $\\sum x_i^2=0$."
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^4-4\\ln x$.",
+   "statement": "Arătați că funcția $f$ este strict descrescătoare pe $(0,1]$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=4x^3-\\frac{4}{x}=\\frac{4(x^4-1)}{x}$. For $x\\in(0,1]$, $x^4\\le1$ and $x>0$, so $f'(x)\\le0$, with equality only at $x=1$. Hence $f$ is strictly decreasing on $(0,1]$.",
+   "barem": "",
+   "trap": "Using $f'(x)=4x^3-4\\ln x$ or mishandling the sign of $x^4-1$ on $(0,1]$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^4-4\\ln x$.",
+   "statement": "Determinați asimptotele verticale ale graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "x=0"
+   ],
+   "solution": "$f$ is continuous on $(0,+\\infty)$, so the only possible vertical asymptote is at the endpoint $0$. As $x\\to0^+$, $x^4\\to0$ and $-4\\ln x\\to+\\infty$, so $f(x)\\to+\\infty$. Hence $x=0$ is the vertical asymptote.",
+   "barem": "",
+   "trap": "Looking for vertical asymptotes at points where $f$ is not defined other than $x=0$, or missing the sign of $-4\\ln x$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^4-4\\ln x$.",
+   "statement": "Demonstrați că, pentru orice $n\\in\\mathbb{N}^*$, există un unic număr $x_n\\in(0,1]$ pentru care $f(x_n)=n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "On $(0,1]$, $f$ is continuous and strictly decreasing (part a). We have $f(1)=1$ and $\\lim_{x\\to0^+}f(x)=+\\infty$. So $f((0,1])=[1,+\\infty)$ by the intermediate value theorem. For $n\\in\\mathbb{N}^*$, $n\\ge1$, so $n$ lies in this range, and by strict monotonicity the solution $x_n\\in(0,1]$ of $f(x_n)=n$ is unique.",
+   "barem": "",
+   "trap": "Using the intermediate value theorem without checking that $f$ is strictly monotone, which is needed for uniqueness."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\cos x$.",
+   "statement": "Calculați aria suprafeței determinate de graficul funcției $f$, axa $Ox$ și de dreptele de ecuații $x=0$, $x=\\frac{\\pi}{2}$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "On $\\left[0,\\frac{\\pi}{2}\\right]$, $\\cos x\\ge0$, so the area is $\\int_0^{\\pi/2}\\cos x\\,dx=\\sin x\\Big|_0^{\\pi/2}=1$.",
+   "barem": "",
+   "trap": "Forgetting that $\\cos x\\ge0$ on this interval, or using the wrong primitive."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\cos x$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{1}{x}\\int_0^x f(t)\\,dt$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$\\int_0^x\\cos t\\,dt=\\sin x$. So $\\frac{1}{x}\\int_0^x\\cos t\\,dt=\\frac{\\sin x}{x}$. Since $\\left|\\frac{\\sin x}{x}\\right|\\le\\frac{1}{x}\\to0$, the limit is $0$.",
+   "barem": "",
+   "trap": "Claiming the limit is $1$ by applying l'Hospital incorrectly to $\\frac{\\sin x}{x}$ with the wrong derivative."
+  },
+  "III.2c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\cos x$.",
+   "statement": "Demonstrați că șirul $(I_n)_{n\\ge1}$, $I_n=\\int_0^{\\frac{\\pi}{2}} f^n(x)\\,dx$ este convergent.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "On $\\left[0,\\frac{\\pi}{2}\\right]$ we have $0\\le\\cos x\\le1$, so $0\\le\\cos^{n+1}x\\le\\cos^nx$. Integrating gives $0\\le I_{n+1}\\le I_n$ for every $n\\ge1$. So $(I_n)$ is decreasing and bounded below by $0$, hence convergent (Weierstrass).",
+   "barem": "",
+   "trap": "Trying to compute $I_n$ in closed form, or bounding $|\\cos x|^n$ without using the symmetry of $|\\cos x|$ about $\\frac{\\pi}{2}$."
+  }
+ }
+}

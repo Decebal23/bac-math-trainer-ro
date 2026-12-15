@@ -1,0 +1,227 @@
+{
+ "paper": "2013 August reserve",
+ "no_barem": false,
+ "notes": "Varianta 4, M_mate-info, 2013 Proba E. c) reserve session (S2R). Barem read from pages 1-2. Item II.1 and III.1/III.2 stems are shared across sub-items.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Calculați suma primilor trei termeni ai progresiei aritmetice $(a_n)_{n\\geq 1}$, dacă $a_1=2$ și $a_3=8$.",
+   "kind": "answer",
+   "answer": "S_3=15",
+   "accepted": [
+    "15"
+   ],
+   "solution": "$S_3=\\frac{(a_1+a_3)\\cdot 3}{2}=\\frac{(2+8)\\cdot 3}{2}=15$.",
+   "barem": "3p: $S_3=\\frac{(a_1+a_3)\\cdot 3}{2}$; 2p: $S_3=15$",
+   "trap": "Using $a_2$ wrongly or dividing by 3 instead of 2 in the sum formula."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-4x+2$.",
+   "kind": "answer",
+   "answer": "V(2,-2)",
+   "accepted": [
+    "(2,-2)",
+    "2,-2"
+   ],
+   "solution": "$x_V=-\\frac{b}{2a}=\\frac{4}{2}=2$. Then $y_V=f(2)=4-8+2=-2$.",
+   "barem": "2p: $x_V=2$; 3p: $y_V=-2$",
+   "trap": "Sign error in $x_V=-\\frac{b}{2a}$ when $b$ is negative."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3 x=\\log_3(4-x)$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Both logarithms have base 3, so $x=4-x$ with $x>0$ and $4-x>0$. This gives $x=2$, which satisfies both conditions.",
+   "barem": "3p: $x=4-x$; 2p: $x=2$ (verified)",
+   "trap": "Forgetting to check the domain conditions $x>0$ and $4-x>0$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, produsul cifrelor acestuia să fie egal cu 4.",
+   "kind": "answer",
+   "answer": "p=\\frac{1}{30}",
+   "accepted": [
+    "1/30"
+   ],
+   "solution": "Two-digit numbers with digit product 4 are $14$, $22$ and $41$, so there are 3 favourable cases. There are $90$ two-digit numbers, hence $p=\\frac{3}{90}=\\frac{1}{30}$.",
+   "barem": "2p: 3 favourable cases (14, 22, 41); 1p: 90 possible cases; 2p: $p=\\frac{1}{30}$",
+   "trap": "Missing one of the three numbers, for example 41 or 14."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,1)$ și $B(4,1)$. Determinați coordonatele punctului $M$ știind că $\\overrightarrow{AM}=\\frac{1}{3}\\overrightarrow{AB}$.",
+   "kind": "answer",
+   "answer": "M(2,1)",
+   "accepted": [
+    "(2,1)",
+    "2,1"
+   ],
+   "solution": "$\\overrightarrow{AB}=3\\vec{i}$, so $\\overrightarrow{AM}=\\vec{i}$. With $\\overrightarrow{AM}=(x_M-1)\\vec{i}+(y_M-1)\\vec{j}$, we get $x_M=2$ and $y_M=1$.",
+   "barem": "2p: $\\overrightarrow{AB}=3\\vec{i}$ and $\\overrightarrow{AM}=(x_M-1)\\vec{i}+(y_M-1)\\vec{j}$; 3p: $x_M=2$, $y_M=1$",
+   "trap": "Using $\\overrightarrow{AM}=\\overrightarrow{AB}/3$ as if it were $M=B/3$ (coordinates are not scaled directly)."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $4\\sin\\frac{\\pi}{12}\\cos\\frac{\\pi}{12}=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Use $2\\sin x\\cos x=\\sin 2x$ with $x=\\frac{\\pi}{12}$: $4\\sin\\frac{\\pi}{12}\\cos\\frac{\\pi}{12}=2\\sin\\frac{\\pi}{6}=2\\cdot\\frac{1}{2}=1$.",
+   "barem": "3p: $4\\sin\\frac{\\pi}{12}\\cos\\frac{\\pi}{12}=2\\sin\\frac{\\pi}{6}$; 2p: $2\\cdot\\frac{1}{2}=1$",
+   "trap": "Forgetting the factor 2 in the double-angle identity."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $m$ se consideră matricea $A(m)=\\begin{pmatrix} 2 & 2 & m+1 \\\\ 2 & m+1 & 2 \\\\ m+1 & 2 & 2 \\end{pmatrix}$.",
+   "statement": "Calculați $\\det\\left(A(-1)\\right)$.",
+   "kind": "answer",
+   "answer": "-16",
+   "accepted": [
+    "-16"
+   ],
+   "solution": "$A(-1)=\\begin{pmatrix} 2 & 2 & 0 \\\\ 2 & 0 & 2 \\\\ 0 & 2 & 2 \\end{pmatrix}$. Its determinant is $0+0+0-0-8-8=-16$ (Sarrus rule).",
+   "barem": "2p: matrix $A(-1)$ and Sarrus setup; 3p: $\\det(A(-1))=-16$",
+   "trap": "Sign errors in the Sarrus expansion (the two products $-8$ are subtracted)."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $m$ se consideră matricea $A(m)=\\begin{pmatrix} 2 & 2 & m+1 \\\\ 2 & m+1 & 2 \\\\ m+1 & 2 & 2 \\end{pmatrix}$.",
+   "statement": "Verificați dacă $A(0)\\cdot A(1)=5A(1)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 2&2&1\\\\2&1&2\\\\1&2&2\\end{pmatrix}$ and $A(1)=\\begin{pmatrix}2&2&2\\\\2&2&2\\\\2&2&2\\end{pmatrix}$. Their product is $\\begin{pmatrix}10&10&10\\\\10&10&10\\\\10&10&10\\end{pmatrix}=5A(1)$, so the equality holds.",
+   "barem": "2p: product $A(0)\\cdot A(1)$ computed; 3p: result equals $5A(1)$",
+   "trap": "Arithmetic slips in the entries of $A(0)\\cdot A(1)$ (each entry is a row sum times 2)."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $m$ se consideră matricea $A(m)=\\begin{pmatrix} 2 & 2 & m+1 \\\\ 2 & m+1 & 2 \\\\ m+1 & 2 & 2 \\end{pmatrix}$.",
+   "statement": "Determinați numerele reale $m$ pentru care $\\det\\left(A(m)\\right)=0$.",
+   "kind": "answer",
+   "answer": "m=-5 \\text{ sau } m=1",
+   "accepted": [
+    "-5,1"
+   ],
+   "solution": "Expanding gives $\\det(A(m))=-(m+5)(m-1)^2$. The determinant is zero exactly when $m=-5$ or $m=1$.",
+   "barem": "3p: $\\det(A(m))=-(m+5)(m-1)^2$; 2p: $m=-5$ sau $m=1$",
+   "trap": "Missing the double root $m=1$ or getting the sign of the root $m=-5$ wrong."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe $\\mathbb{R}$ se definește legea de compoziție asociativă dată de $x\\circ y=xy-2x-2y+6$.",
+   "statement": "Verificați dacă $x\\circ y=(x-2)(y-2)+2$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand $(x-2)(y-2)+2=xy-2x-2y+4+2=xy-2x-2y+6=x\\circ y$. So the identity holds for all real $x,y$.",
+   "barem": "3p: rewriting $xy-2x-2y+6=x(y-2)-2(y-2)+2$; 2p: $=(x-2)(y-2)+2$",
+   "trap": "Constant term error when expanding $(x-2)(y-2)$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe $\\mathbb{R}$ se definește legea de compoziție asociativă dată de $x\\circ y=xy-2x-2y+6$.",
+   "statement": "Arătați că $x\\circ 2=2\\circ x=2$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Using II.2a with $y=2$: $x\\circ 2=(x-2)(2-2)+2=2$. Similarly $2\\circ x=(2-2)(x-2)+2=2$. Hence $x\\circ 2=2\\circ x=2$.",
+   "barem": "2p: $x\\circ 2=(x-2)(2-2)+2=2$; 3p: $2\\circ x=2$ and conclusion $x\\circ 2=2\\circ x=2$",
+   "trap": "Checking only one of the two orders $x\\circ 2$ and $2\\circ x$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe $\\mathbb{R}$ se definește legea de compoziție asociativă dată de $x\\circ y=xy-2x-2y+6$.",
+   "statement": "Calculați $1\\circ 2\\circ 3\\circ\\ldots\\circ 2012\\circ 2013$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "By II.2b, $2$ is absorbing: $y\\circ 2=2$ for any $y$. The product contains $2$ as a factor, so $1\\circ 2\\circ 3\\circ\\ldots\\circ 2013=2$.",
+   "barem": "3p: $(1\\circ 2)\\circ 3\\circ\\ldots=2\\circ(3\\circ\\ldots)$ using associativity; 2p: result $2$",
+   "trap": "Trying to compute the long product term by term instead of using the absorbing element $2$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^3-1}{x^2+1}$.",
+   "statement": "Arătați că $f'(x)=\\frac{x^4+3x^2+2x}{\\left(x^2+1\\right)^2}$, pentru orice $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Apply the quotient rule: $f'(x)=\\frac{3x^2(x^2+1)-2x(x^3-1)}{(x^2+1)^2}$. The numerator expands to $x^4+3x^2+2x$.",
+   "barem": "2p: quotient rule $\\frac{(x^3-1)'(x^2+1)-(x^3-1)(x^2+1)'}{(x^2+1)^2}$; 3p: simplified numerator $x^4+3x^2+2x$",
+   "trap": "Sign error in $-2x(x^3-1)$ when expanding the numerator."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^3-1}{x^2+1}$.",
+   "statement": "Calculați $\\lim_{x\\to 0}\\frac{f(x)-f(0)}{x}$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "The limit is the definition of $f'(0)$. From III.1a, $f'(0)=\\frac{0}{1}=0$.",
+   "barem": "3p: limit identified as $f'(0)$; 2p: $f'(0)=0$",
+   "trap": "Computing $f(0)$ wrongly (it is $-1$) and then subtracting it incorrectly."
+  },
+  "III.1c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^3-1}{x^2+1}$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\left(\\frac{x+1}{x-1}\\right)^{f(x)}$.",
+   "kind": "answer",
+   "answer": "e^2",
+   "accepted": [
+    "e^2"
+   ],
+   "solution": "Write $\\frac{x+1}{x-1}=1+\\frac{2}{x-1}$. Then $\\left(1+\\frac{2}{x-1}\\right)^{\\frac{x-1}{2}}\\to e$, and the exponent $f(x)\\cdot\\frac{2}{x-1}\\to 2$ as $x\\to+\\infty$, since $f(x)\\sim x$. The limit is $e^2$.",
+   "barem": "1p: $\\lim_{x\\to+\\infty}\\frac{x+1}{x-1}=1$; 2p: rewriting as $\\left(1+\\frac{2}{x-1}\\right)^{\\frac{x-1}{2}\\cdot\\frac{2f(x)}{x-1}}$; 2p: result $e^2$",
+   "trap": "Forgetting that the exponent $f(x)$ tends to infinity, so the classical $1^\\infty$ limit must be computed with the exponent $\\frac{2f(x)}{x-1}$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1 x^n e^{-x}\\,dx$.",
+   "statement": "Arătați că $I_1=\\frac{e-2}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=x$, $dv=e^{-x}dx$: $I_1=\\left.-xe^{-x}\\right|_0^1+\\int_0^1 e^{-x}\\,dx=-\\frac{1}{e}+\\left(1-\\frac{1}{e}\\right)=\\frac{e-2}{e}$.",
+   "barem": "3p: integration by parts $I_1=\\left.-xe^{-x}\\right|_0^1+\\int_0^1 e^{-x}\\,dx$; 2p: $=\\frac{e-2}{e}$",
+   "trap": "Forgetting the boundary term $-\\frac{1}{e}$ or the minus sign of $\\int e^{-x}\\,dx$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1 x^n e^{-x}\\,dx$.",
+   "statement": "Verificați dacă $I_{n+1}=(n+1)I_n-\\frac{1}{e}$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=x^{n+1}$, $dv=e^{-x}dx$: $I_{n+1}=\\left.-x^{n+1}e^{-x}\\right|_0^1+(n+1)\\int_0^1 x^ne^{-x}\\,dx=-\\frac{1}{e}+(n+1)I_n$.",
+   "barem": "3p: integration by parts with boundary term $-\\frac{1}{e}$; 2p: $I_{n+1}=-\\frac{1}{e}+(n+1)I_n$",
+   "trap": "Dropping the boundary term $-\\frac{1}{e}$ at $x=1$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1 x^n e^{-x}\\,dx$.",
+   "statement": "Arătați că $0\\leq I_n\\leq\\frac{1}{n+1}$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,1]$, $0<e^{-x}\\leq 1$, so $0\\leq x^ne^{-x}\\leq x^n$. Integrating over $[0,1]$ gives $0\\leq I_n\\leq\\int_0^1 x^n\\,dx=\\frac{1}{n+1}$.",
+   "barem": "2p: $0\\leq x^ne^{-x}\\leq x^n$ on $[0,1]$; 3p: integration gives $0\\leq I_n\\leq\\frac{1}{n+1}$",
+   "trap": "Not justifying the inequality $e^{-x}\\leq 1$ on $[0,1]$ or the integral $\\int_0^1 x^n\\,dx$."
+  }
+ }
+}

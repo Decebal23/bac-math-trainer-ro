@@ -1,0 +1,95 @@
+{
+ "paper": "2022 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Se dezvoltă: $5+10i-10i+2i^2=5+2i^2=5-2=3$.",
+   "trap_ro": "Greșeală de semn la $-2i\\cdot(-i)=+2i^2$.",
+   "barem_ro": "3p: $5+10i-10i+2i^2$; 2p: $5+2\\cdot(-1)=3$"
+  },
+  "I.2": {
+   "solution_ro": "$f(a)=a^2-2a-3=1+a^2$ dă $-2a=4$, deci $a=-2$.",
+   "trap_ro": "Eliminarea greșită a termenilor $a^2$ la scădere.",
+   "barem_ro": "3p: $a^2-2a-3=1+a^2$; 2p: $-2a=4$, $a=-2$"
+  },
+  "I.3": {
+   "solution_ro": "$2x^2+1=3^2=9$, deci $x^2=4$ și $x=\\pm 2$. Ambele valori verifică ecuația.",
+   "trap_ro": "Păstrarea doar a rădăcinii pozitive $x=2$.",
+   "barem_ro": "3p: $2x^2+1=3^2\\Rightarrow x^2-4=0$; 2p: $x=-2$ sau $x=2$, care convin"
+  },
+  "I.4": {
+   "solution_ro": "Există 90 de numere de două cifre. Ambele cifre impare și distincte: cifra zecilor are 5 alegeri (1,3,5,7,9), iar cifra unităților are 4 alegeri. Rezultă 20 de cazuri favorabile, deci $p=\\frac{20}{90}=\\frac{2}{9}$.",
+   "trap_ro": "Uitarea faptului că cifra unităților trebuie să fie diferită de cifra zecilor (ceea ce dă 25 în loc de 20).",
+   "barem_ro": "2p: 90 de cazuri posibile; 3p: 20 de cazuri favorabile, $p=\\frac{20}{90}=\\frac{2}{9}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AB}=(-1,6)$ și $\\overrightarrow{DC}=(4-x_D,\\,2-y_D)$. Deci $4-x_D=-1$ și $2-y_D=6$, rezultând $D(5,-4)$. Echivalent, ABCD este paralelogram, iar diagonalele AC și BD au același mijloc $(3,1)$.",
+   "trap_ro": "Inversarea sensului egalității vectoriale sau calcularea lui $D$ ca $C-\\overrightarrow{AB}$.",
+   "barem_ro": "2p: ABCD paralelogram, diagonalele AC și BD au mijlocul comun $(3,1)$; 3p: $D(5,-4)$"
+  },
+  "I.6": {
+   "solution_ro": "Unghi drept în A: $\\sin B=\\frac{AC}{BC}$ și $\\sin C=\\frac{AB}{BC}$. Din $\\sin B=2\\sin C$: $AC=2AB$. Pitagora: $AB^2+AC^2=BC^2=100$, deci $5AB^2=100$ și $AB=2\\sqrt{5}$.",
+   "trap_ro": "Inversarea lui AC și AB în rapoartele sinusurilor.",
+   "barem_ro": "2p: $\\sin B=\\frac{AC}{BC}$, $\\sin C=\\frac{AB}{BC}$, deci $AC=2AB$; 3p: $AB^2+AC^2=100$, $AB=2\\sqrt{5}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 2 & -1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Dezvoltând după ultima linie sau coloană: $\\det A(1)=2\\cdot 0-(-1)\\cdot 1=1$.",
+   "trap_ro": "Greșeală de semn la scăderea termenului $(-1)\\cdot 1$.",
+   "barem_ro": "2p: $A(1)=\\begin{pmatrix} 2 & -1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și determinantul; 3p: $0+0+0-0-0-(-1)=1$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(x)-I_3=\\begin{pmatrix} x & -x & 0 \\\\ x & -x & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. Pătratul său are intrările $x^2-x^2=0$ și $-x^2+x^2=0$ în blocul din stânga sus, deci produsul este $O_3$.",
+   "trap_ro": "Calcularea lui $A(x)-I_3$ cu semnul greșit la intrarea $(3,3)$.",
+   "barem_ro": "2p: $A(x)-I_3=\\begin{pmatrix} x & -x & 0 \\\\ x & -x & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$; 3p: produsul este egal cu $O_3$"
+  },
+  "II.1c": {
+   "solution_ro": "Din punctul b, $A(x)^2=2A(x)-I_3$. Ecuația devine $2A(x)-I_3=xA(x)-(x-1)I_3$, adică $(x-2)\\left(A(x)-I_3\\right)=O_3$. Deci $x=2$ sau $A(x)=I_3$; deoarece $A(0)=I_3$, soluțiile sunt $x=0$ și $x=2$.",
+   "trap_ro": "Folosirea unei identități greșite pentru $A(x)^2$ (de exemplu neutilizarea punctului b), ceea ce dă valori greșite ale lui $x$.",
+   "barem_ro": "2p: $A(x)\\cdot A(x)=2A(x)-I_3$; 3p: $(x-2)(A(x)-I_3)=O_3$, de unde $x=0$ sau $x=2$"
+  },
+  "II.2a": {
+   "solution_ro": "$0*2=(0+2)^2-2(0-2)-3=4+4-3=5$.",
+   "trap_ro": "Greșeală de semn la $-2(0-2)$.",
+   "barem_ro": "3p: $(0+2)^2-2(0-2)-3$; 2p: $4+4-3=5$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*(x+1)=(2x+1)^2-2(-1)-3=4x^2+4x$. Din $4x^2+4x=8$ rezultă $x^2+x-2=0$, deci $x=-2$ sau $x=1$.",
+   "trap_ro": "Eroare de calcul la dezvoltarea lui $(2x+1)^2-2(-1)-3$.",
+   "barem_ro": "2p: $x*(x+1)=4x^2+4x$; 3p: $x^2+x-2=0$, de unde $x=-2$ sau $x=1$"
+  },
+  "II.2c": {
+   "solution_ro": "$m*n=2mn$ devine $m^2+n^2-2m+2n-3=0$, adică $(m-1)^2+(n+1)^2=5$. Cu $m,n\\in\\mathbb{N}$: $(m-1)^2=1$ și $(n+1)^2=4$ dau $(0,1),(2,1)$; $(m-1)^2=4$ și $(n+1)^2=1$ dau $(3,0)$.",
+   "trap_ro": "Uitarea restricției la numere naturale și includerea unei soluții de tipul $m=-1$.",
+   "barem_ro": "2p: $m^2+n^2-2m+2n-3=0$; 3p: $(m-1)^2+(n+1)^2=5$, deci perechile $(0,1)$, $(2,1)$, $(3,0)$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=(2x-5)\\sqrt{x}+\\left(x^2-5x+10\\right)\\cdot\\frac{1}{2\\sqrt{x}}=\\frac{2x(2x-5)+x^2-5x+10}{2\\sqrt{x}}=\\frac{5x^2-15x+10}{2\\sqrt{x}}=\\frac{5(x^2-3x+2)}{2\\sqrt{x}}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2\\sqrt{x}}$ la derivarea lui $\\sqrt{x}$.",
+   "barem_ro": "3p: $(2x-5)\\sqrt{x}+\\left(x^2-5x+10\\right)\\cdot\\frac{1}{2\\sqrt{x}}$; 2p: $\\frac{5x^2-15x+10}{2\\sqrt{x}}=\\frac{5(x^2-3x+2)}{2\\sqrt{x}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=0$ dă $x=1$ sau $x=2$. Deoarece $f'(x)\\ge 0$ pe $(0,1]$, f este crescătoare acolo; $f'(x)\\le 0$ pe $[1,2]$, deci f este descrescătoare; $f'(x)\\ge 0$ pe $[2,+\\infty)$, deci f este crescătoare.",
+   "trap_ro": "Scrierea intervalului de descreștere ca deschis $(1,2)$ sau uitarea faptului că $[2,+\\infty)$ este crescător.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=1$ sau $x=2$; 3p: semnul lui $f'$ pe $(0,1]$, $[1,2]$, $[2,+\\infty)$ și intervalele de monotonie"
+  },
+  "III.1c": {
+   "solution_ro": "Avem $\\frac{f(x)}{x^2\\sqrt{x}}=1+\\frac{-5x+10}{x^2}$. Baza este de forma $1+u$ cu $u\\to 0$, iar $u\\cdot\\frac{x}{5}=\\frac{-5x+10}{5x}$ tinde la $-1$. Prin urmare limita este $e^{-1}=\\frac{1}{e}$.",
+   "trap_ro": "Eliminarea factorului $\\frac{1}{5}$ din exponentul $\\frac{x}{5}$ la trecerea la limită.",
+   "barem_ro": "3p: $\\left(1+\\frac{-5x+10}{x^2}\\right)^{\\frac{x^2}{-5x+10}\\cdot\\frac{-5x+10}{x^2}\\cdot\\frac{x}{5}}$ cu limita exponentului $\\lim_{x\\to+\\infty}\\frac{-5x+10}{5x}=-1$; 2p: $e^{-1}=\\frac{1}{e}$"
+  },
+  "III.2a": {
+   "solution_ro": "Integrandul se simplifică la $x+e^x$, deci $\\int_0^2(x+e^x)dx=\\left.\\left(\\frac{x^2}{2}+e^x\\right)\\right|_0^2=2+e^2-1=e^2+1$.",
+   "trap_ro": "Uitarea scăderii lui $-1$ din $e^0$ la limita inferioară.",
+   "barem_ro": "3p: $\\int_0^2(x+e^x)dx=\\left.\\left(\\frac{x^2}{2}+e^x\\right)\\right|_0^2$; 2p: $2+e^2-1=e^2+1$"
+  },
+  "III.2b": {
+   "solution_ro": "$e^x\\left(f(x)-x-e^x\\right)=\\frac{e^x}{e^x+1}=\\left(\\ln(e^x+1)\\right)'$. Deci integrala este $\\left.\\ln(e^x+1)\\right|_{-1}^{1}=\\ln(e+1)-\\ln\\frac{1+e}{e}=\\ln e=1$.",
+   "trap_ro": "Pierderea termenului $\\frac{1}{e^x+1}$ la dezvoltarea lui $e^x\\cdot\\frac{1}{e^x+1}$.",
+   "barem_ro": "3p: $\\int_{-1}^{1}\\frac{e^x}{e^x+1}dx=\\left.\\ln(e^x+1)\\right|_{-1}^{1}$; 2p: $\\ln(e+1)-\\ln\\frac{1+e}{e}=\\ln e=1$"
+  },
+  "III.2c": {
+   "solution_ro": "$f(x)+f(-x)=e^x+e^{-x}+1$. Atunci $\\int_0^1 x\\left(e^x+e^{-x}+1\\right)dx=\\left.x\\left(e^x-e^{-x}+x\\right)\\right|_0^1-\\int_0^1\\left(e^x-e^{-x}+x\\right)dx=e-\\frac{1}{e}+1-\\left.\\left(e^x+e^{-x}+\\frac{x^2}{2}\\right)\\right|_0^1$, care este egal cu $\\frac{5}{2}-\\frac{2}{e}$, deci $m=5$.",
+   "trap_ro": "Eroare de semn la $e^{-x}$ la integrarea prin părți sau la evaluarea în $x=0$.",
+   "barem_ro": "3p: $\\int_0^1 x(e^x+e^{-x}+1)dx$ prin părți, dând $e-\\frac{1}{e}+1-\\left.\\left(e^x+e^{-x}+\\frac{x^2}{2}\\right)\\right|_0^1$; 2p: $\\frac{5}{2}-\\frac{2}{e}=\\frac{m}{2}-\\frac{2}{e}$, deci $m=5$"
+  }
+ }
+}

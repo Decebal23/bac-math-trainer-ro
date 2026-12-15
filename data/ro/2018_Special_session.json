@@ -1,0 +1,95 @@
+{
+ "paper": "2018 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Dezvoltăm $z^2=(1-2i)^2=1-4i+4i^2=-3-4i$. Apoi $-2z=-2+4i$. Suma: $-3-4i-2+4i+5=0$.",
+   "trap_ro": "Greșeală de semn la folosirea lui $i^2=-1$ când se dezvoltă $(1-2i)^2$.",
+   "barem_ro": "2p: $(1-2i)^2-2(1-2i)+5$ dezvoltat; 3p: $=1-4-2+5=0$"
+  },
+  "I.2": {
+   "solution_ro": "$M\\in G_f$ dă $f(2)=8$, deci $4+a=8$ și $a=4$. $M\\in G_g$ dă $g(2)=8$, deci $2b+2=8$ și $b=3$.",
+   "trap_ro": "Substituirea punctului în funcția greșită sau rezolvarea greșită a ecuației $2b+2=8$.",
+   "barem_ro": "3p: $f(2)=8$, $a=4$; 2p: $g(2)=8$, $b=3$"
+  },
+  "I.3": {
+   "solution_ro": "Condiții de existență: $4x+5>0$ și $x+3>0$. Scriem $1=\\log_3 3$, deci $\\log_3(4x+5)=\\log_3 3(x+3)$, de unde $4x+5=3x+9$. Rezultă $x=4$, care se află în domeniu.",
+   "trap_ro": "Uitarea verificării domeniului sau scrierea lui $1+\\log_3(x+3)$ ca $\\log_3(x+3)+1$ și apoi adunarea în loc de înmulțirea argumentului cu 3.",
+   "barem_ro": "3p: $4x+5=3x+9$; 2p: $x=4$, care verifică condițiile"
+  },
+  "I.4": {
+   "solution_ro": "Există 90 de numere naturale de două cifre ($10$ până la $99$). Cele cu ambele cifre pare: prima cifră în $\\{2,4,6,8\\}$ (4 alegeri), a doua în $\\{0,2,4,6,8\\}$ (5 alegeri), deci $20$ de cazuri favorabile. Astfel $p=\\frac{20}{90}=\\frac{2}{9}$.",
+   "trap_ro": "Numărarea doar a numerelor cu prima cifră pară sau considerarea lui 0 ca cifră valabilă de început.",
+   "barem_ro": "1p: 90 de cazuri posibile; 2p: 20 de cazuri favorabile; 2p: $p=\\frac{20}{90}=\\frac{2}{9}$"
+  },
+  "I.5": {
+   "solution_ro": "Deoarece $B$ este mijlocul segmentului $AM$, $M=(2x_B-x_A,\\,2y_B-y_A)=(6,0)$. Apoi $CM=\\sqrt{(6-0)^2+(0-8)^2}=\\sqrt{100}=10$.",
+   "trap_ro": "Folosirea lui $A$ ca mijloc al segmentului $BM$ sau calculul lui $CA$ în loc de $CM$.",
+   "barem_ro": "3p: $B$ este mijlocul lui $AM$, deci $M(6,0)$; 2p: $CM=10$"
+  },
+  "I.6": {
+   "solution_ro": "Diagonala $AC$ împarte paralelogramul în două triunghiuri congruente, deci $\\mathcal{A}_{ABCD}=2\\mathcal{A}_{ABC}=AB\\cdot AC\\cdot\\sin\\frac{\\pi}{6}=6\\cdot10\\cdot\\frac{1}{2}=30$.",
+   "trap_ro": "Folosirea formulei complete $AB\\cdot AC\\sin$ fără factorul $\\frac{1}{2}$ al triunghiului, ceea ce dă 60 în loc de 30.",
+   "barem_ro": "3p: $\\mathcal{A}_{ABCD}=2\\mathcal{A}_{ABC}=AB\\cdot AC\\cdot\\sin\\frac{\\pi}{6}$; 2p: $=6\\cdot10\\cdot\\frac{1}{2}=30$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=-1$, $M(-1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & -1 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}$. Liniile 1 și 3 sunt egale, deci determinantul este $0$.",
+   "trap_ro": "Dezvoltarea greșită când $a=-1$ transformă elementele în $0$ și $-1$; observarea faptului că liniile 1 și 3 sunt egale este verificarea rapidă.",
+   "barem_ro": "2p: $M(-1)$ și determinantul său scris explicit; 3p: dezvoltarea dă $-1+0+1-(-1)-0-1=0$"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând, $\\det M(a)=(a+1)(a+2)$ pentru orice număr real $a$. Egalând cu zero, obținem $a=-1$ sau $a=-2$.",
+   "trap_ro": "Eliminarea factorului $(a+1)$ sau obținerea greșită a semnului rădăcinii.",
+   "barem_ro": "3p: $\\det M(a)=(a+1)(a+2)$; 2p: $a=-2$ sau $a=-1$"
+  },
+  "II.1c": {
+   "solution_ro": "Sistemul are soluție unică dacă și numai dacă $\\det M(a)\\ne0$, deci $a\\notin\\{-2,-1\\}$. Prin regula lui Cramer, $x_0=\\frac{2a}{(a+1)(a+2)}$, $y_0=\\frac{2a^2+3a+2}{(a+1)(a+2)}$, $z_0=\\frac{1}{a+1}$. Apoi $2x_0+y_0z_0=0$ dă $\\frac{4a}{(a+1)(a+2)}+\\frac{2a^2+3a+2}{(a+1)^2(a+2)}=0$, adică $6a^2+7a+2=0$, deci $a=-\\frac{2}{3}$ sau $a=-\\frac{1}{2}$. Ambele valori sunt admisibile.",
+   "trap_ro": "Uitarea excluderii valorilor $a=-2$ și $a=-1$ înainte de rezolvare sau nerealizarea faptului că rădăcinile trebuie verificate ca admisibile.",
+   "barem_ro": "2p: soluție unică pentru $a\\in\\mathbb{R}\\setminus\\{-2,-1\\}$ și tripletul soluției; 3p: $6a^2+7a+2=0$, $a=-\\frac{2}{3}$ sau $a=-\\frac{1}{2}$, ambele valide"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm $\\frac{1}{10}(x-10)(y-10)+10=\\frac{1}{10}(xy-10x-10y+100)+10=\\frac{1}{10}xy-x-y+20$, care este $x*y$.",
+   "trap_ro": "Uitarea împărțirii termenilor $-10x-10y$ și $+100$ la 10, ceea ce dă coeficienți greșiți.",
+   "barem_ro": "2p: $x*y=\\frac{1}{10}xy-x-y+10+10$; 3p: $=\\frac{1}{10}(x-10)(y-10)+10$"
+  },
+  "II.2b": {
+   "solution_ro": "Conform punctului II.2a, $x*x=\\frac{1}{10}(x-10)^2+10$. Inegalitatea devine $\\frac{1}{10}(x-10)^2+10\\le\\frac{101}{10}$, adică $(x-10)^2\\le1$, deci $x\\in[9,11]$.",
+   "trap_ro": "Rezolvarea lui $(x-10)^2\\le1$ ca $x\\le 9$ sau scrierea intervalului ca interval deschis.",
+   "barem_ro": "3p: $\\frac{1}{10}(x-10)^2+10\\le\\frac{101}{10}\\Leftrightarrow(x-10)^2\\le1$; 2p: $x\\in[9,11]$"
+  },
+  "II.2c": {
+   "solution_ro": "Conform punctului II.2a, $x*10=10$ și $10*x=10$ pentru orice număr real $x$. Printre factori se află $\\log_2 1024=10$, deci, prin asociativitate, întregul produs este egal cu $10$.",
+   "trap_ro": "Încercarea de a calcula direct fiecare factor sau neobservarea faptului că $\\log_2 1024=10$ este element absorbant.",
+   "barem_ro": "2p: $x*10=10$ și $10*x=10$; 3p: produsul este egal cu $10*(\\log_2 1025*\\ldots*\\log_2 2018)=10$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=6x^2-6x+6-\\frac{6}{x+1}=\\frac{(6x^2-6x+6)(x+1)-6}{x+1}=\\frac{6x^3}{x+1}$.",
+   "trap_ro": "Eliminarea termenului $-\\frac{6}{x+1}$ din derivata logaritmului sau dezvoltarea greșită a lui $(6x^2-6x+6)(x+1)$.",
+   "barem_ro": "3p: $f'(x)=6x^2-6x+6-\\frac{6}{x+1}$; 2p: aducerea la același numitor dă $\\frac{6x^3}{x+1}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=\\frac{6x^3}{x+1}$ se anulează pe $(-1,+\\infty)$ doar în $x=0$. Semnul său este negativ pe $(-1,0)$ și pozitiv pe $(0,+\\infty)$, deci $f$ descrește pe $(-1,0]$ și crește pe $[0,+\\infty)$. Rezultă $f(x)\\ge f(0)=0$ pentru orice $x$, iar valoarea minimă este $0$.",
+   "trap_ro": "Oprirea la studiul monotoniei fără a preciza că $f(0)=0$ este valoarea minimă.",
+   "barem_ro": "1p: $f'(x)=0\\Leftrightarrow x=0$; 2p: $f$ descrescătoare pe $(-1,0]$ și crescătoare pe $[0,+\\infty)$; 2p: $f(x)\\ge f(0)=0$, valoarea minimă $0$"
+  },
+  "III.1c": {
+   "solution_ro": "Deoarece $f(0)=0$, regula lui l'Hôpital aplicată de două ori dă $\\lim_{x\\to0}\\frac{f(x)}{x^2}=\\lim_{x\\to0}\\frac{f'(x)}{2x}=\\lim_{x\\to0}\\frac{3x^2}{x+1}=0$. Apoi $\\frac{\\sqrt{f(x)}}{|x|}\\to0$, deci $\\frac{\\sqrt{f(x)}}{x}\\to0$.",
+   "trap_ro": "Împărțirea la $x$ fără modul, ceea ce strică argumentul pentru $x<0$ (deși limita rămâne 0).",
+   "barem_ro": "2p: $\\lim_{x\\to0}\\frac{f(x)}{x^2}=\\lim_{x\\to0}\\frac{f'(x)}{2x}=\\lim_{x\\to0}\\frac{3x^2}{x+1}=0$; 3p: $\\lim_{x\\to0}\\frac{\\sqrt{f(x)}}{|x|}=0$, deci $\\lim_{x\\to0}\\frac{\\sqrt{f(x)}}{x}=0$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)e^{-x}=x^2+x+1$, deci $\\int_0^1 f(x)e^{-x}\\,dx=\\left.\\left(\\frac{x^3}{3}+\\frac{x^2}{2}+x\\right)\\right|_0^1=\\frac{1}{3}+\\frac{1}{2}+1=\\frac{11}{6}$.",
+   "trap_ro": "Integrarea lui $f(x)e^{-x}$ fără a o reduce mai întâi la un polinom.",
+   "barem_ro": "3p: $\\int_0^1(x^2+x+1)\\,dx=\\left.\\left(\\frac{x^3}{3}+\\frac{x^2}{2}+x\\right)\\right|_0^1$; 2p: $=\\frac{1}{3}+\\frac{1}{2}+1-0=\\frac{11}{6}$"
+  },
+  "III.2b": {
+   "solution_ro": "Fie $F$ o primitivă a lui $f$. Atunci $F''=f'=(x^2+3x+2)e^x=(x+1)(x+2)e^x$. Deoarece $e^x>0$, $F''$ își schimbă semnul doar în $x=-2$ și $x=-1$, deci $F$ are exact două puncte de inflexiune.",
+   "trap_ro": "Confundarea lui $f'$ cu $f$ sau nerealizarea faptului că semnul lui $F''$ se schimbă efectiv în fiecare rădăcină.",
+   "barem_ro": "2p: $F'=f$, $F''=(x^2+3x+2)e^x$; 3p: $F''$ se anulează în $-2$ și $-1$ cu schimbare de semn, deci exact două puncte de inflexiune"
+  },
+  "III.2c": {
+   "solution_ro": "Fie $F$ o primitivă a lui $f$. Atunci $\\int_0^t f(x)\\,dx=F(t)-F(0)$, deci $\\frac{1}{t}\\int_0^t f(x)\\,dx=\\frac{F(t)-F(0)}{t}$. Când $t\\to0$, aceasta tinde la $F'(0)=f(0)=1$, folosind $F'=f$ și $f(0)=1$.",
+   "trap_ro": "Folosirea lui $f(0)=0$ în loc de $f(0)=1$, sau uitarea că limita este derivata primitivei în punctul 0.",
+   "barem_ro": "3p: $\\lim_{t\\to0}\\frac{F(t)-F(0)}{t}=\\lim_{t\\to0}F'(t)$; 2p: $=\\lim_{t\\to0}f(t)=1$"
+  }
+ }
+}

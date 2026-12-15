@@ -1,0 +1,95 @@
+{
+ "paper": "2024 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "În progresia aritmetică $a_2=\\frac{a_1+a_3}{2}$, deci $14=\\frac{a_1+18}{2}$. Rezultă $a_1+18=28$ și $a_1=10$.",
+   "trap_ro": "Folosirea lui $a_1=a_2-a_3$ sau luarea rației ca fiind $14$ în loc de $4$.",
+   "barem_ro": "3p: $a_2=\\frac{a_1+a_3}{2}\\Rightarrow14=\\frac{a_1+18}{2}$; 2p: $a_1=10$"
+  },
+  "I.2": {
+   "solution_ro": "$f(5)=7$, deci $(f\\circ f)(5)=f(f(5))=f(7)=9$.",
+   "trap_ro": "Calculul lui $f(5)\\cdot2$ sau adunarea lui $2$ o singură dată.",
+   "barem_ro": "2p: $f(5)=7$; 3p: $(f\\circ f)(5)=f(7)=9$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicăm la cub ambii membri, deoarece radicalul de ordinul trei este injectiv pe $\\mathbb{R}$: $x^2+2x+1=1-x$, adică $x^2+3x=0$. Deci $x(x+3)=0$, de unde $x=0$ sau $x=-3$. Ambele verifică ecuația.",
+   "trap_ro": "Ridicarea la cub doar a unui membru sau pierderea rădăcinii $x=-3$ la factorizare.",
+   "barem_ro": "3p: $x^2+2x+1=1-x$, deci $x^2+3x=0$; 2p: $x=-3$ sau $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Cifra unităților trebuie să fie impară, deci are $4$ alegeri ($1,3,7,9$). Cifra zecilor trebuie să fie diferită de ea, deci are $4$ alegeri din elementele rămase ale lui $A$. Rezultă $4\\cdot4=16$ numere.",
+   "trap_ro": "Numărarea cifrei unităților cu $5$ alegeri, ceea ce include cifra pară $2$.",
+   "barem_ro": "2p: $4$ alegeri pentru cifra unităților; 3p: $4\\cdot4=16$ numere"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{OA}=2\\vec{i}+\\vec{j}$, deci $\\overrightarrow{AB}=4\\vec{i}+2\\vec{j}$. Scriind $B(x_B,y_B)$, $\\overrightarrow{AB}=(x_B-2)\\vec{i}+(y_B-1)\\vec{j}$, deci $x_B-2=4$ și $y_B-1=2$. Prin urmare $B(6,3)$.",
+   "trap_ro": "Folosirea lui $\\overrightarrow{AB}=\\overrightarrow{OA}$ (fără factorul $2$) sau scăderea coordonatelor în ordinea greșită.",
+   "barem_ro": "3p: $\\overrightarrow{OA}=2\\vec{i}+\\vec{j}$ și $\\overrightarrow{AB}=(x_B-2)\\vec{i}+(y_B-1)\\vec{j}$; 2p: $x_B=6$ și $y_B=3$"
+  },
+  "I.6": {
+   "solution_ro": "$AB=\\frac{12}{2}=6$. Din teorema lui Pitagora, $AC=\\sqrt{144-36}=\\sqrt{108}=6\\sqrt{3}$. Deci aria este $\\frac{AB\\cdot AC}{2}=\\frac{6\\cdot6\\sqrt{3}}{2}=18\\sqrt{3}$.",
+   "trap_ro": "Calculul lui $AC$ ca $\\sqrt{12^2+6^2}$ sau folosirea lui $\\sqrt{108}$ fără simplificarea la $6\\sqrt{3}$.",
+   "barem_ro": "2p: $AB=6$, $AC=6\\sqrt{3}$; 3p: $\\mathcal{A}_{ABC}=\\frac{6\\cdot6\\sqrt{3}}{2}=18\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "$B(1)=\\begin{pmatrix}2&0&0\\\\0&1&1\\\\0&1&1\\end{pmatrix}$. Prima coloană și prima linie dau $\\det B(1)=2\\cdot(1\\cdot1-1\\cdot1)=0$, deoarece ultimele două linii sunt egale.",
+   "trap_ro": "Scrierea lui $2^1$ ca $1$ în primul element, ceea ce dă un determinant nenul.",
+   "barem_ro": "2p: $\\det(B(1))=\\begin{vmatrix}2&0&0\\\\0&1&1\\\\0&1&1\\end{vmatrix}$; 3p: $=2+0+0-0-2-0=0$"
+  },
+  "II.1b": {
+   "solution_ro": "Elementul din colțul stânga-sus dă $2^x2^y-2^{x+y}=0$. Blocul inferior $2\\times2$ al lui $B(x)B(y)$ este $\\begin{pmatrix}1+xy&x+y\\\\x+y&1+xy\\end{pmatrix}$, iar scăzând blocul lui $B(x+y)$, adică $\\begin{pmatrix}1&x+y\\\\x+y&1\\end{pmatrix}$, obținem $xy\\,I_2$. Aceasta este egal cu $xyA$, deoarece prima linie și prima coloană ale lui $A$ sunt nule.",
+   "trap_ro": "Uitarea că elementul $(1,1)$ este $2^x2^y=2^{x+y}$ sau o greșeală de semn în blocul $2\\times2$.",
+   "barem_ro": "3p: $B(x)\\cdot B(y)-B(x+y)=\\begin{pmatrix}0&0&0\\\\0&xy&0\\\\0&0&xy\\end{pmatrix}$ după scădere; 2p: $=xyA$ pentru orice numere reale $x$ și $y$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform identității de la II.1b, $B(x)B(x+1)=B(2x+1)+x(x+1)A$ și $B(2x)B(1)=B(2x+1)+2xA$. Scăzând, $(x^2+x-2x)A=xA$, adică $(x^2-x)A=xA$, deci $x^2-2x=0$. Prin urmare $x=0$ sau $x=2$.",
+   "trap_ro": "Eliminarea termenului $x(x+1)A$ sau $2xA$ la folosirea identității de la II.1b.",
+   "barem_ro": "3p: $B(x)B(x+1)-B(2x)B(1)=(x^2-x)A$; 2p: $(x^2-x)A=xA$ dă $x=0$ sau $x=2$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(1)=1+a+1+2-a=4$, iar parametrul $a$ se reduce.",
+   "trap_ro": "Greșeală de semn la termenul $-a$ când se substituie $X=1$.",
+   "barem_ro": "3p: $f(1)=1^3+a\\cdot1^2+1+2-a$; 2p: $=1+a+1+2-a=4$ pentru orice număr real $a$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $a=2$, $f=X^3+2X^2+X=X(X^2+2X+1)=X(X+1)^2$. Rădăcinile sunt $x=0$ și $x=-1$, unde $-1$ este rădăcină dublă.",
+   "trap_ro": "Omiterea rădăcinii duble $-1$ și listarea doar a rădăcinilor distincte.",
+   "barem_ro": "2p: $f=X^3+2X^2+X=X(X^2+2X+1)$; 3p: $x_1=x_2=-1$ și $x_3=0$"
+  },
+  "II.2c": {
+   "solution_ro": "Avem $x_i-x_i^2=x_i(1-x_i)$, deci produsul este $x_1x_2x_3\\cdot(1-x_1)(1-x_2)(1-x_3)$. Prin relațiile lui Viète, $x_1x_2x_3=-(2-a)=a-2$, iar $(1-x_1)(1-x_2)(1-x_3)=f(1)=4$. Deci $(a-2)\\cdot4=4$, de unde $a=3$.",
+   "trap_ro": "Folosirea semnului greșit pentru produsul rădăcinilor, $x_1x_2x_3=2-a$ în loc de $a-2$.",
+   "barem_ro": "3p: $x_1x_2x_3(1-x_1)(1-x_2)(1-x_3)=(-2+a)f(1)$; 2p: $4(-2+a)=4$, deci $a=3$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=2x\\,e^{2x}+\\left(x^2-2\\right)\\cdot2e^{2x}=2e^{2x}\\left(x+x^2-2\\right)=2e^{2x}\\left(x^2+x-2\\right)$.",
+   "trap_ro": "Uitarea factorului $2$ din derivata lui $e^{2x}$.",
+   "barem_ro": "2p: $f'(x)=2xe^{2x}+(x^2-2)\\cdot2e^{2x}$; 3p: $=2e^{2x}(x^2+x-2)$"
+  },
+  "III.1b": {
+   "solution_ro": "Factorul exponențial se simplifică: $\\frac{f(x)}{f'(x)}=\\frac{x^2-2}{2\\left(x^2+x-2\\right)}$. Împărțind numărătorul și numitorul la $x^2$, limita este $\\frac{1}{2}$.",
+   "trap_ro": "Necancelarea lui $e^{2x}$ sau împărțirea la $x$ în loc de $x^2$ la calculul limitei.",
+   "barem_ro": "3p: $\\frac{f(x)}{f'(x)}=\\frac{x^2-2}{2(x^2+x-2)}$; 2p: $=\\lim_{x\\to+\\infty}\\frac{1-\\frac{2}{x^2}}{2\\left(1+\\frac{1}{x}-\\frac{2}{x^2}\\right)}=\\frac{1}{2}$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=2e^{2x}(x+2)(x-1)$: $f$ este crescătoare pe $(-\\infty,-2]$, descrescătoare pe $[-2,1]$ și crescătoare pe $[1,+\\infty)$. Minimul este $f(1)=-e^2$, limita în $+\\infty$ este $+\\infty$, iar $f$ este continuă, deci imaginea este $[-e^2,+\\infty)$.",
+   "trap_ro": "Folosirea lui $f(-2)$ ca minim în loc de $f(1)=-e^2$.",
+   "barem_ro": "3p: semnul lui $f'$ dă intervalele de monotonie cu punctele critice $-2$ și $1$; 2p: $f(1)=-e^2$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, deci imaginea este $[-e^2,+\\infty)$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-6x^2=x^4+1$, deci $\\int_{-1}^{1}(x^4+1)\\,dx=\\left.\\left(\\frac{x^5}{5}+x\\right)\\right|_{-1}^{1}=\\frac{1}{5}+1+\\frac{1}{5}+1=\\frac{12}{5}$.",
+   "trap_ro": "Greșeală de semn la evaluarea lui $\\frac{x^5}{5}$ în $x=-1$ (unde este egal cu $-\\frac{1}{5}$), ceea ce schimbă totalul.",
+   "barem_ro": "3p: $\\int_{-1}^{1}(x^4+1)\\,dx=\\left.\\left(\\frac{x^5}{5}+x\\right)\\right|_{-1}^{1}$; 2p: $=\\frac{1}{5}+1+\\frac{1}{5}+1=\\frac{12}{5}$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-1=x^4+6x^2=x^2\\left(x^2+6\\right)$, deci $\\frac{x^3}{f(x)-1}=\\frac{x}{x^2+6}=\\frac{1}{2}\\cdot\\frac{(x^2+6)'}{x^2+6}$. Apoi $\\int_1^6\\frac{x}{x^2+6}\\,dx=\\left.\\frac{1}{2}\\ln\\left(x^2+6\\right)\\right|_1^6=\\frac{1}{2}\\left(\\ln42-\\ln7\\right)=\\frac{\\ln6}{2}$.",
+   "trap_ro": "Uitarea factorizării lui $x^2$ din $f(x)-1$ sau lipsa factorului $\\frac{1}{2}$ din primitivă.",
+   "barem_ro": "3p: $\\int_1^6\\frac{x}{x^2+6}\\,dx=\\left.\\frac{1}{2}\\ln(x^2+6)\\right|_1^6$; 2p: $=\\frac{\\ln42}{2}-\\frac{\\ln7}{2}=\\frac{\\ln6}{2}$"
+  },
+  "III.2c": {
+   "solution_ro": "Limita are forma $\\frac{0}{0}$. Prin regula lui l'Hospital, ea este egală cu $\\lim_{x\\to0}\\frac{f(2x)-f(x)}{3x^2}$. Deoarece $f(2x)-f(x)=15x^4+18x^2$, aceasta este $\\lim_{x\\to0}\\left(5x^2+6\\right)=6$.",
+   "trap_ro": "Calculul greșit al lui $f(2x)$, de exemplu ca $2f(x)$, sau uitarea că constanta $1$ se reduce în $f(2x)-f(x)$.",
+   "barem_ro": "3p: $\\lim_{x\\to0}\\frac{f(2x)-f(x)}{3x^2}$ prin regula lui l'Hospital; 2p: $=\\lim_{x\\to0}\\frac{15x^4+18x^2}{3x^2}=\\lim_{x\\to0}(5x^2+6)=6$"
+  }
+ }
+}

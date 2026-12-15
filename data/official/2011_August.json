@@ -1,0 +1,230 @@
+{
+ "paper": "2011 August",
+ "no_barem": false,
+ "notes": "Variant 2 (Varianta 2) of the August 2011 session. All pages read. Subject II item 1 barem: parts a) to c) as printed. No unreadable parts.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Calculați rația progresiei geometrice $(b_n)_{n\\ge1}$, cu termeni pozitivi, dacă $b_1+b_2=6$ și $b_3+b_4=24$.",
+   "kind": "answer",
+   "answer": "q=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Let $q$ be the ratio. Then $b_3+b_4=q^2(b_1+b_2)=6q^2$, so $6q^2=24$ and $q^2=4$. Since the terms are positive, $q=2$.",
+   "barem": "2p: $b_3=b_1q^2$, $b_4=b_1q^3$; 2p: $24=6q^2$; 1p: $q=2$",
+   "trap": "Forgetting that the terms are positive, so $q=-2$ must be rejected."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați $a\\in\\mathbb{R}$ pentru care funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(1-a^2)x+4$ este constantă.",
+   "kind": "answer",
+   "answer": "a\\in\\{-1,1\\}",
+   "accepted": [
+    "-1,1",
+    "1,-1"
+   ],
+   "solution": "$f$ is constant exactly when its slope is zero, i.e. $1-a^2=0$. So $a=1$ or $a=-1$.",
+   "barem": "3p: $1-a^2=0$; 2p: $a=1$ sau $a=-1$",
+   "trap": "Giving only $a=1$ and missing $a=-1$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale inecuația $\\left(\\frac{3}{2}\\right)^x<\\left(\\frac{2}{3}\\right)^x$.",
+   "kind": "answer",
+   "answer": "S=(-\\infty,0)",
+   "accepted": [
+    "(-inf,0)",
+    "x<0"
+   ],
+   "solution": "Write $\\left(\\frac{2}{3}\\right)^x=\\left(\\frac{3}{2}\\right)^{-x}$. Since $\\frac{3}{2}>1$, the inequality becomes $x<-x$, which gives $x<0$. So $S=(-\\infty,0)$.",
+   "barem": "1p: $\\left(\\frac{2}{3}\\right)^x=\\left(\\frac{3}{2}\\right)^{-x}$; 2p: since $\\frac{3}{2}>1$, the inequality is $x<-x$; 2p: $S=(-\\infty,0)$",
+   "trap": "Forgetting to rewrite $\\frac{2}{3}$ as $\\frac{3}{2}^{-1}$, which makes the base comparison impossible."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul termenilor raționali ai dezvoltării $\\left(1+\\sqrt{2}\\right)^{10}$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "The general term is $T_{k+1}=C_{10}^k\\sqrt{2}^k$ for $k\\in\\{0,\\dots,10\\}$. It is rational exactly when $k$ is even, i.e. $k\\in\\{0,2,4,6,8,10\\}$. So there are $6$ rational terms.",
+   "barem": "2p: $T_{k+1}=C_{10}^k\\sqrt{2}^k$; 2p: $T_{k+1}\\in\\mathbb{Q}\\Leftrightarrow k$ par; 1p: 6 rational terms",
+   "trap": "Counting the odd-$k$ terms, which give irrational values, or missing $k=0$ and $k=10$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Calculați distanța de la punctul $A(2,2)$ la dreapta determinată de punctele $B(1,0)$ și $C(0,1)$.",
+   "kind": "answer",
+   "answer": "\\frac{3}{\\sqrt{2}}",
+   "accepted": [
+    "3/sqrt(2)",
+    "3*sqrt(2)/2"
+   ],
+   "solution": "The line $BC$ has equation $x+y-1=0$. The distance from $A(2,2)$ is $\\frac{|2+2-1|}{\\sqrt{1^2+1^2}}=\\frac{3}{\\sqrt{2}}$.",
+   "barem": "2p: $BC: x+y-1=0$; 3p: $d=\\frac{|2+2-1|}{\\sqrt{2}}=\\frac{3}{\\sqrt{2}}$",
+   "trap": "Using $\\sqrt{2}$ in the wrong place, e.g. $\\sqrt{1^2+1}$ without squaring the second coefficient."
+  },
+  "I.6": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Triunghiul $ABC$ are măsura unghiului $A$ de $60^\\circ$, $AB=4$ și $AC=5$. Calculați $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$.",
+   "kind": "answer",
+   "answer": "10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=AB\\cdot AC\\cdot\\cos A=4\\cdot5\\cdot\\cos60^\\circ=4\\cdot5\\cdot\\frac{1}{2}=10$.",
+   "barem": "2p: $\\cos60^\\circ=\\frac{1}{2}$; 2p: $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=AB\\cdot AC\\cdot\\cos A$; 1p: result $10$",
+   "trap": "Using $\\sin60^\\circ$ instead of $\\cos60^\\circ$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră mulțimea $H=\\left\\{A\\in\\mathcal{M}_2(\\mathbb{R})\\mid A^2=A\\right\\}$.",
+   "statement": "Arătați că $\\begin{pmatrix} 1 & 2 \\\\ 0 & 0 \\end{pmatrix}\\in H$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}$. So the matrix satisfies $A^2=A$ and belongs to $H$.",
+   "barem": "4p: the product $\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}^2=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}$; 1p: conclusion",
+   "trap": "Making an arithmetic error in the $(1,2)$ entry of the product."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră mulțimea $H=\\left\\{A\\in\\mathcal{M}_2(\\mathbb{R})\\mid A^2=A\\right\\}$.",
+   "statement": "Demonstrați că, dacă $A\\in H$, atunci $A^n\\in H$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $A\\in H$, $(A^n)^2=A^{2n}=(A^2)^n=A^n$, because $A^2=A$. So $A^n$ satisfies $X^2=X$ and $A^n\\in H$.",
+   "barem": "2p: $(A^n)^2=A^{2n}=(A^2)^n$; 3p: $(A^2)^n=A^n$, so $A^n\\in H$",
+   "trap": "Using $A^{2n}=A^2$ directly without writing the chain of equalities."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră mulțimea $H=\\left\\{A\\in\\mathcal{M}_2(\\mathbb{R})\\mid A^2=A\\right\\}$.",
+   "statement": "Arătați că mulțimea $H$ este infinită.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For any $x\\in\\mathbb{R}$, $\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}^2=\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}$. So all matrices $\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}$ lie in $H$. There are infinitely many, since $x$ varies over $\\mathbb{R}$, so $H$ is infinite.",
+   "barem": "4p: $\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}\\in H$ for all $x\\in\\mathbb{R}$; 1p: finalization (infinitely many distinct matrices)",
+   "trap": "Not justifying that the matrices for different $x$ are distinct."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=(X+i)^{10}+(X-i)^{10}$, având forma algebrică $f=a_{10}X^{10}+a_9X^9+\\dots+a_1X+a_0$, unde $a_0,a_1,\\dots,a_{10}\\in\\mathbb{C}$.",
+   "statement": "Determinați restul împărțirii polinomului $f$ la $X-i$.",
+   "kind": "answer",
+   "answer": "-2^{10}",
+   "accepted": [
+    "-1024",
+    "-2^10"
+   ],
+   "solution": "By the remainder theorem the remainder is $f(i)$. We have $f(i)=(2i)^{10}+0^{10}=2^{10}i^{10}=-2^{10}=-1024$.",
+   "barem": "2p: restul este $f(i)$; 3p: $f(i)=(2i)^{10}=-2^{10}$",
+   "trap": "Evaluating $(i)^{10}$ as $+1$ instead of $-1$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=(X+i)^{10}+(X-i)^{10}$, având forma algebrică $f=a_{10}X^{10}+a_9X^9+\\dots+a_1X+a_0$, unde $a_0,a_1,\\dots,a_{10}\\in\\mathbb{C}$.",
+   "statement": "Arătați că toți coeficienții polinomului $f$ sunt numere reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $f=\\sum_{k=0}^{10}C_{10}^k X^{10-k}\\left(i^k+(-i)^k\\right)=\\sum_{k=0}^{10}C_{10}^k X^{10-k}i^k\\left(1+(-1)^k\\right)$. Odd-index coefficients vanish, so $a_{2p+1}=0\\in\\mathbb{R}$. Even-index coefficients are $a_{2p}=2C_{10}^{2p}(-1)^p\\in\\mathbb{R}$. So all coefficients are real.",
+   "barem": "2p: $f=\\sum_{k=0}^{10}C_{10}^kX^{10-k}i^k(1+(-1)^k)$; 1p: $a_{2p+1}=0\\in\\mathbb{R}$; 2p: $a_{2p}=2C_{10}^{2p}(-1)^p\\in\\mathbb{R}$",
+   "trap": "Forgetting that $i^k$ with odd $k$ cancels against $(-i)^k$ and leaves zero coefficients."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=(X+i)^{10}+(X-i)^{10}$, având forma algebrică $f=a_{10}X^{10}+a_9X^9+\\dots+a_1X+a_0$, unde $a_0,a_1,\\dots,a_{10}\\in\\mathbb{C}$.",
+   "statement": "Demonstrați că toate rădăcinile polinomului $f$ sunt numere reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "If $z$ is a root, then $(z+i)^{10}=-(z-i)^{10}$, so $|z+i|^{10}=|z-i|^{10}$, hence $|z+i|=|z-i|$. So $z$ is equidistant from $i$ and $-i$, which means $z$ lies on the real axis.",
+   "barem": "3p: $(z+i)^{10}=-(z-i)^{10}$, so $|z+i|=|z-i|$; 2p: the point $z$ is equidistant from $\\pm i$, so it lies on the real axis",
+   "trap": "Taking modulus of both sides incorrectly, e.g. dropping the exponent 10 in the modulus equation."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^5-5x+4$.",
+   "statement": "Calculați $\\lim_{x\\to2}\\frac{f(x)-f(2)}{x-2}$.",
+   "kind": "answer",
+   "answer": "75",
+   "accepted": [
+    "75"
+   ],
+   "solution": "The limit is $f'(2)$ by the definition of the derivative. Since $f'(x)=5x^4-5$, we get $f'(2)=5\\cdot16-5=75$.",
+   "barem": "2p: limit $=f'(2)$; 2p: $f'(x)=5x^4-5$; 1p: $f'(2)=75$",
+   "trap": "Computing $f'(x)$ incorrectly, e.g. $5x^4+5$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^5-5x+4$.",
+   "statement": "Arătați că graficul funcției $f$ are un punct de inflexiune.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We have $f''(x)=20x^3$, which vanishes at $x=0$. Since $f''$ changes sign at $0$ (negative for $x<0$, positive for $x>0$), $0$ is an inflection point of the graph.",
+   "barem": "3p: $f''(x)=20x^3$ and it vanishes at $0$; 2p: $f''$ has opposite signs on either side of $0$, so $0$ is an inflection point",
+   "trap": "Claiming an inflection point without checking that $f''$ changes sign there."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^5-5x+4$.",
+   "statement": "Arătați că, pentru orice $m\\in(0,8)$, ecuația $f(x)=m$ are exact trei soluții reale distincte.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=5(x^4-1)=0$ gives $x=\\pm1$. $f$ increases on $(-\\infty,-1)$, decreases on $(-1,1)$, and increases on $(1,\\infty)$. We have $f(-1)=8$ (local maximum) and $f(1)=0$ (local minimum), with $f\\to\\pm\\infty$ at the ends. For $m\\in(0,8)$, the equation $f(x)=m$ has exactly one solution on each of the three monotone intervals, so exactly three distinct real solutions.",
+   "barem": "1p: $f'(x)=0\\Rightarrow x^4-1=0\\Rightarrow x=\\pm1$; 2p: variation table of $f$; 2p: finalization, $f(x)=m$ has exactly 3 real solutions for $m\\in(0,8)$",
+   "trap": "Not checking the signs of $f(-1)=8$ and $f(1)=0$ to confirm that $m\\in(0,8)$ gives three solutions."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=e^{-x}$.",
+   "statement": "Calculați $\\int_0^1 g(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{e-1}{e}",
+   "accepted": [
+    "(e-1)/e",
+    "1-1/e"
+   ],
+   "solution": "$\\int_0^1e^{-x}\\,dx=-e^{-x}\\Big|_0^1=-e^{-1}+1=\\frac{e-1}{e}$.",
+   "barem": "3p: $\\int_0^1e^{-x}\\,dx=-e^{-x}\\Big|_0^1$; 2p: $=\\frac{e-1}{e}$",
+   "trap": "Dropping the minus sign in the primitive of $e^{-x}$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=e^{-x}$.",
+   "statement": "Calculați $\\int_0^1 x^5g(x^3)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{e-2}{3e}",
+   "accepted": [
+    "(e-2)/(3e)"
+   ],
+   "solution": "Substitute $x^3=t$, so $3x^2\\,dx=dt$ and $x^5\\,dx=\\frac{t}{3}\\,dt$. The integral becomes $\\frac{1}{3}\\int_0^1 t e^{-t}\\,dt$. Integrating by parts: $\\frac{1}{3}\\left(-te^{-t}\\Big|_0^1+\\int_0^1e^{-t}\\,dt\\right)=\\frac{1}{3}\\left(-e^{-1}+(1-e^{-1})\\right)=\\frac{e-2}{3e}$.",
+   "barem": "2p: substitution $x^3=t$ gives $\\frac{1}{3}\\int_0^1t\\cdot e^{-t}\\,dt$; 3p: integration by parts and result $\\frac{e-2}{3e}$",
+   "trap": "Forgetting the factor $\\frac{1}{3}$ coming from $x^5\\,dx=\\frac{t}{3}\\,dt$ after the substitution."
+  },
+  "III.2c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=e^{-x}$.",
+   "statement": "Demonstrați că șirul $(I_n)_{n\\ge1}$ definit prin $I_n=\\int_1^n g(x^3)\\,dx$ este convergent.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Here $I_{n+1}-I_n=\\int_n^{n+1}e^{-x^3}\\,dx\\ge0$, so $(I_n)$ is increasing. For $x\\ge1$, $e^{-x^3}\\le e^{-x}$, so $0\\le I_n\\le\\int_1^ne^{-x}\\,dx=\\frac{1}{e}-\\frac{1}{e^n}<\\frac{1}{e}$. So $(I_n)$ is bounded. A monotone bounded sequence is convergent.",
+   "barem": "2p: $I_{n+1}-I_n=\\int_n^{n+1}e^{-x^3}\\,dx\\ge0$, so the sequence is increasing; 2p: $0\\le I_n\\le\\int_1^ne^{-x}\\,dx=\\frac{1}{e}-\\frac{1}{e^n}<\\frac{1}{e}$, so it is bounded; 1p: a monotone bounded sequence converges",
+   "trap": "Proving boundedness without using $e^{-x^3}\\le e^{-x}$ for $x\\ge1$."
+  }
+ }
+}

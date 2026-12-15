@@ -1,0 +1,220 @@
+{
+ "paper": "2021 August",
+ "no_barem": false,
+ "notes": "Varianta 4, national exam 2021 (E.c) M_mate-info, subject 04 (August session). Barem read from both barem pages. Barem typo in II.1c: the (3,1) entry of (A(a))^{-1} is written as -log_2 a; it must be -(1+log_2 a) for A(a)*A(a)^{-1}=I. The final result det(A(a)+(A(a))^{-1})=4(a+1/a) >= 8 is unaffected.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Calculați media aritmetică a numerelor reale $a=2021-\\sqrt2$ și $b=2021+\\sqrt2$.",
+   "kind": "answer",
+   "answer": "2021",
+   "accepted": [
+    "2021"
+   ],
+   "solution": "$m_a=\\frac{a+b}{2}=\\frac{(2021-\\sqrt2)+(2021+\\sqrt2)}{2}=\\frac{2\\cdot2021}{2}=2021$.",
+   "barem": "3p: $m_a=\\frac{a+b}{2}=\\frac{2021-\\sqrt2+2021+\\sqrt2}{2}$; 2p: $=\\frac{2\\cdot2021}{2}=2021$",
+   "trap": "Adding the two numbers and forgetting to divide by 2, which gives 4042."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-3x+1$. Determinați numărul real $m$, știind că punctul $A(1,m)$ aparține graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "m=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$A(1,m)$ is on the graph iff $f(1)=m$. Then $f(1)=1-3+1=-1$, so $m=-1$.",
+   "barem": "3p: $f(1)=m\\Leftrightarrow1-3+1=m$; 2p: $m=-1$",
+   "trap": "Computing $f(1)$ with a sign error, for example $1+3+1=5$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(\\sqrt{x}+3\\right)+\\log_3\\left(\\sqrt{x}-3\\right)=2$.",
+   "kind": "answer",
+   "answer": "x=18",
+   "accepted": [
+    "18"
+   ],
+   "solution": "Domain: $\\sqrt x>3$, i.e. $x>9$. The equation becomes $\\log_3\\left(x-9\\right)=2$, so $x-9=9$ and $x=18$, which satisfies the domain.",
+   "barem": "3p: $\\log_3\\left(\\left(\\sqrt x+3\\right)\\left(\\sqrt x-3\\right)\\right)=2$, so $\\left(\\sqrt x\\right)^2-9=3^2$; 2p: $x-9=9$, so $x=18$, which is valid",
+   "trap": "Not checking the domain $x>9$, or squaring incorrectly and losing the condition $\\sqrt{x}>3$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul de elemente ale unei mulțimi, știind că aceasta are exact $16$ submulțimi.",
+   "kind": "answer",
+   "answer": "n=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "A set with $n$ elements has $2^n$ subsets. So $2^n=16$, giving $n=4$.",
+   "barem": "3p: a set with $n$ elements has $2^n$ subsets; 2p: $2^n=16$, so $n=4$",
+   "trap": "Confusing the number of subsets $2^n$ with $n$ or with $2n$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $M(3,0)$, $N(8,3)$ și $P(6,3)$. Determinați coordonatele punctului $Q$, știind că $\\overrightarrow{MN}+\\overrightarrow{MP}=\\overrightarrow{MQ}$.",
+   "kind": "answer",
+   "answer": "Q(11,6)",
+   "accepted": [
+    "(11,6)",
+    "11,6"
+   ],
+   "solution": "$MNQP$ is a parallelogram with $\\overrightarrow{MN}=(5,3)$ and $\\overrightarrow{MP}=(3,3)$. Then $\\overrightarrow{MQ}=(8,6)$, so $Q=M+(8,6)=(11,6)$.",
+   "barem": "3p: $MNQP$ is a parallelogram, so $MQ$ and $PN$ have the same midpoint; 2p: $x_Q=11$ and $y_Q=6$",
+   "trap": "Computing $\\overrightarrow{MN}$ and $\\overrightarrow{MP}$ with reversed subtraction (for example $M-N$), which gives the wrong point."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul ascuțitunghic $ABC$ în care $\\sin2A\\cdot\\cos A=\\sin A$. Arătați că $A=\\frac{\\pi}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\sin2A\\cos A=2\\sin A\\cos^2A=\\sin A$. Since $\\sin A\\neq0$ in a triangle, $\\cos^2A=\\frac12$. As $A$ is acute, $\\cos A=\\frac{\\sqrt2}{2}$, so $A=\\frac{\\pi}{4}$.",
+   "barem": "3p: $2\\sin A\\cos A\\cos A=\\sin A$, so $\\cos^2A=\\frac12$; 2p: $A$ acute gives $\\cos A=\\frac{1}{\\sqrt2}$, so $A=\\frac{\\pi}{4}$",
+   "trap": "Dividing by $\\sin A$ without noting it is nonzero, or forgetting that $A$ is acute and keeping $\\cos A=-\\frac{\\sqrt2}{2}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & a & 0 \\\\ 1+\\log_2a & 0 & 1 \\end{pmatrix}$, unde $a\\in(0,+\\infty)$.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\1&0&1\\end{pmatrix}$ is lower triangular with diagonal $1,1,1$, so $\\det(A(1))=1$.",
+   "barem": "2p: $A(1)=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\1&0&1\\end{pmatrix}$; 3p: the determinant expansion gives $1$",
+   "trap": "Using $\\log_2 1=1$ instead of $0$ in the entry $1+\\log_2 a$, which gives a wrong matrix."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & a & 0 \\\\ 1+\\log_2a & 0 & 1 \\end{pmatrix}$, unde $a\\in(0,+\\infty)$.",
+   "statement": "Demonstrați că, pentru orice $a\\in(0,+\\infty)$, matricea $A(a)$ este inversabilă.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expanding along the first row, $\\det(A(a))=1\\cdot\\det\\begin{pmatrix}a&0\\\\0&1\\end{pmatrix}=a$. Since $a>0$, $\\det(A(a))\\neq0$ for every $a\\in(0,+\\infty)$, so $A(a)$ is invertible.",
+   "barem": "3p: $\\det(A(a))=a$ for $a\\in(0,+\\infty)$; 2p: $\\det(A(a))\\neq0$, so $A(a)$ is invertible",
+   "trap": "Computing the determinant incorrectly (for example as $a\\cdot(1+\\log_2a)$) and getting a condition that is not always satisfied."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & a & 0 \\\\ 1+\\log_2a & 0 & 1 \\end{pmatrix}$, unde $a\\in(0,+\\infty)$.",
+   "statement": "Demonstrați că, pentru orice $a\\in(0,+\\infty)$, $\\det\\left(A(a)+\\left(A(a)\\right)^{-1}\\right)\\ge8$, unde $\\left(A(a)\\right)^{-1}$ este inversa matricei $A(a)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\left(A(a)\\right)^{-1}=\\begin{pmatrix}1&0&0\\\\0&\\frac1a&0\\\\-(1+\\log_2a)&0&1\\end{pmatrix}$. Adding it to $A(a)$ gives $\\begin{pmatrix}2&0&0\\\\0&a+\\frac1a&0\\\\0&0&2\\end{pmatrix}$, so $\\det=4\\left(a+\\frac1a\\right)$. Since $a+\\frac1a\\ge2$ for $a>0$, the determinant is at least $8$.",
+   "barem": "2p: $\\left(A(a)\\right)^{-1}$ written explicitly; 3p: $A(a)+\\left(A(a)\\right)^{-1}=\\begin{pmatrix}2&0&0\\\\0&a+\\frac1a&0\\\\0&0&2\\end{pmatrix}$, so $\\det=4\\left(a+\\frac1a\\right)\\ge8$ since $a+\\frac1a\\ge2$",
+   "trap": "Writing the $(3,1)$ entry of the inverse with the wrong sign or value, so that the sum does not have zero in that position, and then the determinant formula is wrong."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x\\circ y=xy-m(x+y)+m(m+1)$, unde $m\\in(0,+\\infty)$.",
+   "statement": "Pentru $m=1$, arătați că $2\\circ2=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $m=1$: $x\\circ y=xy-(x+y)+2$. So $2\\circ2=4-4+2=2$.",
+   "barem": "3p: $x\\circ y=xy-(x+y)+2$ for $m=1$; 2p: $2\\circ2=2\\cdot2-(2+2)+2=2$",
+   "trap": "Using $m(m+1)=1$ instead of $2$ when $m=1$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x\\circ y=xy-m(x+y)+m(m+1)$, unde $m\\in(0,+\\infty)$.",
+   "statement": "Demonstrați că, dacă $2\\circ1=5$, atunci $2\\circ5=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$2\\circ1=2-3m+m(m+1)=m^2-2m+2$. Setting this to 5 gives $m^2-2m-3=0$, so $m=3$ (since $m>0$). Then $2\\circ5=10-7m+m(m+1)=10-21+12=1$.",
+   "barem": "3p: $2\\circ1=5\\Leftrightarrow2\\cdot1-m(2+1)+m(m+1)=5\\Leftrightarrow m^2-2m-3=0$, and $m>0$ gives $m=3$; 2p: $2\\circ5=10-21+12=1$",
+   "trap": "Taking $m=-1$ from $m^2-2m-3=0$, which is not allowed since $m\\in(0,+\\infty)$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x\\circ y=xy-m(x+y)+m(m+1)$, unde $m\\in(0,+\\infty)$.",
+   "statement": "Determinați numărul real $x$, știind că $\\left(mx^3\\right)\\circ\\left(-mx^2\\right)=m$, pentru orice $m\\in(0,+\\infty)$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$\\left(mx^3\\right)\\circ\\left(-mx^2\\right)=-m^2x^5-m\\left(mx^3-mx^2\\right)+m^2+m=m$. Dividing by $m^2>0$ and simplifying gives $x^5+x^3-x^2-1=0$, i.e. $\\left(x^2+1\\right)\\left(x^3-1\\right)=0$. Since $x^2+1>0$, $x^3=1$, so $x=1$.",
+   "barem": "2p: $-m^2x^5-m\\left(mx^3-mx^2\\right)+m^2+m=m\\Leftrightarrow m^2\\left(x^5+x^3-x^2-1\\right)=0$; 3p: $\\left(x^2+1\\right)\\left(x^3-1\\right)=0$, so $x=1$",
+   "trap": "Dropping the factor $m^2$ or the term $+m(m+1)$, which changes the polynomial in $x$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^4-2-4\\ln x$.",
+   "statement": "Arătați că $f'(x)=\\frac{4\\left(x^2+1\\right)(x+1)(x-1)}{x}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=4x^3-\\frac4x=\\frac{4x^4-4}{x}=\\frac{4\\left(x^4-1\\right)}{x}=\\frac{4\\left(x^2+1\\right)(x+1)(x-1)}{x}$, using $x^4-1=(x^2+1)(x^2-1)$.",
+   "barem": "3p: $f'(x)=4x^3-\\frac4x=\\frac{4x^4-4}{x}$; 2p: $=\\frac{4\\left(x^4-1\\right)}{x}=\\frac{4\\left(x^2+1\\right)(x+1)(x-1)}{x}$",
+   "trap": "Factoring $x^4-1$ as $(x^2-1)(x^2+1)$ and forgetting to split $x^2-1$ further into $(x+1)(x-1)$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^4-2-4\\ln x$.",
+   "statement": "Determinați intervalele de monotonie ale funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ descrescătoare pe } (0,1],\\ f \\text{ crescătoare pe } [1,+\\infty)",
+   "accepted": [],
+   "solution": "$f'(x)=0$ iff $x=1$ on $(0,+\\infty)$. On $(0,1)$, $f'(x)<0$, so $f$ is strictly decreasing on $(0,1]$. On $(1,+\\infty)$, $f'(x)>0$, so $f$ is strictly increasing on $[1,+\\infty)$.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=1$; 3p: $f'(x)\\le0$ on $(0,1]$, so $f$ is decreasing there, and $f'(x)\\ge0$ on $[1,+\\infty)$, so $f$ is increasing there",
+   "trap": "Giving the closed or open endpoints wrongly, or writing the sign of $f'$ on the wrong interval."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^4-2-4\\ln x$.",
+   "statement": "Demonstrați că ecuația $f(x)=0$ are exact două soluții distincte în intervalul $(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\lim_{x\\to0}f(x)=+\\infty$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$. The minimum of $f$ is $f(1)=1-2-0=-1<0$. Since $f$ is strictly decreasing on $(0,1]$ and strictly increasing on $[1,+\\infty)$, and it changes sign on each of these intervals, the equation $f(x)=0$ has exactly one solution in $(0,1)$ and exactly one in $(1,+\\infty)$.",
+   "barem": "2p: $\\lim_{x\\to0}f(x)=+\\infty$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: $f(1)=-1<0$ and strict monotonicity on each interval give exactly two solutions",
+   "trap": "Forgetting one of the two limits, which does not prove that $f$ changes sign on the interval $(0,1]$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1+\\frac{2x}{x^4+1}$.",
+   "statement": "Arătați că $\\int_0^1\\left(x^4+1\\right)f(x)\\,dx=\\frac{11}{5}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\left(x^4+1\\right)f(x)=x^4+1+2x$, so $\\int_0^1\\left(x^4+2x+1\\right)dx=\\left.\\left(\\frac{x^5}{5}+x^2+x\\right)\\right|_0^1=\\frac15+1+1=\\frac{11}{5}$.",
+   "barem": "3p: $\\int_0^1\\left(x^4+1+2x\\right)dx=\\left.\\left(\\frac{x^5}{5}+x+x^2\\right)\\right|_0^1$; 2p: $=\\frac15+1+1=\\frac{11}{5}$",
+   "trap": "Forgetting the term $2x$ after multiplying out $(x^4+1)f(x)$, or dropping the constant term $1$ from $f$."
+  },
+  "III.2b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1+\\frac{2x}{x^4+1}$.",
+   "statement": "Se consideră $F:\\mathbb{R}\\to\\mathbb{R}$ o primitivă a funcției $f$. Știind că graficul funcției $F$ are asimptotă oblică spre $+\\infty$, determinați panta acestei asimptote.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "For an oblique asymptote $y=mx+n$ at $+\\infty$, $m=\\lim_{x\\to+\\infty}\\frac{F(x)}{x}$. By L'Hopital, this equals $\\lim_{x\\to+\\infty}F'(x)=\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(1+\\frac{2x}{x^4+1}\\right)=1$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}\\frac{F(x)}{x}=\\lim_{x\\to+\\infty}\\frac{F'(x)}{x'}=\\lim_{x\\to+\\infty}f(x)=1$; 2p: the slope of the asymptote is 1",
+   "trap": "Taking the slope as $\\lim F(x)$ or as $\\lim f(x)$ without the L'Hopital step, or confusing the slope with the intercept."
+  },
+  "III.2c": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1+\\frac{2x}{x^4+1}$.",
+   "statement": "Se consideră funcția $G:\\mathbb{R}\\to\\mathbb{R}$, primitiva funcției $f$ pentru care $G(0)=0$. Arătați că $\\int_0^1xG(x)\\,dx=\\frac13+\\frac{\\pi}{8}-\\frac14\\ln2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$G(x)=\\int_0^x\\left(1+\\frac{2t}{t^4+1}\\right)dt=x+\\arctan\\left(x^2\\right)$, since $G(0)=0$. Then $\\int_0^1xG(x)\\,dx=\\int_0^1\\left(x^2+x\\arctan x^2\\right)dx$. The first part is $\\frac13$. For the second, integrate by parts with $u=\\arctan x^2$ and $dv=x\\,dx$: $\\left.\\frac{x^2}{2}\\arctan x^2\\right|_0^1-\\int_0^1\\frac{x^3}{x^4+1}\\,dx=\\frac{\\pi}{8}-\\frac14\\ln2$. Summing gives $\\frac13+\\frac{\\pi}{8}-\\frac14\\ln2$.",
+   "barem": "2p: $G(x)=x+\\arctan(x^2)$; 3p: $\\int_0^1xG(x)\\,dx=\\frac13+\\frac12\\cdot\\frac{\\pi}{4}-\\frac14\\ln(x^4+1)\\Big|_0^1=\\frac13+\\frac{\\pi}{8}-\\frac14\\ln2$ (integration by parts)",
+   "trap": "Forgetting the constant $\\frac{x^2}{2}\\arctan x^2$ term sign, or evaluating $\\ln(x^4+1)$ at 1 as $\\ln2$ with the factor $\\frac14$ dropped."
+  }
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "paper": "2016 August",
+ "no_barem": false,
+ "notes": "Varianta 2, Proba E. c) M_mate-info, 2016 (sesiunea august). Barem read in full (2 pages). Subject II.1c answer a in {0,2} checked by substitution: solution (-1/(a-1), 1/(a-1), 0) satisfies the system for a=0 and a=2.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați al treilea termen al progresiei aritmetice $(a_n)_{n\\ge1}$, știind că $a_1=2016$ și rația $r=2$.",
+   "kind": "answer",
+   "answer": "2020",
+   "accepted": [
+    "2020"
+   ],
+   "solution": "For an arithmetic progression, $a_n=a_1+(n-1)r$. So $a_3=a_1+2r=2016+2\\cdot2=2020$.",
+   "barem": "3p: a_3=2016+2·2; 2p: a_3=2020",
+   "trap": "Using $a_3=a_1+3r$ (off by one in the index), which gives $2022$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați numărul real $m$, știind că punctul $A(1,2)$ aparține graficului funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+m$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$A(1,2)$ lies on the graph, so $f(1)=2$. Then $1+m=2$, giving $m=1$.",
+   "barem": "3p: f(1)=2 so 1+m=2; 2p: m=1",
+   "trap": "Substituting the coordinates in the wrong order, using $f(2)=1$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{4x-6}=4^{3x-4}$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Write $4^{3x-4}=2^{2(3x-4)}=2^{6x-8}$. Equating exponents gives $4x-6=6x-8$, so $x=1$.",
+   "barem": "3p: 2^{4x-6}=(2^2)^{3x-4} <=> 4x-6=6x-8; 2p: x=1",
+   "trap": "Forgetting to square the base 2 in $4=2^2$, which leads to the wrong exponent $3x-4$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea $A=\\{1,2,3,\\ldots,40\\}$, acesta să conțină cifra $4$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{8}",
+   "accepted": [
+    "1/8",
+    "0.125"
+   ],
+   "solution": "$A$ has $40$ elements, so $40$ possible cases. The numbers containing the digit $4$ are $4,14,24,34,40$, which is $5$ favourable cases. Hence $p=\\frac{5}{40}=\\frac{1}{8}$.",
+   "barem": "1p: 40 possible cases; 2p: 5 favourable cases (4,14,24,34,40); 2p: p=5/40=1/8",
+   "trap": "Missing $40$ from the favourable list, or counting $44$ twice; the favourable set has exactly five numbers."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(4,5)$. Determinați ecuația dreptei $AB$.",
+   "kind": "answer",
+   "answer": "y=x+1",
+   "accepted": [
+    "y=x+1"
+   ],
+   "solution": "The line through $A(1,2)$ and $B(4,5)$ has slope $\\frac{5-2}{4-1}=1$. So $y-2=1\\cdot(x-1)$, i.e. $y=x+1$.",
+   "barem": "3p: y-2=((5-2)/(4-1))(x-1); 2p: y=x+1",
+   "trap": "Computing the slope as $\\frac{4-1}{5-2}$ (coordinates swapped), which gives the wrong line $y=3x-1$ style equations."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Dacă $x\\in\\left(0,\\frac{\\pi}{2}\\right)$ și $\\sin x=\\frac{4}{5}$, arătați că $\\sin 2x=\\frac{24}{25}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $x\\in(0,\\frac{\\pi}{2})$, $\\cos x>0$. From $\\cos^2x=1-\\sin^2x=\\frac{9}{25}$ we get $\\cos x=\\frac{3}{5}$. Then $\\sin 2x=2\\sin x\\cos x=2\\cdot\\frac{4}{5}\\cdot\\frac{3}{5}=\\frac{24}{25}$.",
+   "barem": "3p: cos x=sqrt(1-sin^2 x)=3/5; 2p: sin 2x=2 sin x cos x=24/25",
+   "trap": "Forgetting that $\\cos x$ is positive on $(0,\\frac{\\pi}{2})$ and keeping $\\pm\\frac{3}{5}$ without justification."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & a & 1 \\\\ a & 1 & -1 \\\\ 1 & 1 & -2 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+ay+z=1 \\\\ ax+y-z=-1 \\\\ x+y-2z=0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(0)\\right)=-2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & -1 \\\\ 1 & 1 & -2 \\end{pmatrix}$. Expanding, $\\det A(0)=1\\cdot(1\\cdot(-2)-(-1)\\cdot1)-0+1\\cdot(0\\cdot1-1\\cdot1)=-1-1=-2$.",
+   "barem": "2p: det A(0) written with the entries; 3p: =-2+0+0-1-(-1)-0=-2",
+   "trap": "Sign error in the term $-(-1)\\cdot1$ inside the expansion."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & a & 1 \\\\ a & 1 & -1 \\\\ 1 & 1 & -2 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+ay+z=1 \\\\ ax+y-z=-1 \\\\ x+y-2z=0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că matricea $A(a)$ este inversabilă, pentru orice număr real $a$, $a\\neq-1$ și $a\\neq1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expanding gives $\\det A(a)=2(a-1)(a+1)$. For $a\\neq-1$ and $a\\neq1$ this is nonzero, so $A(a)$ is invertible.",
+   "barem": "3p: det A(a)=2(a-1)(a+1); 2p: det A(a) != 0 for a != -1, a != 1, so A(a) is invertible",
+   "trap": "Expanding the determinant incorrectly so that the factorisation is wrong, or omitting the nonzero condition."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & a & 1 \\\\ a & 1 & -1 \\\\ 1 & 1 & -2 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+ay+z=1 \\\\ ax+y-z=-1 \\\\ x+y-2z=0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numerele întregi $a$, pentru care sistemul are soluție unică $(x_0,y_0,z_0)$, iar $x_0$, $y_0$ și $z_0$ sunt numere întregi.",
+   "kind": "answer",
+   "answer": "a\\in\\{0,2\\}",
+   "accepted": [
+    "0,2"
+   ],
+   "solution": "The system has a unique solution when $a\\neq\\pm1$, and then $(x_0,y_0,z_0)=\\left(-\\frac{1}{a-1},\\frac{1}{a-1},0\\right)$. For integer $x_0$ we need $a-1$ to divide $1$, so $a-1\\in\\{-1,1\\}$, i.e. $a\\in\\{0,2\\}$. Both satisfy $a\\neq\\pm1$.",
+   "barem": "3p: unique solution for a≠-1, a≠1, of the form (-1/(a-1), 1/(a-1), 0); 2p: a-1 divides 1, so a=0 or a=2",
+   "trap": "Forgetting to check $a\\neq\\pm1$ or missing the negative divisor $a-1=-1$, which gives $a=0$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=3xy+3x+3y+2$.",
+   "statement": "Arătați că $x\\circ y=3(x+1)(y+1)-1$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $3(x+1)(y+1)-1=3(xy+x+y+1)-1=3xy+3x+3y+2=x\\circ y$.",
+   "barem": "3p: x∘y=3xy+3x+3y+3-1; 2p: =3(x+1)(y+1)-1",
+   "trap": "Constant-term slip: $3\\cdot1-1=2$, so the constant must be $2$ not $3$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=3xy+3x+3y+2$. Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x+3$.",
+   "statement": "Demonstrați că $f(x\\circ y)=f(x)f(y)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By part a, $f(x\\circ y)=3(x\\circ y)+3=9(x+1)(y+1)$. Also $f(x)f(y)=(3x+3)(3y+3)=9(x+1)(y+1)$. The two sides are equal.",
+   "barem": "3p: f(x∘y)=3(x∘y)+3=9(x+1)(y+1); 2p: =(3x+3)(3y+3)=f(x)f(y)",
+   "trap": "Not using the identity from part a and trying to expand $x\\circ y$ directly with mistakes."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=3xy+3x+3y+2$. Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x+3$.",
+   "statement": "Determinați numerele reale $a$, pentru care $\\underbrace{a\\circ a\\circ\\ldots\\circ a}_{\\text{de 2016 ori } a}=3^{2015}-1$.",
+   "kind": "answer",
+   "answer": "a\\in\\{-2,0\\}",
+   "accepted": [
+    "-2,0"
+   ],
+   "solution": "By part b, $f(a^{\\circ 2016})=f(a)^{2016}$. Since $f(3^{2015}-1)=3^{2016}$, we get $f(a)^{2016}=3^{2016}$, so $f(a)=\\pm3$. Then $3a+3=3$ gives $a=0$, and $3a+3=-3$ gives $a=-2$.",
+   "barem": "3p: f(a^{∘2016})=f(3^{2015}-1)=3^{2016}, so (f(a))^{2016}=3^{2016} <=> f(a)=-3 or f(a)=3; 2p: a=-2 or a=0",
+   "trap": "Keeping only $f(a)=3$ and dropping the negative root $f(a)=-3$, which gives $a=-2$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{x+1}{x-1}$.",
+   "statement": "Arătați că $f'(x)=\\frac{1}{x+1}-\\frac{1}{x-1}$, $x\\in(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $f(x)=\\ln(x+1)-\\ln(x-1)$. Differentiate: $f'(x)=\\frac{1}{x+1}-\\frac{1}{x-1}$ for $x>1$.",
+   "barem": "2p: f(x)=ln(x+1)-ln(x-1) so f'(x)=(ln(x+1))'-(ln(x-1))'; 3p: =1/(x+1)-1/(x-1)",
+   "trap": "Using the quotient rule on $\\frac{x+1}{x-1}$ without simplifying, which is correct but lengthy and easy to get wrong."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{x+1}{x-1}$.",
+   "statement": "Demonstrați că funcția $f$ este convexă pe $(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $f''(x)=-\\frac{1}{(x+1)^2}+\\frac{1}{(x-1)^2}=\\frac{4x}{(x-1)^2(x+1)^2}$. For $x>1$ this is positive, so $f$ is convex on $(1,+\\infty)$.",
+   "barem": "2p: f''(x)=4x/((x-1)^2(x+1)^2); 3p: f''(x)>0 for all x in (1,+inf), so f is convex",
+   "trap": "Sign error in $f''$, which flips the convexity conclusion."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{x+1}{x-1}$.",
+   "statement": "Demonstrați că $\\lim_{n\\to+\\infty}\\left(f'(2)+f'(3)+f'(4)+\\ldots+f'(n)\\right)=-\\frac{3}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Using $f'(k)=\\frac{1}{k+1}-\\frac{1}{k-1}$, the sum telescopes: $\\sum_{k=2}^{n}f'(k)=\\left(-1-\\frac12+\\frac1n+\\frac1{n+1}\\right)$. As $n\\to+\\infty$ this tends to $-1-\\frac12=-\\frac32$.",
+   "barem": "3p: telescoping sum (1/3-1/1)+(1/4-1/2)+...+(1/(n+1)-1/(n-1)) = -1-1/2+1/n+1/(n+1); 2p: limit = -3/2",
+   "trap": "Missing the two terms that do not cancel: $-1$ and $-\\frac{1}{2}$ at the start of the sum."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\sqrt{x}+\\frac{1}{\\sqrt{x}}$.",
+   "statement": "Arătați că $\\int_1^2\\sqrt{x}\\,f(x)\\,dx=\\frac{5}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $\\sqrt{x}\\,f(x)=\\sqrt{x}\\cdot\\sqrt{x}+\\sqrt{x}\\cdot\\frac{1}{\\sqrt{x}}=x+1$, the integral is $\\int_1^2(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_1^2=4-\\frac{3}{2}=\\frac{5}{2}$.",
+   "barem": "3p: integrand simplifies to x+1, primitive x^2/2+x evaluated; 2p: =4-3/2=5/2",
+   "trap": "Not simplifying $\\sqrt{x}\\cdot\\frac{1}{\\sqrt{x}}$ to $1$ and integrating the wrong expression."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\sqrt{x}+\\frac{1}{\\sqrt{x}}$.",
+   "statement": "Arătați că $\\int_1^{e^2}\\left(f(x)-\\sqrt{x}\\right)\\ln x\\,dx=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The integrand is $\\frac{1}{\\sqrt{x}}\\ln x$. Integrate by parts with $u=\\ln x$ and $dv=\\frac{dx}{\\sqrt{x}}$, so $v=2\\sqrt{x}$: $\\int_1^{e^2}\\frac{\\ln x}{\\sqrt{x}}dx=\\left.2\\sqrt{x}\\ln x\\right|_1^{e^2}-\\int_1^{e^2}\\frac{2}{\\sqrt{x}}dx=4e-4e+4=4$.",
+   "barem": "3p: integration by parts giving 2√x ln x |_1^{e^2} - 2∫1/√x dx; 2p: =4e-4e+4=4",
+   "trap": "Choosing the wrong factor as $u$ or forgetting the constant $-2\\sqrt{x}$ bracket in the second integral."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\sqrt{x}+\\frac{1}{\\sqrt{x}}$.",
+   "statement": "Determinați numărul real $a$, $a>1$, știind că volumul corpului obținut prin rotația în jurul axei $Ox$ a graficului funcției $g:[1,a]\\to\\mathbb{R}$, $g(x)=f(x)$, este egal cu $\\pi\\left(\\ln a+\\frac{7}{2}\\right)$.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "The volume is $V=\\pi\\int_1^a\\left(x+2+\\frac{1}{x}\\right)dx=\\pi\\left(\\frac{a^2}{2}+2a+\\ln a-\\frac{5}{2}\\right)$. Setting this equal to $\\pi\\left(\\ln a+\\frac{7}{2}\\right)$ gives $\\frac{a^2}{2}+2a-6=0$, i.e. $a^2+4a-12=0$. With $a>1$, $a=2$.",
+   "barem": "3p: V=π∫_1^a(x+2+1/x)dx=π(a^2/2+2a+ln a-5/2); 2p: a^2+4a-12=0, with a>1 gives a=2",
+   "trap": "Expanding $g^2$ incorrectly; $(\\sqrt{x}+\\frac{1}{\\sqrt{x}})^2=x+2+\\frac{1}{x}$ has the cross term $2$."
+  }
+ }
+}

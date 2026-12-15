@@ -1,0 +1,231 @@
+{
+ "paper": "2012 Model",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați numărul elementelor mulțimii $A=\\left\\{x\\in\\mathbb{Z}\\,\\big|\\,|x+1|\\leq24\\right\\}$.",
+   "kind": "answer",
+   "answer": "49",
+   "accepted": [
+    "49"
+   ],
+   "solution": "$|x+1|\\leq24$ means $-24\\leq x+1\\leq24$, so $-25\\leq x\\leq23$. The integers in this range are $23-(-25)+1=49$ in number.",
+   "barem": "2p: $-24\\leq x+1\\leq24$; 1p: $-25\\leq x\\leq23$; 2p: $\\operatorname{card}A=49$",
+   "trap": "Using the wrong endpoints, e.g. $-24\\leq x\\leq 24$ with a count of $49$ by accident"
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați coordonatele punctelor de intersecție a dreptei $y=2x-1$ cu parabola $y=2x^2-3x+1$.",
+   "kind": "answer",
+   "answer": "(2,3),\\ \\left(\\frac{1}{2},0\\right)",
+   "accepted": [
+    "(2,3),(1/2,0)",
+    "(1/2,0),(2,3)"
+   ],
+   "solution": "Equate $2x-1=2x^2-3x+1$, giving $2x^2-5x+2=0$, so $x=2$ or $x=\\frac{1}{2}$. Then $y=2x-1$ gives $y=3$ at $x=2$ and $y=0$ at $x=\\frac{1}{2}$.",
+   "barem": "1p: $2x-1=2x^2-3x+1$; 2p: $x_1=2$, $x_2=\\frac{1}{2}$; 2p: punctele $(2,3)$ și $\\left(\\frac{1}{2},0\\right)$",
+   "trap": "Pairing the $x$-values with the wrong $y$-values"
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați, în mulțimea numerelor reale, ecuația $\\sqrt[3]{1+7x}=1+x$.",
+   "kind": "answer",
+   "answer": "x\\in\\{0,1,-4\\}",
+   "accepted": [
+    "0,1,-4",
+    "-4,0,1"
+   ],
+   "solution": "Cube both sides: $1+7x=(1+x)^3=1+3x+3x^2+x^3$. This gives $x^3+3x^2-4x=0$, i.e. $x(x^2+3x-4)=0$. So $x\\in\\{0,1,-4\\}$.",
+   "barem": "1p: $1+7x=(1+x)^3$; 1p: $x(x^2+3x-4)=0$; 3p: $x_1=0$, $x_2=1$, $x_3=-4$",
+   "trap": "Forgetting one of the three roots, or not expanding $(1+x)^3$ fully"
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul de submulțimi cu $3$ elemente ale mulțimii $A=\\{1,2,\\dots,10\\}$, submulțimi care conțin exact $2$ numere impare.",
+   "kind": "answer",
+   "answer": "50",
+   "accepted": [
+    "50"
+   ],
+   "solution": "$A$ has $5$ odd and $5$ even numbers. Choose $2$ odd numbers in $C_5^2=10$ ways and $1$ even number in $5$ ways, giving $10\\cdot5=50$ subsets.",
+   "barem": "2p: alegem 2 numere impare din cele 5 în $C_5^2=10$ moduri; 1p: alegem un număr par din cele 5 în 5 moduri; 2p: sunt 50 de submulțimi",
+   "trap": "Using $C_{10}^3$ or forgetting to multiply the two independent choices"
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Determinați ecuația mediatoarei segmentului $[AB]$, unde $A(1,-2)$ și $B(3,4)$.",
+   "kind": "answer",
+   "answer": "y=-\\frac{1}{3}x+\\frac{5}{3}",
+   "accepted": [
+    "y=-(1/3)x+5/3",
+    "x+3y-5=0"
+   ],
+   "solution": "The midpoint of $[AB]$ is $(2,1)$. The slope of $AB$ is $\\frac{4-(-2)}{3-1}=3$, so the perpendicular bisector has slope $-\\frac{1}{3}$. Then $y-1=-\\frac{1}{3}(x-2)$, which gives $y=-\\frac{1}{3}x+\\frac{5}{3}$.",
+   "barem": "1p: mijlocul segmentului $(2,1)$; 2p: panta $-\\frac{1}{3}$; 2p: ecuația $y=-\\frac{1}{3}x+\\frac{5}{3}$",
+   "trap": "Using the slope of $AB$ instead of its negative reciprocal"
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Știind că $x\\in\\left(0,\\frac{\\pi}{2}\\right)$ și $\\cos 2x=\\frac{1}{3}$, calculați $\\sin x$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{\\sqrt{3}}",
+   "accepted": [
+    "1/sqrt(3)",
+    "sqrt(3)/3"
+   ],
+   "solution": "$\\cos 2x=1-2\\sin^2x=\\frac{1}{3}$, so $\\sin^2x=\\frac{1}{3}$ and $\\sin x=\\pm\\frac{1}{\\sqrt{3}}$. Since $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, $\\sin x>0$, so $\\sin x=\\frac{1}{\\sqrt{3}}$.",
+   "barem": "2p: $\\cos 2x=1-2\\sin^2x=\\frac{1}{3}$; 2p: $\\sin x=\\pm\\frac{1}{\\sqrt{3}}$; 1p: $x\\in\\left(0,\\frac{\\pi}{2}\\right)\\Rightarrow\\sin x=\\frac{1}{\\sqrt{3}}$",
+   "trap": "Keeping the negative root $-\\frac{1}{\\sqrt{3}}$ and ignoring the interval"
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases}x+my+m^2z=0\\\\mx+m^2y+z=0\\\\m^2x+y+mz=0\\end{cases}$, unde $m\\in\\mathbb{R}$.",
+   "statement": "Determinați valorile lui $m$ pentru care determinantul matricei sistemului este nul.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "The determinant of $\\begin{pmatrix}1&m&m^2\\\\m&m^2&1\\\\m^2&1&m\\end{pmatrix}$ is $\\Delta=-(m^3-1)^2$. It vanishes iff $m^3=1$, which over $\\mathbb{R}$ gives $m=1$.",
+   "barem": "3p: $\\Delta=-(m^3-1)^2$; 2p: finalizare $m=1$",
+   "trap": "Expanding the determinant with a sign error or missing the square"
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases}x+my+m^2z=0\\\\mx+m^2y+z=0\\\\m^2x+y+mz=0\\end{cases}$, unde $m\\in\\mathbb{R}$.",
+   "statement": "Arătați că, pentru nicio valoare a lui $m$, sistemul nu are o soluție $(x_0,y_0,z_0)$ cu $x_0,y_0,z_0$ numere reale strict pozitive.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "A nonzero solution exists only if $\\Delta=0$, so $m=1$ by part a). For $m=1$ all three equations become $x+y+z=0$. A solution with $x,y,z$ all strictly positive would give $x+y+z>0$, a contradiction. So no such solution exists for any $m$.",
+   "barem": "2p: soluție nenulă $\\Rightarrow\\Delta=0$; 1p: pentru $m=1$ sistemul se reduce la $x+y+z=0$; 2p: această ecuație nu are soluții cu toate componentele strict pozitive",
+   "trap": "Checking only the value $m=1$ and forgetting to argue that no other $m$ can work"
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases}x+my+m^2z=0\\\\mx+m^2y+z=0\\\\m^2x+y+mz=0\\end{cases}$, unde $m\\in\\mathbb{R}$.",
+   "statement": "Arătați că rangul matricei sistemului este diferit de $2$, oricare ar fi $m\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=1$ all entries of the matrix are $1$, so its rank is $1$. For $m\\neq1$, $\\Delta\\neq0$, so the matrix is invertible and its rank is $3$. In both cases the rank is not $2$.",
+   "barem": "2p: pentru $m=1$, rangul este $1$; 3p: pentru $m\\neq1$, rangul este $3$",
+   "trap": "Assuming the rank is $2$ for some values of $m$ without checking"
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{R}$ se definește legea de compoziție $x*y=\\frac{1}{2}(x+y-xy+1)$.",
+   "statement": "Verificați dacă legea de compoziție „$*$” este asociativă.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $u=x-1$, $v=y-1$, $w=z-1$. Then $(x*y)-1=-\\frac{1}{2}(x-1)(y-1)$, so both $(x*y)*z$ and $x*(y*z)$ equal $\\frac{1}{4}(x-1)(y-1)(z-1)+1$. Hence the law is associative.",
+   "barem": "4p: $(x*y)*z=x*(y*z)=\\frac{1}{4}(x-1)(y-1)(z-1)+1$; 1p: finalizare, legea este asociativă",
+   "trap": "Checking associativity on a few numbers only instead of symbolically"
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{R}$ se definește legea de compoziție $x*y=\\frac{1}{2}(x+y-xy+1)$.",
+   "statement": "Arătați că legea de compoziție „$*$” admite element neutru.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We need $e$ with $x*e=e*x=x$ for all $x$. Since the law is commutative, $x*e=x$ gives $x+e-xe+1=2x$, i.e. $(e+1)(x-1)=0$ for all $x$. So $e=-1$. Check: $(-1)*x=\\frac{1}{2}(-1+x+x+1)=x$.",
+   "barem": "1p: condiția $e*x=x*e=x$; 3p: $x*e=x\\Leftrightarrow (e+1)(x-1)=0$, deci $e=-1$; 1p: verificarea $(-1)*x=x$",
+   "trap": "Solving for $e$ at a single value of $x$ instead of for all $x$"
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{R}$ se definește legea de compoziție $x*y=\\frac{1}{2}(x+y-xy+1)$.",
+   "statement": "Rezolvați ecuația $x*x*x=3$.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Using $u=x-1$, $x*x*x-1=\\frac{1}{4}(x-1)^3$. So $x*x*x=3$ gives $(x-1)^3=8$, i.e. $x-1=2$, so $x=3$. Equivalently $\\frac{1}{4}(x^3-3x^2+3x+3)=3$ factors as $(x-3)(x^2+3)=0$.",
+   "barem": "2p: $x*x*x=\\frac{x^3-3x^2+3x+3}{4}$; 3p: ecuația este echivalentă cu $(x-3)(x^2+3)=0$, deci $x=3$",
+   "trap": "Leaving the cubic unsolved after computing $x*x*x$, or missing that $x^2+3>0$"
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3-3x+2$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{f(x)}{f(-x)}$.",
+   "kind": "answer",
+   "answer": "-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$f(-x)=-x^3+3x+2$. Dividing by $x^3$, $\\frac{f(x)}{f(-x)}=\\frac{1-\\frac{3}{x^2}+\\frac{2}{x^3}}{-1+\\frac{3}{x^2}+\\frac{2}{x^3}}\\to-1$.",
+   "barem": "2p: $f(-x)=-x^3+3x+2$; 3p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{f(-x)}=-1$",
+   "trap": "Getting the sign wrong when computing $f(-x)$, which turns $-1$ into $+1$"
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3-3x+2$.",
+   "statement": "Demonstrați că funcția $f$ este descrescătoare pe intervalul $[-1,1]$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=3x^2-3=3(x^2-1)$. For $x\\in[-1,1]$, $x^2\\leq1$, so $f'(x)\\leq0$. Hence $f$ is decreasing on $[-1,1]$.",
+   "barem": "2p: $f'(x)=3x^2-3$; 3p: $f'(x)\\leq0$ pentru orice $x\\in[-1,1]$, deci $f$ este descrescătoare pe $[-1,1]$",
+   "trap": "Checking the sign of $f'$ outside $[-1,1]$, where it is positive"
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3-3x+2$.",
+   "statement": "Determinați $m\\in\\mathbb{R}$ pentru care ecuația $f(x)=m$ are trei soluții reale distincte.",
+   "kind": "answer",
+   "answer": "m\\in(0,4)",
+   "accepted": [
+    "(0,4)"
+   ],
+   "solution": "$f(1)=0$ is a local minimum and $f(-1)=4$ is a local maximum. Since $f(x)\\to\\pm\\infty$ as $x\\to\\pm\\infty$, the equation $f(x)=m$ has three distinct real roots iff $0<m<4$.",
+   "barem": "2p: $f(1)=0$, $f(-1)=4$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, $\\lim_{x\\to-\\infty}f(x)=-\\infty$; 3p: $m\\in(0,4)$",
+   "trap": "Including the endpoints $m=0$ and $m=4$, where the equation has only two distinct roots"
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră șirul $(I_n)_{n\\geq1}$, $I_n=\\int_0^1(1-x^2)^n\\,dx$.",
+   "statement": "Calculați $I_2$.",
+   "kind": "answer",
+   "answer": "\\frac{8}{15}",
+   "accepted": [
+    "8/15"
+   ],
+   "solution": "$I_2=\\int_0^1(1-2x^2+x^4)\\,dx=\\left.\\left(x-\\frac{2x^3}{3}+\\frac{x^5}{5}\\right)\\right|_0^1=1-\\frac{2}{3}+\\frac{1}{5}=\\frac{8}{15}$.",
+   "barem": "1p: $I_2=\\int_0^1 dx-2\\int_0^1x^2\\,dx+\\int_0^1x^4\\,dx$; 3p: $\\left.\\left(x-\\frac{2x^3}{3}+\\frac{x^5}{5}\\right)\\right|_0^1$; 1p: $\\frac{8}{15}$",
+   "trap": "Expanding $(1-x^2)^2$ incorrectly as $1-x^4$"
+  },
+  "III.2b": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră șirul $(I_n)_{n\\geq1}$, $I_n=\\int_0^1(1-x^2)^n\\,dx$.",
+   "statement": "Demonstrați că șirul $(I_n)_{n\\geq1}$ este convergent.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$I_n-I_{n+1}=\\int_0^1x^2(1-x^2)^n\\,dx\\geq0$, since the integrand is nonnegative on $[0,1]$. So $(I_n)$ is decreasing. Also $I_n\\geq0$, so it is bounded below. A decreasing sequence bounded below converges.",
+   "barem": "3p: $I_n-I_{n+1}=\\int_0^1x^2(1-x^2)^n\\,dx\\geq0$, deci șirul este descrescător; 1p: $I_n\\geq0$, deci șirul este mărginit inferior; 1p: finalizare, șirul este convergent",
+   "trap": "Claiming convergence from monotonicity alone without the lower bound"
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră șirul $(I_n)_{n\\geq1}$, $I_n=\\int_0^1(1-x^2)^n\\,dx$.",
+   "statement": "Demonstrați că $(2n+1)I_n=2nI_{n-1}$, pentru orice $n\\geq2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=(1-x^2)^n$, $dv=dx$: $I_n=\\left.x(1-x^2)^n\\right|_0^1+2n\\int_0^1x^2(1-x^2)^{n-1}\\,dx$. Since $x^2(1-x^2)^{n-1}=(1-x^2)^{n-1}-(1-x^2)^n$, this is $2n\\left(I_{n-1}-I_n\\right)$. So $I_n=2nI_{n-1}-2nI_n$, i.e. $(2n+1)I_n=2nI_{n-1}$.",
+   "barem": "2p: integrare prin părți $I_n=\\left.x(1-x^2)^n\\right|_0^1-n\\int_0^1x(1-x^2)^{n-1}(-2x)\\,dx$; 1p: $=-2n\\int_0^1\\left[(1-x^2)-1\\right](1-x^2)^{n-1}\\,dx$; 2p: $=-2nI_n+2nI_{n-1}$, deci $(2n+1)I_n=2nI_{n-1}$",
+   "trap": "Dropping the factor $-2x$ from the derivative of $(1-x^2)^n$"
+  }
+ }
+}

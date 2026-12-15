@@ -1,0 +1,95 @@
+{
+ "paper": "2015 August reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "Rația este $r=a_2-a_1$. Înlocuind $a_2=2015$ și $a_1=1$ obținem $r=2015-1=2014$.",
+   "trap_ro": "Confuzia dintre rație și al doilea termen, sau scăderea în ordinea greșită.",
+   "barem_ro": "3p: $r=a_2-a_1=2015-1$; 2p: $r=2014$"
+  },
+  "I.2": {
+   "solution_ro": "Funcția $f(x)=x+1$ este strict crescătoare, deci maximul pe $[1,4]$ se atinge în $x=4$. Avem $f(4)=4+1=5$.",
+   "trap_ro": "Calculul lui $f(1)$ sau $f(4)$ fără justificarea monotoniei; alegerea capătului greșit.",
+   "barem_ro": "3p: valoarea maximă este $f(4)$; 2p: $f(4)=4+1=5$"
+  },
+  "I.3": {
+   "solution_ro": "Ecuația echivalentă este $x^2-8x=9$, adică $x^2-8x-9=0$. Rădăcinile sunt $x_1=-1$ și $x_2=9$. Ambele verifică condiția $x^2-8x>0$, deci sunt soluții.",
+   "trap_ro": "Uitarea verificării condiției de existență a logaritmului (domeniul $x^2-8x>0$).",
+   "barem_ro": "3p: $x^2-8x=9 \\Leftrightarrow x^2-8x-9=0$; 2p: $x_1=-1$, $x_2=9$ care verifică ecuația"
+  },
+  "I.4": {
+   "solution_ro": "Prima cifră are 4 alegeri, a doua are 3 (diferită de prima), a treia are 2. Total $4\\cdot 3\\cdot 2=24$ de numere.",
+   "trap_ro": "Contarea cu repetiție ($4^3=64$) sau formula combinărilor $C_4^3$ fără ordine.",
+   "barem_ro": "2p: prima cifră are 4 moduri, a doua are 3; 3p: a treia are 2 moduri, deci $4\\cdot 3\\cdot 2=24$"
+  },
+  "I.5": {
+   "solution_ro": "În paralelogramul $ABCD$ diagonalele se înjumătățesc, deci $x_A+x_C=x_B+x_D$ și $y_A+y_C=y_B+y_D$. Avem $3+4=6+x_D$, deci $x_D=1$, și $3+0=3+y_D$, deci $y_D=0$.",
+   "trap_ro": "Folosirea condiției $\\overrightarrow{AB}=\\overrightarrow{DC}$ cu ordinea vârfurilor inversată.",
+   "barem_ro": "3p: $x_A+x_C=x_B+x_D \\Rightarrow x_D=1$; 2p: $y_A+y_C=y_B+y_D \\Rightarrow y_D=0$"
+  },
+  "I.6": {
+   "solution_ro": "Din $A=\\pi-B-C=\\frac{\\pi}{2}$ rezultă $\\sin A=1$. Teorema sinusurilor: $\\frac{BC}{\\sin A}=\\frac{AB}{\\sin C}$, deci $BC=\\frac{1}{1/2}=2$.",
+   "trap_ro": "Aplicarea teoremei sinusurilor cu unghiul greșit la numărător (de exemplu $\\sin B$ în loc de $\\sin A$).",
+   "barem_ro": "2p: $A=\\frac{\\pi}{2}$; 3p: $BC=2$ (teorema sinusurilor)"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=1$ matricea $A(1)=\\begin{pmatrix} 1 & 1 & 2 \\\\ 0 & 1 & 3 \\\\ 0 & 0 & 1 \\end{pmatrix}$ este triunghiulară superior. Determinantul este produsul elementelor de pe diagonală: $1\\cdot 1\\cdot 1=1$.",
+   "trap_ro": "Înlocuirea greșită a lui $a=1$ în a doua coloană sau în elementul $a+1$.",
+   "barem_ro": "2p: dezvoltarea determinantului $A(1)$; 3p: $=1+0+0-0-0-0=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculând $A^2(a)$ și $2A(a)$ și făcând combinația cerută se obține matricea $\\begin{pmatrix} 0 & 0 & a^2+2a \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. Ea este nulă dacă și numai dacă $a^2+2a=0$, adică $a\\in\\{-2,0\\}$.",
+   "trap_ro": "Pierderea uneia dintre cele două soluții sau erori la calculul elementului $(1,3)$ din $A^2(a)$.",
+   "barem_ro": "2p: calculul $A^2(a)$ și $2A(a)$; 1p: matricea $A^2(a)-2A(a)+I_3$; 2p: $a^2+2a=0$, $a_1=-2$ și $a_2=0$"
+  },
+  "II.1c": {
+   "solution_ro": "Elementele lui $A(a)$ sunt liniare în $a$, deci $A(x)+A(y)=2A\\left(\\frac{x+y}{2}\\right)$. Grupăm termenii: $A(2)+A(100)=2A(51)$, $A(4)+A(98)=2A(51)$, ..., $A(50)+A(52)=2A(51)$. Sunt 25 de perechi, deci suma este $25\\cdot 2A(51)=50A(51)$.",
+   "trap_ro": "Numărarea greșită a perechilor (sunt 25, nu 50).",
+   "barem_ro": "3p: gruparea $A(2)+A(100)=2A(51)$, $A(4)+A(98)=2A(51)$, ...; 2p: suma $25\\cdot 2A(51)=50A(51)$"
+  },
+  "II.2a": {
+   "solution_ro": "Înlocuim $X=0$ în $f$: $f(0)=0^3-4\\cdot 0^2+m\\cdot 0+2=2$.",
+   "trap_ro": "Confuzie între $f(0)$ și termenul liber sau erori de semn.",
+   "barem_ro": "3p: $f(0)=0^3-4\\cdot 0^2+m\\cdot 0+2$; 2p: $=2$"
+  },
+  "II.2b": {
+   "solution_ro": "Din relațiile lui Viète, $x_1+x_2+x_3=4$. Cu $x_1=x_2+x_3$ rezultă $x_1=2$. Atunci $f(2)=0$, adică $8-16+2m+2=0$, deci $m=3$.",
+   "trap_ro": "Folosirea relației $x_1=x_2+x_3$ fără a calcula $x_1$ prin suma rădăcinilor.",
+   "barem_ro": "2p: $x_1+x_2+x_3=4$ și $x_1=2$; 3p: $f(2)=0 \\Leftrightarrow 2m-6=0 \\Rightarrow m=3$"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru $m=8$, Viète dă $x_1+x_2+x_3=4$ și $x_1x_2+x_1x_3+x_2x_3=8$. Atunci $x_1^2+x_2^2+x_3^2=16-16=0$. Dacă toate rădăcinile ar fi reale, ar rezulta $x_1=x_2=x_3=0$, ceea ce contrazice $f(0)=2$.",
+   "trap_ro": "Presupunerea că toate rădăcinile sunt reale fără a folosi suma pătratelor, sau uitarea contradicției finale.",
+   "barem_ro": "2p: relațiile lui Viète pentru $m=8$; 3p: $\\sum x_i^2=0$, deci $x_1=x_2=x_3=0$, contradicție cu $f(0)=2$"
+  },
+  "III.1a": {
+   "solution_ro": "Derivata produsului: $f'(x)=e^x(x^2-6x+9)+e^x(2x-6)=e^x(x^2-6x+9+2x-6)=e^x(x^2-4x+3)$.",
+   "trap_ro": "Uitarea termenului $e^x$ din derivata produsului sau eroare la derivata lui $x^2-6x+9$.",
+   "barem_ro": "3p: $f'(x)=e^x(x^2-6x+9)+e^x(2x-6)$; 2p: $=e^x(x^2-4x+3)$"
+  },
+  "III.1b": {
+   "solution_ro": "Din $f'(x)=e^x(x-1)(x-3)$ rezolvăm $f'(x)=0$ pentru $x_1=1$ și $x_2=3$. Semnul lui $f'$ este $+$ pe $(-\\infty,1]$, $-$ pe $[1,3]$ și $+$ pe $[3,+\\infty)$. Deci $f$ crește pe $(-\\infty,1]$ și pe $[3,+\\infty)$ și scade pe $[1,3]$.",
+   "trap_ro": "Scrierea semnului lui $f'$ fără factorul $e^x>0$ sau închiderea greșită a intervalelor.",
+   "barem_ro": "2p: $f'(x)=0 \\Leftrightarrow x_1=1$ și $x_2=3$; 1p+1p+1p+1p: semnul lui $f'$ și concluziile de monotonie pe cele trei intervale"
+  },
+  "III.1c": {
+   "solution_ro": "Observăm că $f(x)=e^x(x-3)^2$. Din monotonia de la punctul b), pe $(-\\infty,3]$ maximul este în $x=1$, deci $f(x)\\leq f(1)=e\\cdot 4=4e$ pentru orice $x\\in(-\\infty,3]$.",
+   "trap_ro": "Neindicarea că $x=1$ este punctul de maxim pe intervalul $(-\\infty,3]$.",
+   "barem_ro": "3p: $f(x)\\leq f(1)$ pentru orice $x\\in(-\\infty,3]$; 2p: $f(1)=4e$, deci $e^x(x-3)^2\\leq 4e$"
+  },
+  "III.2a": {
+   "solution_ro": "$I_1=\\int_0^1(1-x^3)\\,dx=\\left(x-\\frac{x^4}{4}\\right)\\Big|_0^1=1-\\frac{1}{4}=\\frac{3}{4}$.",
+   "trap_ro": "Greșeală la primitiva lui $x^3$ (trebuie $\\frac{x^4}{4}$).",
+   "barem_ro": "3p: primitiva $x-\\frac{x^4}{4}$ și evaluarea; 2p: $1-\\frac{1}{4}=\\frac{3}{4}$"
+  },
+  "III.2b": {
+   "solution_ro": "Scriem $I_{n+1}-I_n=\\int_0^1(-x^3)(1-x^3)^n\\,dx$. Pe $[0,1]$ avem $-x^3\\leq 0$ și $(1-x^3)^n\\geq 0$, deci integrandul este negativ și $I_{n+1}-I_n\\leq 0$.",
+   "trap_ro": "Lipsa justificării semnului integrandului pe $[0,1]$.",
+   "barem_ro": "2p: $I_{n+1}-I_n=\\int_0^1(-x^3)(1-x^3)^n\\,dx$; 3p: semnul integrandului pe $[0,1]$ și concluzia"
+  },
+  "III.2c": {
+   "solution_ro": "Integrăm prin părți cu $u=(1-x^3)^{n+1}$ și $dv=dx$: $I_{n+1}=\\left.x(1-x^3)^{n+1}\\right|_0^1+3(n+1)\\int_0^1 x^3(1-x^3)^n\\,dx$. Scriind $x^3=1-(1-x^3)$ obținem $I_{n+1}=3(n+1)(I_n-I_{n+1})$, deci $I_{n+1}(3n+4)=3(n+1)I_n$.",
+   "trap_ro": "Semnul greșit în derivata lui $(1-x^3)^{n+1}$ sau uitarea termenului de bord.",
+   "barem_ro": "2p: integrare prin părți; 3p: $I_{n+1}=3(n+1)(I_n-I_{n+1})$ și concluzia $I_{n+1}=\\frac{3(n+1)}{3n+4}I_n$"
+  }
+ }
+}

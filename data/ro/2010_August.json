@@ -1,0 +1,95 @@
+{
+ "paper": "2010 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Scriem ambele numere ca radicali de ordinul trei: $2\\sqrt[3]{6}=\\sqrt[3]{8\\cdot6}=\\sqrt[3]{48}$ și $3\\sqrt[3]{3}=\\sqrt[3]{27\\cdot3}=\\sqrt[3]{81}$. Deoarece $48<81$, obținem $2\\sqrt[3]{6}<3\\sqrt[3]{3}$. Deci $3\\sqrt[3]{3}$ este mai mare.",
+   "trap_ro": "Compararea directă a lui $6$ cu $3$ fără a aduce ambele numere sub același radical.",
+   "barem_ro": "2p: $2\\sqrt[3]{6}=\\sqrt[3]{48}$; 2p: $3\\sqrt[3]{3}=\\sqrt[3]{81}$; 1p: $2\\sqrt[3]{6}<3\\sqrt[3]{3}$"
+  },
+  "I.2": {
+   "solution_ro": "$|x|\\geq 0$ pentru orice $x$, deci $\\operatorname{Im} f\\subset[0,+\\infty)$. Reciproc, pentru $y\\geq 0$, $x=y$ dă $f(y)=y$, deci $[0,+\\infty)\\subset\\operatorname{Im} f$. Prin urmare $\\operatorname{Im} f=[0,+\\infty)$.",
+   "trap_ro": "Scrierea intervalului deschis $(0,+\\infty)$ și uitarea faptului că $0$ este atins.",
+   "barem_ro": "2p: $|x|\\geq 0$, deci $\\operatorname{Im} f\\subset[0,+\\infty)$; 2p: pentru $x\\geq 0$, $f(x)=x$, deci $[0,+\\infty)\\subset\\operatorname{Im} f$; 1p: $\\operatorname{Im} f=[0,+\\infty)$"
+  },
+  "I.3": {
+   "solution_ro": "Două rădăcini reale egale înseamnă $\\Delta=0$. Aici $\\Delta=1-4m^2$, deci $1-4m^2=0$, adică $m^2=\\frac14$, de unde $m=\\pm\\frac{1}{2}$.",
+   "trap_ro": "Folosirea lui $\\Delta\\geq 0$ (două rădăcini distincte) în loc de $\\Delta=0$.",
+   "barem_ro": "2p: $\\Delta=1-4m^2$; 1p: $\\Delta=0$ pentru soluții egale; 2p: $m=\\pm\\frac{1}{2}$"
+  },
+  "I.4": {
+   "solution_ro": "Termenul general este $T_{k+1}=\\binom{41}{k}\\left(\\sqrt[4]{2}\\right)^k=\\binom{41}{k}2^{k/4}$, pentru $k=0,\\dots,41$. Este rațional dacă și numai dacă $4\\mid k$. Valorile $k=0,4,8,\\dots,40$ dau $11$ valori, deci există $11$ termeni raționali.",
+   "trap_ro": "Numărarea greșită a multiplilor lui 4 din $\\{0,\\dots,41\\}$ (sunt 11, inclusiv $k=0$ și $k=40$).",
+   "barem_ro": "2p: termenul general $T_{k+1}=\\binom{41}{k}\\,2^{k/4}$; 1p: $T_{k+1}\\in\\mathbb{Q}\\Leftrightarrow 4\\mid k$; 2p: $11$ termeni raționali"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $AB$: $m_{AB}=\\frac{3-1}{-2-2}=-\\frac{1}{2}$. Panta dreptei $CD$: $m_{CD}=\\frac{a+3}{4-1}=\\frac{a+3}{3}$. Paralelismul înseamnă $m_{AB}=m_{CD}$, deci $\\frac{a+3}{3}=-\\frac{1}{2}$, de unde $a+3=-\\frac{3}{2}$ și $a=-\\frac{9}{2}$.",
+   "trap_ro": "Eroare de semn în $m_{AB}$ (panta este negativă) sau folosirea diferențelor $\\Delta x$ și $\\Delta y$ în ordinea greșită.",
+   "barem_ro": "1p: $m_{AB}=m_{CD}$; 2p: $m_{AB}=-\\frac{1}{2}$ și $m_{CD}=\\frac{a+3}{3}$; 2p: $a=-\\frac{9}{2}$"
+  },
+  "I.6": {
+   "solution_ro": "Verificăm fiecare element al lui $A$: $x=0$ dă $0+1=1$ (soluție); $x=\\frac{\\pi}{2}$ dă $1+0=1$ (soluție); $x=\\frac{\\pi}{6}$ dă $\\frac{1}{8}+\\frac{3\\sqrt{3}}{8}\\neq 1$; $x=\\pi$ dă $-1$; $x=\\frac{3\\pi}{2}$ dă $-1$. Deci 2 din cele 5 elemente sunt soluții, iar $P=\\frac{2}{5}$.",
+   "trap_ro": "Considerarea lui $\\frac{\\pi}{6}$ ca soluție sau numărarea lui $x=\\pi$ și $x=\\frac{3\\pi}{2}$ (unde suma este $-1$).",
+   "barem_ro": "3p: soluțiile din $A$ sunt $x=0$ și $x=\\frac{\\pi}{2}$; 2p: $P=\\frac{2}{5}$"
+  },
+  "II.1a": {
+   "solution_ro": "Calculăm $A^2=\\begin{pmatrix}0&0&1\\\\ a&0&0\\\\ 0&a&0\\end{pmatrix}$ și $A^3=aI_3$. Deoarece $2010=3\\cdot670$, $A^{2010}=(A^3)^{670}=a^{670}I_3$.",
+   "trap_ro": "Calculul greșit al lui $A^2$ sau $A^3$ (elementul $a$ își schimbă poziția) sau folosirea relației $2010\\neq 3\\cdot 670$.",
+   "barem_ro": "1p: $A^2=\\begin{pmatrix}0&0&1\\\\ a&0&0\\\\ 0&a&0\\end{pmatrix}$; 2p: $A^3=aI_3$; 2p: $A^{2010}=(A^3)^{670}=a^{670}I_3$"
+  },
+  "II.1b": {
+   "solution_ro": "$B_1=A+A^2+A^3=\\begin{pmatrix}a&1&1\\\\ a&a&1\\\\ a&a&a\\end{pmatrix}$, iar $\\det(B_1)=a(a-1)^2$. Deci $\\det(B_1)=0$ dacă și numai dacă $a=0$ sau $a=1$.",
+   "trap_ro": "Erori în $A^2$ sau $A^3$ la adunarea lor cu $A$ sau o factorizare greșită a determinantului.",
+   "barem_ro": "2p: $B_1=\\begin{pmatrix}a&1&1\\\\ a&a&1\\\\ a&a&a\\end{pmatrix}$; 2p: $\\det(B_1)=a(a-1)^2$; 1p: $a=0$ sau $a=1$"
+  },
+  "II.1c": {
+   "solution_ro": "$B_n=A^{n-1}B_1$, deci $\\det(B_n)=\\det(A)^{n-1}\\det(B_1)$, iar $\\det(A)=a$ dă $\\det(B_n)=a^{n}(a-1)^2$. $B_n$ este inversabilă dacă și numai dacă $\\det(B_n)\\neq 0$ pentru orice $n$, ceea ce are loc dacă și numai dacă $a\\neq 0$ și $a\\neq 1$.",
+   "trap_ro": "Uitarea faptului că $\\det(B_n)$ trebuie să fie nenul pentru fiecare $n$, nu doar pentru $n=1$, sau folosirea greșită a lui $\\det(A)=a$ ca $\\det(A)=1$.",
+   "barem_ro": "1p: $B_n=A^{n-1}B_1$; 1p: $B_n$ inversabilă dacă și numai dacă $\\det(B_n)\\neq 0$; 2p: $\\det(B_n)=a^n(a-1)^2$; 1p: $a\\in\\mathbb{R}\\setminus\\{0,1\\}$"
+  },
+  "II.2a": {
+   "solution_ro": "Rescriem $x*y=2\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)+m-\\frac{9}{2}$. Pentru $m=6$, $x*y=\\frac{3}{2}$ ar cere $2\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)=0$, imposibil pentru $x,y\\in M$, deci $x*y\\in M$. Pentru $m\\neq 6$, $0*\\frac{2m-3}{6}=\\frac{3}{2}\\notin M$, cu $\\frac{2m-3}{6}\\in M$, deci condiția nu este îndeplinită.",
+   "trap_ro": "Uitarea verificării contraexemplului $0*\\frac{2m-3}{6}$ pentru $m\\neq 6$.",
+   "barem_ro": "1p: rescrierea $x*y=2(x-\\frac{3}{2})(y-\\frac{3}{2})+m-\\frac{9}{2}$; 2p: $m=6$ dă $x*y\\neq\\frac{3}{2}$; 1p: pentru $m\\neq 6$, $0*\\frac{2m-3}{6}=\\frac{3}{2}\\notin M$; 1p: concluzia $m=6$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $m=6$, $x*y=2xy-3x-3y+6$, care este comutativă. Asociativitate: $2(x*y)-3=(2x-3)(2y-3)$, deci cu $f(x)=2x-3$ avem $f(x*y)=f(x)f(y)$; apoi $f((x*y)*z)=f(x)f(y)f(z)=f(x*(y*z))$, iar injectivitatea lui $f$ dă asociativitatea. Elementul neutru este $e=2$: $x*2=4x-3x-6+6=x$. Pentru $x\\in M$, inversul $x'=\\frac{3x-4}{2x-3}$ satisface $x*x'=2$ (și $x'*x=2$ prin comutativitate), iar $x'\\in M$ deoarece $x'=\\frac{3}{2}$ nu are soluții. Deci $(M,*)$ este grup.",
+   "trap_ro": "Verificarea inversului doar pe o parte sau uitarea verificării faptului că $x'\\in M$.",
+   "barem_ro": "1p: asociativitatea; 2p: $e=2$ este neutru în $M$; 2p: pentru $x\\in M$, $x'=\\frac{3x-4}{2x-3}\\in M$ cu $x*x'=x'*x=2$"
+  },
+  "II.2c": {
+   "solution_ro": "$f(x*y)=2(2xy-3x-3y+6)-3=(2x-3)(2y-3)=f(x)f(y)$, deci $f$ este morfism. $f(x)\\neq0$ pentru $x\\in M$, deci $f$ ia valori în $\\mathbb{R}^*$. $f$ este injectivă, fiind strict monotonă. Pentru $t\\in\\mathbb{R}^*$, $x=\\frac{t+3}{2}\\in M$ și $f(x)=t$, deci $f$ este surjectivă. Prin urmare $f$ este izomorfism.",
+   "trap_ro": "Uitarea arătării că $f$ duce $M$ în $\\mathbb{R}^*$ (adică $2x-3\\neq 0$ pentru $x\\in M$) sau a verificării surjectivității.",
+   "barem_ro": "3p: $f(x*y)=f(x)\\cdot f(y)$ pentru orice $x,y\\in M$; 2p: $f$ este bijectivă (injectivă și surjectivă pe $\\mathbb{R}^*$)"
+  },
+  "III.1a": {
+   "solution_ro": "$f(0)=\\sqrt[3]{-1}-\\sqrt[3]{1}=-2$. $f'(x)=\\frac{2}{3\\sqrt[3]{(2x-1)^2}}-\\frac{2}{3\\sqrt[3]{(2x+1)^2}}$, deci $f'(0)=\\frac{2}{3}-\\frac{2}{3}=0$. Tangenta în $x=0$ este $y=f(0)+f'(0)(x-0)=-2$, adică $y+2=0$.",
+   "trap_ro": "Folosirea lui $\\sqrt[3]{-1}=1$ (semn greșit pentru radicalii de ordin impar), ceea ce dă $f(0)=0$.",
+   "barem_ro": "2p: $f'(x)=\\frac{2}{3\\sqrt[3]{(2x-1)^2}}-\\frac{2}{3\\sqrt[3]{(2x+1)^2}}$; 2p: $f(0)=-2$ și $f'(0)=0$; 1p: $y+2=0$"
+  },
+  "III.1b": {
+   "solution_ro": "Folosim $\\sqrt[3]{u}-\\sqrt[3]{v}=\\frac{u-v}{\\sqrt[3]{u^2}+\\sqrt[3]{uv}+\\sqrt[3]{v^2}}$ cu $u=2x-1$, $v=2x+1$: numărătorul este $-2$, iar numitorul tinde la $+\\infty$, deci $\\lim_{x\\to+\\infty}f(x)=0$. Asimptota orizontală este $y=0$.",
+   "trap_ro": "Stabilirea limitei fără justificare (de exemplu printr-o raționalizare sau manipulare algebrică a radicalilor cubici).",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=0$; 2p: $y=0$ este asimptota orizontală"
+  },
+  "III.1c": {
+   "solution_ro": "Suma se reduce telescopic: $f(1)+\\dots+f(n)=\\sqrt[3]{1}-\\sqrt[3]{2n+1}=1-\\sqrt[3]{2n+1}$. Deci baza este $\\frac{1-\\sqrt[3]{2n+1}}{-\\sqrt[3]{2n+1}}=1-\\frac{1}{\\sqrt[3]{2n+1}}$. Exponentul $\\sqrt[3]{2n}$ satisface $\\sqrt[3]{2n}\\cdot\\frac{1}{\\sqrt[3]{2n+1}}\\to 1$, deci limita este $e^{-1}=\\frac{1}{e}$.",
+   "trap_ro": "Uitarea faptului că exponentul $\\sqrt[3]{2n}$ tinde la infinit, deci trebuie aplicată limita standard $e^{\\lim(\\text{exponent})\\cdot(\\text{baza}-1)}$, nu doar limita bazei.",
+   "barem_ro": "2p: $f(1)+\\dots+f(n)=1-\\sqrt[3]{2n+1}$; 1p: expresia $\\left(1-\\frac{1}{\\sqrt[3]{2n+1}}\\right)^{\\sqrt[3]{2n}}$; 1p: $\\lim\\left(-\\frac{\\sqrt[3]{2n}}{\\sqrt[3]{2n+1}}\\right)=-1$; 1p: rezultatul $e^{-1}=\\frac{1}{e}$"
+  },
+  "III.2a": {
+   "solution_ro": "$I_1+I_2+I_3=\\int_0^1\\frac{x+x^2+x^3}{x^2+x+1}\\,dx=\\int_0^1\\frac{x(x^2+x+1)}{x^2+x+1}\\,dx=\\int_0^1 x\\,dx=\\frac{1}{2}$.",
+   "trap_ro": "Neobservarea faptului că $x^3+x^2+x=x(x^2+x+1)$ și încercarea de a integra fiecare termen separat.",
+   "barem_ro": "2p: $I_1+I_2+I_3=\\int_0^1\\frac{x^3+x^2+x}{x^2+x+1}\\,dx$; 3p: $=\\int_0^1 x\\,dx=\\frac{1}{2}$"
+  },
+  "III.2b": {
+   "solution_ro": "Pentru $x\\in[0,1]$, $x^n\\geq x^{n+1}$ și $x^2+x+1>0$, deci $\\frac{x^n}{x^2+x+1}\\geq\\frac{x^{n+1}}{x^2+x+1}$. Integrând pe $[0,1]$ obținem $I_n\\geq I_{n+1}$ pentru orice $n\\geq 1$, deci șirul este descrescător.",
+   "trap_ro": "Compararea lui $x^n$ cu $x^{n+1}$ pe $[0,1]$ cu sensul greșit al inegalității.",
+   "barem_ro": "1p: $0\\leq x\\leq 1\\Rightarrow x^n\\geq x^{n+1}$; 2p: $x^2+x+1>0$ pentru orice $x\\in\\mathbb{R}$; 2p: $\\frac{x^n}{x^2+x+1}\\geq\\frac{x^{n+1}}{x^2+x+1}$ pe $[0,1]$ și $I_n\\geq I_{n+1}$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $x^2+x+1\\geq 1$ pentru $x\\geq 0$, avem $0\\leq\\frac{x^n}{x^2+x+1}\\leq x^n$ pe $[0,1]$. Deci $0\\leq I_n\\leq\\int_0^1 x^n\\,dx=\\frac{1}{n+1}$, iar prin criteriul cleștelui $\\lim_{n\\to\\infty}I_n=0$.",
+   "trap_ro": "Încercarea de a calcula explicit $I_n$ în loc de a o încadra.",
+   "barem_ro": "2p: $0\\leq\\frac{x^n}{x^2+x+1}\\leq x^n$ pe $[0,1]$; 2p: $0\\leq I_n\\leq\\frac{1}{n+1}$; 1p: $\\lim_{n\\to\\infty}I_n=0$"
+  }
+ }
+}

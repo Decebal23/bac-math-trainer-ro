@@ -1,0 +1,224 @@
+{
+ "paper": "2024 Special session",
+ "no_barem": false,
+ "notes": "Paper is titled Varianta 9 in the header of the subject and barem; batch name is 2024 Special session.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați termenul $a_3$ al progresiei aritmetice $\\left(a_n\\right)_{n\\ge 1}$, în care $a_1=2$ și $a_2=12$.",
+   "kind": "answer",
+   "answer": "a_3=22",
+   "accepted": [
+    "22"
+   ],
+   "solution": "In an arithmetic progression, $a_2=\\frac{a_1+a_3}{2}$. So $12=\\frac{2+a_3}{2}$, which gives $a_3=22$.",
+   "barem": "3p: $a_2=\\frac{a_1+a_3}{2}\\Rightarrow 12=\\frac{2+a_3}{2}$; 2p: $a_3=22$",
+   "trap": "Using $a_3=a_2+a_1$ instead of the arithmetic mean property, or confusing the indices."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-8$. Determinați numărul real $m$ pentru care $f(1+m)=1-m$.",
+   "kind": "answer",
+   "answer": "m=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$f(1+m)=(1+m)-8=m-7$. Setting $m-7=1-m$ gives $2m=8$, so $m=4$.",
+   "barem": "2p: $f(1+m)=m-7$ pentru orice număr real $m$; 3p: $m-7=1-m$, de unde $m=4$",
+   "trap": "Substituting incorrectly, for example writing $f(1+m)=1+m-8$ and then dropping the $m$ term."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\lg\\left(x^2-3x+5\\right)=\\lg 5$.",
+   "kind": "answer",
+   "answer": "S=\\{0,3\\}",
+   "accepted": [
+    "0,3",
+    "3,0"
+   ],
+   "solution": "Equal logarithms give $x^2-3x+5=5$, so $x^2-3x=0$, i.e. $x(x-3)=0$. The solutions are $x=0$ and $x=3$, both valid since the argument $x^2-3x+5=5>0$.",
+   "barem": "3p: $x^2-3x+5=5$, de unde $x^2-3x=0$; 2p: $x=0$ sau $x=3$, care convin",
+   "trap": "Losing one of the two roots when factoring $x(x-3)=0$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $\\sqrt{n+1}$ să fie natural.",
+   "kind": "answer",
+   "answer": "\\frac{7}{90}",
+   "accepted": [
+    "7/90"
+   ],
+   "solution": "There are $90$ two-digit numbers, so $90$ equally likely outcomes. $\\sqrt{n+1}$ is natural iff $n+1$ is a perfect square with $11\\le n+1\\le 100$. The squares are $16,25,36,49,64,81,100$, giving $7$ favourable values of $n$. So $p=\\frac{7}{90}$.",
+   "barem": "2p: $90$ cazuri posibile; 3p: $7$ numere $n$ pentru care $\\sqrt{n+1}$ este natural, deci $p=\\frac{7}{90}$",
+   "trap": "Using $n$ instead of $n+1$ in the square condition, or missing $n+1=100$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(1,2)$, $B(3,0)$ și $C(5,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că dreptele $OA$ și $BC$ sunt paralele.",
+   "kind": "answer",
+   "answer": "a=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "Parallel lines have equal slopes. The slope of $OA$ is $m_{OA}=\\frac{2-0}{1-0}=2$. The slope of $BC$ is $m_{BC}=\\frac{a-0}{5-3}=\\frac{a}{2}$. So $\\frac{a}{2}=2$, giving $a=4$.",
+   "barem": "2p: $m_{OA}=2$, $m_{BC}=\\frac{a}{2}$; 3p: $m_{OA}=m_{BC}$, deci $a=4$",
+   "trap": "Computing the slope of $BC$ with the wrong denominator, $5-0$ instead of $5-3$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=9$ și $B=\\frac{\\pi}{3}$. Arătați că $AB=3\\sqrt{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In the right triangle $ABC$ with right angle at $A$, $\\operatorname{tg}B=\\frac{AC}{AB}$. Since $\\operatorname{tg}\\frac{\\pi}{3}=\\sqrt{3}$, we get $\\sqrt{3}=\\frac{9}{AB}$. So $AB=\\frac{9}{\\sqrt{3}}=3\\sqrt{3}$.",
+   "barem": "3p: $\\operatorname{tg}B=\\frac{AC}{AB}$, deci $\\sqrt{3}=\\frac{9}{AB}$; 2p: $AB=\\frac{9}{\\sqrt{3}}=3\\sqrt{3}$",
+   "trap": "Using $\\operatorname{tg}$ on the wrong leg, so that $AC$ is placed in the denominator."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x \\\\ 0 & 0 & x-1 \\\\ x & 1 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(2)\\right)=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(2)=\\begin{pmatrix} 1 & 2 & 2 \\\\ 0 & 0 & 1 \\\\ 2 & 1 & 1 \\end{pmatrix}$. Expanding (Sarrus): $\\det=0+0+4-0-1-0=3$.",
+   "barem": "2p: $A(2)$ și determinantul ei; 3p: $0+0+4-0-1-0=3$",
+   "trap": "Sign slip in the Sarrus terms, especially $-a_{13}a_{22}a_{31}$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x \\\\ 0 & 0 & x-1 \\\\ x & 1 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul real $x$ pentru care $A(x)\\cdot A(1)=2A(x)$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & 0 & 0 \\\\ 1 & 1 & 1 \\end{pmatrix}$, so $A(x)\\cdot A(1)=\\begin{pmatrix} 1+x & 1+x & 1+x \\\\ x-1 & x-1 & x-1 \\\\ x+1 & x+1 & x+1 \\end{pmatrix}$. Setting this equal to $2A(x)=\\begin{pmatrix} 2 & 2x & 2x \\\\ 0 & 0 & 2x-2 \\\\ 2x & 2 & 2 \\end{pmatrix}$ and comparing the entry $(1,1)$ gives $1+x=2$, so $x=1$. For $x=1$ all entries agree.",
+   "barem": "3p: $A(x)\\cdot A(1)=\\begin{pmatrix} 1+x & 1+x & 1+x \\\\ x-1 & x-1 & x-1 \\\\ x+1 & x+1 & x+1 \\end{pmatrix}$; 2p: comparing with $2A(x)$, de unde $x=1$",
+   "trap": "Forgetting to check all entries after finding $x$ from a single one."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x \\\\ 0 & 0 & x-1 \\\\ x & 1 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că, dacă matricea $A(x)$ este inversabilă, atunci și matricea $A(-x)$ este inversabilă.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expanding along the second row gives $\\det A(x)=(x-1)^2(x+1)$. So $A(x)$ is invertible iff $x\\notin\\{-1,1\\}$. Then $\\det A(-x)=(-x-1)^2(-x+1)=(x+1)^2(1-x)$, which is nonzero exactly when $x\\notin\\{-1,1\\}$. Hence $A(x)$ invertible implies $A(-x)$ invertible.",
+   "barem": "3p: $\\det A(x)=(x-1)^2(x+1)\\ne 0$ iff $x\\in\\mathbb{R}\\setminus\\{-1,1\\}$; 2p: $\\det A(-x)\\ne 0$, deci $A(-x)$ este inversabilă",
+   "trap": "Forgetting to compute $\\det A(-x)$ separately, or mishandling the sign inside $(-x-1)^2$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=xy+\\frac{2x+2y-1}{4}$.",
+   "statement": "Arătați că $1\\circ 1=\\frac{7}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1\\circ 1=1\\cdot 1+\\frac{2\\cdot 1+2\\cdot 1-1}{4}=1+\\frac{3}{4}=\\frac{7}{4}$.",
+   "barem": "3p: $1\\circ 1=1\\cdot 1+\\frac{2\\cdot 1+2\\cdot 1-1}{4}$; 2p: $=1+\\frac{3}{4}=\\frac{7}{4}$",
+   "trap": "Sign or arithmetic error in $2+2-1=3$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=xy+\\frac{2x+2y-1}{4}$.",
+   "statement": "Arătați că $e=\\frac{1}{2}$ este elementul neutru al legii de compoziție „$\\circ$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x\\circ\\frac{1}{2}=\\frac{x}{2}+\\frac{2x+1-1}{4}=\\frac{x}{2}+\\frac{x}{2}=x$ for all real $x$. By commutativity of the law, $\\frac{1}{2}\\circ x=x$ as well. So $e=\\frac{1}{2}$ is the neutral element.",
+   "barem": "2p: $x\\circ\\frac{1}{2}=x\\cdot\\frac{1}{2}+\\frac{2x+2\\cdot\\frac{1}{2}-1}{4}=x$; 3p: $\\frac{1}{2}\\circ x=x$, deci $e=\\frac{1}{2}$ este elementul neutru",
+   "trap": "Checking only one side of the neutral element identity."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=xy+\\frac{2x+2y-1}{4}$.",
+   "statement": "Determinați numerele reale $x$ pentru care $\\left(\\frac{1}{2}-x\\right)\\circ\\left(\\frac{1}{2}+x\\right)\\circ\\left(\\frac{1}{2}+x^2\\right)=\\frac{1}{2}-x^2$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-1,0,1\\}",
+   "accepted": [
+    "-1,0,1"
+   ],
+   "solution": "$\\left(\\frac{1}{2}-x\\right)\\circ\\left(\\frac{1}{2}+x\\right)=\\left(\\frac{1}{4}-x^2\\right)+\\frac{1}{4}=\\frac{1}{2}-x^2$. Then $\\left(\\frac{1}{2}-x^2\\right)\\circ\\left(\\frac{1}{2}+x^2\\right)=\\frac{1}{4}-x^4+\\frac{1}{4}=\\frac{1}{2}-x^4$. The equation becomes $\\frac{1}{2}-x^4=\\frac{1}{2}-x^2$, i.e. $x^4=x^2$, so $x\\in\\{-1,0,1\\}$.",
+   "barem": "2p: $\\left(\\frac{1}{2}-x\\right)\\circ\\left(\\frac{1}{2}+x\\right)=\\frac{1}{2}-x^2$ and $\\left(\\frac{1}{2}-x\\right)\\circ\\left(\\frac{1}{2}+x\\right)\\circ\\left(\\frac{1}{2}+x^2\\right)=\\frac{1}{2}-x^4$; 3p: $x=-1$ sau $x=0$ sau $x=1$",
+   "trap": "Dropping $x=0$ when solving $x^4=x^2$, or mishandling the composition of the first two factors."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{4x^3}{(x-1)^2}$.",
+   "statement": "Arătați că $f'(x)=\\frac{4x^2(x-3)}{(x-1)^3}$, $x\\in(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the quotient rule, $f'(x)=\\frac{12x^2(x-1)^2-4x^3\\cdot 2(x-1)}{(x-1)^4}$. Factor $(x-1)$ from the numerator: $\\frac{12x^2(x-1)-8x^3}{(x-1)^3}=\\frac{12x^3-12x^2-8x^3}{(x-1)^3}=\\frac{4x^3-12x^2}{(x-1)^3}=\\frac{4x^2(x-3)}{(x-1)^3}$.",
+   "barem": "3p: $f'(x)=\\frac{12x^2(x-1)^2-4x^3\\cdot 2(x-1)}{(x-1)^4}$; 2p: $=\\frac{12x^3-12x^2-8x^3}{(x-1)^3}=\\frac{4x^2(x-3)}{(x-1)^3}$",
+   "trap": "Dropping a factor of $(x-1)$ when simplifying, which gives the wrong exponent in the denominator."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{4x^3}{(x-1)^2}$.",
+   "statement": "Determinați ecuația asimptotei oblice spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=4x+8",
+   "accepted": [
+    "y=4x+8"
+   ],
+   "solution": "Slope: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\frac{4x^2}{(x-1)^2}=4$. Intercept: $n=\\lim_{x\\to+\\infty}\\left(f(x)-4x\\right)=\\lim_{x\\to+\\infty}\\frac{8x^2-4x}{(x-1)^2}=8$. So the oblique asymptote is $y=4x+8$.",
+   "barem": "2p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=4$; 3p: $\\lim_{x\\to+\\infty}(f(x)-4x)=8$, deci $y=4x+8$",
+   "trap": "Finding the slope correctly but making an error in the limit $\\lim(f(x)-4x)$ from the expansion of $(x-1)^2$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{4x^3}{(x-1)^2}$.",
+   "statement": "Arătați că ecuația $f(x)=m$ are exact două soluții, pentru orice $m\\in(27,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From part a), $f'(x)=0$ iff $x=3$. $f'(x)<0$ on $(1,3)$, so $f$ is strictly decreasing there, and $f'(x)>0$ on $(3,+\\infty)$, so $f$ is strictly increasing there. The minimum value is $f(3)=\\frac{4\\cdot 27}{4}=27$. Also $\\lim_{x\\to 1}f(x)=+\\infty$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$. For $m>27$, the equation $f(x)=m$ has one solution in $(1,3)$ and one in $(3,+\\infty)$, so exactly two solutions.",
+   "barem": "2p: $f'(x)=0\\Rightarrow x=3$, $f'<0$ pe $(1,3)$, $f'>0$ pe $(3,+\\infty)$; 3p: $\\lim_{x\\to 1}f(x)=+\\infty$, $f(3)=27$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, deci exact două soluții pentru $m\\in(27,+\\infty)$",
+   "trap": "Forgetting to use continuity on each monotonic piece, or stating the minimum as $f(3)$ without checking the limit at $x=1$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x+1+x\\ln x$.",
+   "statement": "Arătați că $\\int_1^3\\left(f(x)-x\\ln x\\right)dx=6$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-x\\ln x=x+1$, so $\\int_1^3(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_1^3=\\frac{15}{2}-\\frac{3}{2}=6$.",
+   "barem": "3p: $\\int_1^3(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_1^3$; 2p: $=\\frac{15}{2}-\\frac{3}{2}=6$",
+   "trap": "Evaluating the antiderivative at $3$ and $1$ incorrectly, for example $\\frac{9}{2}+3$ as $\\frac{15}{2}$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x+1+x\\ln x$.",
+   "statement": "Arătați că $\\int_1^e\\left(f(x)-x-1\\right)dx=\\frac{e^2+1}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-x-1=x\\ln x$. Integrate by parts, or note $x\\ln x=\\left(\\frac{x^2}{2}\\right)'\\ln x$: $\\int_1^e x\\ln x\\,dx=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx=\\frac{e^2}{2}-\\left.\\frac{x^2}{4}\\right|_1^e=\\frac{e^2}{2}-\\frac{e^2}{4}+\\frac{1}{4}=\\frac{e^2+1}{4}$.",
+   "barem": "3p: $\\int_1^e\\left(\\frac{x^2}{2}\\right)'\\ln x\\,dx=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx$; 2p: $\\frac{e^2}{2}-\\frac{e^2}{4}+\\frac{1}{4}=\\frac{e^2+1}{4}$",
+   "trap": "Forgetting the constant $\\frac{1}{4}$ from the lower limit $x=1$ in $\\frac{x^2}{4}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x+1+x\\ln x$.",
+   "statement": "Determinați numărul real nenul $a$ pentru care volumul corpului obținut prin rotația în jurul axei $Ox$ a graficului funcției $g:[1,3]\\to\\mathbb{R}$, $g(x)=\\frac{1}{\\left(f(x)-x\\ln x\\right)^2}$ este egal cu $\\frac{7\\pi}{24a}$.",
+   "kind": "answer",
+   "answer": "a=8",
+   "accepted": [
+    "8"
+   ],
+   "solution": "Since $f(x)-x\\ln x=x+1$, we have $g(x)=\\frac{1}{(x+1)^2}$. The volume is $V=\\pi\\int_1^3 g^2(x)\\,dx=\\pi\\int_1^3\\frac{1}{(x+1)^4}\\,dx=\\pi\\left.\\left(-\\frac{1}{3(x+1)^3}\\right)\\right|_1^3=\\pi\\left(\\frac{1}{24}-\\frac{1}{192}\\right)=\\frac{7\\pi}{192}$. Setting $\\frac{7\\pi}{192}=\\frac{7\\pi}{24a}$ gives $24a=192$, so $a=8$.",
+   "barem": "3p: $V=\\pi\\int_1^3\\frac{1}{(x+1)^4}\\,dx=\\pi\\left.\\left(-\\frac{1}{3(x+1)^3}\\right)\\right|_1^3=\\frac{7\\pi}{192}$; 2p: $\\frac{7\\pi}{192}=\\frac{7\\pi}{24a}$, de unde $a=8$",
+   "trap": "Using $g(x)$ instead of $g^2(x)$ in the volume formula, or forgetting the factor $\\pi$."
+  }
+ }
+}

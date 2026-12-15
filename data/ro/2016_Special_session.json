@@ -1,0 +1,95 @@
+{
+ "paper": "2016 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Rația progresiei este $r=a_2-a_1=3$. Apoi $a_4=a_1+3r=1+9=10$.",
+   "trap_ro": "Folosirea lui $a_4=a_1+4r$ (care dă $13$) în loc de $a_1+3r$.",
+   "barem_ro": "2p: $r=4-1=3$; 3p: $a_4=1+3\\cdot 3=10$"
+  },
+  "I.2": {
+   "solution_ro": "$A(1,a)$ se află pe grafic dacă și numai dacă $f(1)=a$. Deoarece $f(1)=1^2+4=5$, obținem $a=5$.",
+   "trap_ro": "Înlocuirea lui $x=a$ în loc de $x=1$ în $f$.",
+   "barem_ro": "3p: $f(1)=a\\Rightarrow 1^2+4=a$; 2p: $a=5$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $9^{x-2}=3^{2(x-2)}$. Atunci $2(x-2)=2-x$, deci $3x=6$ și $x=2$.",
+   "trap_ro": "Scrierea $9^{x-2}=3^{x-2}$ în loc de $3^{2(x-2)}$.",
+   "barem_ro": "3p: $3^{2(x-2)}=3^{2-x}\\Leftrightarrow 2x-4=2-x$; 2p: $x=2$"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere naturale de două cifre. Cele $\\leq 30$ sunt $10,11,\\ldots,30$, adică $21$ de numere. Deci $p=\\frac{21}{90}=\\frac{7}{30}$.",
+   "trap_ro": "Numărarea de la $1$ sau de la $0$ în loc de la $10$, ceea ce schimbă greșit numărul de cazuri la $30$ sau $21$.",
+   "barem_ro": "1p: $90$ de cazuri posibile; 2p: $21$ de cazuri favorabile; 2p: $p=\\frac{21}{90}=\\frac{7}{30}$"
+  },
+  "I.5": {
+   "solution_ro": "O dreaptă care trece prin $A(0,3)$ și are panta $1$ are ecuația $y-3=1\\cdot(x-0)$, adică $y=x+3$.",
+   "trap_ro": "Folosirea pantei $-1$ sau scrierea $y=x-3$ (eroare de semn la ordonata la origine).",
+   "barem_ro": "3p: $y-3=1\\cdot(x-0)$; 2p: $y=x+3$"
+  },
+  "I.6": {
+   "solution_ro": "Triunghiul este isoscel cu $AB=AC=10$, deci înălțimea din $A$ intersectează $BC$ în mijlocul său $D$, de unde $BD=6$ și $AD=\\sqrt{10^2-6^2}=8$. În triunghiul dreptunghic $ABD$, $\\sin B=\\frac{AD}{AB}=\\frac{8}{10}=\\frac{4}{5}$.",
+   "trap_ro": "Calculul lui $\\sin B$ din alt triunghi dreptunghic sau folosirea lui $AD=6$ drept înălțime.",
+   "barem_ro": "2p: $AD=8$, $AD\\perp BC$, $D\\in BC$; 3p: $\\sin B=\\frac{AD}{AB}=\\frac{4}{5}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Dezvoltând se obține $\\det A(0)=0\\cdot 0\\cdot 0+1\\cdot 1\\cdot 1+1\\cdot 1\\cdot 1-0-0-0=2$.",
+   "trap_ro": "Erori de semn în cei șase termeni ai determinantului de ordinul $3\\times 3$.",
+   "barem_ro": "2p: $A(0)$ și $\\det A(0)=\\begin{vmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{vmatrix}$; 3p: $0+1+1-0-0-0=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculăm $\\det A(m)=(2-m)(m+1)^2$. Pentru $m\\neq -1$ și $m\\neq 2$ acesta este nenul, deci $A(m)$ este inversabilă.",
+   "trap_ro": "Determinarea greșită a factorului determinantului, de exemplu $(m+2)$ în loc de $(2-m)$.",
+   "barem_ro": "3p: $\\det A(m)=(2-m)(m+1)^2$; 2p: $\\det A(m)\\neq 0$ pentru $m\\neq -1$, $m\\neq 2$, deci $A(m)$ este inversabilă"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $m=2$ sistemul este $-2x+y+z=-1$, $x-2y+z=-1$, $x+y-2z=2$, care are familia infinită de soluții $(1+\\alpha,1+\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$. Înlocuind în $x_0+2y_0+3z_0=9$: $(1+\\alpha)+2(1+\\alpha)+3\\alpha=9$, deci $3+6\\alpha=9$ și $\\alpha=1$. Soluția este $(2,2,1)$.",
+   "trap_ro": "Presupunerea că sistemul are soluție unică și neidentificarea familiei cu un parametru.",
+   "barem_ro": "3p: familia $(1+\\alpha,1+\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$; 2p: $\\alpha=1$, soluția $(2,2,1)$"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm: $-2(x-5)(y-5)+5=-2(xy-5x-5y+25)+5=-2xy+10x+10y-50+5=-2xy+10x+10y-45=x*y$.",
+   "trap_ro": "Omiterea constantei $25$ din $(x-5)(y-5)$ la dezvoltare, ceea ce dă greșit $-45$.",
+   "barem_ro": "2p: $-2xy+10x+10y-50+5$; 3p: $-2(x-5)(y-5)+5$"
+  },
+  "II.2b": {
+   "solution_ro": "Din a), $x*5=-2(x-5)\\cdot 0+5=5$ pentru orice $x$ real, deci $5$ este element absorbant. Întrucât $1*2*3*4$ este o valoare, $(1*2*3*4)*5=5$, iar produsul $6*7*8*9*10$ este și el o valoare, deci întregul produs este egal cu $5*(6*7*8*9*10)=5$.",
+   "trap_ro": "Neobservarea faptului că $x*5=5$ pentru orice $x$, ceea ce face calculul întreg trivial.",
+   "barem_ro": "2p: $x*5=5*y=5$ pentru $x,y$ reale; 3p: $((1*2*3*4)*5)*6*7*8*9*10=5*(6*7*8*9*10)=5$"
+  },
+  "II.2c": {
+   "solution_ro": "Conform a), $m*n=27$ înseamnă $-2(m-5)(n-5)+5=27$, deci $(m-5)(n-5)=-11$. Descompunerile în numere întregi ale lui $-11$ sunt $(-1)\\cdot 11$, $11\\cdot(-1)$, $1\\cdot(-11)$, $(-11)\\cdot 1$. Cu $m,n$ numere naturale, $m-5\\geq -5$ și $n-5\\geq -5$, deci doar $(m-5,n-5)=(-1,11)$ sau $(11,-1)$ convin, ceea ce dă $(m,n)=(4,16)$ sau $(16,4)$.",
+   "trap_ro": "Acceptarea lui $(m,n)=(-6,4)$ sau a unor perechi similare, care nu sunt numere naturale.",
+   "barem_ro": "2p: $(m-5)(n-5)=-11$; 3p: $m=4,\\ n=16$ sau $m=16,\\ n=4$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=2x-\\frac{8}{x}=\\frac{2x^2-8}{x}=\\frac{2(x^2-4)}{x}=\\frac{2(x-2)(x+2)}{x}$ pentru $x>0$.",
+   "trap_ro": "Uitarea factorului $2$ din $\\left(8\\ln x\\right)'=\\frac{8}{x}$ sau tratarea greșită a expresiei $2x^2-8$.",
+   "barem_ro": "2p: $f'(x)=2x-\\frac{8}{x}$; 3p: $=\\frac{2(x-2)(x+2)}{x}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=\\frac{2(x-2)(x+2)}{x}$, iar $x+2>0$, $x>0$, deci semnul lui $f'$ este semnul lui $x-2$. Astfel $f'(x)\\leq 0$ pe $(0,2]$ și $f'(x)\\geq 0$ pe $[2,+\\infty)$. Deci $f$ este descrescătoare pe $(0,2]$ și crescătoare pe $[2,+\\infty)$.",
+   "trap_ro": "Utilizarea inconsecventă a capetelor închise sau deschise ale intervalelor sau indicarea lui $x=-2$ drept punct critic (acesta este în afara domeniului).",
+   "barem_ro": "1p: $f'(x)=0\\Leftrightarrow x=2$; 2p: $f'(x)\\leq 0$ pe $(0,2]$, deci $f$ este descrescătoare pe $(0,2]$; 2p: $f'(x)\\geq 0$ pe $[2,+\\infty)$, deci $f$ este crescătoare pe $[2,+\\infty)$"
+  },
+  "III.1c": {
+   "solution_ro": "$\\lim_{x\\to 0^+}f(x)=+\\infty$, iar $f$ este descrescătoare pe $(0,2]$ cu $f(2)=4-8\\ln 2<0$, deci $f$ are exact un zero în $(0,2)$. Pe $[2,+\\infty)$, $f$ este crescătoare cu $f(2)<0$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$, deci există exact un zero în $(2,+\\infty)$. Prin urmare există două soluții reale distincte.",
+   "trap_ro": "Afirmarea existenței a două zerouri fără verificarea semnului lui $f(2)$ sau omiterea uneia dintre limitele în $0^+$ sau $+\\infty$.",
+   "barem_ro": "2p: $\\lim_{x\\to 0^+}f(x)=+\\infty$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: $f(2)=4-8\\ln 2<0$, deci $f$ are câte un zero pe fiecare interval de monotonie"
+  },
+  "III.2a": {
+   "solution_ro": "$(x-4)f(x)=\\frac{1}{x}$ pe $[5,10]$, deci $\\int_5^{10}(x-4)f(x)dx=\\int_5^{10}\\frac{dx}{x}=\\ln 10-\\ln 5=\\ln 2$.",
+   "trap_ro": "Folosirea relației $\\ln 10-\\ln 5=\\ln 5$ sau neefectuarea simplificării lui $(x-4)f(x)$ la început.",
+   "barem_ro": "3p: $\\int_5^{10}\\frac{1}{x}\\,dx=\\ln x\\Big|_5^{10}$; 2p: $\\ln 10-\\ln 5=\\ln 2$"
+  },
+  "III.2b": {
+   "solution_ro": "$g(x)=x f(x)=\\frac{1}{x-4}$. Volumul este $V=\\pi\\int_5^6 g^2(x)\\,dx=\\pi\\int_5^6\\frac{dx}{(x-4)^2}=\\pi\\left[-\\frac{1}{x-4}\\right]_5^6=\\pi\\left(-\\frac{1}{2}+1\\right)=\\frac{\\pi}{2}$.",
+   "trap_ro": "Uitarea ridicării lui $g$ la pătrat în formula volumului sau greșeala de semn în primitiva lui $\\frac{1}{(x-4)^2}$.",
+   "barem_ro": "2p: $g(x)=\\frac{1}{x-4}$ și $V=\\pi\\int_5^6 g^2(x)\\,dx=\\pi\\int_5^6\\frac{1}{(x-4)^2}dx$; 3p: $\\pi\\left(-\\frac{1}{x-4}\\right)\\Big|_5^6=\\frac{\\pi}{2}$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $n>4$: $\\frac{1}{x(x-4)}=\\frac{1}{4}\\left(\\frac{1}{x-4}-\\frac{1}{x}\\right)$, deci $\\int_n^{n+1}f(x)dx=\\frac{1}{4}\\ln\\frac{(n+1-4)\\cdot n}{(n-4)(n+1)}=\\frac{1}{4}\\ln\\frac{n^2-3n}{n^2-3n-4}$. Notăm $u_n=\\frac{4}{n^2-3n-4}\\to 0$. Atunci $n^2\\int_n^{n+1}f=\\frac{n^2}{4}\\ln\\left(1+u_n\\right)$ și $\\frac{n^2}{4}u_n\\to 1$, deci limita (folosind $\\ln(1+u)\\sim u$) este $1$.",
+   "trap_ro": "Eliminarea factorului $\\frac{1}{4}$ din descompunerea în fracții simple, ceea ce dă limita $4$ în loc de $1$.",
+   "barem_ro": "2p: $\\int_n^{n+1}f(x)\\,dx=\\frac{1}{4}\\ln\\frac{n^2-3n}{n^2-3n-4}$; 3p: $\\lim_{n\\to+\\infty}n^2\\cdot\\frac{1}{4}\\ln\\frac{n^2-3n}{n^2-3n-4}=\\ln e=1$"
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "paper": "2014 Model",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Determinați numerele reale $a$ și $b$, știind că $a+ib$ este conjugatul numărului complex $z=\\frac{1+i}{1-i}$.",
+   "kind": "answer",
+   "answer": "a=0,\\ b=-1",
+   "accepted": [
+    "0,-1"
+   ],
+   "solution": "Compute $z=\\frac{1+i}{1-i}=i$, so $\\bar z=-i$. Since $a+ib=-i$, we get $a=0$ and $b=-1$.",
+   "barem": "2p: z=i; 1p: z conjugate = -i; 2p: a=0, b=-1",
+   "trap": "Forgetting to take the conjugate and getting b=1."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+4x-12$.",
+   "kind": "answer",
+   "answer": "V(-2,-16)",
+   "accepted": [
+    "(-2,-16)",
+    "-2,-16"
+   ],
+   "solution": "$x_V=-\\frac{b}{2a}=-\\frac{4}{2}=-2$ and $y_V=f(-2)=4-8-12=-16$.",
+   "barem": "2p: x_V=-2; 3p: y_V=-16",
+   "trap": "Sign error in x_V = -b/(2a), or stopping after x_V."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(x^2-4\\right)=\\log_3\\left(6x-12\\right)$.",
+   "kind": "answer",
+   "answer": "x=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "Domain: $x^2-4>0$ and $6x-12>0$, so $x>2$. Then $x^2-4=6x-12$ gives $x^2-6x+8=0$, so $x=2$ or $x=4$. Only $x=4$ is in the domain.",
+   "barem": "2p: x^2-6x+8=0; 3p: x=2 rejected, x=4 verified",
+   "trap": "Keeping x=2 without checking the domain (it makes the logarithm argument zero)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de trei cifre, acesta să fie divizibil cu $100$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{100}",
+   "accepted": [
+    "1/100",
+    "0.01"
+   ],
+   "solution": "Three-digit multiples of 100 are $100,200,\\ldots,900$: 9 numbers. There are $900$ three-digit numbers, so $p=\\frac{9}{900}=\\frac{1}{100}$.",
+   "barem": "2p: 9 favourable cases; 1p: 900 possible cases; 2p: p=1/100",
+   "trap": "Using 1000 or 999 as the number of possible cases, or counting 0 as a three-digit number."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră punctele $A$, $B$ și $C$ astfel încât $\\overrightarrow{AB}=4\\vec{i}-3\\vec{j}$ și $\\overrightarrow{BC}=2\\vec{i}-5\\vec{j}$. Determinați lungimea vectorului $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{BC}$.",
+   "kind": "answer",
+   "answer": "20",
+   "accepted": [
+    "20"
+   ],
+   "solution": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=6\\vec{i}-8\\vec{j}$. Then $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{BC}=2\\overrightarrow{AC}=12\\vec{i}-16\\vec{j}$, whose length is $\\sqrt{144+256}=20$.",
+   "barem": "2p: AC=6i-8j, |AC|=10; 3p: sum = 2AC, length 20",
+   "trap": "Using $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{BC}=\\overrightarrow{AB}+\\overrightarrow{BC}$ type mistakes, or forgetting the factor 2."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați lungimea laturii $AC$ a triunghiului $ABC$, știind că $BC=8$, $A=\\frac{\\pi}{4}$ și $C=\\frac{7\\pi}{12}$.",
+   "kind": "answer",
+   "answer": "AC=4\\sqrt{2}",
+   "accepted": [
+    "4*sqrt(2)",
+    "4sqrt(2)"
+   ],
+   "solution": "$B=\\pi-\\frac{\\pi}{4}-\\frac{7\\pi}{12}=\\frac{\\pi}{6}$. By the law of sines, $\\frac{BC}{\\sin A}=\\frac{AC}{\\sin B}$, so $AC=\\frac{8\\cdot\\frac12}{\\frac{\\sqrt2}{2}}=\\frac{8}{\\sqrt2}=4\\sqrt2$.",
+   "barem": "2p: B=pi/6; 3p: BC/sin A = AC/sin B, AC=4sqrt(2)",
+   "trap": "Computing B wrongly, or putting AC opposite to the wrong angle in the law of sines."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $x$ se consideră matricea $A(x)=\\begin{pmatrix} x & 1 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 0 & -x \\end{pmatrix}$.",
+   "statement": "Arătați că $A(x)+A(-x)=2A(0)$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(x)+A(-x)=\\begin{pmatrix} 0 & 2 & 4 \\\\ 4 & 2 & 2 \\\\ 2 & 0 & 0 \\end{pmatrix}$, and $A(0)=\\begin{pmatrix} 0 & 1 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 0 & 0 \\end{pmatrix}$, so $2A(0)$ equals this sum.",
+   "barem": "2p: sum of the matrices computed; 3p: result equals 2A(0)",
+   "trap": "Sign error in the entries with -x."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $x$ se consideră matricea $A(x)=\\begin{pmatrix} x & 1 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 0 & -x \\end{pmatrix}$.",
+   "statement": "Determinați numărul real $x$ pentru care $\\det(A(x))=0$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Expanding, $\\det(A(x))=-x^2+2x-1=-(x-1)^2$. This vanishes only for $x=1$.",
+   "barem": "3p: det(A(x))=-x^2+2x-1; 2p: det=0 iff x=1",
+   "trap": "Sign error in the determinant expansion, which gives a different quadratic."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Pentru fiecare număr real $x$ se consideră matricea $A(x)=\\begin{pmatrix} x & 1 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 0 & -x \\end{pmatrix}$.",
+   "statement": "Arătați că există o infinitate de matrice $X\\in\\mathcal{M}_{3,1}(\\mathbb{R})$ care verifică relația $A(1)\\cdot X=\\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)X=0$ is the homogeneous system $x+y+2z=0$, $2x+y+z=0$, $x-z=0$. Since $\\det A(1)=0$, the system has infinitely many solutions, hence infinitely many matrices $X$.",
+   "barem": "3p: homogeneous system written; 2p: det = 0 so infinitely many solutions",
+   "trap": "Only showing det = 0 without concluding that the homogeneous system has infinitely many solutions."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+mX^2+mX+1$, unde $m$ este un număr real.",
+   "statement": "Calculați $f(-1)$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$f(-1)=(-1)^3+m(-1)^2+m(-1)+1=-1+m-m+1=0$.",
+   "barem": "2p: substitution f(-1)=(-1)^3+m(-1)^2+m(-1)+1; 3p: result 0",
+   "trap": "Sign errors when substituting x=-1 into the mX term."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+mX^2+mX+1$, unde $m$ este un număr real.",
+   "statement": "Determinați numărul real $m$ știind că $x_1^2+x_2^2+x_3^2=-1$, unde $x_1,x_2,x_3$ sunt rădăcinile complexe ale polinomului $f$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "By Vieta, $x_1+x_2+x_3=-m$ and $x_1x_2+x_1x_3+x_2x_3=m$. So $x_1^2+x_2^2+x_3^2=m^2-2m=-1$, giving $(m-1)^2=0$, so $m=1$.",
+   "barem": "2p: Vieta relations; 1p: sum of squares = m^2-2m; 2p: m=1",
+   "trap": "Vieta sign errors, or forgetting the -2 times the pairwise sum term."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+mX^2+mX+1$, unde $m$ este un număr real.",
+   "statement": "Determinați valorile reale ale lui $m$ pentru care toate rădăcinile polinomului $f$ sunt reale.",
+   "kind": "answer",
+   "answer": "m\\in(-\\infty,-1]\\cup[3,+\\infty)",
+   "accepted": [
+    "(-inf,-1]U[3,inf)",
+    "m<=-1 or m>=3"
+   ],
+   "solution": "$f=(X+1)(X^2+(m-1)X+1)$, so $-1$ is always a root. The quadratic has real roots iff $(m-1)^2-4\\ge 0$, i.e. $m\\le -1$ or $m\\ge 3$.",
+   "barem": "2p: factorization f=(X+1)(X^2+(m-1)X+1); 3p: discriminant (m-1)^2-4>=0 gives the set",
+   "trap": "Writing the discriminant condition with the wrong sign of m-1, or forgetting the root -1 is always real."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+x+1}$.",
+   "statement": "Calculați $f'(x)$, $x\\in\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "f'(x)=\\frac{2x+1}{2\\sqrt{x^2+x+1}}",
+   "accepted": [
+    "(2x+1)/(2sqrt(x^2+x+1))"
+   ],
+   "solution": "By the chain rule, $f'(x)=\\frac{1}{2\\sqrt{x^2+x+1}}\\cdot(2x+1)=\\frac{2x+1}{2\\sqrt{x^2+x+1}}$.",
+   "barem": "2p: chain rule factor 1/(2 sqrt(...)) times derivative of inside; 3p: f'(x)=(2x+1)/(2 sqrt(x^2+x+1))",
+   "trap": "Forgetting the factor 2 from the square root, or the derivative of the inside (2x+1)."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+x+1}$.",
+   "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=x+\\frac{1}{2}",
+   "accepted": [
+    "y=x+1/2"
+   ],
+   "solution": "$m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$ and $n=\\lim_{x\\to+\\infty}(f(x)-x)=\\lim_{x\\to+\\infty}\\frac{x+1}{\\sqrt{x^2+x+1}+x}=\\frac12$. The oblique asymptote is $y=x+\\frac12$.",
+   "barem": "2p: m=1; 2p: n=1/2; 1p: y=x+1/2",
+   "trap": "Using sqrt(x^2)=-x (valid only for x<0) when x tends to +infinity."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+x+1}$.",
+   "statement": "Determinați intervalele de monotonie ale funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ crescătoare pe } \\left[-\\frac{1}{2},+\\infty\\right),\\ f \\text{ descrescătoare pe } \\left(-\\infty,-\\frac{1}{2}\\right]",
+   "accepted": [],
+   "solution": "$f'(x)=0$ iff $2x+1=0$, i.e. $x=-\\frac12$. Since $f'(x)\\le 0$ for $x\\le -\\frac12$ and $f'(x)\\ge 0$ for $x\\ge -\\frac12$, $f$ is decreasing on $\\left(-\\infty,-\\frac12\\right]$ and increasing on $\\left[-\\frac12,+\\infty\\right)$.",
+   "barem": "1p: f'(x)=0 iff x=-1/2; 2p: f' >= 0 on [-1/2,inf), increasing; 2p: f' <= 0 on (-inf,-1/2], decreasing",
+   "trap": "Reversing the monotonicity intervals, or forgetting that f' is defined on all of R."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1(1-x)^n e^x\\,dx$.",
+   "statement": "Calculați $I_1$.",
+   "kind": "answer",
+   "answer": "e-2",
+   "accepted": [
+    "e-2"
+   ],
+   "solution": "Integrating by parts, $I_1=\\left.(1-x)e^x\\right|_0^1+\\int_0^1 e^x\\,dx=-1+(e-1)=e-2$.",
+   "barem": "3p: integration by parts I_1=(1-x)e^x|_0^1+int e^x dx; 2p: I_1=e-2",
+   "trap": "Sign error at the boundary term (1-x)e^x at x=0."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1(1-x)^n e^x\\,dx$.",
+   "statement": "Arătați că $I_{n+1}=(n+1)I_n-1$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate $I_{n+1}=\\int_0^1 (1-x)^{n+1}(e^x)'\\,dx$ by parts: $I_{n+1}=\\left.(1-x)^{n+1}e^x\\right|_0^1-\\int_0^1 -(n+1)(1-x)^n e^x\\,dx=-1+(n+1)I_n$.",
+   "barem": "2p: integration by parts set up; 3p: result -1+(n+1)I_n",
+   "trap": "Forgetting the derivative of (1-x)^{n+1} carries a minus sign."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1(1-x)^n e^x\\,dx$.",
+   "statement": "Demonstrați că $I_n=n!\\left(e-1-\\frac{1}{1!}-\\ldots-\\frac{1}{n!}\\right)$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Base case $n=1$: $I_1=1!\\left(e-1-1\\right)=e-2$, true. Assume $I_k=k!\\left(e-1-\\frac{1}{1!}-\\ldots-\\frac{1}{k!}\\right)$. Then $I_{k+1}=(k+1)I_k-1=(k+1)!\\left(e-1-\\ldots-\\frac{1}{k!}-\\frac{1}{(k+1)!}\\right)$ by the recurrence from III.2b, so the formula holds for all $n$ by induction.",
+   "barem": "1p: base case n=1; 4p: induction step using I_{k+1}=(k+1)I_k-1",
+   "trap": "Not checking the base case, or mis-indexing the last term 1/(k+1)!."
+  }
+ }
+}

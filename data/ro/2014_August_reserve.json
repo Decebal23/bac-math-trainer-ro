@@ -1,0 +1,95 @@
+{
+ "paper": "2014 August reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "$z^2=(1+i)^2=1+2i+i^2=1+2i-1=2i$.",
+   "trap_ro": "Uitarea faptului că $i^2=-1$ și păstrarea lui $1+2i+i^2$ ca răspuns.",
+   "barem_ro": "2p: $(1+i)^2=1+2i+i^2$; 3p: $z^2=2i$"
+  },
+  "I.2": {
+   "solution_ro": "Discriminantul este $\\Delta=(-4)^2-4\\cdot 1\\cdot 6=16-24=-8<0$. Deci $f(x)=0$ nu are rădăcini reale, iar parabola nu intersectează $Ox$.",
+   "trap_ro": "Calcularea greșită a lui $\\Delta$ ca $16-20$ sau $16+24$.",
+   "barem_ro": "3p: $\\Delta=16-24=-8$; 2p: $\\Delta<0$, deci parabola nu intersectează axa $Ox$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul cere $2x-3>0$ și $x+1>0$. Logaritmi egali în baza 2 dau $2x-3=x+1$, deci $x=4$. Verificare: $\\log_2 5=\\log_2 5$.",
+   "trap_ro": "Nesetarea domeniului de existență sau rezolvarea greșită a ecuației $2x-3=x+1$.",
+   "barem_ro": "2p: $2x-3=x+1$; 3p: $x=4$, care verifică ecuația"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere naturale de două cifre ($10$ până la $99$). Dintre ele, $45$ sunt impare, deoarece alternează cu cele pare. Deci $p=\\frac{45}{90}=\\frac{1}{2}$.",
+   "trap_ro": "Numărarea numărului $0$ sau numărarea greșită a totalului ca $100$.",
+   "barem_ro": "2p: sunt 45 de numere impare de două cifre; 1p: sunt 90 de numere de două cifre; 2p: $p=\\frac{45}{90}=\\frac{1}{2}$"
+  },
+  "I.5": {
+   "solution_ro": "Deoarece $M$ este mijlocul lui $AB$, $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AB}$. Analog, $\\overrightarrow{BN}=\\frac{1}{2}\\overrightarrow{BC}$ și $\\overrightarrow{CP}=\\frac{1}{2}\\overrightarrow{CA}$. Prin urmare suma este $\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA})=\\vec{0}$.",
+   "trap_ro": "Folosirea lui $\\overrightarrow{CP}=\\frac{1}{2}\\overrightarrow{AC}$ în loc de $\\frac{1}{2}\\overrightarrow{CA}$.",
+   "barem_ro": "2p: $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AB}$, $\\overrightarrow{BN}=\\frac{1}{2}\\overrightarrow{BC}$, $\\overrightarrow{CP}=\\frac{1}{2}\\overrightarrow{CA}$; 3p: $\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA})=\\vec{0}$"
+  },
+  "I.6": {
+   "solution_ro": "Deoarece $\\operatorname{tg}a$ este definită, $\\cos a\\neq 0$. Împărțim numărătorul și numitorul la $\\cos a$: $\\frac{\\operatorname{tg}a-1}{1+\\operatorname{tg}a}=\\frac{\\sqrt{3}-1}{1+\\sqrt{3}}$. Înmulțim cu $\\frac{\\sqrt{3}-1}{\\sqrt{3}-1}$ și obținem $\\frac{(\\sqrt{3}-1)^2}{2}=\\frac{4-2\\sqrt{3}}{2}=2-\\sqrt{3}$.",
+   "trap_ro": "Împărțirea la $\\cos a$ fără verificarea lui $\\cos a\\neq 0$, sau nerationalizarea fracției $\\frac{\\sqrt{3}-1}{\\sqrt{3}+1}$.",
+   "barem_ro": "3p: $\\frac{\\operatorname{tg}a-1}{1+\\operatorname{tg}a}$; 2p: $\\frac{\\sqrt{3}-1}{1+\\sqrt{3}}=2-\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim $a=1$: $A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 2 \\\\ 1 & 2 & 1 \\end{pmatrix}$. Dezvoltând, $\\det A(1)=1+2+2-1-4-1=-1$.",
+   "trap_ro": "Erori de semn la dezvoltarea determinantului de ordinul 3.",
+   "barem_ro": "2p: determinantul lui $A(1)$ scris; 3p: $\\det(A(1))=1+2+2-1-4-1=-1$"
+  },
+  "II.1b": {
+   "solution_ro": "$\\det A(m)=m^2-2m$, calculat prin dezvoltare. Egalând cu zero, $m(m-2)=0$, deci $m\\in\\{0,2\\}$.",
+   "trap_ro": "Găsirea doar a uneia dintre rădăcinile ecuației $m^2-2m=0$.",
+   "barem_ro": "3p: $\\det(A(m))=m^2-2m$; 2p: $m^2-2m=0\\Leftrightarrow m_1=0$ și $m_2=2$"
+  },
+  "II.1c": {
+   "solution_ro": "Calculăm $A(a)\\cdot A(a)=\\begin{pmatrix} 3 & a+3 & a+3 \\\\ a+3 & a^2+5 & 4a+1 \\\\ a+3 & 4a+1 & a^2+5 \\end{pmatrix}$ și $A(a^2)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & a^2 & 2 \\\\ 1 & 2 & a^2 \\end{pmatrix}$. Diferența are elementul $(1,2)$ egal cu $a+2$ și elementul $(2,2)$ egal cu $5$. Potrivirea cu matricea dată dă $a+2=1$, deci $a=-1$. Verificare: $4a-1=-5$.",
+   "trap_ro": "Erori de calcul în $A(a)\\cdot A(a)$, mai ales la elementul $(2,3)$, $4a+1$.",
+   "barem_ro": "3p: $A(a)\\cdot A(a)$ și $A(a^2)$ calculate; 2p: diferența egală cu matricea dată $\\Leftrightarrow a=-1$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*3=3\\cdot 1+3\\cdot 3-1\\cdot 3-6=3+9-3-6=3$.",
+   "trap_ro": "Eroare de semn la calculul lui $-xy$.",
+   "barem_ro": "3p: $1*3=3\\cdot 1+3\\cdot 3-1\\cdot 3-6$; 2p: $1*3=3$"
+  },
+  "II.2b": {
+   "solution_ro": "$3-(x-3)(y-3)=3-(xy-3x-3y+9)=3x+3y-xy-6=x*y$.",
+   "trap_ro": "Omiterea constantei $-9$ la dezvoltarea lui $(x-3)(y-3)$.",
+   "barem_ro": "2p: $x*y=3-xy+3x+3y-9$; 3p: $=3-(x-3)(y-3)$ pentru orice $x,y$ reale"
+  },
+  "II.2c": {
+   "solution_ro": "Din partea b), compunerea de $2014$ ori este $3-(x-3)^{2014}$. Egalând cu $x$ și notând $t=x-3$: $3-t^{2014}=t+3$, deci $t+t^{2014}=0$, adică $t(1+t^{2013})=0$. Prin urmare $t=0$ sau $t^{2013}=-1$, ceea ce dă $t=-1$. Deci $x\\in\\{2,3\\}$.",
+   "trap_ro": "Pierderea rădăcinii $x=2$ (adică $t=-1$) la rezolvarea ecuației $t+t^{2014}=0$.",
+   "barem_ro": "3p: $3-(x-3)^{2014}=x$; 2p: $x_1=3$ și $x_2=2$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula câtului: $f'(x)=\\frac{(x^2-4x+5)-(x-2)(2x-4)}{(x^2-4x+5)^2}$. Numărătorul este $-x^2+4x-3=(1-x)(x-3)$.",
+   "trap_ro": "Eroare de semn la dezvoltarea lui $-(x-2)(2x-4)$.",
+   "barem_ro": "2p: $f'(x)=\\frac{(x-2)'(x^2-4x+5)-(x-2)(x^2-4x+5)'}{(x^2-4x+5)^2}$; 3p: $f'(x)=\\frac{-x^2+4x-3}{(x^2-4x+5)^2}=\\frac{(1-x)(x-3)}{(x^2-4x+5)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-2}{x^2-4x+5}=0$, deoarece gradul numitorului este mai mare. Deci asimptota orizontală spre $+\\infty$ este $y=0$.",
+   "trap_ro": "Considerarea asimptotei ca oblică, sau enunțarea ei fără calculul limitei.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-2}{x^2-4x+5}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=\\frac{(1-x)(x-3)}{(x^2-4x+5)^2}$, cu numitorul pozitiv, $f'(x)=0$ dacă și numai dacă $x=1$ sau $x=3$. $f'\\leq 0$ pe $(-\\infty,1]$ și pe $[3,+\\infty)$, deci $f$ este descrescătoare acolo. $f'\\geq 0$ pe $[1,3]$, deci $f$ este crescătoare acolo.",
+   "trap_ro": "Indicarea sensului greșit de monotonie pe unul dintre intervale.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x_1=1$ și $x_2=3$; 1p: $f'\\leq 0$ pe $(-\\infty,1]$, $f$ descrescătoare; 1p: $f'\\geq 0$ pe $[1,3]$, $f$ crescătoare; 1p: $f'\\leq 0$ pe $[3,+\\infty)$, $f$ descrescătoare"
+  },
+  "III.2a": {
+   "solution_ro": "Integrăm prin părți cu $u=\\ln x$ și $dv=x\\,dx$: $I_1=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx=\\frac{e^2}{2}-\\left.\\frac{x^2}{4}\\right|_1^e=\\frac{e^2}{2}-\\frac{e^2-1}{4}=\\frac{e^2+1}{4}$.",
+   "trap_ro": "Omiterea termenului $\\frac{1}{4}$ din limita inferioară $x=1$.",
+   "barem_ro": "3p: $I_1=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx$; 2p: $I_1=\\frac{e^2}{2}-\\frac{e^2}{4}+\\frac{1}{4}=\\frac{e^2+1}{4}$"
+  },
+  "III.2b": {
+   "solution_ro": "$I_{n+1}-I_n=\\int_1^e x(\\ln x-1)\\ln^n x\\,dx$. Pe $[1,e]$, $\\ln x\\geq 0$ și $\\ln x-1\\leq 0$, deci funcția integrată este $\\leq 0$. Prin urmare $I_{n+1}-I_n\\leq 0$.",
+   "trap_ro": "Nejustificarea semnului lui $\\ln x-1$ pe întregul interval $[1,e]$.",
+   "barem_ro": "2p: $I_{n+1}-I_n=\\int_1^e x(\\ln x-1)\\ln^n x\\,dx$; 3p: pentru $x\\in[1,e]$, $\\ln x\\geq 0$ și $\\ln x-1\\leq 0$, deci $I_{n+1}\\leq I_n$"
+  },
+  "III.2c": {
+   "solution_ro": "Integrăm $I_{n+1}$ prin părți cu $u=\\ln^{n+1}x$ și $dv=x\\,dx$: $I_{n+1}=\\left.\\frac{x^2}{2}\\ln^{n+1}x\\right|_1^e-\\frac{n+1}{2}\\int_1^e x\\ln^n x\\,dx=\\frac{e^2}{2}-\\frac{n+1}{2}I_n$. Înmulțind cu $2$ obținem $2I_{n+1}+(n+1)I_n=e^2$.",
+   "trap_ro": "Uitarea factorului $\\frac{n+1}{2}$ din derivata lui $\\ln^{n+1}x$.",
+   "barem_ro": "3p: $I_{n+1}=\\left.\\frac{x^2}{2}\\ln^{n+1}x\\right|_1^e-\\frac{n+1}{2}I_n$; 2p: $I_{n+1}=\\frac{e^2}{2}-\\frac{n+1}{2}I_n$, deci $2I_{n+1}+(n+1)I_n=e^2$"
+  }
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "paper": "2013 Special session",
+ "no_barem": false,
+ "notes": "Varianta 3, Filiera teoretica profil real. Barem pages 1-2 read. Barem for II.1c gives the inverse as (1/4)(5I_3-A(2)). Barem for I.6 derives sin A = 1 from the law of sines.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați numărul real $x$ pentru care numerele $1$, $2x+2$ și $7$ sunt termeni consecutivi ai unei progresii aritmetice.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "In an arithmetic progression the middle term is the mean of its neighbours, so $2(2x+2)=1+7$. Hence $2x+2=4$, which gives $x=1$.",
+   "barem": "3p: $2x+2=\\frac{1+7}{2}$; 2p: $x=1$",
+   "trap": "Using $2x+2=1+7$ instead of the mean $\\frac{1+7}{2}$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Calculați distanța dintre punctele de intersecție cu axa $Ox$ a graficului funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-4x+3$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "The graph meets $Ox$ where $f(x)=0$, i.e. $x^2-4x+3=0$, so $x=1$ or $x=3$. The distance between $(1,0)$ and $(3,0)$ is $3-1=2$.",
+   "barem": "3p: $f(x)=0 \\Rightarrow x=1$ sau $x=3$; 2p: distanța este egală cu 2",
+   "trap": "Giving the roots $1$ and $3$ instead of their distance."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2+4}=x+2$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Square both sides: $x^2+4=x^2+4x+4$, so $4x=0$ and $x=0$. Check: $\\sqrt{4}=2=0+2$, so the root is valid.",
+   "barem": "3p: $x^2+4=x^2+4x+4$; 2p: $x=0$, care verifică ecuația",
+   "trap": "Forgetting to check the solution in the original equation."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale impare $\\overline{ab}$ se pot forma, știind că $a,b\\in\\{2,3,4,5\\}$ și $a\\neq b$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "The number is odd, so $b$ is odd: $b\\in\\{3,5\\}$, giving 2 choices. For each $b$, $a$ can be any of the 3 remaining digits from $\\{2,3,4,5\\}$. Total $2\\cdot 3=6$.",
+   "barem": "2p: $b\\in\\{3,5\\}$; 2p: 3 variante de alegere a lui $a$; 1p: $2\\cdot 3=6$ numere",
+   "trap": "Forgetting the condition $a\\neq b$ or counting even last digits."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În dreptunghiul $ABCD$, cu $AB=8$ și $BC=6$, se consideră vectorul $\\vec{v}=\\overrightarrow{AB}+\\overrightarrow{AO}+\\overrightarrow{AD}$, unde $\\{O\\}=AC\\cap BD$. Calculați lungimea vectorului $\\vec{v}$.",
+   "kind": "answer",
+   "answer": "15",
+   "accepted": [
+    "15"
+   ],
+   "solution": "By the parallelogram rule $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$, and $\\overrightarrow{AC}=2\\overrightarrow{AO}$. So $\\vec{v}=3\\overrightarrow{AO}$. The diagonal is $AC=\\sqrt{8^2+6^2}=10$, so $AO=5$ and $|\\vec{v}|=3\\cdot 5=15$.",
+   "barem": "3p: $\\vec{v}=\\overrightarrow{AC}+\\overrightarrow{AO}=3\\overrightarrow{AO}$; 2p: $|\\vec{v}|=15$",
+   "trap": "Taking $AO$ as the half-diagonal and forgetting the factor 3."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați sinusul unghiului $A$ al triunghiului $ABC$ în care $AB=6$, $BC=10$ și $\\sin C=\\frac{3}{5}$.",
+   "kind": "answer",
+   "answer": "\\sin A=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "By the law of sines, $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$. So $\\frac{6}{3/5}=10=\\frac{10}{\\sin A}$, which gives $\\sin A=1$.",
+   "barem": "2p: $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$; 3p: $\\sin A=1$",
+   "trap": "Using the wrong side-angle pair in the law of sines."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $a$ se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & a & 1 \\\\ 1 & 1 & a \\end{pmatrix}$.",
+   "statement": "Calculați $\\det(A(0))$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Set $a=0$: $A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Expanding, $\\det A(0)=0+1+1-0-0-0=2$.",
+   "barem": "2p: $A(0)$ și determinantul scris; 3p: $\\det(A(0))=2$",
+   "trap": "Sign errors in the 3x3 determinant expansion."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $a$ se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & a & 1 \\\\ 1 & 1 & a \\end{pmatrix}$.",
+   "statement": "Determinați valorile reale ale lui $a$ pentru care $5A(a)-\\left(A(a)\\right)^2=4I_3$.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Compute $(A(a))^2$ and $5A(a)-(A(a))^2$. The diagonal entries are $5a-a^2-2$ and the off-diagonal entries are $4-2a$. Equating with $4I_3$ gives $5a-a^2-2=4$ and $4-2a=0$. The second equation gives $a=2$, and $a=2$ also satisfies the first.",
+   "barem": "2p: $(A(a))^2$; 1p: matricea $5A(a)-(A(a))^2$; 2p: $5a-a^2-2=4$ și $4-2a=0\\Rightarrow a=2$",
+   "trap": "Solving only one of the two equations, or missing that both must hold."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru fiecare număr real $a$ se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & a & 1 \\\\ 1 & 1 & a \\end{pmatrix}$.",
+   "statement": "Determinați inversa matricei $A(2)$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{4}\\begin{pmatrix} 3 & -1 & -1 \\\\ -1 & 3 & -1 \\\\ -1 & -1 & 3 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "From II.1b, $A(2)\\,(5I_3-A(2))=4I_3$, so $A(2)$ is invertible with $A(2)^{-1}=\\frac{1}{4}(5I_3-A(2))$. With $5I_3-A(2)=\\begin{pmatrix} 3 & -1 & -1 \\\\ -1 & 3 & -1 \\\\ -1 & -1 & 3 \\end{pmatrix}$, this is the answer.",
+   "barem": "2p: $A(2)(5I_3-A(2))=4I_3$ și $(5I_3-A(2))A(2)=4I_3$; 3p: inversa $B=\\frac{1}{4}(5I_3-A(2))$",
+   "trap": "Forgetting the factor $\\frac{1}{4}$ or getting a sign wrong in $5I_3-A(2)$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-mX^2+3X-1$, unde $m$ este număr real.",
+   "statement": "Calculați $f(2)-f(-2)$.",
+   "kind": "answer",
+   "answer": "28",
+   "accepted": [
+    "28"
+   ],
+   "solution": "$f(2)=8-4m+6-1=-4m+13$ and $f(-2)=-8-4m-6-1=-4m-15$. So $f(2)-f(-2)=28$, independent of $m$.",
+   "barem": "2p: $f(2)=-4m+13$; 3p: $f(2)-f(-2)=28$",
+   "trap": "Sign errors when substituting $X=-2$ into $-mX^2$ and $3X$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-mX^2+3X-1$, unde $m$ este număr real.",
+   "statement": "Determinați restul împărțirii lui $f$ la $X+2$, știind că restul împărțirii polinomului $f$ la $X-2$ este egal cu $9$.",
+   "kind": "answer",
+   "answer": "-19",
+   "accepted": [
+    "-19"
+   ],
+   "solution": "By the remainder theorem, $f(2)=9$, so $-4m+13=9$ and $m=1$. The remainder of $f$ modulo $X+2$ is $f(-2)=-4m-15=-19$.",
+   "barem": "2p: restul $f(2)=9$; 3p: restul $f(-2)=-19$",
+   "trap": "Using $f(2)$ instead of $f(-2)$ for the remainder at $X+2$, or not solving for $m$ first."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-mX^2+3X-1$, unde $m$ este număr real.",
+   "statement": "Determinați numerele reale $m$ pentru care $x_1^3+x_2^3+x_3^3=3$, unde $x_1,x_2,x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "m\\in\\{-3,0,3\\}",
+   "accepted": [
+    "-3,0,3"
+   ],
+   "solution": "Vieta gives $x_1+x_2+x_3=m$ and $x_1x_2+x_2x_3+x_3x_1=3$, so $x_1^2+x_2^2+x_3^2=m^2-6$. Then $x_1^3+x_2^3+x_3^3=m^3-9m+3$. Setting this equal to 3 gives $m^3-9m=0$, so $m\\in\\{-3,0,3\\}$.",
+   "barem": "2p: relațiile lui Viète și $x_1^2+x_2^2+x_3^2=m^2-6$; 2p: $x_1^3+x_2^3+x_3^3=m^3-9m+3$; 1p: $m^3-9m=0\\Rightarrow m\\in\\{-3,0,3\\}$",
+   "trap": "Using the wrong Vieta sign for $x_1x_2+x_2x_3+x_3x_1$ or dropping the root $m=0$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(-1,1)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{1-x}{1+x}$.",
+   "statement": "Calculați $f'(x)$, $x\\in(-1,1)$.",
+   "kind": "answer",
+   "answer": "f'(x)=\\frac{2}{x^2-1}",
+   "accepted": [
+    "2/(x^2-1)",
+    "-2/(1-x^2)"
+   ],
+   "solution": "$f'(x)=\\frac{1+x}{1-x}\\cdot\\left(\\frac{1-x}{1+x}\\right)'$. Computing the derivative of the quotient gives $-\\frac{2}{(1+x)^2}\\cdot\\frac{1+x}{1-x}=-\\frac{2}{1-x^2}=\\frac{2}{x^2-1}$.",
+   "barem": "3p: $f'(x)=\\frac{1+x}{1-x}\\cdot\\left(\\frac{1-x}{1+x}\\right)'$; 2p: $f'(x)=\\frac{2}{x^2-1}$",
+   "trap": "Sign error in the derivative of $\\frac{1-x}{1+x}$, or forgetting the chain rule for the logarithm."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(-1,1)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{1-x}{1+x}$.",
+   "statement": "Verificați dacă funcția $f$ este descrescătoare pe intervalul $(-1,1)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in(-1,1)$, $x^2-1<0$, so $f'(x)=\\frac{2}{x^2-1}<0$. A function with negative derivative on an interval is decreasing there, so $f$ is decreasing on $(-1,1)$.",
+   "barem": "2p: $x^2-1<0$ pentru orice $x\\in(-1,1)$; 3p: $f'(x)<0\\Rightarrow f$ descrescătoare pe $(-1,1)$",
+   "trap": "Not justifying the sign of $f'$ on the whole interval, or not stating the monotonicity conclusion."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(-1,1)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{1-x}{1+x}$.",
+   "statement": "Determinați punctele de inflexiune ale funcției $f$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$f''(x)=-\\frac{4x}{(x^2-1)^2}$. $f''(x)=0$ iff $x=0$. $f''$ changes sign at $x=0$ (positive on $(-1,0]$, negative on $[0,1)$), so $x=0$ is the inflection point.",
+   "barem": "2p: $f''(x)=-\\frac{4x}{(x^2-1)^2}$; 1p: $f''(x)=0\\Leftrightarrow x=0$; 2p: semnul lui $f''$ și punctul de inflexiune $x=0$",
+   "trap": "Listing $x=0$ without checking that $f''$ changes sign there."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural $n$ se consideră numărul $I_n=\\int_1^2 x^n e^x\\,dx$.",
+   "statement": "Calculați $I_0$.",
+   "kind": "answer",
+   "answer": "e^2-e",
+   "accepted": [
+    "e^2-e"
+   ],
+   "solution": "$I_0=\\int_1^2 e^x\\,dx=\\left.e^x\\right|_1^2=e^2-e$.",
+   "barem": "2p: $I_0=\\int_1^2 e^x\\,dx$; 3p: $I_0=e^2-e$",
+   "trap": "Writing $e^2+e$ or forgetting the lower limit."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural $n$ se consideră numărul $I_n=\\int_1^2 x^n e^x\\,dx$.",
+   "statement": "Arătați că $I_1=e^2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=x$, $dv=e^x\\,dx$: $I_1=\\left.xe^x\\right|_1^2-\\int_1^2 e^x\\,dx=(2e^2-e)-(e^2-e)=e^2$.",
+   "barem": "3p: integrare prin părți $I_1=\\left.xe^x\\right|_1^2-\\int_1^2 e^x\\,dx$; 2p: $I_1=e^2$",
+   "trap": "Sign error when subtracting $\\int e^x\\,dx$ after parts."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural $n$ se consideră numărul $I_n=\\int_1^2 x^n e^x\\,dx$.",
+   "statement": "Demonstrați că $I_{n+1}+(n+1)I_n=2^{n+1}e^2-e$, pentru orice număr natural $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $I_{n+1}=\\int_1^2 x^{n+1}(e^x)'\\,dx$ and integrate by parts: $I_{n+1}=\\left.x^{n+1}e^x\\right|_1^2-(n+1)I_n=2^{n+1}e^2-e-(n+1)I_n$. Rearranging gives $I_{n+1}+(n+1)I_n=2^{n+1}e^2-e$.",
+   "barem": "2p: $I_{n+1}=\\int_1^2 x^{n+1}(e^x)'\\,dx$; 3p: $I_{n+1}=\\left.x^{n+1}e^x\\right|_1^2-(n+1)I_n$ și relația cerută",
+   "trap": "Using the wrong power of 2 in the boundary term, namely $2^n$ instead of $2^{n+1}$."
+  }
+ }
+}

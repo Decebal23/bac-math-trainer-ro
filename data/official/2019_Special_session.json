@@ -1,0 +1,228 @@
+{
+ "paper": "2019 Special session",
+ "no_barem": false,
+ "notes": "This is Varianta 8 of the 2019 special session (one subject page, two barem pages). The barem for I.4 counts the one-digit natural numbers as 10 elements (0 to 9), so 0 is included in the set.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numerele complexe $z_1=3-i$ și $z_2=8-3i$. Arătați că $3z_1-z_2=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$3z_1-z_2=3(3-i)-(8-3i)=9-3i-8+3i=1$.",
+   "barem": "2p: $3z_1-z_2=3\\left(3-i\\right)-\\left(8-3i\\right)$; 3p: $=9-3i-8+3i=1$",
+   "trap": "Sign error when subtracting $z_2$, especially the imaginary parts."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați numărul real $a$ pentru care $f(a)+f(a+1)=35$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-5$.",
+   "kind": "answer",
+   "answer": "a=22",
+   "accepted": [
+    "22"
+   ],
+   "solution": "$f(a)+f(a+1)=(a-5)+(a+1-5)=2a-9$. So $2a-9=35$, giving $a=22$.",
+   "barem": "2p: $a-5+(a+1)-5=35$; 3p: $2a-9=35\\Rightarrow a=22$",
+   "trap": "Forgetting to substitute $a+1$ into $f$ as $a+1-5$ rather than $a-4$ with a sign slip."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\cdot4^x-4^{x+1}+32=0$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$4^{x+1}=4\\cdot4^x$, so the equation becomes $2\\cdot4^x-4\\cdot4^x+32=0$, i.e. $-2\\cdot4^x=-32$. So $4^x=16$ and $x=2$.",
+   "barem": "3p: $4^x\\left(2-4\\right)+32=0\\Leftrightarrow 4^x=16$; 2p: $x=2$",
+   "trap": "Writing $4^{x+1}$ as $4^x+4$ instead of $4\\cdot4^x$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de o cifră, acesta să verifice relația $n(n+1)\\geq 42$.",
+   "kind": "answer",
+   "answer": "\\frac{2}{5}",
+   "accepted": [
+    "2/5"
+   ],
+   "solution": "The one-digit natural numbers are $0,1,\\ldots,9$: $10$ possible cases. $n(n+1)\\geq 42$ holds for $n\\in\\{6,7,8,9\\}$ ($5\\cdot6=30$ fails, $6\\cdot7=42$ works), giving $4$ favorable cases. So $p=\\frac{4}{10}=\\frac{2}{5}$.",
+   "barem": "2p: $10$ cazuri posibile; 2p: numerele $6,7,8,9$ sunt favorabile, deci $4$ cazuri; 1p: $p=\\frac{4}{10}=\\frac{2}{5}$",
+   "trap": "Excluding $0$ from the set of one-digit natural numbers, which changes the denominator to $9$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(8,4)$, $B(0,6)$ și $C(m,5)$. Determinați numărul real $m$, știind că $\\overrightarrow{AC}=\\overrightarrow{CB}$.",
+   "kind": "answer",
+   "answer": "m=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$\\overrightarrow{AC}=\\overrightarrow{CB}$ means $C$ is the midpoint of $AB$. So $C=\\left(\\frac{8+0}{2},\\frac{4+6}{2}\\right)=(4,5)$, giving $m=4$.",
+   "barem": "2p: $\\overrightarrow{AC}=\\overrightarrow{CB}$, deci $C$ este mijlocul segmentului $AB$; 3p: $m=4$",
+   "trap": "Computing the midpoint with the wrong coordinates, or setting $\\overrightarrow{AC}=\\overrightarrow{BC}$ instead."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați lungimea ipotenuzei $BC$ a triunghiului dreptunghic $ABC$, știind că $AB=6$ și aria triunghiului $ABC$ este egală cu $24$.",
+   "kind": "answer",
+   "answer": "BC=10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "The right angle is at $A$ (since $BC$ is the hypotenuse). Area $=\\frac{AB\\cdot AC}{2}=24$, so $AC=8$. By Pythagoras, $BC=\\sqrt{6^2+8^2}=10$.",
+   "barem": "3p: $\\mathcal{A}_{ABC}=\\frac{AB\\cdot AC}{2}\\Rightarrow 24=\\frac{6\\cdot AC}{2}\\Rightarrow AC=8$; 2p: $BC=10$",
+   "trap": "Forgetting to use Pythagoras after finding $AC$ and taking $BC=AC$ or $BC=AB+AC$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a+1 & 0 & 0 \\\\ 0 & 1 & \\ln(a+1) \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $a$ este număr real, $a>0$.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 1 & \\ln 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ is upper triangular, so $\\det A(1)=2\\cdot1\\cdot1=2$.",
+   "barem": "2p: $\\det\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 1 & \\ln 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ written out; 3p: $=2+0+0-0-0-0=2$",
+   "trap": "Mis-copying $\\ln(a+1)$ at $a=1$ as $\\ln 1$ (which equals $0$) or thinking the determinant depends on $\\ln 2$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a+1 & 0 & 0 \\\\ 0 & 1 & \\ln(a+1) \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $a$ este număr real, $a>0$.",
+   "statement": "Demonstrați că $A(a)A(b)=A(ab+a+b)$, pentru orice numere reale $a$ și $b$, $a>0$, $b>0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The product $A(a)A(b)$ has top-left entry $(a+1)(b+1)$, middle entry $1$, bottom-right entry $1$, and upper-right entry $\\ln(a+1)+\\ln(b+1)=\\ln\\left((a+1)(b+1)\\right)$. Since $(a+1)(b+1)=ab+a+b+1$, this equals $A(ab+a+b)$.",
+   "barem": "3p: $A(a)A(b)=\\begin{pmatrix} (a+1)(b+1) & 0 & 0 \\\\ 0 & 1 & \\ln\\left((a+1)(b+1)\\right) \\\\ 0 & 0 & 1 \\end{pmatrix}$; 2p: $=\\begin{pmatrix} ab+a+b+1 & 0 & 0 \\\\ 0 & 1 & \\ln(ab+a+b+1) \\\\ 0 & 0 & 1 \\end{pmatrix}=A(ab+a+b)$",
+   "trap": "Forgetting that the $\\ln$ terms add, giving $\\ln(a+1)\\cdot\\ln(b+1)$ instead of $\\ln\\left((a+1)(b+1)\\right)$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a+1 & 0 & 0 \\\\ 0 & 1 & \\ln(a+1) \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $a$ este număr real, $a>0$.",
+   "statement": "Determinați numărul real $a$, $a>0$, știind că $A(a)A(a)A(a)=A(7)$.",
+   "kind": "answer",
+   "answer": "a=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "By part b), $A(a)A(a)A(a)=A\\left((a+1)^3-1\\right)$. So $(a+1)^3-1=7$, i.e. $(a+1)^3=8$, giving $a+1=2$ and $a=1$, which satisfies $a>0$.",
+   "barem": "2p: $A(a)A(a)A(a)=A\\left((a+1)^3-1\\right)$; 3p: $(a+1)^3-1=7\\Leftrightarrow(a+1)^3=8$, deci $a=1$",
+   "trap": "Using $A(a)A(a)=A(a^2+2a)$ and then $A(\\cdot)A(a)$ incorrectly instead of applying the rule $A(x)A(y)=A((x+1)(y+1)-1)$ step by step."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră $x_1$, $x_2$, $x_3$ rădăcinile polinomului $f=X^3+mX^2-mX+2$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$, știind că $f(-2)=0$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$f(-2)=(-8)+4m-(-2m)+2=(-8)+4m+2m+2=6m-6$. Setting $6m-6=0$ gives $m=1$.",
+   "barem": "3p: $f(-2)=6m-6$; 2p: $6m-6=0\\Rightarrow m=1$",
+   "trap": "Sign error in $-mX$ at $X=-2$, which gives $-2m$ instead of $+2m$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră $x_1$, $x_2$, $x_3$ rădăcinile polinomului $f=X^3+mX^2-mX+2$, unde $m$ este număr real.",
+   "statement": "Pentru $m=1$, determinați rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "\\left\\{-2,\\ \\frac{1-i\\sqrt{3}}{2},\\ \\frac{1+i\\sqrt{3}}{2}\\right\\}",
+   "accepted": [],
+   "solution": "For $m=1$, $f=X^3+X^2-X+2=(X+2)(X^2-X+1)$. The quadratic $X^2-X+1$ has discriminant $-3$, with roots $\\frac{1\\pm i\\sqrt{3}}{2}$. So the roots are $-2$, $\\frac{1-i\\sqrt{3}}{2}$, $\\frac{1+i\\sqrt{3}}{2}$.",
+   "barem": "2p: $f=X^3+X^2-X+2=(X+2)(X^2-X+1)$; 3p: $x_1=-2$, $x_2=\\frac{1-i\\sqrt{3}}{2}$, $x_3=\\frac{1+i\\sqrt{3}}{2}$",
+   "trap": "Looking only for real roots and missing the two complex conjugate roots."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră $x_1$, $x_2$, $x_3$ rădăcinile polinomului $f=X^3+mX^2-mX+2$, unde $m$ este număr real.",
+   "statement": "Se consideră $a=\\frac{x_1^2+mx_1}{x_2x_3}+\\frac{x_2^2+mx_2}{x_1x_3}+\\frac{x_3^2+mx_3}{x_1x_2}$. Demonstrați că $a\\in[3,+\\infty)$, pentru orice număr real $m$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By Vieta, $x_1+x_2+x_3=-m$ and $x_1x_2x_3=-2$. Writing the fractions over $x_1x_2x_3$ gives $a=\\frac{\\sum(x_i^3+mx_i^2)}{x_1x_2x_3}$. Since each $x_i$ is a root, $x_i^3+mx_i^2=mx_i-2$, so the numerator is $m(x_1+x_2+x_3)-6=-m^2-6$. Thus $a=\\frac{-m^2-6}{-2}=\\frac{m^2+6}{2}\\geq 3$ for every real $m$.",
+   "barem": "2p: $x_1+x_2+x_3=-m$, $x_1x_2x_3=-2$ and $a=\\frac{x_1^3+mx_1^2+x_2^3+mx_2^2+x_3^3+mx_3^2}{x_1x_2x_3}$; 3p: $a=\\frac{m^2+6}{2}\\geq 3$, deci $a\\in[3,+\\infty)$",
+   "trap": "Trying to use Vieta on the symmetric fractions without first using $x_i^3+mx_i^2=mx_i-2$, which makes the computation messy."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(x^2+4x+1\\right)$.",
+   "statement": "Arătați că $f'(x)=e^x(x+5)(x+1)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=e^x(x^2+4x+1)+e^x(2x+4)=e^x(x^2+6x+5)=e^x(x+5)(x+1)$, for all real $x$.",
+   "barem": "3p: $f'(x)=e^x\\left(x^2+4x+1\\right)+e^x\\left(2x+4\\right)$; 2p: $=e^x\\left(x^2+6x+5\\right)=e^x(x+5)(x+1)$",
+   "trap": "Forgetting the product rule term $e^x(2x+4)$, or factoring $x^2+6x+5$ incorrectly."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(x^2+4x+1\\right)$.",
+   "statement": "Determinați abscisele punctelor situate pe graficul funcției $f$, în care tangenta la graficul funcției $f$ este paralelă cu axa $Ox$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-5,-1\\}",
+   "accepted": [
+    "-5,-1"
+   ],
+   "solution": "A tangent parallel to $Ox$ requires $f'(x_0)=0$. Since $e^{x_0}>0$, $(x_0+5)(x_0+1)=0$, giving $x_0=-5$ or $x_0=-1$.",
+   "barem": "2p: tangenta este paralelă cu $Ox\\Leftrightarrow f'(x_0)=0$; 3p: $e^{x_0}(x_0+5)(x_0+1)=0\\Leftrightarrow x_0=-5$ sau $x_0=-1$",
+   "trap": "Forgetting that $e^{x_0}$ is never zero, or missing one of the two roots."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(x^2+4x+1\\right)$.",
+   "statement": "Determinați valorile reale ale lui $a$ pentru care ecuația $f(x)=a$ are exact trei soluții reale.",
+   "kind": "answer",
+   "answer": "a\\in\\left(0,\\frac{6}{e^5}\\right)",
+   "accepted": [
+    "(0,6/e^5)"
+   ],
+   "solution": "From part a), $f$ increases on $(-\\infty,-5)$, decreases on $(-5,-1)$ and increases on $(-1,+\\infty)$. Values: $f(-5)=\\frac{6}{e^5}$ (local max), $f(-1)=-\\frac{2}{e}$ (local min), $\\lim_{x\\to-\\infty}f(x)=0$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Three solutions occur exactly when $a\\in\\left(0,\\frac{6}{e^5}\\right)$.",
+   "barem": "2p: $\\lim_{x\\to-\\infty}f(x)=0$, $f(-5)=\\frac{6}{e^5}$, $f(-1)=-\\frac{2}{e}$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: $a\\in\\left(0,\\frac{6}{e^5}\\right)$",
+   "trap": "Including the endpoint $a=\\frac{6}{e^5}$ or $a=0$, where only two solutions exist, or using $f(-1)$ as the lower bound of the interval $(0,\\ldots)$."
+  },
+  "III.2a": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{\\ln x}$.",
+   "statement": "Arătați că orice primitivă a funcției $f$ este strict crescătoare pe intervalul $(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $F$ be any primitive of $f$. Then $F'(x)=f(x)=\\frac{1}{\\ln x}$ on $(1,+\\infty)$. Since $\\ln x>0$ for $x>1$, $F'(x)>0$ on $(1,+\\infty)$, so $F$ is strictly increasing there.",
+   "barem": "2p: $F'(x)=f(x)=\\frac{1}{\\ln x}$, $x\\in(1,+\\infty)$; 3p: $F'(x)>0$ for all $x\\in(1,+\\infty)$, deci $F$ este strict crescătoare pe $(1,+\\infty)$",
+   "trap": "Claiming monotonicity from $f$ instead of from the sign of the derivative $F'=f$, or forgetting that $\\ln x>0$ only for $x>1$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{\\ln x}$.",
+   "statement": "Calculați $\\int_e^{e^2}\\frac{1}{x}f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\ln 2",
+   "accepted": [
+    "ln(2)",
+    "ln2"
+   ],
+   "solution": "$\\frac{1}{x}f(x)=\\frac{1}{x\\ln x}$, whose primitive is $\\ln(\\ln x)$. So $\\int_e^{e^2}\\frac{dx}{x\\ln x}=\\ln(\\ln e^2)-\\ln(\\ln e)=\\ln 2-\\ln 1=\\ln 2$.",
+   "barem": "3p: $\\int_e^{e^2}\\frac{1}{x\\ln x}\\,dx=\\left.\\ln(\\ln x)\\right|_e^{e^2}$; 2p: $=\\ln 2-\\ln 1=\\ln 2$",
+   "trap": "Evaluating $\\ln(\\ln x)$ at the wrong bounds, or writing $\\ln(\\ln e^2)=\\ln 2$ incorrectly as $2$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{\\ln x}$.",
+   "statement": "Determinați numărul real $a$, $a>e$, știind că suprafața plană delimitată de graficul funcției $g:(1,+\\infty)\\to\\mathbb{R}$, $g(x)=\\frac{1}{f(x)}$, axa $Ox$ și dreptele de ecuații $x=e$ și $x=a$ are aria egală cu $2a$.",
+   "kind": "answer",
+   "answer": "a=e^3",
+   "accepted": [
+    "e^3"
+   ],
+   "solution": "$g(x)=\\ln x>0$ for $x>e$, so the area is $\\mathcal{A}=\\int_e^a\\ln x\\,dx=\\left.(x\\ln x-x)\\right|_e^a=a\\ln a-a$. Setting $a\\ln a-a=2a$ gives $\\ln a=3$, so $a=e^3$.",
+   "barem": "3p: $\\mathcal{A}=\\int_e^a\\ln x\\,dx=\\left.x\\ln x-x\\right|_e^a=a\\ln a-a$; 2p: $a\\ln a-a=2a$, and since $a>e$, $a=e^3$",
+   "trap": "Using $\\ln a=2$ instead of $\\ln a=3$ after dividing by $a$, or ignoring the bounds $x=e$ in the primitive."
+  }
+ }
+}

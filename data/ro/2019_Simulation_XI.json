@@ -1,0 +1,95 @@
+{
+ "paper": "2019 Simulation XI",
+ "items": {
+  "I.1": {
+   "solution_ro": "Într-o progresie aritmetică, suma a trei termeni consecutivi este $3a_2$ (deoarece $a_1+a_3=2a_2$). Deci $3a_2=333$, de unde $a_2=111$.",
+   "trap_ro": "Alegerea lui $333$ (suma) în loc de termenul din mijloc, care este o treime din sumă.",
+   "barem_ro": "5p: raspuns corect B"
+  },
+  "I.2": {
+   "solution_ro": "$f\\left(\\frac{10}{9}\\right)=\\frac{10}{3}-5=-\\frac{5}{3}$. Apoi $f\\left(-\\frac{5}{3}\\right)=-5-5=-10$.",
+   "trap_ro": "Calcularea greșită a lui $f\\circ f$ ca $f(x)^2$ sau aplicarea lui $f$ o singură dată.",
+   "barem_ro": "5p: raspuns corect A"
+  },
+  "I.3": {
+   "solution_ro": "$\\log_{\\frac{1}{3}}3=-1$. Domeniul cere $x>-1$. Ecuația devine $\\log_2\\frac{(x+1)^2}{x+2}=-1$, deci $2(x+1)^2=x+2$, adică $2x^2+3x=0$, de unde $x\\in\\{0,-\\frac{3}{2}\\}$. Deoarece $x>-1$, doar $x=0$ este valid.",
+   "trap_ro": "Păstrarea lui $x=-\\frac{3}{2}$ fără verificarea domeniului $x>-1$.",
+   "barem_ro": "5p: raspuns corect C"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere naturale de două cifre. Numerele cu ambele cifre impare: $5\\cdot5=25$. Deci cazurile favorabile sunt $90-25=65$, iar $p=\\frac{65}{90}=\\frac{13}{18}$.",
+   "trap_ro": "Numărarea directă a numerelor cu cel puțin o cifră pară, omițând cifrele zecilor pare sau pe cele ale unităților pare.",
+   "barem_ro": "5p: raspuns corect D"
+  },
+  "I.5": {
+   "solution_ro": "Vârfurile: $d_1\\cap d_2=O(0,0)$, $d_2\\cap d_3=(2,4)$, $d_1\\cap d_3=(2,-4)$. Lungimile laturilor: $\\sqrt{4+16}=2\\sqrt{5}$, $2\\sqrt{5}$ și $8$. Perimetrul $=4\\sqrt{5}+8=4\\left(2+\\sqrt{5}\\right)$.",
+   "trap_ro": "Folosirea coordonatelor greșite ale vârfurilor, de exemplu presupunând că $d_1$ și $d_2$ se intersectează într-un alt punct decât originea.",
+   "barem_ro": "5p: raspuns corect A"
+  },
+  "I.6": {
+   "solution_ro": "$\\sin\\left(x+\\frac{\\pi}{2}\\right)=\\cos x$ și $\\cos\\left(x+\\frac{3\\pi}{2}\\right)=\\sin x$. Deci $E(x)=\\sin x-\\cos x+\\cos x-\\sin x=0$.",
+   "trap_ro": "Greșirea semnului lui $\\cos\\left(x+\\frac{3\\pi}{2}\\right)=\\sin x$.",
+   "barem_ro": "5p: raspuns corect A"
+  },
+  "II.1a": {
+   "solution_ro": "$D(0,1)=\\begin{vmatrix} 0 & 2 & 1 \\\\ 0 & 0 & 1 \\\\ 2 & 3 & 1 \\end{vmatrix}=0+0+4-0-0-0=4$ (dezvoltând după prima coloană: $-2\\cdot(0\\cdot1-1\\cdot2)=4$).",
+   "trap_ro": "Eroare de semn la dezvoltarea determinantului, mai ales cu elementele nule din prima coloană.",
+   "barem_ro": "2p: $D(0,1)=\\begin{vmatrix} 0 & 2 & 1 \\\\ 0 & 0 & 1 \\\\ 2 & 3 & 1 \\end{vmatrix}$; 3p: $=0+0+4-0-0-0=4$"
+  },
+  "II.1b": {
+   "solution_ro": "$D(a,1)=\\begin{vmatrix} a & 2 & 1 \\\\ a & a & 1 \\\\ 2 & 3 & 1 \\end{vmatrix}=a^2-4a+4=(a-2)^2\\geq 0$ pentru orice $a$ real.",
+   "trap_ro": "Erori aritmetice în $a^2-4a+4$, ceea ce duce la o expresie care nu este evident nenegativă.",
+   "barem_ro": "3p: $D(a,1)=a^2-4a+4$; 2p: $=(a-2)^2\\geq 0$, pentru orice număr real $a$"
+  },
+  "II.1c": {
+   "solution_ro": "$D(m,n)=m^2+m+4n^2-5mn$. Pentru $m,n$ întregi impari: $m^2+m=m(m+1)$ este par, $4n^2$ este par, iar $5mn$ este impar. Deci $D(m,n)$ este impar, prin urmare $D(m,n)\\neq 0$.",
+   "trap_ro": "Argumentul de paritate care uită termenul $m$ din $D(m,n)$.",
+   "barem_ro": "2p: $D(m,n)=m^2+m+4n^2-5mn$; 3p: $m,n$ impari, deci $m^2$ este impar, $4n^2$ este par și $5mn$ este impar, deci $D(m,n)$ este impar și $D(m,n)\\neq 0$"
+  },
+  "II.2a": {
+   "solution_ro": "$A(-x)=\\begin{pmatrix} -x & 1 & x \\\\ 1 & 0 & 1 \\\\ x & 1 & -x \\end{pmatrix}$. Adunând $A(x)$ rezultă $\\begin{pmatrix} 0 & 2 & 0 \\\\ 2 & 0 & 2 \\\\ 0 & 2 & 0 \\end{pmatrix}=2\\begin{pmatrix} 0 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 0 \\end{pmatrix}=2A(0)$.",
+   "trap_ro": "Eroare de semn în elementele $-x$ și $x$ ale lui $A(-x)$.",
+   "barem_ro": "3p: $A(-x)+A(x)=\\begin{pmatrix} 0 & 2 & 0 \\\\ 2 & 0 & 2 \\\\ 0 & 2 & 0 \\end{pmatrix}$; 2p: $=2A(0)$, pentru orice număr real $x$"
+  },
+  "II.2b": {
+   "solution_ro": "Înmulțind rezultă $A(x)A(y)=\\begin{pmatrix} 2xy+1 & 0 & 1-2xy \\\\ 0 & 2 & 0 \\\\ 1-2xy & 0 & 2xy+1 \\end{pmatrix}$ și $A(2xy)=\\begin{pmatrix} 2xy & 1 & -2xy \\\\ 1 & 0 & 1 \\\\ -2xy & 1 & 2xy \\end{pmatrix}$. Diferența este $\\begin{pmatrix} 1 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 1 \\end{pmatrix}$, a cărei primă și a treia linie sunt egale, deci determinantul ei este $0$.",
+   "trap_ro": "Înmulțirea matricelor în ordinea greșită sau o eroare de semn în elementele $-2xy$.",
+   "barem_ro": "2p: $A(x)A(y)$ și $A(2xy)$ calculate; 3p: $A(x)A(y)-A(2xy)=\\begin{pmatrix} 1 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 1 \\end{pmatrix}$, deci $\\det=0$"
+  },
+  "II.2c": {
+   "solution_ro": "Folosind partea a), $A(x)A\\left(\\frac{1}{2x}\\right)=2I_3$ pentru orice $x\\neq 0$ real (produsul depinde doar de $xy$, iar $xy=\\frac{1}{2}$ dă $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$). Suma are $2019$ termeni, fiecare egal cu $2I_3$, deci totalul este $4038I_3$, de unde $m=4038$.",
+   "trap_ro": "Numărarea greșită a termenilor (sunt $2019$, nu $2018$ sau $4038$).",
+   "barem_ro": "3p: $A(x)A\\left(\\frac{1}{2x}\\right)=2I_3$ pentru orice număr real $x\\neq 0$; 2p: $2I_3+2I_3+\\ldots+2I_3=4038I_3$, deci $m=4038$"
+  },
+  "III.1a": {
+   "solution_ro": "Împărțim numărătorul și numitorul la $x$: $f(x)=\\frac{1+\\frac{1}{x}}{1+\\frac{2}{x}}$. Când $x\\to+\\infty$, fracțiile tind la $0$, deci limita este $1$.",
+   "trap_ro": "Împărțirea la o putere greșită a lui $x$ sau uitarea faptului că $\\frac{1}{x}\\to 0$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}\\frac{x\\left(1+\\frac{1}{x}\\right)}{x\\left(1+\\frac{2}{x}\\right)}$; 2p: $=\\lim_{x\\to+\\infty}\\frac{1+\\frac{1}{x}}{1+\\frac{2}{x}}=1$"
+  },
+  "III.1b": {
+   "solution_ro": "$a_n=\\frac{n+1}{n+2}>0$ pentru orice $n\\ge 1$. De asemenea, $a_n=1-\\frac{1}{n+2}<1$. Deci $0<a_n<1$ pentru orice $n\\ge 1$, iar șirul este mărginit.",
+   "trap_ro": "Arătarea doar a unei margini superioare și uitarea marginii inferioare (sau invers).",
+   "barem_ro": "2p: $a_n=\\frac{n+1}{n+2}>0$ pentru orice număr natural $n\\ge 1$; 3p: $a_n=1-\\frac{1}{n+2}<1$, deci șirul este mărginit"
+  },
+  "III.1c": {
+   "solution_ro": "$f(n)-1=-\\frac{1}{n+2}$. Înmulțim cu $\\frac{\\sqrt{f(n)}+1}{\\sqrt{f(n)}+1}$: $n\\left(\\sqrt{f(n)}-1\\right)=\\frac{n(f(n)-1)}{\\sqrt{f(n)}+1}=\\frac{-n}{(n+2)\\left(\\sqrt{f(n)}+1\\right)}$. Când $n\\to\\infty$, aceasta tinde la $-\\frac{1}{2}$.",
+   "trap_ro": "Uitarea raționalizării sau simplificarea greșită a lui $f(n)-1$ la $\\frac{1}{n+2}$ (eroare de semn).",
+   "barem_ro": "2p: $\\lim_{n\\to+\\infty}\\frac{n(f(n)-1)}{\\sqrt{f(n)}+1}$ cu $f(n)-1=-\\frac{1}{n+2}$; 3p: $=\\lim_{n\\to+\\infty}\\frac{-n}{(n+2)\\left(\\sqrt{f(n)}+1\\right)}=-\\frac{1}{2}$"
+  },
+  "III.2a": {
+   "solution_ro": "$f$ este continuă pe $(-\\infty,0)$ și pe $(0,+\\infty)$. $\\lim_{x\\to0,\\,x<0}f(x)=a+1$, în timp ce $\\lim_{x\\to0,\\,x>0}f(x)=\\sqrt{0}=0=f(0)$. Continuitatea în $0$ cere $a+1=0$, deci $a=-1$.",
+   "trap_ro": "Folosirea lui $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$, dar uitarea faptului că $f(0)$ este definită de a doua ramură, ceea ce dă $a+1=0$.",
+   "barem_ro": "2p: $\\lim_{x\\to0,\\,x<0}f(x)=a+1$, $\\lim_{x\\to0,\\,x>0}f(x)=0$ și $f(0)=0$; 3p: $f$ continuă pe $\\mathbb{R}\\Leftrightarrow a=-1$"
+  },
+  "III.2b": {
+   "solution_ro": "Pentru $a=1$ și $x<0$: $f(x)=1+\\frac{\\sin x}{x}$. Deoarece $\\left|\\frac{\\sin x}{x}\\right|\\le\\frac{1}{|x|}\\to 0$ când $x\\to-\\infty$, obținem $\\lim_{x\\to-\\infty}f(x)=1$. Asimptota orizontală spre $-\\infty$ este $y=1$.",
+   "trap_ro": "Folosirea greșită a lui $\\lim_{x\\to-\\infty}\\frac{\\sin x}{x}=1$ sau scrierea asimptotei ca $y=0$.",
+   "barem_ro": "1p: $f(x)=1+\\frac{\\sin x}{x}$, $x\\in(-\\infty,0)$; 2p: $\\left|\\frac{\\sin x}{x}\\right|\\le\\frac{1}{|x|}$ și $\\lim_{x\\to-\\infty}\\frac{1}{|x|}=0$; 2p: $\\lim_{x\\to-\\infty}f(x)=1$, deci $y=1$ este asimptota"
+  },
+  "III.2c": {
+   "solution_ro": "Pe $[0,+\\infty)$, $f(x)=\\sqrt{x^2+2x}$ este continuă, cu $f(0)=0$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Deci $f([0,+\\infty))$ conține $[0,+\\infty)$, prin teorema valorilor intermediare. Deoarece $|a|\\in[0,+\\infty)$, există $x\\ge 0$ cu $f(x)=|a|$, pentru orice $a$ real.",
+   "trap_ro": "Căutarea soluției doar în $(-\\infty,0)$ sau nefolosirea continuității pentru a justifica faptul că fiecare valoare din $[0,+\\infty)$ este atinsă.",
+   "barem_ro": "3p: $f(0)=0$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$ și $f$ continuă pe $[0,+\\infty)$, deci imaginea conține $[0,+\\infty)$; 2p: $|a|\\in[0,+\\infty)$, deci $f(x)=|a|$ are cel puțin o soluție"
+  }
+ }
+}

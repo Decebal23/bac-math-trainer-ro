@@ -1,0 +1,95 @@
+{
+ "paper": "2026 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Într-o progresie aritmetică, termenul din mijloc este media aritmetică a vecinilor săi: $2\\cdot 8=x+(2x+1)$. Deci $16=3x+1$, de unde $x=5$.",
+   "trap_ro": "Folosirea lui $8=x+(2x+1)$ în loc de $2\\cdot 8=x+(2x+1)$.",
+   "barem_ro": "3p: $\\frac{x+2x+1}{2}=8$; 2p: $x=5$"
+  },
+  "I.2": {
+   "solution_ro": "$g(a)=a+4$, deci $(f\\circ g)(a)=f(a+4)=2(a+4)+1=2a+9$. Condiția $2a+9=-a$ dă $3a=-9$, deci $a=-3$.",
+   "trap_ro": "Compunerea în ordine greșită, calculând $g(f(a))$ în loc de $f(g(a))$.",
+   "barem_ro": "3p: $g(a)=a+4$ și $(f\\circ g)(a)=2a+9$; 2p: $2a+9=-a$, $a=-3$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul de existență: $x>0$ și $4x+5>0$. Atunci $2\\log_5 x=\\log_5 x^2$ dă $x^2=4x+5$, adică $x^2-4x-5=0$, cu rădăcinile $x=5$ și $x=-1$. Doar $x=5$ verifică $x>0$.",
+   "trap_ro": "Păstrarea lui $x=-1$ fără verificarea domeniului $x>0$.",
+   "barem_ro": "2p: $\\log_5 x^2=\\log_5(4x+5)$ dă $x^2-4x-5=0$; 3p: $x=-1$ respins, $x=5$ acceptat"
+  },
+  "I.4": {
+   "solution_ro": "Cifra zecilor trebuie să fie impară și din $A$: 4 alegeri ($1,3,5,7$). Cifra unităților este orice altă cifră din $A$ (diferită de cifra zecilor): 4 alegeri. Total $4\\cdot 4=16$ numere.",
+   "trap_ro": "Numărarea cifrei unităților ca având 5 alegeri, uitarea că cifrele trebuie să fie distincte sau includerea lui $8$ drept cifră a zecilor.",
+   "barem_ro": "2p: 4 alegeri pentru cifra zecilor (cifre impare); 3p: 4 alegeri pentru cifra unităților, $4\\cdot 4=16$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{OA}+\\overrightarrow{OB}=(3,9)$, deci $\\overrightarrow{OC}=\\frac{1}{3}(3,9)=(1,3)$. Deci $C(1,3)$.",
+   "trap_ro": "Împărțirea greșită a componentelor sau darea lui $\\overrightarrow{OC}$ în loc de coordonatele punctului.",
+   "barem_ro": "3p: $\\overrightarrow{OA}+\\overrightarrow{OB}=3\\vec{i}+9\\vec{j}$; 2p: $\\overrightarrow{OC}=\\vec{i}+3\\vec{j}$, $C(1,3)$"
+  },
+  "I.6": {
+   "solution_ro": "Bisectoarea dă $\\widehat{ECB}=\\widehat{ECA}=\\frac{\\pi}{6}$, iar $\\widehat{EBC}=B=\\frac{\\pi}{6}$, deci $EB=EC$ în triunghiul $EBC$. Atunci $d(B,CE)=d(C,BE)$, iar $BE$ este dreapta $AB$, care este perpendiculară pe $AC$, deci $d(C,BE)=CA$. Din $\\tan\\widehat{ACE}=\\frac{AE}{AC}$: $\\frac{1}{\\sqrt{3}}=\\frac{2}{AC}$, deci $AC=2\\sqrt{3}$. Prin urmare $d(B,CE)=2\\sqrt{3}$.",
+   "trap_ro": "Folosirea lui $\\tan\\widehat{ACE}=\\frac{AC}{AE}$, ceea ce dă o lungime greșită pentru $AC$.",
+   "barem_ro": "3p: $EB=EC$ și $d(B,CE)=d(C,BE)=CA$; 2p: $\\tan\\widehat{ACE}=\\frac{AE}{AC}$ dă $2\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 0 & 0 & -2 \\\\ 1 & 1 & 1 \\\\ 2 & 1 & -2 \\end{pmatrix}$. Dezvoltând după primul rând: $\\det A(0)=-2\\cdot\\left(1\\cdot 1-1\\cdot 2\\right)=-2\\cdot(-1)=2$.",
+   "trap_ro": "Eroare de semn la complementul algebric al elementului $-2$ de pe poziția $(1,3)$.",
+   "barem_ro": "2p: $A(0)$ și determinantul pus corect; 3p: $0-2+0+4-0-0=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând după primul rând: $\\det A(a)=a\\left(-2-(1-a)\\right)-2(1\\cdot1-1\\cdot2)=a^2-3a+2=(a-1)(a-2)$. Matricea este inversabilă dacă și numai dacă determinantul este nenul, adică $a\\neq 1$ și $a\\neq 2$.",
+   "trap_ro": "Darea doar a lui $a\\neq 1$ sau doar a lui $a\\neq 2$, sau erori de semn în $a^2-3a+2$.",
+   "barem_ro": "2p: $\\det A(a)=a^2-3a+2$; 3p: $\\det A(a)=0\\iff a\\in\\{1,2\\}$, deci $a\\in\\mathbb{R}\\setminus\\{1,2\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=2$ sistemul este $2x-2z=4$, $x+y-z=3$, $2x+y-2z=5$. Din prima ecuație $x=z+2$. Scăzând a doua ecuație din a treia obținem $x-z=2$, ceea ce este compatibil. Apoi $y=3-x+z=1$. Deci soluțiile sunt $(\\alpha+2,1,\\alpha)$ cu $\\alpha=z_0$. Atunci $x_0z_0+y_0=(\\alpha+2)\\alpha+1=\\alpha^2+2\\alpha+1=(\\alpha+1)^2\\geq 0$.",
+   "trap_ro": "Parametrizarea cu necunoscuta liberă greșită, ceea ce face semnul lui $x_0z_0+y_0$ mai greu de observat.",
+   "barem_ro": "3p: soluția generală a sistemului pentru $a=2$; 2p: $x_0z_0+y_0=(\\alpha-1)^2\\geq 0$"
+  },
+  "II.2a": {
+   "solution_ro": "$3*5=\\frac{3\\cdot 5-1}{(3-1)(5-1)}=\\frac{14}{2\\cdot 4}=\\frac{7}{4}$.",
+   "trap_ro": "Folosirea lui $(x+1)(y+1)$ la numitor sau uitarea lui $-1$ de la numărător.",
+   "barem_ro": "3p: înlocuirea în formulă; 2p: $\\frac{14}{2\\cdot 4}=\\frac{7}{4}$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*x=\\frac{x^2-1}{(x-1)^2}=\\frac{(x-1)(x+1)}{(x-1)^2}=\\frac{x+1}{x-1}$ pentru $x>1$. Din $\\frac{x+1}{x-1}=3$ obținem $x+1=3x-3$, deci $x=2\\in M$.",
+   "trap_ro": "Uitarea verificării $x=2\\in M=(1,+\\infty)$ sau nesimplificarea lui $\\frac{x^2-1}{(x-1)^2}$.",
+   "barem_ro": "3p: $x*x=\\frac{x+1}{x-1}$; 2p: $\\frac{x+1}{x-1}=3$, $x=2$, care aparține lui $M$"
+  },
+  "II.2c": {
+   "solution_ro": "$x*2=\\frac{2x-1}{x-1}$. Atunci $(x*2)*x=\\frac{\\frac{2x-1}{x-1}\\cdot x-1}{\\left(\\frac{2x-1}{x-1}-1\\right)(x-1)}=\\frac{2x^2-2x+1}{x(x-1)}=2+\\frac{1}{x(x-1)}$. Deoarece $x>1$, $\\frac{1}{x(x-1)}>0$, deci valoarea este mai mare decât $2$.",
+   "trap_ro": "Eroare algebrică în $2x^2-2x+1$ sau neobservarea faptului că $x(x-1)>0$ pe $M$.",
+   "barem_ro": "3p: $x*2=\\frac{2x-1}{x-1}$ și $(x*2)*x=\\frac{2x^2-2x+1}{x(x-1)}$; 2p: $2+\\frac{1}{x(x-1)}>2$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=1+\\frac{2\\ln x}{x}-\\ln x-1=\\frac{2\\ln x-x\\ln x}{x}=\\frac{(2-x)\\ln x}{x}$.",
+   "trap_ro": "Uitarea faptului că derivata lui $\\ln^2 x$ este $\\frac{2\\ln x}{x}$, nu $2\\ln x$.",
+   "barem_ro": "3p: $f'(x)=1+\\frac{2\\ln x}{x}-\\ln x-1$; 2p: $\\frac{2\\ln x-x\\ln x}{x}=\\frac{(2-x)\\ln x}{x}$"
+  },
+  "III.1b": {
+   "solution_ro": "Tangenta paralelă cu $Ox$ înseamnă $f'(a)=0$ cu $a>0$. $\\frac{(2-a)\\ln a}{a}=0$ dă $a=2$ sau $\\ln a=0$, adică $a=1$. Ambele sunt în $(0,+\\infty)$.",
+   "trap_ro": "Ratarea lui $a=1$ din $\\ln a=0$ sau acceptarea lui $a=0$, care este în afara domeniului.",
+   "barem_ro": "2p: $f'(a)=0$ cu $a\\in(0,+\\infty)$; 3p: $\\frac{(2-a)\\ln a}{a}=0$, deci $a=1$ sau $a=2$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=\\frac{(2-x)\\ln x}{x}$: $f$ este descrescătoare pe $(0,1]$, crescătoare pe $[1,2]$ și descrescătoare pe $[2,+\\infty)$. Deoarece $f(1)=1>0$ este minimul pe $(0,2]$, $f(x)>0$ pe $(0,2]$, deci nu există rădăcini acolo. Pe $(2,+\\infty)$ $f$ este strict descrescătoare și continuă, $f(2)>0$ și $\\lim_{x\\to+\\infty}f(x)=-\\infty$, deci există exact o rădăcină.",
+   "trap_ro": "Uitarea arătării faptului că rădăcina nu se află în $(0,2]$ sau calculul greșit al limitei lui $f$ la $+\\infty$.",
+   "barem_ro": "3p: intervalele de monotonie din semnul lui $f'$; 2p: $f(1)=1$, $\\lim_{x\\to+\\infty}f(x)=-\\infty$, concluzia că rădăcina este unică"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-\\sqrt{x^2+4}=x^2-2$, deci $\\int_0^3(x^2-2)\\,dx=\\left.\\left(\\frac{x^3}{3}-2x\\right)\\right|_0^3=9-6=3$.",
+   "trap_ro": "Integrarea din nou a lui $\\sqrt{x^2+4}$ în loc de a o reduce mai întâi.",
+   "barem_ro": "3p: integrandul $x^2-2$ și primitiva $\\frac{x^3}{3}-2x$; 2p: $9-6=3$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-x^2+2=\\sqrt{x^2+4}$, deci integrala este $\\int_0^{\\sqrt{5}}\\frac{x}{\\sqrt{x^2+4}}\\,dx=\\left.\\sqrt{x^2+4}\\right|_0^{\\sqrt{5}}=\\sqrt{9}-\\sqrt{4}=3-2=1$, folosind $\\left(\\sqrt{x^2+4}\\right)'=\\frac{x}{\\sqrt{x^2+4}}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ la scrierea derivatei lui $\\sqrt{x^2+4}$ (acesta se absoarbe când $x$ este la numărător).",
+   "barem_ro": "3p: $\\int_0^{\\sqrt{5}}\\frac{x}{\\sqrt{x^2+4}}\\,dx$ și primitiva $\\sqrt{x^2+4}$; 2p: $3-2=1$"
+  },
+  "III.2c": {
+   "solution_ro": "Limita are forma $\\frac{0}{0}$. Conform regulii lui L'Hôpital, $\\lim_{x\\to 0}\\frac{\\int_0^x F(t)\\,dt}{x^2}=\\lim_{x\\to 0}\\frac{F(x)}{2x}$, din nou $\\frac{0}{0}$ deoarece $F(0)=0$. Aplicând din nou regula lui L'Hôpital: $\\lim_{x\\to 0}\\frac{f(x)}{2}=\\frac{f(0)}{2}=\\frac{-2+2}{2}=0$.",
+   "trap_ro": "Aplicarea regulii lui L'Hôpital o singură dată și concluzia din $\\frac{F(0)}{0}$ fără a observa că $F(0)=0$ cere un al doilea pas.",
+   "barem_ro": "3p: regula lui L'Hôpital aplicată lui $\\frac{\\int_0^x F(t)dt}{x^2}$, dând $\\frac{F(x)}{2x}$; 2p: a doua aplicare, $\\lim_{x\\to 0}\\frac{f(x)}{2}=\\frac{f(0)}{2}=0$"
+  }
+ }
+}

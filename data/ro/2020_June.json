@@ -1,0 +1,95 @@
+{
+ "paper": "2020 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "Dezvoltăm pătratul: $\\left(1-i\\sqrt{2}\\right)^2=1-2i^2$. Folosim $i^2=-1$ pentru a obține $1-2i^2=1-2(-1)=3$. Deci $z=3$, care este un număr natural.",
+   "trap_ro": "Tratarea produsului $(1-i\\sqrt{2})(1+i\\sqrt{2})$ ca $1-i^2\\cdot 2$ cu semnul greșit sau uitarea relației $i^2=-1$.",
+   "barem_ro": "3p: $z=1-(i\\sqrt{2})^2=1-2i^2=1-2(-1)$; 2p: $=1+2=3$, care este un număr natural"
+  },
+  "I.2": {
+   "solution_ro": "Calculăm $f(x)+f(1-x)=3x+a+3(1-x)+a=2a+3$. Aceasta trebuie să fie egală cu 7 pentru orice număr real $x$. Rezolvăm $2a+3=7$ și obținem $a=2$.",
+   "trap_ro": "Nesimplificarea termenilor $3x$ și $3(1-x)$ astfel încât termenii în $x$ să se reducă, ceea ce duce la o ecuație greșită pentru $a$.",
+   "barem_ro": "3p: $f(x)+f(1-x)=3x+a+3(1-x)+a=2a+3$; 2p: $2a+3=7\\Rightarrow a=2$"
+  },
+  "I.3": {
+   "solution_ro": "Înmulțim ecuația cu $5^x$ sau o rescriem: $5^x+5^{-x}-2=0$ este echivalentă cu $\\left(5^x-1\\right)^2=0$. Deci $5^x=1$, prin urmare $x=0$.",
+   "trap_ro": "Uitarea faptului că o rădăcină dublă este singura soluție, sau rezolvarea ecuației $5^x+5^{-x}=2$ printr-o substituție greșită, obținându-se soluții în plus.",
+   "barem_ro": "3p: $5^x+5^{-x}-2=0\\Leftrightarrow\\left(5^x-1\\right)^2=0$; 2p: $5^x=1$, deci $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "O submulțime cu trei elemente care conține pe 1 este $\\{1\\}\\cup B$, unde $B$ este o submulțime cu două elemente a lui $\\{2,3,4,5\\}$. Deci numărul cerut este $C_4^2=\\frac{4!}{2!\\,2!}=6$.",
+   "trap_ro": "Numărarea tuturor submulțimilor cu trei elemente ale lui $A$ (ceea ce dă $C_5^3=10$) în loc de cele care conțin pe 1.",
+   "barem_ro": "3p: numărul este egal cu numărul submulțimilor cu două elemente ale lui $\\{2,3,4,5\\}$, adică $C_4^2$; 2p: $C_4^2=\\frac{4!}{2!(4-2)!}=6$"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $OM$ este $m_{OM}=\\frac{4-0}{-4-0}=-1$. Perpendicularitatea dă $m_{OM}\\cdot m_d=-1$, deci $m_d=1$. Folosind punctul $M(-4,4)$: $y-4=1\\cdot(x+4)$, deci $y=x+8$.",
+   "trap_ro": "Folosirea pantei dreptei $OM$ în loc de opusul inversului ei sau greșirea semnului termenului liber.",
+   "barem_ro": "2p: $m_{OM}=-1$ și $m_{OM}\\cdot m_d=-1$ dau $m_d=1$; 3p: $y-y_M=m_d(x-x_M)$ dă $y=x+8$"
+  },
+  "I.6": {
+   "solution_ro": "În triunghiul dreptunghic cu unghiul drept în $A$, $\\sin B=\\frac{AC}{BC}$ și $\\cos B=\\frac{AB}{BC}$. Din $\\sin B=\\cos B$ obținem $AC=AB$. Deci triunghiul $ABC$ este isoscel, cu $AB=AC$.",
+   "trap_ro": "Scrierea sinusului și cosinusului cu laturile greșite (de exemplu $\\sin B=AB/BC$), ceea ce inversează concluzia.",
+   "barem_ro": "2p: $\\sin B=\\frac{AC}{BC}$ și $\\cos B=\\frac{AB}{BC}$; 3p: $\\sin B=\\cos B\\Rightarrow AB=AC$, deci triunghiul este isoscel"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim $a=0$: $A(0)=\\begin{pmatrix}0&1&2\\\\1&2&3\\\\1&2&4\\end{pmatrix}$. Dezvoltăm determinantul (regula lui Sarrus): $0\\cdot2\\cdot4+1\\cdot3\\cdot1+2\\cdot1\\cdot2-2\\cdot2\\cdot1-0\\cdot3\\cdot2-1\\cdot1\\cdot4=0+3+4-4-0-4=-1$.",
+   "trap_ro": "Greșeli de semn în cei șase termeni ai regulii lui Sarrus, mai ales la produsele care conțin elementul 0.",
+   "barem_ro": "2p: $A(0)=\\begin{pmatrix}0&1&2\\\\1&2&3\\\\1&2&4\\end{pmatrix}$ și determinantul scris; 3p: dezvoltarea dă $0+4+3-4-0-4=-1$"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând determinantul obținem $\\det(A(a))=-\\left(a^2-a+1\\right)$. Deoarece $a^2-a+1=\\left(a-\\frac12\\right)^2+\\frac34>0$ pentru orice număr real $a$, rezultă $\\det(A(a))\\neq0$, deci $A(a)$ este inversabilă pentru orice număr real $a$.",
+   "trap_ro": "Oprirea la formula determinantului fără a arăta că $a^2-a+1$ nu se anulează niciodată (de exemplu verificând că discriminantul este negativ).",
+   "barem_ro": "3p: $\\det(A(a))=-\\left(a^2-a+1\\right)$; 2p: $a^2-a+1\\neq0$ pentru orice $a$ real, deci $\\det(A(a))\\neq0$ și $A(a)$ este inversabilă"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a$ întreg, elementele lui $A(a)^{-1}$ sunt numere întregi exact când $\\det(A(a))$ divide 1. Deoarece $\\det(A(a))=-(a^2-a+1)$ este un întreg negativ, condiția este $\\det(A(a))=-1$, adică $a^2-a+1=1$, deci $a(a-1)=0$. Prin urmare $a=0$ sau $a=1$.",
+   "trap_ro": "Uitarea faptului că $\\det(A(a))$ trebuie să fie exact $\\pm1$ sau uitarea verificării că $\\det(A(a))<0$, astfel încât $-1$ este singura valoare posibilă.",
+   "barem_ro": "3p: $a\\in\\mathbb{Z}$, inversa are elemente întregi dacă și numai dacă $\\det(A(a))$ divide 1, iar $\\det(A(a))<0$ dă $\\det(A(a))=-1$; 2p: $a=0$ sau $a=1$"
+  },
+  "II.2a": {
+   "solution_ro": "Substituim $x=1$ și $y=2020$: $1*2020=\\frac12\\sqrt[3]{2020^3-1-2020^3+9}=\\frac12\\sqrt[3]{8}=\\frac12\\cdot2=1$.",
+   "trap_ro": "Greșirea modului de tratare a cubului lui 1 în expresie, de exemplu scrierea lui $1^3\\cdot2020^3$ ca $2020^3$ eliminând termenul $-1^3$, sau luarea lui $\\sqrt[3]{8}=2\\sqrt{2}$.",
+   "barem_ro": "3p: $1*2020=\\frac12\\sqrt[3]{1^3\\cdot2020^3-1^3-2020^3+9}$; 2p: $=\\frac12\\sqrt[3]{-1+9}=\\frac12\\sqrt[3]{8}=1$"
+  },
+  "II.2b": {
+   "solution_ro": "Scriem $x^3y^3-x^3-y^3+9=(x^3-1)(y^3-1)+8$. Atunci $x*y=\\frac12\\sqrt[3]{(x^3-1)(y^3-1)+8}=\\sqrt[3]{\\frac18\\left[(x^3-1)(y^3-1)+8\\right]}=\\sqrt[3]{\\frac18(x^3-1)(y^3-1)+1}$, folosind $\\frac12=\\sqrt[3]{\\frac18}$.",
+   "trap_ro": "Uitarea faptului că $\\frac12=\\sqrt[3]{\\frac18}$, deci factorul $\\frac12$ trebuie trecut sub radical ca $\\frac18$.",
+   "barem_ro": "3p: $x^3y^3-x^3-y^3+1+8=x^3(y^3-1)-(y^3-1)+8$, adică $(x^3-1)(y^3-1)+8$; 2p: $\\frac12\\sqrt[3]{\\cdots}=\\sqrt[3]{\\frac18(x^3-1)(y^3-1)+1}$"
+  },
+  "II.2c": {
+   "solution_ro": "Folosind punctul b) cu $y=x$: $x*x=\\sqrt[3]{\\frac18(x^3-1)^2+1}$. Punând $x*x=x$ și ridicând la cub obținem $\\frac18(x^3-1)^2+1=x^3$, adică $(x^3-1)^2=8(x^3-1)$. Deci $x^3-1=0$ sau $x^3-1=8$, de unde $x=1$ sau $x=\\sqrt[3]{9}$. Ambele aparțin lui $A=[1,+\\infty)$.",
+   "trap_ro": "Eliminarea soluției $x=\\sqrt[3]{9}$ sau neverificarea faptului că soluțiile aparțin lui $A$.",
+   "barem_ro": "2p: $\\frac18(x^3-1)^2+1=x^3$; 3p: $(x^3-1)^2=8(x^3-1)$, deci $x^3-1=0$ sau $x^3-1=8$, de unde $x=1$ sau $x=\\sqrt[3]{9}$, ambele în $A$"
+  },
+  "III.1a": {
+   "solution_ro": "Derivăm: $\\left(\\frac{1}{x-2}\\right)'=\\frac{-1}{(x-2)^2}$ și $\\left(\\ln\\frac{x-1}{x}\\right)'=\\frac{x}{x-1}\\cdot\\frac{x-(x-1)}{x^2}=\\frac{1}{x(x-1)}$. Adunând și aducând la numitorul comun $x(x-1)(x-2)^2$ obținem $\\frac{-x(x-1)+(x-2)^2}{x(x-1)(x-2)^2}=\\frac{-3x+4}{x(x-1)(x-2)^2}$.",
+   "trap_ro": "Greșeală de semn la derivata lui $\\frac{1}{x-2}$ sau o eroare de calcul la dezvoltarea lui $-x(x-1)+(x-2)^2$.",
+   "barem_ro": "3p: derivata fiecărui termen scrisă cu numitor comun; 2p: simplificarea până la $\\frac{-3x+4}{x(x-1)(x-2)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "Calculăm $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{1}{x-2}+\\ln\\left(1-\\frac1x\\right)=0+\\ln1=0$. Deci asimptota orizontală spre $+\\infty$ este $y=0$.",
+   "trap_ro": "Scrierea asimptotei $y=0$ fără a calcula limita sau calcularea greșită a limitei lui $\\ln\\frac{x-1}{x}$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim\\left(\\frac{1}{x-2}+\\ln\\left(1-\\frac1x\\right)\\right)=0$; 2p: asimptota este $y=0$"
+  },
+  "III.1c": {
+   "solution_ro": "Pentru $x>2$, $f'(x)<0$ (din a), deci $f$ este strict descrescătoare pe $(2,+\\infty)$. Deoarece $\\lim_{x\\to+\\infty}f(x)=0$, rezultă $f(x)>0$ pentru orice $x>2$. Astfel $\\frac{1}{x-2}+\\ln\\frac{x-1}{x}>0$, adică $\\frac{1}{x-2}>-\\ln\\frac{x-1}{x}=\\ln\\frac{x}{x-1}$.",
+   "trap_ro": "Uitarea folosirii limitei $\\lim_{x\\to+\\infty}f(x)=0$ pentru a concluziona că $f(x)>0$ sau schimbarea semnului la trecerea lui $\\ln$ în celălalt membru.",
+   "barem_ro": "3p: $f'(x)<0$ pe $(2,+\\infty)$, deci $f$ este strict descrescătoare și, cu $\\lim_{x\\to+\\infty}f(x)=0$, $f(x)>0$; 2p: $\\frac{1}{x-2}>-\\ln\\frac{x-1}{x}=\\ln\\frac{x}{x-1}$"
+  },
+  "III.2a": {
+   "solution_ro": "Aici $f^2(x)=\\frac{x^2}{x^3+1}$, deci $(x^3+1)f^2(x)=x^2$. Atunci $\\int_0^1x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_0^1=\\frac13$.",
+   "trap_ro": "Uitarea ridicării la pătrat a radicalului din $f^2(x)$, care lasă în integrală expresia $x^2/\\sqrt{x^3+1}$.",
+   "barem_ro": "3p: $\\left(x^3+1\\right)f^2(x)=x^2$, deci integrala este $\\int_0^1x^2\\,dx$; 2p: $\\left.\\frac{x^3}{3}\\right|_0^1=\\frac13$"
+  },
+  "III.2b": {
+   "solution_ro": "Scriem $f^2(x)=\\frac{x^2}{x^3+1}=\\frac13\\cdot\\frac{(x^3+1)'}{x^3+1}$. Atunci $\\int_0^1f^2(x)\\,dx=\\frac13\\left.\\ln(x^3+1)\\right|_0^1=\\frac13\\left(\\ln2-\\ln1\\right)=\\frac13\\ln2$.",
+   "trap_ro": "Eliminarea factorului $\\frac13$ la integrarea lui $3x^2$ de la numărător sau evaluarea lui $\\ln(x^3+1)$ în 1 ca $\\ln 1$.",
+   "barem_ro": "3p: $\\int_0^1\\frac{x^2}{x^3+1}\\,dx=\\frac13\\int_0^1\\frac{(x^3+1)'}{x^3+1}\\,dx$; 2p: $\\left.\\frac13\\ln(x^3+1)\\right|_0^1=\\frac13\\ln2$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\in[0,1]$, $0\\le\\frac{x^n}{\\sqrt{x^{3n}+1}}\\le x^n$, deci $0\\le I_n\\le\\int_0^1x^n\\,dx=\\frac{1}{n+1}$. Deoarece $\\lim_{n\\to+\\infty}\\frac{1}{n+1}=0$, criteriul cleștelui dă $\\lim_{n\\to+\\infty}I_n=0$.",
+   "trap_ro": "Majorarea incorectă a lui $\\sqrt{x^{3n}+1}$ (de exemplu prin $\\sqrt{x^{3n}}$ sau prin 1) și pierderea inegalității $\\frac{x^n}{\\sqrt{x^{3n}+1}}\\le x^n$.",
+   "barem_ro": "3p: $0\\le\\frac{x^n}{\\sqrt{x^{3n}+1}}\\le x^n$ pe $[0,1]$ dă $0\\le I_n\\le\\int_0^1x^n\\,dx$; 2p: $0\\le I_n\\le\\frac{1}{n+1}$ și $\\lim\\frac{1}{n+1}=0$ dau $\\lim I_n=0$"
+  }
+ }
+}

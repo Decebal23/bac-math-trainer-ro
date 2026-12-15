@@ -1,0 +1,95 @@
+{
+ "paper": "2019 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$n=3^2-\\left(i\\sqrt{2}\\right)^2=9-2i^2=9+2=11$, care este un număr întreg.",
+   "trap_ro": "Folosirea lui $(i\\sqrt{2})^2=2$ în loc de $-2$, ceea ce dă $n=7$; rezultatul rămâne întreg, deci verificarea pare corectă, dar valoarea este greșită.",
+   "barem_ro": "2p: $n=3^2-\\left(i\\sqrt{2}\\right)^2$; 3p: $=9-2i^2=11\\in\\mathbb{Z}$"
+  },
+  "I.2": {
+   "solution_ro": "$A\\in G_f$ înseamnă $f(a)=3$, deci $2a+a=3$, de unde $3a=3$ și $a=1$.",
+   "trap_ro": "Substituirea greșită a coordonatei, de exemplu $f(3)=a$, care dă o ecuație diferită.",
+   "barem_ro": "3p: $f(a)=3$, $2a+a=3$; 2p: $a=1$"
+  },
+  "I.3": {
+   "solution_ro": "Notăm $t=2019^x>0$. Atunci $t+\\frac{1}{t}=2$, deci $t^2-2t+1=0$, adică $(t-1)^2=0$. Rezultă $t=1$, deci $2019^x=1$ și $x=0$.",
+   "trap_ro": "Considerarea că $2019^x=1$ are mai multe soluții sau nerealizarea faptului că ecuația este un pătrat perfect.",
+   "barem_ro": "3p: $2019^x+2019^{-x}-2=0\\Leftrightarrow\\left(2019^x-1\\right)^2=0$; 2p: $2019^x=1$, $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Există 90 de numere naturale de două cifre. Pentru fiecare dintre cele 9 alegeri ale cifrei zecilor există 5 cifre ale unităților impare ($1,3,5,7,9$), deci $45$ de cazuri favorabile. Astfel $p=\\frac{45}{90}=\\frac{1}{2}$.",
+   "trap_ro": "Considerarea lui 0 drept cifră a unităților impară sau folosirea a 10 cifre ale zecilor pentru numărul cazurilor favorabile.",
+   "barem_ro": "2p: 90 de cazuri posibile; 2p: 45 de cazuri favorabile; 1p: $p=\\frac{45}{90}=\\frac{1}{2}$"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $AB$ este $m_{AB}=\\frac{-2-(-3)}{2-3}=-1$, deci panta dreptei $d$ este $m_d=1$. Prin $A(3,-3)$: $y+3=x-3$, adică $y=x-6$.",
+   "trap_ro": "Folosirea pantei dreptei $AB$ în loc de inversa opusă a acesteia.",
+   "barem_ro": "2p: $m_{AB}=-1\\Rightarrow m_d=1$; 3p: $y-y_A=m_d(x-x_A)$, deci $y=x-6$"
+  },
+  "I.6": {
+   "solution_ro": "$\\sin(a-b)\\sin(a+b)=\\sin^2a\\cos^2b-\\sin^2b\\cos^2a=\\sin^2a(1-\\sin^2b)-\\sin^2b(1-\\sin^2a)=\\sin^2a-\\sin^2b=(\\sin a-\\sin b)(\\sin a+\\sin b)$.",
+   "trap_ro": "Dezvoltarea lui $\\sin(a-b)\\sin(a+b)$ cu o greșeală de semn la unul dintre termenii încrucișați.",
+   "barem_ro": "2p: $\\sin^2a\\cos^2b-\\sin^2b\\cos^2a$ și înlocuirea $\\cos^2=1-\\sin^2$; 3p: $=\\sin^2a-\\sin^2b=(\\sin a-\\sin b)(\\sin a+\\sin b)$"
+  },
+  "II.1a": {
+   "solution_ro": "Dezvoltând după linia din mijloc, $\\det A(a)=2\\cdot\\det\\begin{pmatrix} a & -a \\\\ -a & a \\end{pmatrix}=2(a^2-a^2)=0$.",
+   "trap_ro": "Greșeală de semn în $(-a)(-a)$ sau $a\\cdot a$ la dezvoltare.",
+   "barem_ro": "2p: determinantul scris explicit; 3p: $=2a^2+0+0-2a^2-0-0=0$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(a)A(b)=\\begin{pmatrix} 2ab & 0 & -2ab \\\\ 0 & 4 & 0 \\\\ -2ab & 0 & 2ab \\end{pmatrix}$, deoarece $ab+ab=2ab$ pe diagonală și $-ab-ab=-2ab$ pe colțuri. Aceasta este egală cu $2\\begin{pmatrix} ab & 0 & -ab \\\\ 0 & 2 & 0 \\\\ -ab & 0 & ab \\end{pmatrix}=2A(ab)$.",
+   "trap_ro": "Uitarea faptului că elementul din mijloc este $2\\cdot2=4$, nu $2$.",
+   "barem_ro": "3p: $A(a)A(b)=\\begin{pmatrix} 2ab & 0 & -2ab \\\\ 0 & 4 & 0 \\\\ -2ab & 0 & 2ab \\end{pmatrix}$; 2p: $=2A(ab)$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului II.1b, $A(a)A(b)=2A(ab)$. Produsul are 14 factori, deci $B=2^{13}A\\left(\\log_2 3\\cdot\\log_3 4\\cdots\\log_{15}16\\right)=2^{13}A(\\log_2 16)=2^{13}A(4)$. Toate elementele lui $A(4)$ sunt numere întregi, deci toate elementele lui $B$ sunt numere întregi.",
+   "trap_ro": "Numărarea greșită a factorilor: sunt 14 factori, deci puterea lui 2 este $2^{13}$, nu $2^{14}$.",
+   "barem_ro": "3p: $B=2^{13}A(\\log_2 3\\cdot\\log_3 4\\cdot\\log_4 5\\cdots\\log_{15}16)=2^{13}A(\\log_2 16)$; 2p: $=2^{13}A(4)$, toate elementele întregi"
+  },
+  "II.2a": {
+   "solution_ro": "$f(-1)=-m+n$, $f(0)=n$, $f(1)=2+m+n$. Deci $f(-1)-2f(0)+f(1)=-m+n-2n+2+m+n=2$.",
+   "trap_ro": "Uitarea termenului $X^2$ la calculul lui $f(-1)$ sau $f(1)$.",
+   "barem_ro": "2p: $f(-1)=-m+n$, $f(0)=n$, $f(1)=2+m+n$; 3p: $f(-1)-2f(0)+f(1)=2$"
+  },
+  "II.2b": {
+   "solution_ro": "$X^2-1=(X-1)(X+1)$ divide $f$ exact când $f(1)=0$ și $f(-1)=0$. Acestea dau $2+m+n=0$ și $-m+n=0$, deci $m=n$ și $2+2m=0$. Prin urmare $m=n=-1$.",
+   "trap_ro": "Folosirea uneia singure dintre cele două condiții de rădăcină, ceea ce lasă o familie cu un parametru.",
+   "barem_ro": "3p: $f(-1)=0$ și $f(1)=0$; 2p: $m=-1$, $n=-1$"
+  },
+  "II.2c": {
+   "solution_ro": "Relațiile lui Viète: $x_1+x_2+x_3=-1$, $x_1x_2+x_1x_3+x_2x_3=m$, $x_1x_2x_3=-n$. Apoi $x_1^3+x_2^3+x_3^3=-1+3m-3n$. Deci membrul stâng este $3(m-n)-(-1+3m-3n)=1$.",
+   "trap_ro": "Folosirea semnului greșit pentru $x_1x_2x_3=-n$ în relațiile lui Viète.",
+   "barem_ro": "3p: relațiile lui Viète și $x_1^3+x_2^3+x_3^3=-1+3m-3n$; 2p: $3(m-n)-(-1+3m-3n)=1$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=2xe^{-x}-x^2e^{-x}=(2x-x^2)e^{-x}=x(2-x)e^{-x}$.",
+   "trap_ro": "Uitarea termenului $-x^2e^{-x}$ din derivata lui $e^{-x}$.",
+   "barem_ro": "3p: $f'(x)=2xe^{-x}-x^2e^{-x}$; 2p: $=x(2-x)e^{-x}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=x(2-x)e^{-x}$ se anulează în $x=0$ și $x=2$. Deoarece $e^{-x}>0$, $f'\\le0$ pe $(-\\infty,0]$ și pe $[2,+\\infty)$, iar $f'\\ge0$ pe $[0,2]$. Deci $f$ descrește pe $(-\\infty,0]$ și pe $[2,+\\infty)$ și crește pe $[0,2]$.",
+   "trap_ro": "Scrierea intervalelor cu sensul greșit, de exemplu $f$ crescătoare pe $(-\\infty,0]$.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=0$ sau $x=2$; 3p: studiul semnului și intervalele de monotonie"
+  },
+  "III.1c": {
+   "solution_ro": "$f(0)=0<a$, $f(2)=4e^{-2}>a$ și $\\lim_{x\\to+\\infty}f(x)=0<a$, în timp ce $\\lim_{x\\to-\\infty}f(x)=+\\infty$. $f$ este continuă și strict monotonă pe $(-\\infty,0)$, pe $(0,2)$ și pe $(2,+\\infty)$. Astfel, $f(x)=a$ are exact o soluție în fiecare dintre aceste intervale, deci exact trei soluții reale.",
+   "trap_ro": "Uitarea limitei în $-\\infty$ și a semnului lui $f(0)$, necesare pentru plasarea soluțiilor în cele trei intervale.",
+   "barem_ro": "3p: $f(0)=0<a$, $f(2)=4e^{-2}>a$, $\\lim_{x\\to+\\infty}f(x)=0<a$; 2p: continuitatea și monotonia strictă pe intervale dau exact trei soluții"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-\\ln x=x^2$, deci $\\int_1^2x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_1^2=\\frac{8}{3}-\\frac{1}{3}=\\frac{7}{3}$.",
+   "trap_ro": "Nesimplificarea lui $f(x)-\\ln x$ la $x^2$ înainte de integrare.",
+   "barem_ro": "3p: $\\int_1^2x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_1^2$; 2p: $=\\frac{8}{3}-\\frac{1}{3}=\\frac{7}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "$g(x)=2x+\\ln x>0$ pe $[1,e]$, deci aria este $\\int_1^e(2x+\\ln x)\\,dx$. Folosind $\\int\\ln x\\,dx=x\\ln x-x$, aceasta este $\\left.\\left(x^2+x\\ln x-x\\right)\\right|_1^e=(e^2+e-e)-(1+0-1)=e^2$.",
+   "trap_ro": "Integrarea incorectă a lui $\\ln x$ prin părți, ceea ce modifică termenul constant.",
+   "barem_ro": "3p: $\\mathcal{A}=\\int_1^e|g(x)|\\,dx=\\int_1^e(2x+\\ln x)\\,dx=\\left.x^2\\right|_1^e+\\left.x\\ln x\\right|_1^e-\\int_1^e\\,dx$; 2p: $=e^2-1+e-0-(e-1)=e^2$"
+  },
+  "III.2c": {
+   "solution_ro": "$f(x)-x^2=\\ln x$. Integrăm prin părți: $\\int_{e^{-1}}^1x^n\\ln x\\,dx=\\left.\\left(\\frac{x^{n+1}}{n+1}\\ln x-\\frac{x^{n+1}}{(n+1)^2}\\right)\\right|_{e^{-1}}^1=-\\frac{1}{(n+1)^2}+\\frac{1}{(n+1)e^{n+1}}+\\frac{1}{(n+1)^2e^{n+1}}$. Fiecare termen tinde la $0$ când $n\\to+\\infty$, deci limita este $0$.",
+   "trap_ro": "Evaluarea primitivei în $e^{-1}$ cu semnul greșit pentru $\\ln e^{-1}=-1$.",
+   "barem_ro": "3p: primitiva $\\frac{x^{n+1}}{n+1}\\ln x-\\frac{x^{n+1}}{(n+1)^2}$ evaluată pe $[e^{-1},1]$; 2p: expresia tinde la $0$"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2013 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Intr-o progresie aritmetica termenul din mijloc este media aritmetica a vecinilor sai, deci $2(2x+2)=1+7$. Prin urmare $2x+2=4$, ceea ce da $x=1$.",
+   "trap_ro": "Folosirea relatiei $2x+2=1+7$ in loc de media $\\frac{1+7}{2}$.",
+   "barem_ro": "3p: $2x+2=\\frac{1+7}{2}$; 2p: $x=1$"
+  },
+  "I.2": {
+   "solution_ro": "Graficul intersecteaza $Ox$ acolo unde $f(x)=0$, adica $x^2-4x+3=0$, deci $x=1$ sau $x=3$. Distanta dintre $(1,0)$ si $(3,0)$ este $3-1=2$.",
+   "trap_ro": "Scrierea radacinilor $1$ si $3$ in loc de distanta dintre ele.",
+   "barem_ro": "3p: $f(x)=0 \\Rightarrow x=1$ sau $x=3$; 2p: distanța este egală cu 2"
+  },
+  "I.3": {
+   "solution_ro": "Ridicam la patrat ambii membri: $x^2+4=x^2+4x+4$, deci $4x=0$ si $x=0$. Verificare: $\\sqrt{4}=2=0+2$, deci radacina este valida.",
+   "trap_ro": "Uitarea verificarii solutiei in ecuatia initiala.",
+   "barem_ro": "3p: $x^2+4=x^2+4x+4$; 2p: $x=0$, care verifică ecuația"
+  },
+  "I.4": {
+   "solution_ro": "Numarul este impar, deci $b$ este impar: $b\\in\\{3,5\\}$, adica 2 alegeri. Pentru fiecare $b$, $a$ poate fi oricare dintre cele 3 cifre ramase din $\\{2,3,4,5\\}$. Total $2\\cdot 3=6$.",
+   "trap_ro": "Uitarea conditiei $a\\neq b$ sau numararea cazurilor in care ultima cifra este para.",
+   "barem_ro": "2p: $b\\in\\{3,5\\}$; 2p: 3 variante de alegere a lui $a$; 1p: $2\\cdot 3=6$ numere"
+  },
+  "I.5": {
+   "solution_ro": "Conform regulii paralelogramului $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$, iar $\\overrightarrow{AC}=2\\overrightarrow{AO}$. Deci $\\vec{v}=3\\overrightarrow{AO}$. Diagonala este $AC=\\sqrt{8^2+6^2}=10$, deci $AO=5$ si $|\\vec{v}|=3\\cdot 5=15$.",
+   "trap_ro": "Luarea lui $AO$ drept semidiagonala si uitarea factorului 3.",
+   "barem_ro": "3p: $\\vec{v}=\\overrightarrow{AC}+\\overrightarrow{AO}=3\\overrightarrow{AO}$; 2p: $|\\vec{v}|=15$"
+  },
+  "I.6": {
+   "solution_ro": "Conform teoremei sinusurilor, $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$. Deci $\\frac{6}{3/5}=10=\\frac{10}{\\sin A}$, ceea ce da $\\sin A=1$.",
+   "trap_ro": "Folosirea perechii greșite latura-unghi în teorema sinusurilor.",
+   "barem_ro": "2p: $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$; 3p: $\\sin A=1$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=0$: $A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Dezvoltand, $\\det A(0)=0+1+1-0-0-0=2$.",
+   "trap_ro": "Erori de semn la dezvoltarea determinantului de ordin 3.",
+   "barem_ro": "2p: $A(0)$ și determinantul scris; 3p: $\\det(A(0))=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculam $(A(a))^2$ si $5A(a)-(A(a))^2$. Elementele de pe diagonala sunt $5a-a^2-2$, iar cele din afara diagonalei sunt $4-2a$. Egaland cu $4I_3$ rezulta $5a-a^2-2=4$ si $4-2a=0$. A doua ecuatie da $a=2$, iar $a=2$ verifica si prima ecuatie.",
+   "trap_ro": "Rezolvarea doar a uneia dintre cele doua ecuatii sau neobservarea faptului ca ambele trebuie sa fie adevarate.",
+   "barem_ro": "2p: $(A(a))^2$; 1p: matricea $5A(a)-(A(a))^2$; 2p: $5a-a^2-2=4$ și $4-2a=0\\Rightarrow a=2$"
+  },
+  "II.1c": {
+   "solution_ro": "Din II.1b, $A(2)\\,(5I_3-A(2))=4I_3$, deci $A(2)$ este inversabila cu $A(2)^{-1}=\\frac{1}{4}(5I_3-A(2))$. Cu $5I_3-A(2)=\\begin{pmatrix} 3 & -1 & -1 \\\\ -1 & 3 & -1 \\\\ -1 & -1 & 3 \\end{pmatrix}$, acesta este raspunsul.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{4}$ sau greseala unui semn in $5I_3-A(2)$.",
+   "barem_ro": "2p: $A(2)(5I_3-A(2))=4I_3$ și $(5I_3-A(2))A(2)=4I_3$; 3p: inversa $B=\\frac{1}{4}(5I_3-A(2))$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(2)=8-4m+6-1=-4m+13$ si $f(-2)=-8-4m-6-1=-4m-15$. Deci $f(2)-f(-2)=28$, independent de $m$.",
+   "trap_ro": "Erori de semn la inlocuirea lui $X=-2$ in $-mX^2$ si $3X$.",
+   "barem_ro": "2p: $f(2)=-4m+13$; 3p: $f(2)-f(-2)=28$"
+  },
+  "II.2b": {
+   "solution_ro": "Conform teoremei restului, $f(2)=9$, deci $-4m+13=9$ si $m=1$. Restul impartirii lui $f$ la $X+2$ este $f(-2)=-4m-15=-19$.",
+   "trap_ro": "Folosirea lui $f(2)$ in loc de $f(-2)$ pentru restul la $X+2$ sau nerezolvarea intai a lui $m$.",
+   "barem_ro": "2p: restul $f(2)=9$; 3p: restul $f(-2)=-19$"
+  },
+  "II.2c": {
+   "solution_ro": "Relatiile lui Viete dau $x_1+x_2+x_3=m$ si $x_1x_2+x_2x_3+x_3x_1=3$, deci $x_1^2+x_2^2+x_3^2=m^2-6$. Apoi $x_1^3+x_2^3+x_3^3=m^3-9m+3$. Egaland cu 3 rezulta $m^3-9m=0$, deci $m\\in\\{-3,0,3\\}$.",
+   "trap_ro": "Folosirea semnului gresit in relatia lui Viete pentru $x_1x_2+x_2x_3+x_3x_1$ sau pierderea radacinii $m=0$.",
+   "barem_ro": "2p: relațiile lui Viète și $x_1^2+x_2^2+x_3^2=m^2-6$; 2p: $x_1^3+x_2^3+x_3^3=m^3-9m+3$; 1p: $m^3-9m=0\\Rightarrow m\\in\\{-3,0,3\\}$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=\\frac{1+x}{1-x}\\cdot\\left(\\frac{1-x}{1+x}\\right)'$. Derivata catului da $-\\frac{2}{(1+x)^2}\\cdot\\frac{1+x}{1-x}=-\\frac{2}{1-x^2}=\\frac{2}{x^2-1}$.",
+   "trap_ro": "Eroare de semn in derivata lui $\\frac{1-x}{1+x}$ sau uitarea regulii lantului pentru logaritm.",
+   "barem_ro": "3p: $f'(x)=\\frac{1+x}{1-x}\\cdot\\left(\\frac{1-x}{1+x}\\right)'$; 2p: $f'(x)=\\frac{2}{x^2-1}$"
+  },
+  "III.1b": {
+   "solution_ro": "Pentru $x\\in(-1,1)$, $x^2-1<0$, deci $f'(x)=\\frac{2}{x^2-1}<0$. O functie cu derivata negativa pe un interval este descrescatoare pe acel interval, deci $f$ este descrescatoare pe $(-1,1)$.",
+   "trap_ro": "Nejustificarea semnului lui $f'$ pe intregul interval sau neformularea concluziei de monotonie.",
+   "barem_ro": "2p: $x^2-1<0$ pentru orice $x\\in(-1,1)$; 3p: $f'(x)<0\\Rightarrow f$ descrescătoare pe $(-1,1)$"
+  },
+  "III.1c": {
+   "solution_ro": "$f''(x)=-\\frac{4x}{(x^2-1)^2}$. $f''(x)=0$ daca si numai daca $x=0$. $f''$ isi schimba semnul in $x=0$ (pozitiva pe $(-1,0]$, negativa pe $[0,1)$), deci $x=0$ este punct de inflexiune.",
+   "trap_ro": "Indicarea lui $x=0$ fara verificarea schimbarii de semn a lui $f''$ in acest punct.",
+   "barem_ro": "2p: $f''(x)=-\\frac{4x}{(x^2-1)^2}$; 1p: $f''(x)=0\\Leftrightarrow x=0$; 2p: semnul lui $f''$ și punctul de inflexiune $x=0$"
+  },
+  "III.2a": {
+   "solution_ro": "$I_0=\\int_1^2 e^x\\,dx=\\left.e^x\\right|_1^2=e^2-e$.",
+   "trap_ro": "Scrierea lui $e^2+e$ sau uitarea limitei inferioare.",
+   "barem_ro": "2p: $I_0=\\int_1^2 e^x\\,dx$; 3p: $I_0=e^2-e$"
+  },
+  "III.2b": {
+   "solution_ro": "Integrare prin parti cu $u=x$, $dv=e^x\\,dx$: $I_1=\\left.xe^x\\right|_1^2-\\int_1^2 e^x\\,dx=(2e^2-e)-(e^2-e)=e^2$.",
+   "trap_ro": "Eroare de semn la scaderea lui $\\int e^x\\,dx$ dupa integrarea prin parti.",
+   "barem_ro": "3p: integrare prin părți $I_1=\\left.xe^x\\right|_1^2-\\int_1^2 e^x\\,dx$; 2p: $I_1=e^2$"
+  },
+  "III.2c": {
+   "solution_ro": "Scriem $I_{n+1}=\\int_1^2 x^{n+1}(e^x)'\\,dx$ si integram prin parti: $I_{n+1}=\\left.x^{n+1}e^x\\right|_1^2-(n+1)I_n=2^{n+1}e^2-e-(n+1)I_n$. Rearanjand, obtinem $I_{n+1}+(n+1)I_n=2^{n+1}e^2-e$.",
+   "trap_ro": "Folosirea puterii gresite a lui 2 in termenul de la limite, adica $2^n$ in loc de $2^{n+1}$.",
+   "barem_ro": "2p: $I_{n+1}=\\int_1^2 x^{n+1}(e^x)'\\,dx$; 3p: $I_{n+1}=\\left.x^{n+1}e^x\\right|_1^2-(n+1)I_n$ și relația cerută"
+  }
+ }
+}

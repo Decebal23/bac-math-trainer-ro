@@ -1,0 +1,95 @@
+{
+ "paper": "2012 June reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "$(1+2i)^2=1+4i+4i^2=-3+4i$. Partea sa reală este $-3$.",
+   "trap_ro": "Omiterea termenului $i^2=-1$, ceea ce dă $5$ în loc de $-3$.",
+   "barem_ro": "3p: $(1+2i)^2=-3+4i$; 2p: partea reală este egală cu $-3$"
+  },
+  "I.2": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1+x_2=3$ și $x_1x_2=a$. Condiția devine $3+a=5$, deci $a=2$.",
+   "trap_ro": "Folosirea lui $x_1x_2=-a$ (semn greșit din relațiile lui Viète).",
+   "barem_ro": "2p: $x_1+x_2=3$; 2p: $x_1x_2=a$; 1p: $a=2$"
+  },
+  "I.3": {
+   "solution_ro": "Fie $x=g(5)$, deci $f(x)=5$. Atunci $2^x+3=5$ dă $2^x=2$, deci $x=1$. Astfel $g(5)=1$.",
+   "trap_ro": "Calcularea lui $1/f(5)$ sau a lui $f(5)$ în loc de rezolvarea ecuației $f(x)=5$.",
+   "barem_ro": "2p: $x=g(5) \\Rightarrow f(x)=5$; 2p: $2^x+3=5$; 1p: $x=1$"
+  },
+  "I.4": {
+   "solution_ro": "Mulțimea $A$ are $2^5=32$ de submulțimi, toate la fel de probabile. Numărul celor cu exact trei elemente este $C_5^3=10$. Deci $p=\\frac{10}{32}=\\frac{5}{16}$.",
+   "trap_ro": "Folosirea lui $C_5^3$ împărțit la $\\binom{5}{3}$ sau numărarea greșită a totalului de submulțimi.",
+   "barem_ro": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: $2^5=32$ cazuri posibile; 1p: $C_5^3=10$ cazuri favorabile; 1p: $p=\\frac{5}{16}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AB}=(6,9)$, deci $\\frac{1}{3}\\overrightarrow{AB}=(2,3)$. Cu $M(x_M,y_M)$, $\\overrightarrow{AM}=(x_M-1,y_M-3)$, de unde $x_M=3$ și $y_M=6$.",
+   "trap_ro": "Folosirea unei treimi din coordonatele lui $B$ în loc de a treia parte din $\\overrightarrow{AB}$.",
+   "barem_ro": "2p: $\\overrightarrow{AB}=6\\vec{i}+9\\vec{j}$ și $\\overrightarrow{AM}=(x_M-1)\\vec{i}+(y_M-3)\\vec{j}$; 2p: $x_M-1=2$, $y_M-3=3$; 1p: $M(3,6)$"
+  },
+  "I.6": {
+   "solution_ro": "Înmulțim cu $\\cos x\\neq0$: $\\sin x+2\\cos x=3\\cos x$, deci $\\sin x=\\cos x$. Pe $\\left(0,\\frac{\\pi}{2}\\right)$ aceasta dă $x=\\frac{\\pi}{4}$.",
+   "trap_ro": "Ignorarea restricției intervalului și enumerarea unor soluții în plus.",
+   "barem_ro": "2p: $\\sin x+2\\cos x=3\\cos x$; 1p: $\\sin x=\\cos x$; 2p: $x=\\frac{\\pi}{4}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0,1,-1)=\\begin{pmatrix}1&1&1\\\\0&2&-2\\\\0&3&3\\end{pmatrix}$. Dezvoltând după prima coloană, $D=1\\cdot(2\\cdot3-(-2)\\cdot3)=6+6=12$.",
+   "trap_ro": "Eroare de semn la produsul $(-2)\\cdot3$ din minorul de ordinul $2$.",
+   "barem_ro": "2p: $D(0,1,-1)=\\begin{vmatrix}1&1&1\\\\0&2&-2\\\\0&3&3\\end{vmatrix}$; 3p: $D(0,1,-1)=12$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(0,1,x)=\\begin{pmatrix}1&1&1\\\\0&2&2x\\\\0&3&3x^2\\end{pmatrix}$ are minorul $\\begin{vmatrix}1&1\\\\0&2\\end{vmatrix}=2\\neq0$, deci rangul este cel puțin $2$. Rangul $2$ este echivalent cu $D(0,1,x)=0$, iar $D(0,1,x)=6x^2-6x=6x(x-1)$. Deci $x\\in\\{0,1\\}$.",
+   "trap_ro": "Uitarea faptului că rangul este deja cel puțin $2$, deci trebuie verificat doar $D=0$.",
+   "barem_ro": "1p: minorul $d=\\begin{vmatrix}1&1\\\\0&2\\end{vmatrix}=2\\neq0 \\Rightarrow \\operatorname{rang}A(0,1,x)\\geq2$; 1p: rang $=2 \\Leftrightarrow D(0,1,x)=0$; 2p: $D(0,1,x)=6x(x-1)$, deci $x=0$ sau $x=1$"
+  },
+  "II.1c": {
+   "solution_ro": "Scoatem factorul $6$ din liniile $2a,2b,2c$ și $3a^2,3b^2,3c^2$ pentru a obține $D(a,b,c)=6\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^2&b^2&c^2\\end{vmatrix}=6(b-a)(c-a)(c-b)$ (Vandermonde). Dacă $D=0$, atunci $a=b$ sau $b=c$ sau $c=a$, deci triunghiul are două laturi egale și este isoscel.",
+   "trap_ro": "Concluzia că triunghiul este isoscel fără verificarea tuturor celor trei cazuri ale factorilor.",
+   "barem_ro": "1p: $D(a,b,c)=6\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^2&b^2&c^2\\end{vmatrix}$; 2p: $D(a,b,c)=6(b-a)(c-a)(c-b)$; 2p: $D=0 \\Rightarrow a=b$ sau $b=c$ sau $c=a$, deci triunghiul este isoscel"
+  },
+  "II.2a": {
+   "solution_ro": "$f(\\hat{1})=\\hat{1}+\\hat{2}+\\hat{4}+\\hat{3}=\\hat{10}=\\hat{0}$. $f(\\hat{3})=\\hat{27}+\\hat{18}+\\hat{12}+\\hat{3}=\\hat{60}=\\hat{0}$. Deci $f(\\hat{1})+f(\\hat{3})=\\hat{0}$.",
+   "trap_ro": "Efectuarea calculelor în $\\mathbb{Z}$ și uitarea reducerii modulo $5$.",
+   "barem_ro": "2p: $f(\\hat{1})=\\hat{0}$; 2p: $f(\\hat{3})=\\hat{0}$; 1p: finalizare $f(\\hat{1})+f(\\hat{3})=\\hat{0}$"
+  },
+  "II.2b": {
+   "solution_ro": "Din punctul a), $\\hat{1}$ și $\\hat{3}$ sunt rădăcini. De asemenea $\\hat{4}$ este rădăcină, deoarece $f(\\hat{4})=\\hat{64}+\\hat{32}+\\hat{16}+\\hat{3}$ se reduce la $\\hat{0}$ modulo $5$. Deci $P=(X-\\hat{1})(X-\\hat{3})(X-\\hat{4})=(X+\\hat{4})(X+\\hat{2})(X+\\hat{1})$. Fiecare factor liniar este ireductibil.",
+   "trap_ro": "Omiterea unei rădăcini sau scrierea factorilor ca $(X-1)$ în loc de $(X+4)$ la reducerea modulo $5$.",
+   "barem_ro": "3p: rădăcinile $\\hat{1}$, $\\hat{3}$ și $\\hat{4}$; 2p: $P=(X-\\hat{1})(X-\\hat{3})(X-\\hat{4})=(X+\\hat{4})(X+\\hat{2})(X+\\hat{1})$"
+  },
+  "II.2c": {
+   "solution_ro": "$f(\\hat{1})=f(\\hat{3})=\\hat{0}$ cu $\\hat{1}\\neq\\hat{3}$, deci $f$ nu este injectivă. Deoarece $\\mathbb{Z}_5$ este finită, o funcție neinjectivă nu poate fi surjectivă, pentru că $\\operatorname{Im}f$ ar avea mai puțin de $5$ elemente.",
+   "trap_ro": "Concluzia că $f$ nu este surjectivă fără argumentul cu mulțimea finită.",
+   "barem_ro": "2p: $f(\\hat{1})=f(\\hat{3})$, deci $f$ nu este injectivă; 3p: $\\operatorname{Im}f$ nu poate avea $5$ elemente, deci $f$ nu este surjectivă"
+  },
+  "III.1a": {
+   "solution_ro": "Conform regulii câtului, $f'(x)=\\frac{\\sqrt{x^2+3}-(x+9)\\frac{x}{\\sqrt{x^2+3}}}{x^2+3}=\\frac{3-9x}{(x^2+3)\\sqrt{x^2+3}}$. Înmulțind cu $\\sqrt{x^2+3}$ rezultă $\\frac{3-9x}{x^2+3}$.",
+   "trap_ro": "Eliminarea factorului $\\sqrt{x^2+3}$ de la numitor la simplificare.",
+   "barem_ro": "4p: $f'(x)=\\frac{3-9x}{(x^2+3)\\sqrt{x^2+3}}$; 1p: finalizare"
+  },
+  "III.1b": {
+   "solution_ro": "Împărțind numărătorul și numitorul la $x$ pentru $x>0$: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{1+\\frac{9}{x}}{\\sqrt{1+\\frac{3}{x^2}}}=1$. Deci asimptota orizontală este $y=1$.",
+   "trap_ro": "Indicarea valorii limitei $1$ drept răspuns, fără a enunța ecuația asimptotei.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=1$; 2p: dreapta $y=1$ este asimptotă orizontală spre $+\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)$, semnul se schimbă în $x=\\frac{1}{3}$, unde se află maximul: $f\\left(\\frac{1}{3}\\right)=\\frac{28/3}{\\sqrt{28/9}}=\\sqrt{28}=2\\sqrt{7}$. Limitele sunt $\\lim_{x\\to+\\infty}f(x)=1$ și $\\lim_{x\\to-\\infty}f(x)=-1$, iar niciuna nu este atinsă. Deci imaginea este $(-1,2\\sqrt{7}]$.",
+   "trap_ro": "Considerarea marginii inferioare $-1$ ca fiind închisă, ceea ce este greșit deoarece limita nu este atinsă.",
+   "barem_ro": "2p: $\\lim_{x\\to\\pm\\infty}f(x)=1$, $\\lim_{x\\to-\\infty}f(x)=-1$; 2p: valoarea maximă $f\\left(\\frac{1}{3}\\right)=2\\sqrt{7}$; 1p: imaginea $\\left(-1,2\\sqrt{7}\\right]$"
+  },
+  "III.2a": {
+   "solution_ro": "$F'(x)=\\ln x+x\\cdot\\frac{1}{x}-1=\\ln x=f(x)$ pentru orice $x>0$. Deci $F$ este o primitivă a lui $f$.",
+   "trap_ro": "Uitarea termenului $x\\cdot\\frac{1}{x}=1$ din regula de derivare a produsului.",
+   "barem_ro": "3p: $F'(x)=\\ln x$ pentru orice $x>0$; 2p: $F'=f$"
+  },
+  "III.2b": {
+   "solution_ro": "Pe $[1,e]$, $\\ln x\\geq0$, deci aria este $\\int_1^e|\\ln x|\\,dx=\\int_1^e\\ln x\\,dx=F(e)-F(1)=(e-e)-(0-1)=1$.",
+   "trap_ro": "Uitarea faptului că aria este $\\int|\\ln x|$ sau calcularea greșită a lui $F(1)$.",
+   "barem_ro": "2p: aria $=\\int_1^e|\\ln x|\\,dx$; 3p: $=F(x)\\big|_1^e=1$"
+  },
+  "III.2c": {
+   "solution_ro": "Fie $g(t)=t\\,(\\ln t)^{p+1}$. Atunci $g'(t)=(\\ln t)^{p+1}+(p+1)(\\ln t)^p$. Integrând $g'$ de la $1$ la $x$ și folosind $g(1)=0$, rezultă $x(\\ln x)^{p+1}=x f^{p+1}(x)$, adică $(p+1)\\int_1^x f^p(t)\\,dt+\\int_1^x f^{p+1}(t)\\,dt$. Deci identitatea este adevărată.",
+   "trap_ro": "Omiterea factorului $f^p$ când se scrie $(p+1)(\\ln t)^p$ ca parte a derivatei.",
+   "barem_ro": "1p: $(p+1)\\int_1^x f^p(t)\\,dt=\\int_1^x t(p+1)f^p(t)\\frac{1}{t}\\,dt$; 3p: integrare prin părți, $\\int_1^x t\\left(\\ln t^{p+1}\\right)'\\,dt=t(\\ln t)^{p+1}\\big|_1^x-\\int_1^x(\\ln t)^{p+1}\\,dt$; 1p: finalizare"
+  }
+ }
+}

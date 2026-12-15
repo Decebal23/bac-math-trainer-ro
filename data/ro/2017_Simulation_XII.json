@@ -1,0 +1,95 @@
+{
+ "paper": "2017 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "1. Numitor comun: $(2-i)(2+i)=4-i^2=5$. 2. Numărătorul: $(2+i)^2+(2-i)^2=(4+4i+i^2)+(4-4i+i^2)=8+2i^2=6$. 3. Deci suma este $\\frac{6}{5}$.",
+   "trap_ro": "Uitarea faptului că $i^2=-1$ la numărător, ceea ce dă $10$ în loc de $6$ după simplificare.",
+   "barem_ro": "2p: $\\frac{(2+i)^2+(2-i)^2}{(2-i)(2+i)}$; 3p: $=\\frac{4+4i+i^2+4-4i+i^2}{2^2-i^2}=\\frac{6}{5}$"
+  },
+  "I.2": {
+   "solution_ro": "1. Relațiile lui Viète: $x_1+x_2=2m+3$ și $x_1x_2=m^2+3m+2$. 2. $(x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2=(2m+3)^2-4(m^2+3m+2)$. 3. Dezvoltând: $4m^2+12m+9-4m^2-12m-8=1$.",
+   "trap_ro": "Eroare de semn în $(x_1+x_2)^2-4x_1x_2$, sau folosirea lui $x_1+x_2=2m-3$.",
+   "barem_ro": "2p: $x_1+x_2=2m+3$, $x_1x_2=m^2+3m+2$; 3p: $(x_1-x_2)^2=4m^2+12m+9-4m^2-12m-8=1$"
+  },
+  "I.3": {
+   "solution_ro": "1. Ridicăm la pătrat: $x-3=(5-x)^2$, adică $x^2-11x+28=0$. 2. Rădăcinile: $x=4$ și $x=7$. 3. $x=7$ dă $\\sqrt{4}=2\\neq-2$, deci se respinge. $x=4$ dă $\\sqrt{1}=1=5-4$, valid.",
+   "trap_ro": "Păstrarea lui $x=7$ fără verificarea semnului lui $5-x$ (trebuie să fie nenegativ).",
+   "barem_ro": "3p: $x-3=(5-x)^2 \\Leftrightarrow x^2-11x+28=0$; 2p: $x=4$ valid, $x=7$ respins"
+  },
+  "I.4": {
+   "solution_ro": "1. Cifre pare: $0,2,4,6,8$. 2. Cifra sutelor: pară nenulă, 4 alegeri. 3. Cifra zecilor: orice altă cifră pară rămasă, 4 alegeri. 4. Cifra unităților: 3 alegeri. 5. Total: $4\\cdot4\\cdot3=48$.",
+   "trap_ro": "Admiterea lui $0$ ca cifră a sutelor, ceea ce dă 60 și este greșit.",
+   "barem_ro": "2p: cifra sutelor are 4 alegeri; 3p: $4\\cdot4\\cdot3=48$"
+  },
+  "I.5": {
+   "solution_ro": "1. $\\overrightarrow{BM}=\\frac{1}{2}\\overrightarrow{BA}$ și $\\overrightarrow{BN}=\\frac{1}{2}\\overrightarrow{BC}$. 2. Suma: $\\overrightarrow{BM}+\\overrightarrow{BN}=\\frac{1}{2}\\left(\\overrightarrow{BA}+\\overrightarrow{BC}\\right)$. 3. $P$ este mijlocul lui $AC$, deci $\\overrightarrow{BP}=\\frac{1}{2}\\left(\\overrightarrow{BA}+\\overrightarrow{BC}\\right)$. Prin urmare egalitatea este adevărată.",
+   "trap_ro": "Folosirea lui $\\overrightarrow{BM}=\\overrightarrow{AB}$ în loc de $\\frac{1}{2}\\overrightarrow{BA}$ (uitarea factorului de mijloc).",
+   "barem_ro": "2p: $MP\\parallel BC$, $NP\\parallel AB$, deci $BNPM$ este paralelogram; 3p: $\\overrightarrow{BM}+\\overrightarrow{BN}=\\overrightarrow{BP}$"
+  },
+  "I.6": {
+   "solution_ro": "1. $2\\sin x\\cos x=\\cos x$, deci $\\cos x(2\\sin x-1)=0$. 2. $\\cos x=0$ dă $x=\\frac{\\pi}{2}$ pe $\\left[\\frac{\\pi}{2},\\pi\\right]$. 3. $\\sin x=\\frac{1}{2}$ dă $x=\\frac{5\\pi}{6}$ pe $\\left[\\frac{\\pi}{2},\\pi\\right]$ (deoarece $x=\\frac{\\pi}{6}$ nu aparține intervalului).",
+   "trap_ro": "Păstrarea lui $x=\\frac{\\pi}{6}$, care nu aparține intervalului $\\left[\\frac{\\pi}{2},\\pi\\right]$.",
+   "barem_ro": "3p: $\\cos x(2\\sin x-1)=0$, deci $\\cos x=0$ sau $\\sin x=\\frac{1}{2}$; 2p: $x=\\frac{\\pi}{2}$ sau $x=\\frac{5\\pi}{6}$"
+  },
+  "II.1a": {
+   "solution_ro": "1. Sarrus: $\\det A(a)=a^2+3+3-a-9-a=a^2-2a-3$. 2. $a^2-2a-3=(a+1)(a-3)$.",
+   "trap_ro": "Eroare de semn la termenul $-a$ din regula lui Sarrus, care schimbă coeficientul liniar.",
+   "barem_ro": "3p: $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & a & 3 \\\\ 1 & 3 & a \\end{vmatrix}=a^2+3+3-a-9-a$; 2p: $=a^2-2a-3=(a+1)(a-3)$"
+  },
+  "II.1b": {
+   "solution_ro": "1. Comparăm elementul $(2,1)$ din ambele produse: $A(m)A(2-m)$ dă $1+m+3=m+4$, iar $A(2-m)A(m)$ dă $1+(2-m)+3=6-m$. 2. Egalitatea $m+4=6-m$ dă $m=1$. Celelalte elemente sunt compatibile cu această valoare.",
+   "trap_ro": "Înmulțirea în ordine greșită, astfel încât ecuațiile din elementul $(2,1)$ sunt inversate.",
+   "barem_ro": "2p: $A(m)A(2-m)=\\begin{pmatrix} 3 & 6-m & 6-m \\\\ m+4 & -m^2+2m+10 & 7 \\\\ m+4 & 7 & -m^2+2m+10 \\end{pmatrix}$; 3p: $A(2-m)A(m)$ egal cu aceasta dă $m=1$"
+  },
+  "II.1c": {
+   "solution_ro": "1. Soluția unică necesită $\\det A(a)\\neq0$, deci $a\\neq-1$ și $a\\neq3$. 2. Soluția este $\\left(\\frac{a-1}{a+1},\\frac{1}{a+1},\\frac{1}{a+1}\\right)$. 3. Întregimea lui $\\frac{1}{a+1}$ înseamnă $a+1\\in\\{\\pm1\\}$, iar $\\frac{a-1}{a+1}$ este atunci întreg pentru $a=-2$ sau $a=0$. Verificare: $a=-2$ dă $(3,-1,-1)$; $a=0$ dă $(-1,1,1)$. Ambele sunt soluții întregi.",
+   "trap_ro": "Uitarea faptului că $a+1$ trebuie să dividă $1$ (deci $a+1=\\pm1$), ceea ce dă doar una dintre cele două valori, sau uitarea excluderii $a\\neq3$.",
+   "barem_ro": "3p: $a\\neq-1$, $a\\neq3$ și soluția $\\left(\\frac{a-1}{a+1},\\frac{1}{a+1},\\frac{1}{a+1}\\right)$; 2p: $a+1\\mid1$, deci $a=-2$ sau $a=0$"
+  },
+  "II.2a": {
+   "solution_ro": "1. Dezvoltăm: $-5(x-2)(y-2)=-5xy+10x+10y-20$. 2. Adunând $2$: $-5xy+10x+10y-18=x*y$. Deci $x*y=2-5(x-2)(y-2)$.",
+   "trap_ro": "Eliminarea constantei $-20$ la dezvoltarea lui $(x-2)(y-2)$.",
+   "barem_ro": "2p: $x*y=-5xy+10x+10y-20+2$; 3p: $=2-5(x-2)(y-2)$"
+  },
+  "II.2b": {
+   "solution_ro": "1. $n*n=2-5(n-2)^2$. 2. $(n*n)*n=2-5\\left(n*n-2\\right)(n-2)=2+25(n-2)^3$. 3. $2+25(n-2)^3=n$ dă $(n-2)\\left(25(n-2)^2-1\\right)=0$. 4. Pentru $n\\in\\mathbb{N}$: $n=2$, deoarece $n-2=\\pm\\frac{1}{5}$ nu este număr întreg.",
+   "trap_ro": "Eroare de semn la calculul lui $(n*n)*n$, ceea ce dă o ecuație cubică diferită.",
+   "barem_ro": "3p: $n*n=2-5(n-2)^2$ și $(n*n)*n=2+25(n-2)^3$; 2p: $(n-2)\\left(25(n-2)^2-1\\right)=0$, deci $n=2$"
+  },
+  "II.2c": {
+   "solution_ro": "1. Conform a): $b-2=-5(a-2)^2$ și $a-2=-5(b-2)^2$. 2. Înlocuind: $a-2=-125(a-2)^4$, deci $(a-2)\\left(125(a-2)^3+1\\right)=0$. 3. Dacă $a=2$, atunci $b=2$. Altfel $(a-2)^3=-\\frac{1}{125}$ dă $a=\\frac{9}{5}$, iar apoi $b-2=-5\\cdot\\frac{1}{25}=-\\frac{1}{5}$, deci $b=\\frac{9}{5}$.",
+   "trap_ro": "Eliminarea cazului $a-2=-\\frac{1}{5}$ sau neverificarea faptului că aceeași valoare funcționează pentru $b$.",
+   "barem_ro": "1p: $b-2=-5(a-2)^2$; 2p: $a-2=-125(a-2)^4$ din $b*b=a$; 2p: $a-2=0$ sau $a-2=-\\frac{1}{5}$, dând $a=b=2$ sau $a=b=\\frac{9}{5}$"
+  },
+  "III.1a": {
+   "solution_ro": "1. $f'(x)=\\dfrac{x+2}{\\left(x^2+2x+2\\right)\\sqrt{x^2+2x+2}}$, cu numitorul pozitiv pe $\\mathbb{R}$. 2. $f'(x)\\leq0$ dacă și numai dacă $x\\leq-2$, deci $f$ este descrescătoare pe $(-\\infty,-2]$. 3. $f'(x)\\geq0$ dacă și numai dacă $x\\geq-2$, deci $f$ este crescătoare pe $[-2,+\\infty)$.",
+   "trap_ro": "Semn greșit al lui $f'$ pe cele două intervale, sau uitarea faptului că $x^2+2x+2>0$ mereu.",
+   "barem_ro": "3p: $f'(x)=\\dfrac{x+2}{\\left(x^2+2x+2\\right)\\sqrt{x^2+2x+2}}$; 1p: $f$ descrescătoare pe $(-\\infty,-2]$; 1p: $f$ crescătoare pe $[-2,+\\infty)$"
+  },
+  "III.1b": {
+   "solution_ro": "1. $\\lim_{x\\to+\\infty}f(x)=1$. 2. $\\left(f(x)\\right)^{2x}=\\left(\\frac{x^2}{x^2+2x+2}\\right)^{x}=\\left(1+\\frac{-2x-2}{x^2+2x+2}\\right)^{x}$. 3. Exponentul lui $e$ este $\\lim_{x\\to+\\infty}\\frac{-2x^2-2x}{x^2+2x+2}=-2$. Deci limita este $e^{-2}=\\frac{1}{e^2}$.",
+   "trap_ro": "Folosirea greșită a exponentului $2x$ ca $x$ în puterea lui $\\frac{x^2}{x^2+2x+2}$, sau pierderea semnului limitei exponentului.",
+   "barem_ro": "1p: $\\lim_{x\\to+\\infty}f(x)=1$; 2p: $\\left(f(x)\\right)^{2x}=\\left(1+\\frac{-2x-2}{x^2+2x+2}\\right)^{x}$ sub forma $\\left[\\left(1+\\dots\\right)^{\\frac{x^2+2x+2}{-2x-2}}\\right]^{\\frac{-2x^2-2x}{x^2+2x+2}}$; 2p: $=e^{-2}=\\frac{1}{e^2}$"
+  },
+  "III.1c": {
+   "solution_ro": "1. Fie $g(x)=f(x)-a$, continuă și derivabilă pe $\\mathbb{R}$, cu $g'=f'$. 2. $f$ este strict descrescătoare pe $(-\\infty,-2]$ și strict crescătoare pe $[-2,+\\infty)$, deci $g$ se comportă la fel. 3. $\\lim_{x\\to-\\infty}g(x)=-1-a>0$, $g(-2)=-\\sqrt{2}-a<0$ și $\\lim_{x\\to+\\infty}g(x)=1-a>0$. 4. Conform teoremei valorilor intermediare și monotoniei, $g$ are exact un zero în $(-\\infty,-2)$ și exact unul în $(-2,+\\infty)$.",
+   "trap_ro": "Verificarea semnelor la capete fără a folosi limita în $-\\infty$, care dă $-1-a>0$.",
+   "barem_ro": "2p: $g$ continuă și derivabilă, $g'=f'$, deci $g$ strict descrescătoare pe $(-\\infty,-2]$ și strict crescătoare pe $[-2,+\\infty)$; 3p: $\\lim_{x\\to-\\infty}g(x)=-1-a>0$, $g(-2)=-\\sqrt{2}-a<0$, $\\lim_{x\\to+\\infty}g(x)=1-a>0$, deci exact două soluții reale"
+  },
+  "III.2a": {
+   "solution_ro": "1. O primitivă a lui $\\frac{1}{\\sqrt{x+1}}$ este $2\\sqrt{x+1}$. 2. $\\int_0^1\\frac{dx}{\\sqrt{x+1}}=2\\sqrt{x+1}\\Big|_0^1=2\\sqrt{2}-2=2\\left(\\sqrt{2}-1\\right)$.",
+   "trap_ro": "Folosirea lui $\\frac{1}{2}\\sqrt{x+1}$ sau a logaritmului ca primitivă în loc de $2\\sqrt{x+1}$.",
+   "barem_ro": "3p: $\\int_0^1\\frac{dx}{\\sqrt{x+1}}=2\\sqrt{x+1}\\Big|_0^1$; 2p: $=2\\sqrt{2}-2=2\\left(\\sqrt{2}-1\\right)$"
+  },
+  "III.2b": {
+   "solution_ro": "1. Pentru $x\\in[0,1]$: $\\frac{1}{\\sqrt{x+1}}\\leq1$ și $x^n\\geq0$, deci $\\frac{x^n}{\\sqrt{x+1}}\\leq x^n$. 2. $I_n\\leq\\int_0^1 x^n\\,dx=\\frac{x^{n+1}}{n+1}\\Big|_0^1=\\frac{1}{n+1}$.",
+   "trap_ro": "Folosirea lui $\\frac{1}{\\sqrt{x+1}}\\geq1$ pe $[0,1]$, ceea ce este fals, astfel încât sensul inegalității ar fi inversat.",
+   "barem_ro": "2p: $x\\in[0,1] \\Rightarrow \\frac{1}{\\sqrt{x+1}}\\leq1$ și $\\frac{x^n}{\\sqrt{x+1}}\\leq x^n$; 3p: $I_n\\leq\\int_0^1 x^n\\,dx=\\frac{1}{n+1}$"
+  },
+  "III.2c": {
+   "solution_ro": "1. Scriem $I_n=\\int_0^1 x^n\\cdot\\frac{1}{\\sqrt{x+1}}\\,dx=2\\int_0^1 x^n\\left(\\sqrt{x+1}\\right)'\\,dx$. 2. Integrăm prin părți: $I_n=2\\sqrt{2}-2n\\int_0^1 x^{n-1}\\sqrt{x+1}\\,dx$. 3. Scriem $\\sqrt{x+1}=\\frac{x+1}{\\sqrt{x+1}}$, deci $\\int_0^1 x^{n-1}\\sqrt{x+1}\\,dx=I_{n}+I_{n-1}$. 4. Prin urmare $I_n=2\\sqrt{2}-2nI_n-2nI_{n-1}$, adică $(2n+1)I_n=2\\sqrt{2}-2nI_{n-1}$.",
+   "trap_ro": "Eroare de semn în termenul de la integrarea prin părți, sau uitarea factorului $2$ în $\\frac{1}{\\sqrt{x+1}}=2\\left(\\sqrt{x+1}\\right)'$.",
+   "barem_ro": "3p: $I_n=2\\int_0^1 x^n\\left(\\sqrt{x+1}\\right)'dx=2\\sqrt{2}-2n\\int_0^1 x^{n-1}\\sqrt{x+1}\\,dx$; 2p: $=2\\sqrt{2}-2nI_n-2nI_{n-1}$, deci $(2n+1)I_n=2\\sqrt{2}-2nI_{n-1}$"
+  }
+ }
+}

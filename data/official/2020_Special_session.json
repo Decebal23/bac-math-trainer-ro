@@ -1,0 +1,218 @@
+{
+ "paper": "2020 Special session",
+ "no_barem": false,
+ "notes": "Varianta 1, special session (sesiunea speciala) of the 2020 E.c) M_mate-info exam. Barem read from both barem pages. In II.1c the barem concludes a=0 (a=2 is rejected); the answer is a=0 only.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că numărul $a=3+2\\sqrt{2}+\\frac{1}{3+2\\sqrt{2}}$ este natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Rationalize: $\\frac{1}{3+2\\sqrt2}=\\frac{3-2\\sqrt2}{9-8}=3-2\\sqrt2$. Then $a=3+2\\sqrt2+3-2\\sqrt2=6$, which is a natural number.",
+   "barem": "3p: $\\frac{1}{3+2\\sqrt2}=\\frac{3-2\\sqrt2}{9-8}$; 2p: $a=3+2\\sqrt2+3-2\\sqrt2=6$, a natural number",
+   "trap": "Rationalizing with the wrong conjugate or getting $9-8$ wrong, which gives a non-natural result."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+1$. Arătați că $(f\\circ f)(1)=f(2)+2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(1)=3$, so $(f\\circ f)(1)=f(3)=7$. Also $f(2)+2=5+2=7$. Hence $(f\\circ f)(1)=f(2)+2$.",
+   "barem": "3p: $(f\\circ f)(1)=f(f(1))=f(3)=7$; 2p: $f(2)=5$, so $(f\\circ f)(1)=f(2)+2$",
+   "trap": "Computing $f(f(1))$ as $f(1)^2$ or evaluating $f(2)$ wrongly."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $9^{x^2}=3\\cdot3^x$.",
+   "kind": "answer",
+   "answer": "x\\in\\left\\{-\\frac12,\\,1\\right\\}",
+   "accepted": [
+    "-1/2,1",
+    "1,-1/2"
+   ],
+   "solution": "Write $9^{x^2}=3^{2x^2}$ and $3\\cdot3^x=3^{x+1}$. Equal bases give $2x^2=x+1$, i.e. $2x^2-x-1=0$, with roots $x=1$ and $x=-\\frac12$.",
+   "barem": "2p: $3^{2x^2}=3^{x+1}\\Leftrightarrow2x^2=x+1$; 3p: $2x^2-x-1=0$, so $x=-\\frac12$ or $x=1$",
+   "trap": "Writing $9^{x^2}=3^{x^2}$ (forgetting the factor 2 in the exponent)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul natural nenul $n$, știind că mulțimea $A=\\{1,2,3,\\ldots,n\\}$ are exact $10$ submulțimi cu două elemente.",
+   "kind": "answer",
+   "answer": "n=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "The number of two-element subsets is $C_n^2=\\frac{n!}{2!(n-2)!}=\\frac{n(n-1)}{2}$. Setting this to 10 gives $n^2-n-20=0$, so $n=5$ or $n=-4$. Since $n$ is a natural number, $n=5$.",
+   "barem": "2p: $C_n^2=\\frac{n!}{2!(n-2)!}=10$; 3p: $n^2-n-20=0$, and $n$ natural gives $n=5$",
+   "trap": "Keeping the negative root $n=-4$ or miscounting the two-element subsets as $n$ instead of $C_n^2$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $M(1,0)$, $N(7,0)$ și $A(a,3)$, unde $a$ este număr real. Știind că $AM=AN$, arătați că segmentul $AO$ are lungimea egală cu $5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$AM=AN$ gives $(a-1)^2+9=(a-7)^2+9$, so $-2a+1=-14a+49$ gives $a=4$. Then $A(4,3)$ and $AO=\\sqrt{4^2+3^2}=5$.",
+   "barem": "3p: $AM=AN\\Rightarrow a=4$; 2p: $A(4,3)$ and $AO=\\sqrt{3^2+4^2}=5$",
+   "trap": "Making an arithmetic slip in $(a-1)^2=(a-7)^2$, which gives a wrong value of $a$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră $x\\in\\left(0,\\frac{\\pi}{2}\\right)$ pentru care $3\\cos x-2=2\\cos2x$. Calculați $\\cos x$.",
+   "kind": "answer",
+   "answer": "\\cos x=\\frac34",
+   "accepted": [
+    "3/4"
+   ],
+   "solution": "Use $\\cos2x=2\\cos^2x-1$: $3\\cos x-2=4\\cos^2x-2$, so $4\\cos^2x-3\\cos x=0$, i.e. $\\cos x(4\\cos x-3)=0$. Since $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, $\\cos x>0$, so $\\cos x=\\frac34$.",
+   "barem": "3p: $4\\cos^2x-3\\cos x=0\\Leftrightarrow\\cos x(4\\cos x-3)=0$; 2p: $\\cos x=\\frac34$ since $\\cos x\\neq0$ on $\\left(0,\\frac{\\pi}{2}\\right)$",
+   "trap": "Dividing by $\\cos x$ and losing the solution, or failing to exclude $\\cos x=0$ and the wrong root."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 2-a & a \\\\ a & 1 & 1 \\\\ a & 2a-5 & a-2 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+(2-a)y+az=1 \\\\ ax+y+z=2-a \\\\ ax+(2a-5)y+(a-2)z=-4 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(0)\\right)=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix}1&2&0\\\\0&1&1\\\\0&-5&-2\\end{pmatrix}$. Expanding along the first column: $\\det(A(0))=1\\cdot(1\\cdot(-2)-1\\cdot(-5))=-2+5=3$.",
+   "barem": "2p: $A(0)=\\begin{pmatrix}1&2&0\\\\0&1&1\\\\0&-5&-2\\end{pmatrix}$ and the determinant set up; 3p: expansion gives $(-2)+0+0-0-(-5)-0=3$",
+   "trap": "Sign error in the $(-5)$ term when expanding along the first column."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 2-a & a \\\\ a & 1 & 1 \\\\ a & 2a-5 & a-2 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+(2-a)y+az=1 \\\\ ax+y+z=2-a \\\\ ax+(2a-5)y+(a-2)z=-4 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că $\\det\\left(A(a)\\right)=(a-1)(a-3)(3a+1)$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Replace $L_2\\to L_2-aL_1$ and $L_3\\to L_3-aL_1$. The first column becomes $(1,0,0)^T$, and the rows become $(0,(a-1)^2,1-a^2)$ and $(0,a^2-5,a-2-a^2)$. So $\\det(A(a))=(a-1)^2(a-2-a^2)-(1-a^2)(a^2-5)=(a-1)(3a^2-8a-3)=(a-1)(a-3)(3a+1)$.",
+   "barem": "2p: row operations $L_2\\to L_2-aL_1$, $L_3\\to L_3-aL_1$ give a $2\\times2$ determinant with factor $(a-1)$; 3p: $=(a-1)(3a^2-8a-3)=(a-1)(a-3)(3a+1)$",
+   "trap": "Losing the factor $(a-1)$ in the row/column reduction, or factoring $3a^2-8a-3$ incorrectly."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 2-a & a \\\\ a & 1 & 1 \\\\ a & 2a-5 & a-2 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+(2-a)y+az=1 \\\\ ax+y+z=2-a \\\\ ax+(2a-5)y+(a-2)z=-4 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul natural $a$ pentru care sistemul are soluție unică $(x_0,y_0,z_0)$ și $x_0$, $y_0$, $z_0$ sunt numere naturale.",
+   "kind": "answer",
+   "answer": "a=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "A unique solution requires $\\det(A(a))\\neq0$, so for natural $a$ we need $a\\notin\\{1,3\\}$. From the second equation, $ax_0+y_0+z_0=2-a$ with $x_0,y_0,z_0\\in\\mathbb{N}$, so $2-a\\in\\mathbb{N}$, forcing $a\\in\\{0,1,2\\}$; with $a\\notin\\{1,3\\}$ this gives $a\\in\\{0,2\\}$. For $a=2$ the solution is not in $\\mathbb{N}^3$, so it is rejected. For $a=0$ the system gives $(x_0,y_0,z_0)=(1,0,2)$, which is natural, so $a=0$. Hence $a=0$.",
+   "barem": "3p: unique solution requires $\\det(A(a))\\neq0$, so $a\\in\\mathbb{N}\\setminus\\{1,3\\}$, and $2-a\\in\\mathbb{N}$ gives $a\\in\\{0,2\\}$; 2p: $a=2$ does not work and $a=0$ works",
+   "trap": "Accepting $a=2$ without checking that the solution is natural, or forgetting to exclude $a=1,3$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=\\log_2\\left(2^x+2^y\\right)$.",
+   "statement": "Arătați că $0*0=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$0*0=\\log_2\\left(2^0+2^0\\right)=\\log_2(1+1)=\\log_22=1$.",
+   "barem": "3p: $0*0=\\log_2\\left(2^0+2^0\\right)=\\log_2(1+1)$; 2p: $=\\log_22=1$",
+   "trap": "Computing $2^0+2^0$ as $2^0$ or $4$ instead of $2$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=\\log_2\\left(2^x+2^y\\right)$.",
+   "statement": "Demonstrați că legea de compoziție „$*$” este comutativă.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*y=\\log_2\\left(2^x+2^y\\right)=\\log_2\\left(2^y+2^x\\right)=y*x$ for all real $x$ and $y$, since addition is commutative.",
+   "barem": "3p: $x*y=\\log_2\\left(2^x+2^y\\right)=\\log_2\\left(2^y+2^x\\right)$; 2p: $=y*x$, so the law is commutative",
+   "trap": "Writing the answer without using commutativity of addition in the argument of the logarithm."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=\\log_2\\left(2^x+2^y\\right)$.",
+   "statement": "Determinați numărul real $x$ pentru care $(x*x)*x=3+\\log_23$.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "$x*x=\\log_2\\left(2^{x+1}\\right)=x+1$. Then $(x*x)*x=(x+1)*x=\\log_2\\left(2^{x+1}+2^x\\right)=\\log_2\\left(3\\cdot2^x\\right)=\\log_23+x$. Setting this equal to $3+\\log_23$ gives $x=3$.",
+   "barem": "3p: $(x*x)*x=\\log_2\\left(2^{x+1}\\right)*x=\\log_2\\left(2^{x}\\cdot3\\right)$; 2p: $\\log_2\\left(2^x\\cdot3\\right)=3+\\log_23$, so $x=3$",
+   "trap": "Computing $x*x$ incorrectly as $\\log_2(2^x)$ instead of $\\log_2(2^{x+1})=x+1$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^4-x^2+1}$.",
+   "statement": "Arătați că $f'(x)=\\frac{x\\left(2x^2-1\\right)}{\\sqrt{x^4-x^2+1}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{4x^3-2x}{2\\sqrt{x^4-x^2+1}}=\\frac{2x(2x^2-1)}{2\\sqrt{x^4-x^2+1}}=\\frac{x(2x^2-1)}{\\sqrt{x^4-x^2+1}}$.",
+   "barem": "3p: $f'(x)=\\frac{4x^3-2x}{2\\sqrt{x^4-x^2+1}}$; 2p: $=\\frac{2x(2x^2-1)}{2\\sqrt{x^4-x^2+1}}=\\frac{x(2x^2-1)}{\\sqrt{x^4-x^2+1}}$",
+   "trap": "Forgetting the factor 2 in the denominator from the square-root derivative."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^4-x^2+1}$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=1$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x"
+   ],
+   "solution": "$f(1)=\\sqrt{1-1+1}=1$ and $f'(1)=\\frac{1\\cdot(2-1)}{\\sqrt{1}}=1$. The tangent is $y-f(1)=f'(1)(x-1)$, i.e. $y=x$.",
+   "barem": "2p: $f(1)=1$, $f'(1)=1$; 3p: $y-f(1)=f'(1)(x-1)$, i.e. $y=x$",
+   "trap": "Using $f'(x)$ with the wrong sign of the factor $(2x^2-1)$ at $x=1$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^4-x^2+1}$.",
+   "statement": "Demonstrați că, pentru orice $m\\in\\left(\\frac{\\sqrt3}{2},1\\right)$, ecuația $f(x)=m$ are exact patru soluții reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=0$ at $x=-\\frac1{\\sqrt2}$, $x=0$, $x=\\frac1{\\sqrt2}$. The sign of $f'$ gives: $f$ is strictly decreasing on $\\left(-\\infty,-\\frac1{\\sqrt2}\\right)$ and $\\left(0,\\frac1{\\sqrt2}\\right)$, and strictly increasing on $\\left(-\\frac1{\\sqrt2},0\\right)$ and $\\left(\\frac1{\\sqrt2},+\\infty\\right)$. The local minimum values are $f\\left(\\pm\\frac1{\\sqrt2}\\right)=\\frac{\\sqrt3}{2}$, the local maximum is $f(0)=1$, and $\\lim_{x\\to\\pm\\infty}f(x)=+\\infty$. For $m\\in\\left(\\frac{\\sqrt3}{2},1\\right)$ the line $y=m$ meets the graph exactly four times, two on each side of the local maximum.",
+   "barem": "3p: critical points $x=-\\frac1{\\sqrt2}$, $x=0$, $x=\\frac1{\\sqrt2}$ and the monotonicity intervals; 2p: $f\\left(\\pm\\frac1{\\sqrt2}\\right)=\\frac{\\sqrt3}{2}<m<1=f(0)$ and $\\lim_{x\\to\\pm\\infty}f=+\\infty$, so exactly four solutions",
+   "trap": "Forgetting the limit at $\\pm\\infty$, or mixing up which critical point is the minimum and which is the maximum."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+2x+5}$.",
+   "statement": "Arătați că $\\int_1^2x\\cdot\\frac{1}{f(x)}\\,dx=\\frac{31}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{1}{f(x)}=\\frac{x^2+2x+5}{x}$, so $x\\cdot\\frac{1}{f(x)}=x^2+2x+5$. Then $\\int_1^2\\left(x^2+2x+5\\right)dx=\\left.\\left(\\frac{x^3}{3}+x^2+5x\\right)\\right|_1^2=\\frac{31}{3}$.",
+   "barem": "3p: $\\int_1^2\\left(x^2+2x+5\\right)dx=\\left.\\left(\\frac{x^3}{3}+x^2+5x\\right)\\right|_1^2$; 2p: $=\\frac83+4+10-\\frac13-1-5=\\frac{31}{3}$",
+   "trap": "Dropping the $1/x$ cancellation or making an arithmetic slip in the antiderivative values at 1 and 2."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+2x+5}$.",
+   "statement": "Arătați că $\\int_0^1g(x)\\,dx=\\frac12\\ln\\frac85$, unde $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=f(x)+\\frac{1}{x^2+2x+5}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$g(x)=\\frac{x+1}{x^2+2x+5}=\\frac12\\cdot\\frac{\\left(x^2+2x+5\\right)'}{x^2+2x+5}$. So $\\int_0^1g(x)\\,dx=\\frac12\\left.\\ln\\left(x^2+2x+5\\right)\\right|_0^1=\\frac12\\left(\\ln8-\\ln5\\right)=\\frac12\\ln\\frac85$.",
+   "barem": "3p: $g(x)=\\frac12\\cdot\\frac{\\left(x^2+2x+5\\right)'}{x^2+2x+5}$; 2p: $\\left.\\frac12\\ln\\left(x^2+2x+5\\right)\\right|_0^1=\\frac12\\ln\\frac85$",
+   "trap": "Forgetting the factor $\\frac12$ from $(x^2+2x+5)'=2x+2$, or evaluating $\\ln$ at 0 incorrectly."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+2x+5}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_{-1}^1x^{2n-1}f(x)\\,dx$. Demonstrați că $\\lim_{n\\to+\\infty}I_n=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x^{2n-1}f(x)=\\frac{x^{2n}}{x^2+2x+5}$. For $x\\in[-1,1]$, $x^{2n}\\ge0$ and $x^2+2x+5\\ge4$, so $0\\le\\frac{x^{2n}}{x^2+2x+5}\\le\\frac{x^{2n}}{4}$. Integrating, $0\\le I_n\\le\\frac14\\int_{-1}^1x^{2n}\\,dx=\\frac{1}{2(2n+1)}$. Since $\\lim_{n\\to+\\infty}\\frac{1}{2(2n+1)}=0$, the squeeze theorem gives $\\lim_{n\\to+\\infty}I_n=0$.",
+   "barem": "2p: $0\\le\\frac{x^{2n}}{x^2+2x+5}\\le\\frac{x^{2n}}{4}$ on $[-1,1]$; 3p: $0\\le I_n\\le\\frac14\\int_{-1}^1x^{2n}\\,dx=\\frac{1}{2(2n+1)}$, and the limit is 0",
+   "trap": "Forgetting that $x^2+2x+5\\ge4$ on $[-1,1]$ requires $(x+1)^2+4\\ge4$, or mishandling the exponent $2n-1$ in $x^{2n-1}f(x)$."
+  }
+ }
+}

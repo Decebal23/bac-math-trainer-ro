@@ -1,0 +1,230 @@
+{
+ "paper": "2018 Simulation XI",
+ "no_barem": false,
+ "notes": "Subject (2 pages) and barem (3 pages) read in full. This is the Clasa a XI-a simulation, not the Bac paper. Item I.4 statement transcribed as 'alegând o submulțime dintre submulțimile cu două elemente'. Item II.1b answer is the set $\\{0\\}\\cup[\\frac{1}{2},1]$ from the barem.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Determinați numărul complex $z$, știind că $2\\bar{z}+iz=4+5i$, unde $\\bar{z}$ este conjugatul lui $z$.",
+   "kind": "answer",
+   "answer": "z=1-2i",
+   "accepted": [
+    "1-2i",
+    "z=1-2i"
+   ],
+   "solution": "Let $z=a+bi$, so $\\bar{z}=a-bi$. Then $2\\bar{z}+iz=2a-2bi+ia-b=(2a-b)+(a-2b)i$. Matching $4+5i$ gives $2a-b=4$ and $a-2b=5$, so $a=1$, $b=-2$, and $z=1-2i$.",
+   "barem": "3p: $(2a-b)+i(a-2b)=4+5i$; 2p: $a=1$, $b=-2$, $z=1-2i$",
+   "trap": "Dropping the conjugate on $\\bar{z}$ or mixing up the real and imaginary parts."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3-2x$. Determinați valorile reale ale lui $x$ pentru care $(f\\circ f)(x)<x$.",
+   "kind": "answer",
+   "answer": "x\\in(-\\infty,1)",
+   "accepted": [
+    "(-inf,1)"
+   ],
+   "solution": "$(f\\circ f)(x)=3-2(3-2x)=4x-3$. The inequality $4x-3<x$ gives $3x<3$, so $x<1$.",
+   "barem": "2p: $(f\\circ f)(x)=4x-3$; 3p: $4x-3<x \\Leftrightarrow x\\in(-\\infty,1)$",
+   "trap": "Computing $f\\circ f$ as $f(x)\\cdot f(x)$ or as $3-2\\cdot 3-2x$ with the wrong sign."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^{x^2+1}\\cdot\\sqrt[3]{27}=3^3$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-1,1\\}",
+   "accepted": [
+    "-1,1",
+    "1,-1"
+   ],
+   "solution": "Since $\\sqrt[3]{27}=3$, the left side is $3^{x^2+2}$. So $3^{x^2+2}=3^3$, giving $x^2+2=3$, i.e. $x^2=1$, so $x=\\pm 1$.",
+   "barem": "3p: $3^{x^2+1}\\cdot 3^1=3^3 \\Leftrightarrow x^2+2=3$; 2p: $x=-1$ or $x=1$",
+   "trap": "Treating $\\sqrt[3]{27}$ as $\\sqrt{27}$ or forgetting it equals 3."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând o submulțime dintre submulțimile cu două elemente ale mulțimii $A=\\{0,1,2,3,4,5\\}$, aceasta să conțină numai numere pare.",
+   "kind": "answer",
+   "answer": "\\frac{1}{5}",
+   "accepted": [
+    "1/5"
+   ],
+   "solution": "There are $\\binom{6}{2}=15$ two-element subsets of $A$. The even numbers in $A$ are $0,2,4$, giving $\\binom{3}{2}=3$ favourable subsets. So $p=\\frac{3}{15}=\\frac{1}{5}$.",
+   "barem": "1p: $C_6^2=15$ possible cases; 2p: $C_3^2=3$ favourable cases; 2p: $p=\\frac{1}{5}$",
+   "trap": "Counting $\\{0,\\ldots\\}$ pairs as favourable when 0 is confused with an odd number, or using 5 even numbers."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră dreptunghiul $ABCD$ cu $AB=8$, $AD=4$ și punctul $M$, mijlocul laturii $CD$. Calculați lungimea vectorului $\\vec{v}=\\overrightarrow{DC}+\\overrightarrow{BM}$.",
+   "kind": "answer",
+   "answer": "4\\sqrt{2}",
+   "accepted": [
+    "4*sqrt(2)",
+    "sqrt(32)"
+   ],
+   "solution": "In the rectangle $\\overrightarrow{DC}=\\overrightarrow{AB}$, so $\\vec{v}=\\overrightarrow{AB}+\\overrightarrow{BM}=\\overrightarrow{AM}$. With $A(0,0)$, $B(8,0)$, $C(8,4)$, $D(0,4)$, we get $M(4,4)$, so $AM=\\sqrt{16+16}=4\\sqrt{2}$.",
+   "barem": "3p: $\\vec{v}=\\overrightarrow{AM}$; 2p: $AM=4\\sqrt{2}$",
+   "trap": "Using $|DC|+|BM|$ as a sum of lengths instead of the length of the vector sum."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră $E(x)=\\sin\\frac{2x}{3}-\\cos\\frac{8x}{3}$, unde $x$ este număr real. Arătați că numărul $E\\left(\\frac{\\pi}{4}\\right)$ este natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$E\\left(\\frac{\\pi}{4}\\right)=\\sin\\frac{\\pi}{6}-\\cos\\frac{2\\pi}{3}=\\frac{1}{2}-\\left(-\\frac{1}{2}\\right)=1$, and $1\\in\\mathbb{N}$.",
+   "barem": "2p: $\\sin\\frac{\\pi}{6}-\\cos\\frac{2\\pi}{3}$; 3p: $\\frac{1}{2}-\\left(-\\frac{1}{2}\\right)=1\\in\\mathbb{N}$",
+   "trap": "Using $\\cos\\frac{2\\pi}{3}=\\frac{1}{2}$ instead of $-\\frac{1}{2}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ și $A(a)=\\begin{pmatrix}a^2+a&a^2-a&1\\\\a^2-a&a^2+a&1\\\\0&0&1\\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det(A(-2))=-32$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=-2$: $a^2+a=2$, $a^2-a=6$. So $A(-2)=\\begin{pmatrix}2&6&1\\\\6&2&1\\\\0&0&1\\end{pmatrix}$, and expanding along the last row, $\\det=2\\cdot 2-6\\cdot 6=4-36=-32$.",
+   "barem": "2p: $A(-2)$ and the determinant written; 3p: $4+0+0-0-0-36=-32$",
+   "trap": "Mixing up $a^2+a$ and $a^2-a$ when substituting $a=-2$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ și $A(a)=\\begin{pmatrix}a^2+a&a^2-a&1\\\\a^2-a&a^2+a&1\\\\0&0&1\\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați valorile reale ale lui $x$ pentru care $\\det\\left(A(x)-xI_3\\right)\\ge 0$.",
+   "kind": "answer",
+   "answer": "x\\in\\{0\\}\\cup\\left[\\frac{1}{2},1\\right]",
+   "accepted": [
+    "[1/2,1] U {0}",
+    "{0} U [1/2,1]",
+    "{0}U[1/2,1]",
+    "[1/2,1]U{0}"
+   ],
+   "solution": "$A(x)-xI_3$ has determinant $x^2(1-x)(2x-1)$. We need $x^2(1-x)(2x-1)\\ge 0$. Since $x^2\\ge 0$, the sign depends on $(1-x)(2x-1)$, which is $\\ge 0$ exactly for $x\\in\\left[\\frac{1}{2},1\\right]$. Also $x=0$ gives determinant 0. So $x\\in\\{0\\}\\cup\\left[\\frac{1}{2},1\\right]$.",
+   "barem": "3p: $\\det(A(x)-xI_3)=x^2(1-x)(2x-1)$; 2p: $x\\in\\left[\\frac{1}{2},1\\right]\\cup\\{0\\}$",
+   "trap": "Forgetting the isolated solution $x=0$ where the determinant equals zero."
+  },
+  "II.1c": {
+   "category": "Vectors and analytic geometry",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ și $A(a)=\\begin{pmatrix}a^2+a&a^2-a&1\\\\a^2-a&a^2+a&1\\\\0&0&1\\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $P_a\\left(a^2+a,a^2-a\\right)$, unde $a$ este număr real. Demonstrați că pentru orice număr real nenul $a$, punctele $P_a$, $P_{-a}$ și $O$ nu sunt coliniare.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$P_{-a}=\\left(a^2-a,a^2+a\\right)$ and $O=(0,0)$. The collinearity determinant of $P_a$, $P_{-a}$, $O$ is $\\Delta=\\begin{vmatrix}a^2+a&a^2-a&1\\\\a^2-a&a^2+a&1\\\\0&0&1\\end{vmatrix}=(a^2+a)^2-(a^2-a)^2=4a^3$. For $a\\neq 0$, $\\Delta\\neq 0$, so the points are not collinear.",
+   "barem": "2p: $\\Delta=4a^3$; 3p: $\\Delta\\neq 0$ for $a\\neq 0$, so the points are not collinear",
+   "trap": "Using the wrong coordinates for $P_{-a}$, which swaps the two entries of $P_a$."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(x)=\\begin{pmatrix}1&0&x\\\\0&2^x&0\\\\0&0&1\\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că $M(x)\\cdot M(-x)=M(0)$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$M(x)M(-x)=\\begin{pmatrix}1&0&-x+x\\\\0&2^x\\cdot 2^{-x}&0\\\\0&0&1\\end{pmatrix}=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}=M(0)$.",
+   "barem": "3p: product $\\begin{pmatrix}1&0&0\\\\0&2^x\\cdot 2^{-x}&0\\\\0&0&1\\end{pmatrix}$; 2p: $=M(0)$",
+   "trap": "Writing the $(1,3)$ entry as $-x-x$ instead of $-x+x$."
+  },
+  "II.2b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(x)=\\begin{pmatrix}1&0&x\\\\0&2^x&0\\\\0&0&1\\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Calculați inversa matricei $M(x)$, $x\\in\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "M(x)^{-1}=M(-x)=\\begin{pmatrix}1&0&-x\\\\0&2^{-x}&0\\\\0&0&1\\end{pmatrix}",
+   "accepted": [],
+   "solution": "By part a), $M(x)M(-x)=M(-x)M(x)=M(0)=I_3$, so $M(x)^{-1}=M(-x)=\\begin{pmatrix}1&0&-x\\\\0&2^{-x}&0\\\\0&0&1\\end{pmatrix}$.",
+   "barem": "3p: $M(x)\\cdot M(-x)=M(-x)\\cdot M(x)=I_3$; 2p: $M(x)^{-1}=M(-x)$",
+   "trap": "Writing the $(2,2)$ entry of the inverse as $2^x$ instead of $2^{-x}$."
+  },
+  "II.2c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(x)=\\begin{pmatrix}1&0&x\\\\0&2^x&0\\\\0&0&1\\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(M(1)+M(2)+\\ldots+M(n)\\right)=2n^2\\left(2^n-1\\right)$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Summing entrywise, $M(1)+\\ldots+M(n)=\\begin{pmatrix}n&0&\\frac{n(n+1)}{2}\\\\0&2^{n+1}-2&0\\\\0&0&n\\end{pmatrix}$, since $\\sum_{k=1}^{n}2^k=2^{n+1}-2=2(2^n-1)$. The determinant is $n\\cdot 2(2^n-1)\\cdot n=2n^2(2^n-1)$.",
+   "barem": "2p: the sum matrix with $1+2+\\ldots+n$ and $2^1+\\ldots+2^n$; 3p: determinant $=2n^2(2^n-1)$",
+   "trap": "Summing $2^k$ incorrectly as $2^n-1$ instead of $2^{n+1}-2$."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+2x}{(x+1)^2}$.",
+   "statement": "Calculați $\\lim_{x\\to 0}\\frac{f(x)}{x}$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$\\frac{f(x)}{x}=\\frac{x(x+2)}{x(x+1)^2}=\\frac{x+2}{(x+1)^2}$ for $x\\neq 0$. As $x\\to 0$ this tends to $\\frac{2}{1}=2$.",
+   "barem": "2p: $\\lim_{x\\to 0}\\frac{x(x+2)}{x(x+1)^2}$; 3p: $\\lim_{x\\to 0}\\frac{x+2}{(x+1)^2}=2$",
+   "trap": "Trying to apply $\\frac{0}{0}$ rules without cancelling the factor $x$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+2x}{(x+1)^2}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=1",
+   "accepted": [
+    "y=1"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x^2+2x}{x^2+2x+1}=1$. So the horizontal asymptote towards $+\\infty$ is $y=1$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=1$; 2p: asymptota $y=1$",
+   "trap": "Expanding $(x+1)^2$ incorrectly as $x^2+1$."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+2x}{(x+1)^2}$.",
+   "statement": "Demonstrați că șirul $(a_n)_{n\\ge 1}$ cu $a_n=f(1)\\cdot f(2)\\cdot f(3)\\cdot\\ldots\\cdot f(n)$ este descrescător.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Note $f(x)=1-\\frac{1}{(x+1)^2}$, so $f(n)>0$ for $n\\ge 1$ and hence $a_n>0$. Then $\\frac{a_{n+1}}{a_n}=f(n+1)=1-\\frac{1}{(n+2)^2}=1-\\frac{1}{n^2+4n+4}<1$. Since $a_n>0$, $a_{n+1}<a_n$, so the sequence is decreasing.",
+   "barem": "3p: $\\frac{a_{n+1}}{a_n}=f(n+1)=1-\\frac{1}{n^2+4n+4}<1$; 2p: $a_n>0$, so $a_{n+1}<a_n$",
+   "trap": "Dividing by $a_n$ without first checking that $a_n>0$."
+  },
+  "III.2a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases}2^x+\\sin(x-1)+m, & x\\le 1\\\\ \\frac{\\sqrt{3x-2}-1}{x^2-1}, & x>1\\end{cases}$, unde $m$ este număr real.",
+   "statement": "Arătați că $\\lim_{\\substack{x\\to 1\\\\x>1}}f(x)=\\frac{3}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Rationalise the numerator: $\\frac{\\sqrt{3x-2}-1}{x^2-1}=\\frac{3x-3}{(x-1)(x+1)(\\sqrt{3x-2}+1)}=\\frac{3}{(x+1)(\\sqrt{3x-2}+1)}$ for $x>1$. As $x\\to 1$ this tends to $\\frac{3}{2\\cdot 2}=\\frac{3}{4}$.",
+   "barem": "3p: rationalising to $\\frac{3x-3}{(x-1)(x+1)(\\sqrt{3x-2}+1)}$; 2p: $\\frac{3}{4}$",
+   "trap": "Simplifying $\\sqrt{3x-2}-1$ incorrectly instead of multiplying by the conjugate."
+  },
+  "III.2b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases}2^x+\\sin(x-1)+m, & x\\le 1\\\\ \\frac{\\sqrt{3x-2}-1}{x^2-1}, & x>1\\end{cases}$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$ pentru care funcția $f$ este continuă pe $\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "m=-\\frac{5}{4}",
+   "accepted": [
+    "-5/4",
+    "m=-5/4"
+   ],
+   "solution": "On $(-\\infty,1)$ and $(1,+\\infty)$ the function is continuous. At $x=1$: $f(1)=2+\\sin 0+m=2+m$, the left limit is $2+m$, and the right limit is $\\frac{3}{4}$ from part a). Continuity requires $2+m=\\frac{3}{4}$, so $m=-\\frac{5}{4}$.",
+   "barem": "2p: $f$ continuous on $(-\\infty,1)$ and $(1,+\\infty)$; 3p: $2+m=\\frac{3}{4}$, so $m=-\\frac{5}{4}$",
+   "trap": "Using $f(1)=\\frac{3}{4}$ or forgetting that $f(1)$ belongs to the first branch."
+  },
+  "III.2c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases}2^x+\\sin(x-1)+m, & x\\le 1\\\\ \\frac{\\sqrt{3x-2}-1}{x^2-1}, & x>1\\end{cases}$, unde $m$ este număr real.",
+   "statement": "Pentru $m=-\\frac{5}{4}$, demonstrați că ecuația $f(x)=0$ are cel puțin o soluție în intervalul $(0,2)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=-\\frac{5}{4}$, $f$ is continuous on $\\mathbb{R}$. We have $f(0)=1-\\sin 1-\\frac{5}{4}=-\\frac{1}{4}-\\sin 1<0$ since $\\sin 1>0$, and $f(2)=\\frac{\\sqrt{4}-1}{4-1}=\\frac{1}{3}>0$. By the intermediate value theorem, $f(x)=0$ has at least one solution in $(0,2)$.",
+   "barem": "2p: $f(0)=-\\frac{1}{4}-\\sin 1$ and $f(2)=\\frac{1}{3}$; 3p: $f(0)f(2)<0$ and continuity, so a root exists in $(0,2)$",
+   "trap": "Checking the sign at $x=1$ instead of the endpoints $0$ and $2$."
+  }
+ }
+}

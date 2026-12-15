@@ -1,0 +1,231 @@
+{
+ "paper": "2012 June reserve",
+ "no_barem": false,
+ "notes": "Reserve session (S1R), Varianta 3. Barem on 2 pages.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați partea reală a numărului complex $(1+2i)^2$.",
+   "kind": "answer",
+   "answer": "-3",
+   "accepted": [
+    "-3"
+   ],
+   "solution": "$(1+2i)^2=1+4i+4i^2=-3+4i$. Its real part is $-3$.",
+   "barem": "3p: $(1+2i)^2=-3+4i$; 2p: partea reală este egală cu $-3$",
+   "trap": "Dropping the $i^2=-1$ term, which gives $5$ instead of $-3$"
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se notează cu $x_1$, $x_2$ soluțiile ecuației $x^2-3x+a=0$, unde $a$ este un număr real. Determinați $a$ pentru care $x_1+x_2+x_1x_2=5$.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "By Vieta, $x_1+x_2=3$ and $x_1x_2=a$. The condition becomes $3+a=5$, so $a=2$.",
+   "barem": "2p: $x_1+x_2=3$; 2p: $x_1x_2=a$; 1p: $a=2$",
+   "trap": "Using $x_1x_2=-a$ (wrong sign from Vieta)"
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se notează cu $g$ inversa funcției bijective $f:(0,+\\infty)\\to(4,+\\infty)$, $f(x)=2^x+3$. Determinați $g(5)$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Let $x=g(5)$, so $f(x)=5$. Then $2^x+3=5$ gives $2^x=2$, so $x=1$. Thus $g(5)=1$.",
+   "barem": "2p: $x=g(5) \\Rightarrow f(x)=5$; 2p: $2^x+3=5$; 1p: $x=1$",
+   "trap": "Computing $1/f(5)$ or $f(5)$ instead of solving $f(x)=5$"
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Se consideră $A=\\{1,2,3,4,5\\}$. Determinați probabilitatea ca, alegând la întâmplare una dintre submulțimile lui $A$, aceasta să conțină exact trei elemente.",
+   "kind": "answer",
+   "answer": "\\frac{5}{16}",
+   "accepted": [
+    "5/16"
+   ],
+   "solution": "The set $A$ has $2^5=32$ subsets, all equally likely. The number with exactly three elements is $C_5^3=10$. So $p=\\frac{10}{32}=\\frac{5}{16}$.",
+   "barem": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: $2^5=32$ cazuri posibile; 1p: $C_5^3=10$ cazuri favorabile; 1p: $p=\\frac{5}{16}$",
+   "trap": "Using $C_5^3$ divided by $\\binom{5}{3}$ or counting the wrong total of subsets"
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,3)$ și $B(7,12)$. Determinați coordonatele punctului $M$, știind că $\\overrightarrow{AM}=\\frac{1}{3}\\overrightarrow{AB}$.",
+   "kind": "answer",
+   "answer": "M(3,6)",
+   "accepted": [
+    "(3,6)",
+    "3,6"
+   ],
+   "solution": "$\\overrightarrow{AB}=(6,9)$, so $\\frac{1}{3}\\overrightarrow{AB}=(2,3)$. With $M(x_M,y_M)$, $\\overrightarrow{AM}=(x_M-1,y_M-3)$, giving $x_M=3$ and $y_M=6$.",
+   "barem": "2p: $\\overrightarrow{AB}=6\\vec{i}+9\\vec{j}$ și $\\overrightarrow{AM}=(x_M-1)\\vec{i}+(y_M-3)\\vec{j}$; 2p: $x_M-1=2$, $y_M-3=3$; 1p: $M(3,6)$",
+   "trap": "Using $\\frac{1}{3}$ of the coordinates of $B$ instead of of $\\overrightarrow{AB}$"
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, știind că $\\frac{\\sin x+2\\cos x}{\\cos x}=3$.",
+   "kind": "answer",
+   "answer": "\\frac{\\pi}{4}",
+   "accepted": [
+    "pi/4"
+   ],
+   "solution": "Multiply by $\\cos x\\neq0$: $\\sin x+2\\cos x=3\\cos x$, so $\\sin x=\\cos x$. On $\\left(0,\\frac{\\pi}{2}\\right)$ this gives $x=\\frac{\\pi}{4}$.",
+   "barem": "2p: $\\sin x+2\\cos x=3\\cos x$; 1p: $\\sin x=\\cos x$; 2p: $x=\\frac{\\pi}{4}$",
+   "trap": "Ignoring the interval restriction and listing extra solutions"
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se notează cu $D(a,b,c)$ determinantul matricei $A(a,b,c)=\\begin{pmatrix}1&1&1\\\\2a&2b&2c\\\\3a^2&3b^2&3c^2\\end{pmatrix}\\in\\mathcal{M}_3(\\mathbb{R})$.",
+   "statement": "Calculați $D(0,1,-1)$.",
+   "kind": "answer",
+   "answer": "12",
+   "accepted": [
+    "12"
+   ],
+   "solution": "$A(0,1,-1)=\\begin{pmatrix}1&1&1\\\\0&2&-2\\\\0&3&3\\end{pmatrix}$. Expanding along the first column, $D=1\\cdot(2\\cdot3-(-2)\\cdot3)=6+6=12$.",
+   "barem": "2p: $D(0,1,-1)=\\begin{vmatrix}1&1&1\\\\0&2&-2\\\\0&3&3\\end{vmatrix}$; 3p: $D(0,1,-1)=12$",
+   "trap": "Sign error on the product $(-2)\\cdot3$ in the $2\\times2$ minor"
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se notează cu $D(a,b,c)$ determinantul matricei $A(a,b,c)=\\begin{pmatrix}1&1&1\\\\2a&2b&2c\\\\3a^2&3b^2&3c^2\\end{pmatrix}\\in\\mathcal{M}_3(\\mathbb{R})$.",
+   "statement": "Determinați numerele reale $x$ pentru care matricea $A(0,1,x)$ are rangul egal cu 2.",
+   "kind": "answer",
+   "answer": "x\\in\\{0,1\\}",
+   "accepted": [
+    "0,1"
+   ],
+   "solution": "$A(0,1,x)=\\begin{pmatrix}1&1&1\\\\0&2&2x\\\\0&3&3x^2\\end{pmatrix}$ has the minor $\\begin{vmatrix}1&1\\\\0&2\\end{vmatrix}=2\\neq0$, so its rank is at least $2$. Rank $2$ is equivalent to $D(0,1,x)=0$, and $D(0,1,x)=6x^2-6x=6x(x-1)$. So $x\\in\\{0,1\\}$.",
+   "barem": "1p: minorul $d=\\begin{vmatrix}1&1\\\\0&2\\end{vmatrix}=2\\neq0 \\Rightarrow \\operatorname{rang}A(0,1,x)\\geq2$; 1p: rang $=2 \\Leftrightarrow D(0,1,x)=0$; 2p: $D(0,1,x)=6x(x-1)$, deci $x=0$ sau $x=1$",
+   "trap": "Forgetting that the rank is at least $2$ already, so only $D=0$ needs to be checked"
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se notează cu $D(a,b,c)$ determinantul matricei $A(a,b,c)=\\begin{pmatrix}1&1&1\\\\2a&2b&2c\\\\3a^2&3b^2&3c^2\\end{pmatrix}\\in\\mathcal{M}_3(\\mathbb{R})$.",
+   "statement": "Arătați că dacă $a,b,c$ sunt lungimile laturilor unui triunghi și $D(a,b,c)=0$, atunci triunghiul este isoscel.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Factor $6$ from the rows $2a,2b,2c$ and $3a^2,3b^2,3c^2$ to get $D(a,b,c)=6\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^2&b^2&c^2\\end{vmatrix}=6(b-a)(c-a)(c-b)$ (Vandermonde). If $D=0$ then $a=b$ or $b=c$ or $c=a$, so the triangle has two equal sides and is isosceles.",
+   "barem": "1p: $D(a,b,c)=6\\begin{vmatrix}1&1&1\\\\a&b&c\\\\a^2&b^2&c^2\\end{vmatrix}$; 2p: $D(a,b,c)=6(b-a)(c-a)(c-b)$; 2p: $D=0 \\Rightarrow a=b$ sau $b=c$ sau $c=a$, deci triunghiul este isoscel",
+   "trap": "Concluding the triangle is isosceles without checking all three factor cases"
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră inelul $(\\mathbb{Z}_5,+,\\cdot)$ și funcția $f:\\mathbb{Z}_5\\to\\mathbb{Z}_5$, $f(x)=x^3+\\hat{2}x^2+\\hat{4}x+\\hat{3}$.",
+   "statement": "Calculați $f(\\hat{1})+f(\\hat{3})$.",
+   "kind": "answer",
+   "answer": "\\hat{0}",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$f(\\hat{1})=\\hat{1}+\\hat{2}+\\hat{4}+\\hat{3}=\\hat{10}=\\hat{0}$. $f(\\hat{3})=\\hat{27}+\\hat{18}+\\hat{12}+\\hat{3}=\\hat{60}=\\hat{0}$. So $f(\\hat{1})+f(\\hat{3})=\\hat{0}$.",
+   "barem": "2p: $f(\\hat{1})=\\hat{0}$; 2p: $f(\\hat{3})=\\hat{0}$; 1p: finalizare $f(\\hat{1})+f(\\hat{3})=\\hat{0}$",
+   "trap": "Doing the arithmetic in $\\mathbb{Z}$ and forgetting to reduce modulo $5$"
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră inelul $(\\mathbb{Z}_5,+,\\cdot)$ și funcția $f:\\mathbb{Z}_5\\to\\mathbb{Z}_5$, $f(x)=x^3+\\hat{2}x^2+\\hat{4}x+\\hat{3}$.",
+   "statement": "Descompuneți în factori ireductibili peste $\\mathbb{Z}_5$ polinomul $P=X^3+\\hat{2}X^2+\\hat{4}X+\\hat{3}\\in\\mathbb{Z}_5[X]$.",
+   "kind": "answer",
+   "answer": "P=(X+\\hat{1})(X+\\hat{2})(X+\\hat{4})",
+   "accepted": [],
+   "solution": "From part a), $\\hat{1}$ and $\\hat{3}$ are roots. Also $\\hat{4}$ is a root, since $f(\\hat{4})=\\hat{64}+\\hat{32}+\\hat{16}+\\hat{3}$ reduces to $\\hat{0}$ mod $5$. So $P=(X-\\hat{1})(X-\\hat{3})(X-\\hat{4})=(X+\\hat{4})(X+\\hat{2})(X+\\hat{1})$. Each linear factor is irreducible.",
+   "barem": "3p: rădăcinile $\\hat{1}$, $\\hat{3}$ și $\\hat{4}$; 2p: $P=(X-\\hat{1})(X-\\hat{3})(X-\\hat{4})=(X+\\hat{4})(X+\\hat{2})(X+\\hat{1})$",
+   "trap": "Missing a root, or writing factors as $(X-1)$ instead of $(X+4)$ when reducing mod $5$"
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră inelul $(\\mathbb{Z}_5,+,\\cdot)$ și funcția $f:\\mathbb{Z}_5\\to\\mathbb{Z}_5$, $f(x)=x^3+\\hat{2}x^2+\\hat{4}x+\\hat{3}$.",
+   "statement": "Arătați că funcția $f$ nu este surjectivă.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(\\hat{1})=f(\\hat{3})=\\hat{0}$ with $\\hat{1}\\neq\\hat{3}$, so $f$ is not injective. Since $\\mathbb{Z}_5$ is finite, a non-injective map cannot be surjective, because $\\operatorname{Im}f$ would have fewer than $5$ elements.",
+   "barem": "2p: $f(\\hat{1})=f(\\hat{3})$, deci $f$ nu este injectivă; 3p: $\\operatorname{Im}f$ nu poate avea $5$ elemente, deci $f$ nu este surjectivă",
+   "trap": "Concluding non-surjectivity without the finite-set argument"
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+9}{\\sqrt{x^2+3}}$.",
+   "statement": "Arătați că $f'(x)\\sqrt{x^2+3}=\\frac{3-9x}{x^2+3}$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the quotient rule, $f'(x)=\\frac{\\sqrt{x^2+3}-(x+9)\\frac{x}{\\sqrt{x^2+3}}}{x^2+3}=\\frac{3-9x}{(x^2+3)\\sqrt{x^2+3}}$. Multiplying by $\\sqrt{x^2+3}$ gives $\\frac{3-9x}{x^2+3}$.",
+   "barem": "4p: $f'(x)=\\frac{3-9x}{(x^2+3)\\sqrt{x^2+3}}$; 1p: finalizare",
+   "trap": "Dropping the $\\sqrt{x^2+3}$ factor in the denominator when simplifying"
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+9}{\\sqrt{x^2+3}}$.",
+   "statement": "Determinați asimptota spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=1",
+   "accepted": [
+    "y=1"
+   ],
+   "solution": "Dividing numerator and denominator by $x$ for $x>0$: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{1+\\frac{9}{x}}{\\sqrt{1+\\frac{3}{x^2}}}=1$. So the horizontal asymptote is $y=1$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=1$; 2p: dreapta $y=1$ este asimptotă orizontală spre $+\\infty$",
+   "trap": "Giving the limit value $1$ as an answer without stating the asymptote equation"
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+9}{\\sqrt{x^2+3}}$.",
+   "statement": "Determinați imaginea funcției $f$.",
+   "kind": "answer",
+   "answer": "\\left(-1,2\\sqrt{7}\\right]",
+   "accepted": [
+    "(-1,2sqrt(7)]",
+    "(-1,2*sqrt(7)]"
+   ],
+   "solution": "From $f'(x)$ the sign changes at $x=\\frac{1}{3}$, which is the maximum: $f\\left(\\frac{1}{3}\\right)=\\frac{28/3}{\\sqrt{28/9}}=\\sqrt{28}=2\\sqrt{7}$. The limits are $\\lim_{x\\to+\\infty}f(x)=1$ and $\\lim_{x\\to-\\infty}f(x)=-1$, and neither is attained. Hence the image is $(-1,2\\sqrt{7}]$.",
+   "barem": "2p: $\\lim_{x\\to\\pm\\infty}f(x)=1$, $\\lim_{x\\to-\\infty}f(x)=-1$; 2p: valoarea maximă $f\\left(\\frac{1}{3}\\right)=2\\sqrt{7}$; 1p: imaginea $\\left(-1,2\\sqrt{7}\\right]$",
+   "trap": "Making the lower bound $-1$ closed, which is wrong because the limit is not attained"
+  },
+  "III.2a": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln x$.",
+   "statement": "Arătați că funcția $F:(0,+\\infty)\\to\\mathbb{R}$, $F(x)=x\\ln x-x$ este o primitivă a funcției $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$F'(x)=\\ln x+x\\cdot\\frac{1}{x}-1=\\ln x=f(x)$ for all $x>0$. Hence $F$ is a primitive of $f$.",
+   "barem": "3p: $F'(x)=\\ln x$ pentru orice $x>0$; 2p: $F'=f$",
+   "trap": "Forgetting the product rule term $x\\cdot\\frac{1}{x}=1$"
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln x$.",
+   "statement": "Calculați aria suprafeței plane delimitate de graficul funcției $f$, axa $Ox$ și dreptele de ecuații $x=1$ și $x=e$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "On $[1,e]$, $\\ln x\\geq0$, so the area is $\\int_1^e|\\ln x|\\,dx=\\int_1^e\\ln x\\,dx=F(e)-F(1)=(e-e)-(0-1)=1$.",
+   "barem": "2p: aria $=\\int_1^e|\\ln x|\\,dx$; 3p: $=F(x)\\big|_1^e=1$",
+   "trap": "Forgetting that the area is $\\int|\\ln x|$, or evaluating $F(1)$ incorrectly"
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln x$.",
+   "statement": "Arătați că $(p+1)\\int_1^x f^p(t)\\,dt+\\int_1^x f^{p+1}(t)\\,dt=x\\,f^{p+1}(x)$, pentru orice $x\\geq1$ și orice $p>0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $g(t)=t\\,(\\ln t)^{p+1}$. Then $g'(t)=(\\ln t)^{p+1}+(p+1)(\\ln t)^p$. Integrating $g'$ from $1$ to $x$ and using $g(1)=0$ gives $x(\\ln x)^{p+1}=x f^{p+1}(x)$, which is $(p+1)\\int_1^x f^p(t)\\,dt+\\int_1^x f^{p+1}(t)\\,dt$. Hence the identity holds.",
+   "barem": "1p: $(p+1)\\int_1^x f^p(t)\\,dt=\\int_1^x t(p+1)f^p(t)\\frac{1}{t}\\,dt$; 3p: integrare prin părți, $\\int_1^x t\\left(\\ln t^{p+1}\\right)'\\,dt=t(\\ln t)^{p+1}\\big|_1^x-\\int_1^x(\\ln t)^{p+1}\\,dt$; 1p: finalizare",
+   "trap": "Dropping the $f^p$ factor when writing $(p+1)(\\ln t)^p$ as the derivative part"
+  }
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "paper": "2017 Model",
+ "no_barem": false,
+ "notes": "Model paper, Proba E. c) M_mate-info, bacalaureat 2017 model. Barem read from both pages. Labels match the standard 18-item structure. Item II.2c is not asked in this paper as a separate question; its 3 sub-items are as printed (II.2a, II.2b, II.2c).",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numerele complexe $z_1=2+3i$ și $z_2=4-6i$. Arătați că numărul $z_1z_2+2z_1+z_2$ este real.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. $z_1z_2=(2+3i)(4-6i)=8-12i+12i-18i^2=8+18=26$. 2. $2z_1+z_2=4+6i+4-6i=8$. 3. Sum: $26+8=34\\in\\mathbb{R}$. Hence the number is real.",
+   "barem": "2p: $(2+3i)(4-6i)+2(2+3i)+4-6i$ expanded; 3p: $=34$, which is real",
+   "trap": "Forgetting $i^2=-1$ in $(2+3i)(4-6i)$, which leaves a non-real term."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Calculați $(f\\circ g)(0)$, unde $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=2x-1$ și $g:\\mathbb{R}\\rightarrow\\mathbb{R}$, $g(x)=x^2+x+1$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "1. $g(0)=0+0+1=1$. 2. $(f\\circ g)(0)=f(g(0))=f(1)=2\\cdot1-1=1$.",
+   "barem": "2p: $g(0)=1$; 3p: $(f\\circ g)(0)=f(1)=1$",
+   "trap": "Computing $(g\\circ f)(0)$ instead of $(f\\circ g)(0)$, i.e. applying $f$ first to $0$ and then $g$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_5\\left(x^2-4\\right)=\\log_5\\left(5x-8\\right)$.",
+   "kind": "answer",
+   "answer": "S=\\{4\\}",
+   "accepted": [
+    "4"
+   ],
+   "solution": "1. Equal logarithms: $x^2-4=5x-8$, i.e. $x^2-5x+4=0$, with roots $x=1$ and $x=4$. 2. Domain: $x^2-4>0$ and $5x-8>0$. For $x=1$, $5x-8=-3<0$, so $x=1$ is rejected. 3. $x=4$: $x^2-4=12=5x-8$, valid.",
+   "barem": "3p: $x^2-4=5x-8 \\Leftrightarrow x^2-5x+4=0$; 2p: $x=1$ rejected, $x=4$ valid, so $S=\\{4\\}$",
+   "trap": "Not checking the domain, so the spurious root $x=1$ is kept."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie multiplu de 7.",
+   "kind": "answer",
+   "answer": "\\frac{13}{90}",
+   "accepted": [
+    "13/90"
+   ],
+   "solution": "1. Two-digit natural numbers: 90 possible cases. 2. Multiples of 7 that are two-digit: $14,21,\\dots,98$, which is 13 numbers. 3. $p=\\frac{13}{90}$.",
+   "barem": "1p: 90 possible cases; 2p: 13 favourable cases; 2p: $p=\\frac{13}{90}$",
+   "trap": "Miscounting the multiples of 7, e.g. forgetting $14$ or $98$ (giving 11 or 12 instead of 13)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=3x-2017$ și punctul $A(1,0)$. Determinați ecuația paralelei duse prin punctul $A$ la dreapta $d$.",
+   "kind": "answer",
+   "answer": "y=3x-3",
+   "accepted": [
+    "y=3x-3"
+   ],
+   "solution": "1. Parallel lines have the same slope, $m=3$. 2. Line through $A(1,0)$: $y-0=3(x-1)$. 3. So $y=3x-3$.",
+   "barem": "2p: slope of the parallel is $3$; 3p: $y=3x-3$",
+   "trap": "Using the intercept of $d$ ($-2017$) instead of passing through $A$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin\\left(\\frac{\\pi}{2}+x\\right)\\sin x+\\cos\\left(\\frac{\\pi}{2}+x\\right)\\cos x=0$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. The left side is $\\cos\\left(\\left(\\frac{\\pi}{2}+x\\right)-x\\right)$ by the cosine difference formula $\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$. 2. So it equals $\\cos\\frac{\\pi}{2}=0$.",
+   "barem": "3p: $\\cos\\left(\\frac{\\pi}{2}+x-x\\right)$ via the difference formula; 2p: $=\\cos\\frac{\\pi}{2}=0$",
+   "trap": "Sign error in the difference formula, writing $\\cos(a+b)$ instead of $\\cos(a-b)$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A(x)=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 0 & 0 & x \\\\ 0 & x & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Calculați $\\det\\left(A(2)\\right)$.",
+   "kind": "answer",
+   "answer": "4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "1. $A(2)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, which is diagonal. 2. $\\det A(2)=2\\cdot2\\cdot1=4$.",
+   "barem": "3p: $\\det A(2)=\\begin{vmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 1 \\end{vmatrix}$; 2p: $=4$",
+   "trap": "Confusing $A(2)$ with a different entry pattern, or multiplying only two diagonal entries."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A(x)=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 0 & 0 & x \\\\ 0 & x & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că $\\det\\left(A(x)+B(x)\\right)=\\det\\left(B(x)\\right)$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. $A(x)+B(x)=\\begin{pmatrix} x & 0 & x \\\\ 0 & 2x & 0 \\\\ 2 & 0 & 1 \\end{pmatrix}$. 2. Expanding along the second row: $\\det\\left(A(x)+B(x)\\right)=2x\\cdot\\begin{vmatrix} x & x \\\\ 2 & 1 \\end{vmatrix}=2x(x-2x)=-2x^2$. 3. $\\det B(x)=-2x^2$, so the two determinants are equal.",
+   "barem": "3p: $\\det\\left(A(x)+B(x)\\right)=\\begin{vmatrix} x & 0 & x \\\\ 0 & 2x & 0 \\\\ 2 & 0 & 1 \\end{vmatrix}=2x^2-4x^2$; 2p: $=-2x^2=\\det B(x)$",
+   "trap": "Forgetting the entry $x$ in position $(1,3)$ of $A(x)+B(x)$, or sign errors in the expansion."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A(x)=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 0 & 0 & x \\\\ 0 & x & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele naturale $n$ și $p$, știind că $A(n)B(p)=B(3)$.",
+   "kind": "answer",
+   "answer": "(n,p)\\in\\{(1,3),(3,1)\\}",
+   "accepted": [
+    "n=1,p=3;n=3,p=1",
+    "1,3;3,1",
+    "(1,3),(3,1)",
+    "(3,1),(1,3)"
+   ],
+   "solution": "1. $A(n)B(p)=\\begin{pmatrix} 0 & 0 & np \\\\ 0 & np & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$ and $B(3)=\\begin{pmatrix} 0 & 0 & 3 \\\\ 0 & 3 & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$. 2. Equality gives $np=3$. 3. For naturals: $n=1,p=3$ or $n=3,p=1$.",
+   "barem": "2p: $A(n)B(p)=\\begin{pmatrix} 0 & 0 & np \\\\ 0 & np & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$ and $B(3)$; 3p: $np=3$, so $n=1,p=3$ or $n=3,p=1$",
+   "trap": "Giving only one solution pair, or forgetting that both $n$ and $p$ are natural numbers and missing the symmetric pair."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+aX^2+8X+3$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$, știind că $f(1)=0$.",
+   "kind": "answer",
+   "answer": "a=-12",
+   "accepted": [
+    "-12"
+   ],
+   "solution": "1. $f(1)=1+a+8+3=a+12$. 2. $a+12=0$, so $a=-12$.",
+   "barem": "2p: $f(1)=0 \\Leftrightarrow 1^3+a\\cdot1^2+8\\cdot1+3=0$; 3p: $a=-12$",
+   "trap": "Arithmetic error summing $1+8+3$ (it is 12, not 11)."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+aX^2+8X+3$, unde $a$ este număr real.",
+   "statement": "Pentru $a=6$, determinați câtul și restul împărțirii polinomului $f$ la polinomul $X^2+5X+3$.",
+   "kind": "answer",
+   "answer": "\\text{cat } X+1,\\ \\text{rest } 0",
+   "accepted": [
+    "X+1,0"
+   ],
+   "solution": "1. For $a=6$: $f=X^3+6X^2+8X+3$. 2. Check: $(X+1)(X^2+5X+3)=X^3+6X^2+8X+3$. 3. Quotient $X+1$, remainder $0$.",
+   "barem": "3p: $f=X^3+6X^2+8X+3$ and quotient $X+1$; 2p: remainder $0$",
+   "trap": "Computing the quotient with a wrong coefficient, which leaves a nonzero remainder."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+aX^2+8X+3$, unde $a$ este număr real.",
+   "statement": "Demonstrați că, dacă $a\\in(-4,4)$, atunci polinomul $f$ nu are toate rădăcinile reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. By Vieta: $x_1+x_2+x_3=-a$, $x_1x_2+x_1x_3+x_2x_3=8$. 2. $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2\\cdot8=a^2-16$. 3. For $a\\in(-4,4)$, $a^2-16<0$, but a sum of squares of real numbers cannot be negative. So not all roots are real.",
+   "barem": "3p: $x_1^2+x_2^2+x_3^2=a^2-16$ via Vieta; 2p: $a^2-16<0$, so $x_1^2+x_2^2+x_3^2<0$, impossible for real roots",
+   "trap": "Using $x_1+x_2+x_3=a$ instead of $-a$, or forgetting that the sum of squares uses $2\\cdot8$ and not $2\\cdot(-8)$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=x^{2018}+2018x+2$.",
+   "statement": "Arătați că $f'(x)=2018\\left(x^{2017}+1\\right)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. $(x^{2018})'=2018x^{2017}$. 2. $(2018x)'=2018$. 3. Sum: $f'(x)=2018x^{2017}+2018=2018\\left(x^{2017}+1\\right)$.",
+   "barem": "2p: $\\left(x^{2018}\\right)'+(2018x)'+2'$; 3p: $=2018x^{2017}+2018=2018\\left(x^{2017}+1\\right)$",
+   "trap": "Dropping the factor 2018 when differentiating $x^{2018}$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=x^{2018}+2018x+2$.",
+   "statement": "Determinați numărul real $a$, știind că punctul $A(a,2020)$ aparține tangentei la graficul funcției $f$ care trece prin punctul de abscisă $x=0$ situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "a=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "1. $f(0)=2$ and $f'(0)=2018$. 2. Tangent at $x=0$: $y=2018x+2$. 3. $A(a,2020)$ on it: $2020=2018a+2$, so $a=1$.",
+   "barem": "3p: tangent $y-f(0)=f'(0)(x-0)$, i.e. $y=2018x+2$; 2p: $2020=2018a+2 \\Leftrightarrow a=1$",
+   "trap": "Using $f'(0)$ incorrectly (e.g. $f'(0)=2018\\cdot1$ with wrong constant) or taking $f(0)=0$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=x^{2018}+2018x+2$.",
+   "statement": "Demonstrați că ecuația $f(x)=0$ are exact două soluții reale distincte.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. $f'(x)=2018(x^{2017}+1)=0$ iff $x=-1$. 2. $f$ decreases on $(-\\infty,-1]$ and increases on $[-1,\\infty)$. 3. $f(-1)=1-2018+2=-2015<0$, and $\\lim_{x\\to\\pm\\infty}f(x)=+\\infty$. 4. Hence $f$ has exactly two real roots, one in each of $(-\\infty,-1)$ and $(-1,\\infty)$.",
+   "barem": "2p: $f'(x)=0 \\Leftrightarrow x=-1$; 3p: $f(-1)=-2015<0$, limits $+\\infty$ at both ends, so exactly two distinct real roots",
+   "trap": "Stopping at the sign of $f(-1)$ without invoking monotonicity on both intervals, or missing the limit at $-\\infty$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\dfrac{x^n}{x^2+2x+2}\\,dx$.",
+   "statement": "Calculați $\\int_0^1\\left(x^2+2x+2\\right)dx$.",
+   "kind": "answer",
+   "answer": "\\frac{10}{3}",
+   "accepted": [
+    "10/3"
+   ],
+   "solution": "1. Primitive: $\\frac{x^3}{3}+x^2+2x$. 2. Evaluate: $\\left(\\frac{1}{3}+1+2\\right)-0=\\frac{10}{3}$.",
+   "barem": "3p: $\\left(\\frac{x^3}{3}+2\\cdot\\frac{x^2}{2}+2x\\right)\\Big|_0^1$; 2p: $=\\frac{1}{3}+1+2=\\frac{10}{3}$",
+   "trap": "Arithmetic slip in $\\frac{1}{3}+1+2$ or forgetting the $\\frac{x^3}{3}$ primitive."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\dfrac{x^n}{x^2+2x+2}\\,dx$.",
+   "statement": "Demonstrați că $I_{n+1}+2I_n+2I_{n-1}=\\dfrac{1}{n}$, pentru orice număr natural $n$, $n\\geq2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. Combine the integrands: $\\frac{x^{n+1}+2x^n+2x^{n-1}}{x^2+2x+2}=\\frac{x^{n-1}\\left(x^2+2x+2\\right)}{x^2+2x+2}=x^{n-1}$. 2. So the left side is $\\int_0^1 x^{n-1}\\,dx=\\frac{x^n}{n}\\Big|_0^1=\\frac{1}{n}$.",
+   "barem": "2p: $I_{n+1}+2I_n+2I_{n-1}=\\int_0^1\\frac{x^{n+1}+2x^n+2x^{n-1}}{x^2+2x+2}\\,dx$; 3p: $=\\int_0^1 x^{n-1}\\,dx=\\frac{1}{n}$",
+   "trap": "Losing the factor $x^{n-1}$ when factoring the numerator, or wrong exponent in $I_{n-1}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\dfrac{x^n}{x^2+2x+2}\\,dx$.",
+   "statement": "Demonstrați că $\\lim_{n\\to+\\infty}nI_n=\\dfrac{1}{5}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. From b) and $I_{n+1}\\leq I_n\\leq I_{n-1}$ (part c of the previous step): $5I_{n+1}\\leq\\frac{1}{n}\\leq 5I_{n-1}$. 2. Shifting the index: $\\frac{1}{5(n+1)}\\leq I_n\\leq\\frac{1}{5(n-1)}$. 3. Multiplying by $n$: $\\frac{n}{5(n+1)}\\leq nI_n\\leq\\frac{n}{5(n-1)}$. Both bounds tend to $\\frac{1}{5}$, so $\\lim_{n\\to+\\infty}nI_n=\\frac{1}{5}$.",
+   "barem": "1p: $I_{n+1}-I_n\\leq 0$, so $I_{n+1}\\leq I_n$; 2p: $5I_{n+1}\\leq I_{n+1}+2I_n+2I_{n-1}\\leq 5I_{n-1}$, so $5I_{n+1}\\leq\\frac{1}{n}\\leq 5I_{n-1}$; 2p: $\\frac{n}{5(n+1)}\\leq nI_n\\leq\\frac{n}{5(n-1)}$, hence $\\lim_{n\\to+\\infty}nI_n=\\frac{1}{5}$",
+   "trap": "Using a bound for $\\frac{1}{x^2+2x+2}$ that is too loose, so the squeeze does not yield $\\frac{1}{5}$."
+  }
+ }
+}

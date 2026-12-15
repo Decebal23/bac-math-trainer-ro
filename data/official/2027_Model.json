@@ -1,0 +1,224 @@
+{
+ "paper": "2027 Model",
+ "no_barem": false,
+ "notes": "Subject III item 1 stem continues onto page 2 (item 1.c); read in full. Barem for II.2c gives three triples (2,2,8), (2,3,5), (2,4,4); all checked by hand. Barem for I.2 and III.1.b verified by hand. No unreadable parts.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numerele complexe $z_1=1+i$, $z_2=3-2i$ și numărul real $a$ astfel încât numărul $z_3=az_1+iz_2$ este real. Determinați $z_3$.",
+   "kind": "answer",
+   "answer": "z_3=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "Compute $z_3=a(1+i)+i(3-2i)=a+2+(a+3)i$. The number is real when the imaginary part vanishes: $a+3=0$, so $a=-3$. Then $z_3=-3+2=-1$.",
+   "barem": "3p: z_3=a+ai+3i-2i^2=a+2+(a+3)i; 2p: a+3=0, so a=-3 and z_3=-1",
+   "trap": "Forgetting that $i z_2=i(3-2i)=3i+2$ (the factor $i$ multiplies $z_2$), which gives the wrong real part."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția inversabilă $f:\\mathbb{R}\\to(3,+\\infty)$, $f(x)=2^x+3$. Determinați $t\\in(3,+\\infty)$ astfel încât $f^{-1}(t)=0$, unde $f^{-1}$ este inversa funcției $f$.",
+   "kind": "answer",
+   "answer": "t=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$f^{-1}(t)=0$ means $f(0)=t$. Compute $f(0)=2^0+3=4$, so $t=4$. This value lies in $(3,+\\infty)$.",
+   "barem": "3p: f(0)=t; 2p: t=2^0+3, so t=4",
+   "trap": "Trying to compute $f^{-1}$ explicitly instead of using $f(0)=t$ directly."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $x\\sqrt{2}-\\sqrt{2}=\\sqrt{x^2+2}$.",
+   "kind": "answer",
+   "answer": "x=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "Square both sides: $2x^2-4x+2=x^2+2$, so $x^2-4x=0$, giving $x=0$ or $x=4$. The left side must be nonnegative, so $x\\sqrt{2}\\ge\\sqrt{2}$, i.e. $x\\ge 1$. Hence $x=0$ is rejected and $x=4$ is the solution (check: $3\\sqrt{2}=\\sqrt{18}$).",
+   "barem": "2p: 2x^2-4x+2=x^2+2, so x^2-4x=0; 2p: x=0 does not satisfy, x=4 satisfies",
+   "trap": "Keeping $x=0$ without checking it in the original equation."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte submulțimi nevide, cu cel mult două elemente, are mulțimea $A=\\{1,3,5,7\\}$.",
+   "kind": "answer",
+   "answer": "10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "Singletons: $\\binom{4}{1}=4$. Pairs: $\\binom{4}{2}=6$. The empty set is excluded. Total: $4+6=10$.",
+   "barem": "2p: 4 subsets with one element; 3p: 6 subsets with two elements, total 4+6=10",
+   "trap": "Including the empty set, which gives 11."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, cu centrul de greutate $G$ și punctul $D$ astfel încât $\\overrightarrow{AD}=\\frac{2}{3}\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$. Demonstrați că patrulaterul $CGBD$ este paralelogram.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $M$ be the midpoint of $BC$, so $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$. The centroid gives $\\overrightarrow{GM}=\\frac{1}{3}\\overrightarrow{AM}=\\frac{1}{6}(\\overrightarrow{AB}+\\overrightarrow{AC})$. Then $\\overrightarrow{MD}=\\overrightarrow{AD}-\\overrightarrow{AM}=\\frac{1}{6}(\\overrightarrow{AB}+\\overrightarrow{AC})$. So $\\overrightarrow{GM}=\\overrightarrow{MD}$, meaning $M$ is the midpoint of $GD$. Since $M$ is also the midpoint of $BC$, the diagonals $GD$ and $BC$ of $CGBD$ bisect each other, so it is a parallelogram.",
+   "barem": "2p: GM=1/3 AM=1/6(AB+AC), with M midpoint of BC; 3p: MD=AD-AM=1/6(AB+AC), so M is the midpoint of GD, hence CGBD is a parallelogram",
+   "trap": "Stating the parallelogram property without showing that the diagonals share the midpoint $M$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, cu $AB=AC$, $A=\\frac{2\\pi}{3}$ și $R=2$, unde $R$ este raza cercului circumscris triunghiului $ABC$. Determinați distanța de la punctul $B$ la dreapta $AC$.",
+   "kind": "answer",
+   "answer": "\\sqrt{3}",
+   "accepted": [
+    "sqrt(3)"
+   ],
+   "solution": "By the law of sines, $BC=2R\\sin A=2\\cdot 2\\cdot\\sin\\frac{2\\pi}{3}=2\\sqrt{3}$. Since $AB=AC$, the base angle is $C=\\frac{\\pi}{6}$. Let $D$ be the foot of the perpendicular from $B$ to $AC$. In the right triangle $BDC$, $BD=BC\\sin C=2\\sqrt{3}\\cdot\\frac{1}{2}=\\sqrt{3}$.",
+   "barem": "2p: BC=2R sin(2pi/3)=2sqrt(3); 3p: C=pi/6, triangle BDC right at D, BD=BC/2=sqrt(3)",
+   "trap": "Using $A$ instead of $C$ in the right triangle, which gives the wrong height."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} -2 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x+2 & -2 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(3)\\right)=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $x=3$: $A(3)=\\begin{pmatrix} -2 & 3 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 11 & -2 \\end{pmatrix}$. Expand along the second row, which is $(0,1,0)$: $\\det A(3)=1\\cdot(-1)^{2+2}\\cdot\\det\\begin{pmatrix} -2 & 0 \\\\ 0 & -2 \\end{pmatrix}=1\\cdot 4=4$.",
+   "barem": "2p: A(3)=(-2 3 0; 0 1 0; 0 11 -2), det as the expansion; 3p: det=4+0+0-0-0-0=4",
+   "trap": "Sign errors in the $3\\times 3$ expansion. Note that $3x+2=11$ when $x=3$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} -2 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x+2 & -2 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(x)\\cdot A(y)-A(x)+2A(y)=2I_3$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiply the matrices: $A(x)A(y)=\\begin{pmatrix} 4 & x-2y & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x-6y-2 & 4 \\end{pmatrix}$. Then $A(x)A(y)-A(x)+2A(y)=\\begin{pmatrix} 4 & x-2y & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x-6y-2 & 4 \\end{pmatrix}-\\begin{pmatrix} -2 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x+2 & -2 \\end{pmatrix}+\\begin{pmatrix} -4 & 2y & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 6y+4 & -4 \\end{pmatrix}$. Each entry sums to the entries of $2I_3$, giving $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}=2I_3$.",
+   "barem": "3p: product and linear combination written entrywise; 2p: result equals 2I_3 for all x,y",
+   "trap": "Mixing up the product $A(x)A(y)$ entry by entry; the $(2,3)$ and $(3,2)$ entries are the easiest to get wrong."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} -2 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 3x+2 & -2 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $a$ și $b$ pentru care $A(x)\\cdot A(x)\\cdot A(x)=aA(x)+bI_3$, pentru orice număr real $x$.",
+   "kind": "answer",
+   "answer": "a=3,\\ b=-2",
+   "accepted": [
+    "3,-2"
+   ],
+   "solution": "From II.1b with $y=x$: $A(x)^2=2I_3-A(x)$. Then $A(x)^3=A(x)\\cdot A(x)^2=2A(x)-A(x)^2=2A(x)-(2I_3-A(x))=3A(x)-2I_3$. Comparing with $aA(x)+bI_3$ for all $x$ gives $a=3$ and $b=-2$.",
+   "barem": "2p: A(x)^2=2I_3-A(x) and A(x)^3=3A(x)-2I_3; 3p: (3-a)A(x)=(b+2)I_3 for all x, so a=3 and b=-2",
+   "trap": "Dropping the $-2I_3$ term when rewriting $A(x)^3$, which gives $b=2$ instead of $b=-2$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=2\\left(x-1\\right)\\left(y-2\\right)+2$.",
+   "statement": "Arătați că $3*4=10$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $x=3$, $y=4$: $3*4=2(3-1)(4-2)+2=2\\cdot 2\\cdot 2+2=8+2=10$.",
+   "barem": "3p: 3*4=2(3-1)(4-2)+2; 2p: =8+2=10",
+   "trap": "Arithmetic slip in $2(3-1)(4-2)$; compute the two brackets first."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=2\\left(x-1\\right)\\left(y-2\\right)+2$.",
+   "statement": "Determinați numărul real $a$ pentru care $a*x=x$, pentru orice număr real $x$.",
+   "kind": "answer",
+   "answer": "a=\\frac{3}{2}",
+   "accepted": [
+    "3/2",
+    "1.5"
+   ],
+   "solution": "$a*x=2(a-1)(x-2)+2=x$ for all $x$. Expanding: $x(2a-3)-4a+6=0$ for all $x$. So $2a-3=0$ and $-4a+6=0$, giving $a=\\frac{3}{2}$.",
+   "barem": "2p: 2(a-1)(x-2)+2=x, so x(2a-3)-4a+6=0 for all x; 3p: a=3/2",
+   "trap": "Only comparing the coefficient of $x$ and not checking the constant term."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=2\\left(x-1\\right)\\left(y-2\\right)+2$.",
+   "statement": "Determinați tripletele $(m,n,p)$ de numere naturale nenule, cu $m\\le n\\le p$, pentru care $m*(n*p)=26$.",
+   "kind": "answer",
+   "answer": "(m,n,p)\\in\\{(2,2,8),(2,3,5),(2,4,4)\\}",
+   "accepted": [
+    "(2,2,8),(2,3,5),(2,4,4)"
+   ],
+   "solution": "We get $n*p=2(n-1)(p-2)+2$ and $m*(n*p)=4(m-1)(n-1)(p-2)+2$. Setting this to 26 gives $(m-1)(n-1)(p-2)=6$. With $m\\le n\\le p$ and $m\\ge 2$: for $m=2$, $(n-1)(p-2)=6$ gives $(n,p)=(2,8),(3,5),(4,4)$; for $m\\ge 3$ no valid triple exists since $n\\ge m$ and $p\\ge n$ force the product to exceed 6 or violate $n\\le p$. Solutions: $(2,2,8)$, $(2,3,5)$, $(2,4,4)$.",
+   "barem": "3p: 4(m-1)(n-1)(p-2)+2=26, so (m-1)(n-1)(p-2)=6; 2p: the triples (2,2,8), (2,3,5), (2,4,4)",
+   "trap": "Missing one triple, or forgetting the constraint $m\\le n\\le p$ and listing permutations."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+4x-1}{x\\sqrt{x}}$.",
+   "statement": "Arătați că $f'(x)=\\frac{\\sqrt{x}(x-1)(x-3)}{2x^3}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $f(x)=\\frac{x^2+4x-1}{x^{3/2}}$. Then $f'(x)=\\frac{(2x+4)x^{3/2}-\\frac{3}{2}\\sqrt{x}\\,(x^2+4x-1)}{x^3}$. Factor $\\sqrt{x}$ from the numerator and simplify: $\\sqrt{x}\\,(x^2-4x+3)/(2x^3)$, and $x^2-4x+3=(x-1)(x-3)$.",
+   "barem": "3p: quotient rule applied, numerator (2x+4)x sqrt(x) - (x^2+4x-1)*3sqrt(x)/2 over x^3; 2p: simplifies to sqrt(x)(x-1)(x-3)/(2x^3)",
+   "trap": "Writing $x\\sqrt{x}$ as $x^{1/2}$ instead of $x^{3/2}$ before differentiating, which shifts the exponent."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+4x-1}{x\\sqrt{x}}$.",
+   "statement": "Determinați numerele $a\\in(0,+\\infty)$ pentru care tangenta la graficul funcției $f$ în punctul $A(a,f(a))$ este paralelă cu axa $Ox$.",
+   "kind": "answer",
+   "answer": "a\\in\\{1,3\\}",
+   "accepted": [
+    "1,3"
+   ],
+   "solution": "The tangent is parallel to $Ox$ when $f'(a)=0$. From III.1a, $f'(a)=\\frac{\\sqrt{a}(a-1)(a-3)}{2a^3}=0$. Since $a>0$, the factor $\\sqrt{a}/(2a^3)$ is nonzero, so $a=1$ or $a=3$.",
+   "barem": "3p: tangent parallel to Ox iff f'(a)=0; 2p: sqrt(a)(a-1)(a-3)/(2a^3)=0 with a>0, so a=1 or a=3",
+   "trap": "Forgetting to use $a>0$ or dropping one of the two roots."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+4x-1}{x\\sqrt{x}}$.",
+   "statement": "Demonstrați că $f(x)-4f\\left(\\frac{1}{4x}\\right)\\le 2$, pentru orice $x\\in(0,1]$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From III.1a, $f$ is increasing on $(0,1]$ and decreasing on $[1,3]$, increasing on $[3,+\\infty)$. For $x\\in(0,1]$, $f'(x)\\ge 0$ so $f(x)\\le f(1)=4$. Also $\\frac{1}{4x}\\in[\\frac14,+\\infty)$, and $f\\left(\\frac14\\right)=\\frac12$, $f(3)=\\frac{20}{3\\sqrt{3}}>\\frac12$, so $f\\left(\\frac{1}{4x}\\right)\\ge\\frac12$. Hence $f(x)-4f\\left(\\frac{1}{4x}\\right)\\le 4-4\\cdot\\frac12=2$.",
+   "barem": "2p: monotonicity of f on (0,1], [1,3], [3,+inf); 3p: f(x)<=4=f(1), and 1/(4x) in [1/4,+inf) with f(1/4)=1/2 and f(3)>1/2, so f(1/(4x))>=1/2, hence the inequality",
+   "trap": "Not showing that $f\\left(\\frac{1}{4x}\\right)\\ge\\frac12$ on the whole range $\\frac{1}{4x}\\ge\\frac14$, which needs the minimum over $[1/4,+\\infty)$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3+x+1$.",
+   "statement": "Arătați că $\\int_0^2\\left(f(x)-x\\right)dx=6$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-x=x^3+1$, so $\\int_0^2(x^3+1)\\,dx=\\left.\\left(\\frac{x^4}{4}+x\\right)\\right|_0^2=4+2=6$.",
+   "barem": "3p: f(x)-x=x^3+1, integral = (x^4/4+x) from 0 to 2; 2p: =4+2=6",
+   "trap": "Integrating $f(x)$ without subtracting $x$ first."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3+x+1$.",
+   "statement": "Arătați că $\\int_0^1\\left(f(x)-x^3\\right)e^{-x}dx=2-\\frac{3}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-x^3=x+1$, so the integral is $\\int_0^1(x+1)e^{-x}\\,dx$. An antiderivative of $(x+1)e^{-x}$ is $-(x+2)e^{-x}$ (check: its derivative is $-e^{-x}+(x+2)e^{-x}=(x+1)e^{-x}$). Hence $\\left.-(x+2)e^{-x}\\right|_0^1=-\\frac{3}{e}+2=2-\\frac{3}{e}$.",
+   "barem": "3p: f(x)-x^3=x+1 and integration by parts, giving -2/e+1-1/e+1; 2p: =2-3/e",
+   "trap": "Sign error in $\\int(-e^{-x})\\,dx$ during integration by parts."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3+x+1$.",
+   "statement": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1\\frac{x^n}{f(x)+x^2}\\,dx$. Demonstrați că $I_n-I_{n+4}=\\frac{1}{(n+1)(n+2)}$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$I_n-I_{n+4}=\\int_0^1\\frac{x^n-x^{n+4}}{x^3+x^2+x+1}\\,dx$. Since $x^3+x^2+x+1=(x+1)(x^2+1)$ and $x^n-x^{n+4}=x^n(1-x)(1+x)(1+x^2)$, the integrand simplifies to $x^n(1-x)$. Then $\\int_0^1 x^n(1-x)\\,dx=\\frac{1}{n+1}-\\frac{1}{n+2}=\\frac{1}{(n+1)(n+2)}$.",
+   "barem": "2p: I_n-I_{n+4} = integral of x^n(1-x^4)/((x+1)(x^2+1)); 3p: simplifies to x^n(1-x) and equals 1/(n+1)-1/(n+2)=1/((n+1)(n+2))",
+   "trap": "Not recognizing that $x^3+x^2+x+1$ factors as $(x+1)(x^2+1)$, which is needed to cancel terms."
+  }
+ }
+}

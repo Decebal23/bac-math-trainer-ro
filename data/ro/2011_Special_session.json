@@ -1,0 +1,95 @@
+{
+ "paper": "2011 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "$|z|=|3+4i|\\cdot|5-12i|=\\sqrt{9+16}\\cdot\\sqrt{25+144}=5\\cdot13=65$. Verificare: $z=63-16i$ și $\\sqrt{63^2+16^2}=\\sqrt{4225}=65$.",
+   "trap_ro": "Calcularea greșită a produsului și luarea modulului unui $z$ incorect.",
+   "barem_ro": ""
+  },
+  "I.2": {
+   "solution_ro": "Abscisa vârfului este $-\\frac{a}{2}=2$, deci $a=-4$. Apoi $f(2)=4-8+b=3$ dă $b=7$. Deci $f(x)=x^2-4x+7$ și $f(3)=9-12+7=4$.",
+   "trap_ro": "Folosirea lui $x=\\frac{a}{2}$ pentru vârf, ceea ce schimbă semnul lui $a$.",
+   "barem_ro": ""
+  },
+  "I.3": {
+   "solution_ro": "Trebuie $\\sqrt{x}\\ge0$. Ecuația dă $\\sqrt{x}-1=2$ sau $\\sqrt{x}-1=-2$. A doua dă $\\sqrt{x}=-1$, imposibil. Prima dă $\\sqrt{x}=3$, deci $x=9$.",
+   "trap_ro": "Păstrarea rădăcinii $\\sqrt{x}=-1$ și obținerea unei a doua soluții nevalide.",
+   "barem_ro": ""
+  },
+  "I.4": {
+   "solution_ro": "$C_n^2=\\frac{n(n-1)}{2}$ și $A_n^1=n$. Inegalitatea este $\\frac{n(n-1)}{2}\\le4n$. Împărțind la $\\frac{n}{2}>0$, obținem $n-1\\le8$, deci $n\\le9$. Cu $n\\ge2$, soluțiile sunt $n=2,\\dots,9$. Verificare: $n=9$ dă $36\\le36$, iar $n=10$ dă $45\\not\\le40$.",
+   "trap_ro": "Uitarea cazului de egalitate $n=9$ sau uitarea restricției $n\\ge2$.",
+   "barem_ro": ""
+  },
+  "I.5": {
+   "solution_ro": "Pentru centrul de greutate, $x_G=\\frac{x_A+x_B+x_C}{3}$ și $y_G=\\frac{y_A+y_B+y_C}{3}$. Deci $3=2-1+x_C$, de unde $x_C=2$, și $0=5-3+y_C$, de unde $y_C=-2$. Deci $C(2,-2)$.",
+   "trap_ro": "Folosirea formulei mijlocului în locul formulei centrului de greutate.",
+   "barem_ro": ""
+  },
+  "I.6": {
+   "solution_ro": "Înălțimea din $A$ pe $BC$ este $\\sqrt{5^2-4^2}=3$, deci aria este $\\frac{8\\cdot3}{2}=12$. Semiperimetrul este $s=\\frac{5+5+8}{2}=9$. Raza cercului înscris este $r=\\frac{\\text{Aria}}{s}=\\frac{12}{9}=\\frac{4}{3}$.",
+   "trap_ro": "Folosirea formulei razei cercului circumscris sau a unui semiperimetru greșit.",
+   "barem_ro": ""
+  },
+  "II.1a": {
+   "solution_ro": "Dezvoltăm după prima linie: $\\det A=1\\cdot(1\\cdot2-1\\cdot0)-2\\cdot(a\\cdot2-1\\cdot3)+(-1)\\cdot(a\\cdot0-1\\cdot3)=2-(4a-6)+3=11-4a$. Verificare: pentru $a=0$ determinantul este $11$.",
+   "trap_ro": "Greșeală de semn în dezvoltarea după prima linie.",
+   "barem_ro": ""
+  },
+  "II.1b": {
+   "solution_ro": "Din punctul a), $\\det A=11-4a$. Acesta este zero doar dacă $a=\\frac{11}{4}$, care nu este întreg. Deci $\\det A\\neq0$ pentru orice $a\\in\\mathbb{Z}$, matricea este inversabilă, iar rangul său este $3$.",
+   "trap_ro": "Uitarea faptului că argumentul cu rangul cere $\\det A\\neq0$ pentru orice $a$ întreg, nu doar pentru unele valori.",
+   "barem_ro": ""
+  },
+  "II.1c": {
+   "solution_ro": "Dacă $A^{-1}$ are toate elementele întregi, atunci $\\det A$ și $\\det A^{-1}$ sunt numere întregi cu produsul $1$, deci $\\det A=\\pm1$. Aceasta dă $11-4a=1$ (fără soluție întreagă) sau $11-4a=-1$, deci $a=3$. Reciproc, pentru $a=3$, $\\det A=-1$ și $A^{-1}=\\frac{1}{\\det A}\\operatorname{adj}(A)$ are elemente întregi, deoarece $\\operatorname{adj}(A)$ are elemente întregi.",
+   "trap_ro": "Impunerea ca $\\det A=\\pm1$ fără verificarea faptului că $a$ trebuie să fie întreg.",
+   "barem_ro": ""
+  },
+  "II.2a": {
+   "solution_ro": "Conform teoremei restului, $f(1)=40$. Deci $1+a+b+c+36=40$, ceea ce dă $a+b+c=3$.",
+   "trap_ro": "Uitarea termenului liber $36$ la evaluarea lui $f(1)$.",
+   "barem_ro": ""
+  },
+  "II.2b": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1x_2x_3x_4=36$ și $x_1x_2x_3+x_1x_2x_4+x_1x_3x_4+x_2x_3x_4=-c$. Apoi $\\sum\\frac{1}{x_i}=\\frac{-c}{36}$. Impunând $\\frac{-c}{36}=\\frac{1}{3}$, rezultă $c=-12$.",
+   "trap_ro": "Folosirea greșită a semnului lui $e_3$: coeficientul $c$ este egal cu $-e_3$, nu cu $e_3$.",
+   "barem_ro": ""
+  },
+  "II.2c": {
+   "solution_ro": "Presupunem că toate rădăcinile sunt reale. Atunci $\\sum x_i^2\\ge0$, cu egalitate doar dacă toate $x_i=0$. Conform relațiilor lui Viète, $\\sum x_i^2=\\left(\\sum x_i\\right)^2-2\\sum_{i<j}x_ix_j=a^2-2b=36-36=0$. Deci toate rădăcinile sunt $0$, ceea ce contrazice $x_1x_2x_3x_4=36\\neq0$. Prin urmare, nu toate rădăcinile sunt reale, indiferent de valoarea lui $c$.",
+   "trap_ro": "Încercarea de a determina explicit $c$, când argumentul funcționează pentru orice $c$ prin $\\sum x_i^2=0$.",
+   "barem_ro": ""
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=4x^3-\\frac{4}{x}=\\frac{4(x^4-1)}{x}$. Pentru $x\\in(0,1]$, $x^4\\le1$ și $x>0$, deci $f'(x)\\le0$, cu egalitate doar în $x=1$. Deci $f$ este strict descrescătoare pe $(0,1]$.",
+   "trap_ro": "Folosirea lui $f'(x)=4x^3-4\\ln x$ sau greșirea semnului lui $x^4-1$ pe $(0,1]$.",
+   "barem_ro": ""
+  },
+  "III.1b": {
+   "solution_ro": "$f$ este continuă pe $(0,+\\infty)$, deci singura posibilă asimptotă verticală este în capătul $0$. Când $x\\to0^+$, $x^4\\to0$ și $-4\\ln x\\to+\\infty$, deci $f(x)\\to+\\infty$. Prin urmare $x=0$ este asimptota verticală.",
+   "trap_ro": "Căutarea asimptotelor verticale în puncte unde $f$ nu este definită, în afară de $x=0$, sau ratarea semnului lui $-4\\ln x$.",
+   "barem_ro": ""
+  },
+  "III.1c": {
+   "solution_ro": "Pe $(0,1]$, $f$ este continuă și strict descrescătoare (punctul a). Avem $f(1)=1$ și $\\lim_{x\\to0^+}f(x)=+\\infty$. Deci $f((0,1])=[1,+\\infty)$ prin teorema valorilor intermediare. Pentru $n\\in\\mathbb{N}^*$, $n\\ge1$, deci $n$ se află în acest interval, iar prin monotonie strictă soluția $x_n\\in(0,1]$ a ecuației $f(x_n)=n$ este unică.",
+   "trap_ro": "Folosirea teoremei valorilor intermediare fără verificarea faptului că $f$ este strict monotonă, necesar pentru unicitate.",
+   "barem_ro": ""
+  },
+  "III.2a": {
+   "solution_ro": "Pe $\\left[0,\\frac{\\pi}{2}\\right]$, $\\cos x\\ge0$, deci aria este $\\int_0^{\\pi/2}\\cos x\\,dx=\\sin x\\Big|_0^{\\pi/2}=1$.",
+   "trap_ro": "Uitarea faptului că $\\cos x\\ge0$ pe acest interval sau folosirea unei primitive greșite.",
+   "barem_ro": ""
+  },
+  "III.2b": {
+   "solution_ro": "$\\int_0^x\\cos t\\,dt=\\sin x$. Deci $\\frac{1}{x}\\int_0^x\\cos t\\,dt=\\frac{\\sin x}{x}$. Deoarece $\\left|\\frac{\\sin x}{x}\\right|\\le\\frac{1}{x}\\to0$, limita este $0$.",
+   "trap_ro": "Afirmarea că limita este $1$ prin aplicarea greșită a regulii lui l'Hospital la $\\frac{\\sin x}{x}$, cu o derivată greșită.",
+   "barem_ro": ""
+  },
+  "III.2c": {
+   "solution_ro": "Pe $\\left[0,\\frac{\\pi}{2}\\right]$ avem $0\\le\\cos x\\le1$, deci $0\\le\\cos^{n+1}x\\le\\cos^nx$. Integrând, rezultă $0\\le I_{n+1}\\le I_n$ pentru fiecare $n\\ge1$. Deci $(I_n)$ este descrescător și mărginit inferior de $0$, prin urmare convergent (Weierstrass).",
+   "trap_ro": "Încercarea de a calcula $I_n$ în formă închisă sau mărginirea lui $|\\cos x|^n$ fără a folosi simetria lui $|\\cos x|$ în raport cu $\\frac{\\pi}{2}$.",
+   "barem_ro": ""
+  }
+ }
+}

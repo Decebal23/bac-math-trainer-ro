@@ -1,0 +1,217 @@
+{
+ "paper": "2024 Model",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $2\\left(1-2i\\right)+i\\left(4+i\\right)=1$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand the brackets: $2(1-2i)=2-4i$ and $i(4+i)=4i+i^2$. Sum: $2-4i+4i+i^2$. Use $i^2=-1$: $2-4i+4i-1=1$.",
+   "barem": "3p: expanding to $2-4i+4i+i^2$; 2p: $2+(-1)=1$",
+   "trap": "Forgetting that $i^2=-1$ and leaving the result as $2+i^2$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+ax-a$, unde $a$ este număr real. Determinați numărul real $a$ pentru care punctul $A(3,-3)$ aparține graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "a=-6",
+   "accepted": [
+    "-6"
+   ],
+   "solution": "The point $A(3,-3)$ lies on the graph iff $f(3)=-3$. Compute $f(3)=9+3a-a=9+2a$. Setting $f(3)=-3$ gives $9+2a=-3$, so $2a=-12$ and $a=-6$.",
+   "barem": "3p: $f(3)=-3\\Rightarrow 9+3a-a=-3$; 2p: $a=-6$",
+   "trap": "Sign slip when simplifying $3a-a$ or substituting $x=3$ wrongly."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2\\left(x^2+8\\right)=\\log_2\\left(8-2x\\right)$.",
+   "kind": "answer",
+   "answer": "S=\\{-2,0\\}",
+   "accepted": [
+    "-2,0",
+    "0,-2"
+   ],
+   "solution": "Domain: $8-2x>0$, i.e. $x<4$. Equal logarithms of positive numbers give equal arguments: $x^2+8=8-2x$, so $x^2+2x=0$. Thus $x(x+2)=0$, giving $x=0$ or $x=-2$. Both lie in the domain.",
+   "barem": "3p: $x^2+8=8-2x$, de unde $x^2+2x=0$; 2p: $x=-2$ sau $x=0$, care convin",
+   "trap": "Forgetting to check the domain or dropping one of the two roots."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale de două cifre distincte, cu cifra zecilor pară, se pot forma cu elementele mulțimii $A=\\{1,2,3,4,5\\}$.",
+   "kind": "answer",
+   "answer": "8",
+   "accepted": [
+    "8"
+   ],
+   "solution": "The tens digit must be even, so it is 2 or 4: 2 choices. The units digit must differ from the tens digit, so 4 choices remain from $A$. Total: $2\\cdot 4=8$ numbers.",
+   "barem": "2p: cifra zecilor se poate alege în 2 moduri; 3p: cifra unităților în 4 moduri, deci $2\\cdot 4=8$ numere",
+   "trap": "Forgetting that digits must be distinct, which gives 4 instead of 5 choices for the units digit, or using 5."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(0,3)$ și $B(4,0)$. Determinați coordonatele punctului $C$ pentru care $\\overrightarrow{OA}+\\overrightarrow{OB}=\\overrightarrow{OC}$.",
+   "kind": "answer",
+   "answer": "C(4,3)",
+   "accepted": [
+    "(4,3)",
+    "4,3"
+   ],
+   "solution": "$\\overrightarrow{OA}=3\\vec{j}$ and $\\overrightarrow{OB}=4\\vec{i}$. So $\\overrightarrow{OC}=4\\vec{i}+3\\vec{j}$, which gives $C(4,3)$.",
+   "barem": "2p: $\\overrightarrow{OA}=3\\vec{j}$, $\\overrightarrow{OB}=4\\vec{i}$; 3p: $\\overrightarrow{OC}=4\\vec{i}+3\\vec{j}$, so $C(4,3)$",
+   "trap": "Mixing up the coordinates of $A$ and $B$ or taking $C$ as the midpoint."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul ascuțitunghic $ABC$, cu $AB=5$, $C=\\frac{\\pi}{4}$ și înălțimea $AD=4$. Arătați că $BC=7$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In right triangle $ADC$ (with $D$ the foot of the altitude from $A$), $\\angle C=\\frac{\\pi}{4}$, so $DC=AD=4$. In right triangle $ADB$, $BD^2=AB^2-AD^2=25-16=9$, so $BD=3$. Since $D$ lies between $B$ and $C$ (the triangle is acute), $BC=BD+DC=3+4=7$.",
+   "barem": "2p: $DC=4$; 3p: $BD=3$, deci $BC=BD+DC=3+4=7$",
+   "trap": "Using $\\sin$ or $\\cos$ of $\\frac{\\pi}{4}$ incorrectly, or forgetting that $D$ lies on segment $BC$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 0 & 0 & 1 \\\\ a & -1 & a \\\\ 1 & 0 & 0 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=1$: $A(1)=\\begin{pmatrix} 0 & 0 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 0 & 0 \\end{pmatrix}$. Expand the determinant (Sarrus or along the first row): $\\det=0+0+0-(-1)-0-0=1$.",
+   "barem": "2p: writing $A(1)$ and its determinant; 3p: $0+0+0-(-1)-0-0=1$",
+   "trap": "Sign error on the term $-a_{13}a_{22}a_{31}$, which gives $-1$ instead of $+1$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 0 & 0 & 1 \\\\ a & -1 & a \\\\ 1 & 0 & 0 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $A(a)\\cdot A(b)=A(a)-A(b)+I_3$, pentru orice numere reale $a$ și $b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiply the matrices row by row: $A(a)\\cdot A(b)=\\begin{pmatrix} 1 & 0 & 0 \\\\ a-b & 1 & a-b \\\\ 0 & 0 & 1 \\end{pmatrix}$. Split this as $\\begin{pmatrix} 0 & 0 & 0 \\\\ a-b & 0 & a-b \\\\ 0 & 0 & 0 \\end{pmatrix}+I_3$. The first matrix equals $A(a)-A(b)$, since the difference of the first and third rows is zero and the second row difference is $(a-b,0,a-b)$. Hence $A(a)\\cdot A(b)=A(a)-A(b)+I_3$.",
+   "barem": "3p: product computed as $\\begin{pmatrix} 1 & 0 & 0 \\\\ -b+a & 1 & a-b \\\\ 0 & 0 & 1 \\end{pmatrix}$; 2p: decomposition equal to $A(a)-A(b)+I_3$",
+   "trap": "Getting the middle row of the product wrong (for example $a+b$ instead of $a-b$)."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 0 & 0 & 1 \\\\ a & -1 & a \\\\ 1 & 0 & 0 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați matricea $X\\in\\mathcal{M}_3(\\mathbb{R})$ pentru care $A(1)\\cdot X\\cdot A(0)=I_3$.",
+   "kind": "answer",
+   "answer": "X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "From $A(1)\\cdot X\\cdot A(0)=I_3$ we get $X=A(1)^{-1}\\cdot A(0)^{-1}$. By part b) with $a=1$, $b=0$ or direct check, $A(1)^{-1}=A(1)$ and $A(0)^{-1}=A(0)$. Multiply $A(1)\\cdot A(0)$ to get $X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$.",
+   "barem": "2p: $\\left(A(1)\\right)^{-1}=A(1)$, $\\left(A(0)\\right)^{-1}=A(0)$; 3p: $X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$",
+   "trap": "Using the wrong order of multiplication, $A(0)\\cdot A(1)$ instead of $A(1)\\cdot A(0)$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[3,+\\infty)$ se definește legea de compoziție $x\\circ y=m(x-3)(y-3)+3$, unde $m\\in(0,+\\infty)$.",
+   "statement": "Arătați că $3\\circ 5=3$, pentru orice $m\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $x=3$, $y=5$ into the law: $3\\circ 5=m(3-3)(5-3)+3$. Since $3-3=0$, this is $m\\cdot 0\\cdot 2+3=3$.",
+   "barem": "3p: $3\\circ 5=m(3-3)(5-3)+3$; 2p: $=m\\cdot 0\\cdot 2+3=3$",
+   "trap": "Arithmetic slip with $3-3$ or $5-3$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[3,+\\infty)$ se definește legea de compoziție $x\\circ y=m(x-3)(y-3)+3$, unde $m\\in(0,+\\infty)$.",
+   "statement": "Pentru $m=2$, arătați că $e=\\frac{7}{2}$ este elementul neutru al legii de compoziție „$\\circ$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $m=2$, $x\\circ\\frac{7}{2}=2(x-3)\\left(\\frac{7}{2}-3\\right)+3=2(x-3)\\cdot\\frac{1}{2}+3=x$ for all $x\\in M$. By commutativity of the law, $\\frac{7}{2}\\circ x=x$ too. So $e=\\frac{7}{2}$ is the neutral element.",
+   "barem": "2p: $x\\circ\\frac{7}{2}=x$ for all $x\\in M$; 3p: $\\frac{7}{2}\\circ x=x$, deci $e=\\frac{7}{2}$ este elementul neutru",
+   "trap": "Checking only one side; the neutral element must work on both sides."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[3,+\\infty)$ se definește legea de compoziție $x\\circ y=m(x-3)(y-3)+3$, unde $m\\in(0,+\\infty)$.",
+   "statement": "Se consideră funcția $f:M\\to M$, $f(x)=3+\\sqrt{x-3}$. Pentru $m=1$, arătați că $f(x\\circ y)=f(x)\\circ f(y)$, pentru orice $x,y\\in M$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $m=1$, $x\\circ y=(x-3)(y-3)+3$, so $f(x\\circ y)=3+\\sqrt{(x-3)(y-3)}=3+\\sqrt{x-3}\\sqrt{y-3}$. On the other side, $f(x)\\circ f(y)=(f(x)-3)(f(y)-3)+3=\\sqrt{x-3}\\sqrt{y-3}+3$. The two sides are equal.",
+   "barem": "2p: $f(x\\circ y)=3+\\sqrt{(x-3)(y-3)}$; 3p: $=(f(x)-3)(f(y)-3)+3=f(x)\\circ f(y)$",
+   "trap": "Forgetting that $\\sqrt{uv}=\\sqrt{u}\\sqrt{v}$ is valid here because $x-3\\ge 0$ and $y-3\\ge 0$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=x-\\frac{e^{-x}}{x-1}$.",
+   "statement": "Arătați că $f'(x)=\\frac{(x-1)^2+xe^{-x}}{(x-1)^2}$, $x\\in(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Differentiate with the quotient rule: $\\left(\\frac{e^{-x}}{x-1}\\right)'=\\frac{-e^{-x}(x-1)-e^{-x}}{(x-1)^2}$. So $f'(x)=1+\\frac{e^{-x}(x-1)+e^{-x}}{(x-1)^2}=1+\\frac{xe^{-x}}{(x-1)^2}$. Writing $1$ over the common denominator gives $\\frac{(x-1)^2+xe^{-x}}{(x-1)^2}$.",
+   "barem": "3p: $f'(x)=1-\\frac{-e^{-x}(x-1)-e^{-x}}{(x-1)^2}$; 2p: $=\\frac{(x-1)^2+xe^{-x}}{(x-1)^2}$",
+   "trap": "Sign error when differentiating $e^{-x}$, which gives $+e^{-x}$ instead of $-e^{-x}$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=x-\\frac{e^{-x}}{x-1}$.",
+   "statement": "Determinați ecuația asimptotei oblice spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x"
+   ],
+   "solution": "Slope: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(1-\\frac{e^{-x}}{x(x-1)}\\right)=1$. Intercept: $n=\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)=\\lim_{x\\to+\\infty}\\left(-\\frac{e^{-x}}{x-1}\\right)=0$. So the oblique asymptote is $y=x$.",
+   "barem": "3p: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$; 2p: $n=\\lim_{x\\to+\\infty}(f(x)-x)=0$, deci $y=x$",
+   "trap": "Computing only the slope and forgetting to find the intercept $n$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=x-\\frac{e^{-x}}{x-1}$.",
+   "statement": "Demonstrați că funcția $f$ este bijectivă.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By part a), $f'(x)>0$ on $(1,+\\infty)$, so $f$ is strictly increasing and therefore injective. Next, $\\lim_{x\\to 1}f(x)=-\\infty$ (because $\\frac{e^{-x}}{x-1}\\to+\\infty$) and $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Since $f$ is continuous, its range is $\\mathbb{R}$, so $f$ is surjective. Hence $f$ is bijective.",
+   "barem": "2p: $f'(x)>0$ pe $(1,+\\infty)$, deci $f$ strict crescătoare, injectivă; 3p: $\\lim_{x\\to 1}f(x)=-\\infty$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, $f$ continuă, deci surjectivă",
+   "trap": "Proving only injectivity and forgetting surjectivity via the limits at the endpoints."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{\\left(x^2+1\\right)^2}$.",
+   "statement": "Arătați că $\\int_1^3 f(x)\\left(x^2+1\\right)^2\\,dx=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The integrand simplifies: $f(x)(x^2+1)^2=x$. So $\\int_1^3 x\\,dx=\\left.\\frac{x^2}{2}\\right|_1^3=\\frac{9}{2}-\\frac{1}{2}=4$.",
+   "barem": "3p: $\\int_1^3 xdx=\\left.\\frac{x^2}{2}\\right|_1^3$; 2p: $\\frac{9}{2}-\\frac{1}{2}=4$",
+   "trap": "Not simplifying $f(x)(x^2+1)^2$ first, which makes the integral much harder."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{\\left(x^2+1\\right)^2}$.",
+   "statement": "Arătați că $\\int_0^1 f(x)\\,dx=\\frac{1}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $x=\\frac{1}{2}(x^2+1)'$, so $f(x)=\\frac{1}{2}\\cdot\\frac{(x^2+1)'}{(x^2+1)^2}$. An antiderivative is $-\\frac{1}{2(x^2+1)}$. Thus $\\int_0^1 f(x)\\,dx=\\left.-\\frac{1}{2(x^2+1)}\\right|_0^1=-\\frac{1}{4}+\\frac{1}{2}=\\frac{1}{4}$.",
+   "barem": "3p: $\\frac{1}{2}\\int_0^1\\frac{(x^2+1)'}{(x^2+1)^2}dx=\\left.-\\frac{1}{2}\\cdot\\frac{1}{x^2+1}\\right|_0^1$; 2p: $-\\frac{1}{4}+\\frac{1}{2}=\\frac{1}{4}$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ when integrating $(x^2+1)^{-2}\\cdot 2x$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{\\left(x^2+1\\right)^2}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1 x^n\\sqrt{xf(x)}\\,dx$. Arătați că $I_n-I_{n+4}=\\frac{2}{(n+2)(n+4)}$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,1]$, $\\sqrt{xf(x)}=\\sqrt{\\frac{x^2}{(x^2+1)^2}}=\\frac{x}{x^2+1}$, so $I_n=\\int_0^1\\frac{x^{n+1}}{x^2+1}\\,dx$. Then $I_n-I_{n+4}=\\int_0^1\\frac{x^{n+1}(1-x^4)}{x^2+1}\\,dx=\\int_0^1 x^{n+1}(1-x^2)\\,dx=\\left.\\frac{x^{n+2}}{n+2}\\right|_0^1-\\left.\\frac{x^{n+4}}{n+4}\\right|_0^1=\\frac{1}{n+2}-\\frac{1}{n+4}=\\frac{2}{(n+2)(n+4)}$.",
+   "barem": "2p: $I_n=\\int_0^1\\frac{x^{n+1}}{x^2+1}dx$; 3p: $I_n-I_{n+4}=\\int_0^1x^{n+1}(1-x^2)dx=\\frac{1}{n+2}-\\frac{1}{n+4}=\\frac{2}{(n+2)(n+4)}$",
+   "trap": "Simplifying $\\sqrt{xf(x)}$ without checking that $x\\ge 0$ on $[0,1]$."
+  }
+ }
+}

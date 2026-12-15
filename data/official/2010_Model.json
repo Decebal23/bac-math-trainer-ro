@@ -1,0 +1,229 @@
+{
+ "paper": "2010 Model",
+ "no_barem": false,
+ "notes": "Labels follow the standard 18-item format. All pages read. Subject III item 2 barem uses t=nx substitution; no unreadable parts.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Determinați partea reală a numărului complex $\\left(\\sqrt{3}+i\\right)^6$.",
+   "kind": "answer",
+   "answer": "-64",
+   "accepted": [
+    "-64"
+   ],
+   "solution": "Write $\\sqrt{3}+i=2\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)$. By de Moivre, $z^6=2^6\\left(\\cos\\pi+i\\sin\\pi\\right)=-64$. The real part is $-64$.",
+   "barem": "2p: trigonometric form $z=2\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)$; 3p: $z^6=2^6(\\cos\\pi+i\\sin\\pi)$ and $\\operatorname{Re}z^6=-64$",
+   "trap": "Expanding the binomial directly and dropping a sign of the $i^k$ terms."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:(0,\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{\\sqrt[3]{x}}$. Calculați $(f\\circ f)(512)$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$f(512)=\\frac{1}{\\sqrt[3]{512}}=\\frac{1}{8}$. Then $(f\\circ f)(512)=f\\left(\\frac{1}{8}\\right)=\\frac{1}{\\sqrt[3]{1/8}}=\\frac{1}{1/2}=2$.",
+   "barem": "2p: $f(512)=\\frac{1}{8}$; 3p: $(f\\circ f)(512)=f\\left(\\frac{1}{8}\\right)=2$",
+   "trap": "Computing $f(512)$ as $\\frac{1}{512}$ or using a square root instead of a cube root."
+  },
+  "I.3": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\cos 2x+\\sin x=0$.",
+   "kind": "answer",
+   "answer": "S=\\left\\{\\frac{\\pi}{2}+2k\\pi \\mid k\\in\\mathbb{Z}\\right\\}\\cup\\left\\{(-1)^{k+1}\\frac{\\pi}{6}+k\\pi \\mid k\\in\\mathbb{Z}\\right\\}",
+   "accepted": [],
+   "solution": "Use $\\cos 2x=1-2\\sin^2 x$ to get $2\\sin^2 x-\\sin x-1=0$, so $\\sin x=-\\frac{1}{2}$ or $\\sin x=1$. The case $\\sin x=1$ gives $x=\\frac{\\pi}{2}+2k\\pi$. The case $\\sin x=-\\frac{1}{2}$ gives $x=(-1)^{k+1}\\frac{\\pi}{6}+k\\pi$.",
+   "barem": "3p: equation $2\\sin^2x-\\sin x-1=0$ with solutions $\\sin x=-\\frac{1}{2}$ and $\\sin x=1$; 2p: $x=\\frac{\\pi}{2}+2k\\pi$ and $x=(-1)^{k+1}\\frac{\\pi}{6}+k\\pi$, $k\\in\\mathbb{Z}$",
+   "trap": "Using $\\cos 2x=\\cos^2 x-\\sin^2 x$ inconsistently, or losing the $(-1)^{k+1}$ pattern in the second family."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Se consideră mulțimea $M=\\{0,1,2,3,4,5\\}$. Determinați numărul tripletelor $(a,b,c)$ cu proprietatea că $a,b,c\\in M$ și $a<b<c$.",
+   "kind": "answer",
+   "answer": "20",
+   "accepted": [
+    "20"
+   ],
+   "solution": "A triple with $a<b<c$ is determined by choosing a 3-element subset of $M$. So the count is $C_6^3=\\frac{6!}{3!\\,3!}=20$.",
+   "barem": "3p: the triples correspond to 3-element subsets of $M$; 2p: $C_6^3=20$",
+   "trap": "Counting ordered triples ($6^3$ or $A_6^3$) instead of strictly increasing ones."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Calculați distanța dintre dreptele paralele de ecuații $x+2y=6$ și $2x+4y=11$.",
+   "kind": "answer",
+   "answer": "\\frac{\\sqrt{5}}{10}",
+   "accepted": [
+    "sqrt(5)/10",
+    "1/sqrt(20)"
+   ],
+   "solution": "Point $A(0,3)$ lies on $x+2y=6$. The distance from $A$ to $2x+4y-11=0$ is $\\frac{|2\\cdot0+4\\cdot3-11|}{\\sqrt{2^2+4^2}}=\\frac{1}{\\sqrt{20}}=\\frac{\\sqrt{5}}{10}$.",
+   "barem": "2p: $A(0,3)$ lies on the first line; 3p: $d=\\frac{|2\\cdot0+4\\cdot3-11|}{\\sqrt{2^2+4^2}}=\\frac{1}{\\sqrt{20}}=\\frac{\\sqrt{5}}{10}$",
+   "trap": "Forgetting to normalise the second equation so that its coefficients match $x+2y$ before taking the distance formula."
+  },
+  "I.6": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Paralelogramul $ABCD$ are $AB=1$, $BC=2$ și $m(\\angle BAD)=60^\\circ$. Calculați produsul scalar $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}$.",
+   "kind": "answer",
+   "answer": "5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "Write $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$. Then $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+|\\overrightarrow{AD}|^2$. Here $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=1\\cdot2\\cos60^\\circ=1$ and $|\\overrightarrow{AD}|^2=4$, so the result is $5$.",
+   "barem": "3p: $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+\\overrightarrow{AD}^2$; 1p: $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=1$; 1p: result $1+2^2=5$",
+   "trap": "Using $AD=1$ instead of $BC=2$ for the length of $\\overrightarrow{AD}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Pentru $a,b,c\\in\\mathbb{R}^*$, se consideră sistemul $\\begin{cases} ax+by+cz=b \\\\ cx+ay+bz=a \\\\ bx+cy+az=c \\end{cases}$, $x,y,z\\in\\mathbb{R}$.",
+   "statement": "Arătați că determinantul sistemului este $\\Delta=(a+b+c)(a^2+b^2+c^2-ab-ac-bc)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Add columns 2 and 3 to column 1 to get the factor $(a+b+c)$ in the first column. Then $\\Delta=(a+b+c)\\begin{vmatrix}1&b&c\\\\1&a&b\\\\1&c&a\\end{vmatrix}$. Expanding this determinant gives $a^2+b^2+c^2-ab-ac-bc$.",
+   "barem": "2p: factor $(a+b+c)$ out of the first column; 3p: expansion gives $(a+b+c)(a^2+b^2+c^2-ab-ac-bc)$",
+   "trap": "Forgetting to factor $(a+b+c)$ out of the first column before expanding."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Pentru $a,b,c\\in\\mathbb{R}^*$, se consideră sistemul $\\begin{cases} ax+by+cz=b \\\\ cx+ay+bz=a \\\\ bx+cy+az=c \\end{cases}$, $x,y,z\\in\\mathbb{R}$.",
+   "statement": "Rezolvați sistemul în cazul în care este compatibil determinat.",
+   "kind": "answer",
+   "answer": "(x,y,z)=(0,1,0)",
+   "accepted": [
+    "0,1,0",
+    "(0,1,0)"
+   ],
+   "solution": "If the system is Cramer ($\\Delta\\neq0$), it has a unique solution. Check $(x,y,z)=(0,1,0)$: the three equations become $b=b$, $a=a$, $c=c$. So this is the solution.",
+   "barem": "3p: $(0,1,0)$ satisfies the system; 2p: since the solution is unique, it is the required solution",
+   "trap": "Solving by Cramer's rule with the wrong column replaced, leading to sign or index errors."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Pentru $a,b,c\\in\\mathbb{R}^*$, se consideră sistemul $\\begin{cases} ax+by+cz=b \\\\ cx+ay+bz=a \\\\ bx+cy+az=c \\end{cases}$, $x,y,z\\in\\mathbb{R}$.",
+   "statement": "Știind că $a^2+b^2+c^2-ab-ac-bc=0$, arătați că sistemul are o infinitate de soluții $(x,y,z)$, astfel încât $x^2+y^2=z-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From $a^2+b^2+c^2-ab-ac-bc=\\frac{1}{2}\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]=0$ we get $a=b=c$. The system then has solutions $x=\\alpha$, $y=\\beta$, $z=1-\\alpha-\\beta$. Choosing $\\beta=\\frac{1}{2}\\left(-1+\\sqrt{1-4\\alpha^2-4\\alpha}\\right)$ for $4\\alpha^2+4\\alpha-1\\le0$ satisfies $x^2+y^2=z-1$, which gives infinitely many solutions.",
+   "barem": "2p: $a=b=c$ from $(a-b)^2+(a-c)^2+(c-b)^2=0$; 2p: solutions $x=\\alpha$, $y=\\beta$, $z=1-\\alpha-\\beta$; 1p: choice of $\\beta$ with $4\\alpha^2+4\\alpha-1\\le0$",
+   "trap": "Not checking that the chosen $\\beta$ is real, i.e. the condition $4\\alpha^2+4\\alpha-1\\le0$."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră mulțimea $G=\\left\\{\\begin{pmatrix} a & b \\\\ \\hat{0} & c \\end{pmatrix} \\mid a,b,c\\in\\mathbb{Z}_4\\right\\}$.",
+   "statement": "Determinați numărul elementelor mulțimii $G$.",
+   "kind": "answer",
+   "answer": "64",
+   "accepted": [
+    "64"
+   ],
+   "solution": "Each of $a,b,c$ takes one of 4 values in $\\mathbb{Z}_4$, and different triples give different matrices. So $|G|=4^3=64$.",
+   "barem": "3p: each of $a,b,c$ has 4 possible values; 2p: $4^3=64$ matrices",
+   "trap": "Forgetting that $a,b,c$ are independent, or using $\\mathbb{Z}$ instead of $\\mathbb{Z}_4$."
+  },
+  "II.2b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră mulțimea $G=\\left\\{\\begin{pmatrix} a & b \\\\ \\hat{0} & c \\end{pmatrix} \\mid a,b,c\\in\\mathbb{Z}_4\\right\\}$.",
+   "statement": "Dați un exemplu de matrice $A\\in G$ cu proprietatea că $\\det A\\neq\\hat{0}$ și $\\det A^2=\\hat{0}$.",
+   "kind": "answer",
+   "answer": "\\text{exemplu: }A=\\begin{pmatrix} \\hat{1} & \\hat{0} \\\\ \\hat{0} & \\hat{2} \\end{pmatrix}",
+   "accepted": [],
+   "solution": "Take $A=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat2\\end{pmatrix}\\in G$. Then $\\det A=\\hat2\\neq\\hat0$, and $A^2=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat0\\end{pmatrix}$, so $\\det A^2=\\hat0$.",
+   "barem": "3p: $A=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat2\\end{pmatrix}$; 2p: $\\det A=\\hat2$ and $\\det A^2=\\hat0$",
+   "trap": "Choosing a matrix with $\\det A=\\hat0$ in $\\mathbb{Z}_4$, which fails the first condition."
+  },
+  "II.2c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră mulțimea $G=\\left\\{\\begin{pmatrix} a & b \\\\ \\hat{0} & c \\end{pmatrix} \\mid a,b,c\\in\\mathbb{Z}_4\\right\\}$.",
+   "statement": "Determinați numărul soluțiilor ecuației $X^2=\\begin{pmatrix} \\hat{1} & \\hat{0} \\\\ \\hat{0} & \\hat{0} \\end{pmatrix}$, $X\\in G$.",
+   "kind": "answer",
+   "answer": "4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "For $X=\\begin{pmatrix}a&b\\\\\\hat0&c\\end{pmatrix}$, $X^2=\\begin{pmatrix}a^2&b(a+c)\\\\\\hat0&c^2\\end{pmatrix}$. The equation becomes $a^2=\\hat1$, $b(a+c)=\\hat0$, $c^2=\\hat0$. This gives $a\\in\\{\\hat1,\\hat3\\}$, $c\\in\\{\\hat0,\\hat2\\}$, $b=\\hat0$, so there are $2\\cdot2\\cdot1=4$ solutions.",
+   "barem": "2p: $X^2=\\begin{pmatrix}a^2&b(a+c)\\\\\\hat0&c^2\\end{pmatrix}$; 1p: $a^2=\\hat1$, $b(a+c)=\\hat0$, $c^2=\\hat0$; 2p: $a\\in\\{\\hat1,\\hat3\\}$, $c\\in\\{\\hat0,\\hat2\\}$, $b=\\hat0$, so 4 solutions",
+   "trap": "Forgetting the constraint $b(a+c)=\\hat0$, which forces $b=\\hat0$ in this case."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1\\}\\to\\mathbb{R}$, $f(x)=\\frac{x^2+x+1}{x+1}$.",
+   "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x"
+   ],
+   "solution": "Compute $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$. Then $n=\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)$. Since $f(x)-x=\\frac{1}{x+1}\\to0$, we get $n=0$. So the oblique asymptote is $y=x$.",
+   "barem": "2p: $m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=1$; 3p: $\\lim_{x\\to\\infty}(f(x)-x)=0$, so the asymptote is $y=x$",
+   "trap": "Stopping after finding $m$ and forgetting to compute the intercept $n$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1\\}\\to\\mathbb{R}$, $f(x)=\\frac{x^2+x+1}{x+1}$.",
+   "statement": "Calculați $f'(x)$, $x\\in\\mathbb{R}\\setminus\\{-1\\}$.",
+   "kind": "answer",
+   "answer": "f'(x)=\\frac{x^2+2x}{(x+1)^2}",
+   "accepted": [
+    "(x^2+2x)/(x+1)^2"
+   ],
+   "solution": "By the quotient rule, $f'(x)=\\frac{(2x+1)(x+1)-(x^2+x+1)}{(x+1)^2}$. The numerator expands to $x^2+2x$, so $f'(x)=\\frac{x^2+2x}{(x+1)^2}$.",
+   "barem": "3p: quotient rule $\\frac{(2x+1)(x+1)-(x^2+x+1)}{(x+1)^2}$; 2p: simplified $\\frac{x^2+2x}{(x+1)^2}$",
+   "trap": "Expanding $(2x+1)(x+1)$ incorrectly, which gives the wrong numerator."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1\\}\\to\\mathbb{R}$, $f(x)=\\frac{x^2+x+1}{x+1}$.",
+   "statement": "Demonstrați că funcția $f$ este concavă pe intervalul $(-\\infty,-1)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Differentiate $f'(x)=\\frac{x^2+2x}{(x+1)^2}$ again to get $f''(x)=\\frac{2}{(x+1)^3}$. For $x<-1$ we have $(x+1)^3<0$, so $f''(x)<0$ on $(-\\infty,-1)$. Hence $f$ is concave there.",
+   "barem": "3p: $f''(x)=\\frac{2}{(x+1)^3}$; 2p: $f''(x)<0$ for all $x\\in(-\\infty,-1)$, so $f$ is concave",
+   "trap": "Getting the sign of $(x+1)^3$ wrong on $(-\\infty,-1)$, which flips the concavity."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru orice $n\\in\\mathbb{N}^*$ se consideră funcțiile $f_n:\\mathbb{R}\\to\\mathbb{R}$, $f_n(x)=|\\sin nx|$ și numerele $I_n=\\int_{\\pi}^{2\\pi}\\frac{f_n(x)}{x}\\,dx$.",
+   "statement": "Calculați $\\int_0^\\pi f_2(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Here $f_2(x)=|\\sin 2x|$. Split at $\\frac{\\pi}{2}$: $\\int_0^\\pi|\\sin 2x|\\,dx=\\int_0^{\\pi/2}\\sin 2x\\,dx-\\int_{\\pi/2}^{\\pi}\\sin 2x\\,dx$. Each piece equals $1$, so the total is $2$.",
+   "barem": "2p: $\\int_0^\\pi|\\sin 2x|\\,dx=\\int_0^{\\pi/2}\\sin 2x\\,dx-\\int_{\\pi/2}^{\\pi}\\sin 2x\\,dx$; 2p: primitive $\\frac{-\\cos 2x}{2}$ evaluated; 1p: $I=2$",
+   "trap": "Forgetting the minus sign on the interval where $\\sin 2x<0$, $x\\in(\\frac{\\pi}{2},\\pi)$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru orice $n\\in\\mathbb{N}^*$ se consideră funcțiile $f_n:\\mathbb{R}\\to\\mathbb{R}$, $f_n(x)=|\\sin nx|$ și numerele $I_n=\\int_{\\pi}^{2\\pi}\\frac{f_n(x)}{x}\\,dx$.",
+   "statement": "Arătați că $I_n\\le\\ln 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $|\\sin nx|\\le1$ and $x>0$ on $[\\pi,2\\pi]$, we get $\\frac{f_n(x)}{x}\\le\\frac{1}{x}$. Integrating, $I_n\\le\\int_{\\pi}^{2\\pi}\\frac{1}{x}\\,dx=\\ln x\\big|_{\\pi}^{2\\pi}=\\ln 2$.",
+   "barem": "3p: $I_n\\le\\int_{\\pi}^{2\\pi}\\frac{1}{x}\\,dx$; 2p: $\\int_{\\pi}^{2\\pi}\\frac{1}{x}\\,dx=\\ln 2$",
+   "trap": "Using $f_n(x)\\le 1$ without justifying it, or evaluating $\\ln$ at the wrong limits."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru orice $n\\in\\mathbb{N}^*$ se consideră funcțiile $f_n:\\mathbb{R}\\to\\mathbb{R}$, $f_n(x)=|\\sin nx|$ și numerele $I_n=\\int_{\\pi}^{2\\pi}\\frac{f_n(x)}{x}\\,dx$.",
+   "statement": "Arătați că $I_n\\ge\\frac{2}{\\pi}\\left(\\frac{1}{n+1}+\\frac{1}{n+2}+\\dots+\\frac{1}{2n}\\right)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $t=nx$ to get $I_n=\\int_{n\\pi}^{2n\\pi}\\frac{|\\sin t|}{t}\\,dt$. Split into $n$ intervals $[k\\pi,(k+1)\\pi]$ for $k=n,\\dots,2n-1$. On each, $t\\le(k+1)\\pi$ gives $\\frac{|\\sin t|}{t}\\ge\\frac{|\\sin t|}{(k+1)\\pi}$. Each $\\int_{k\\pi}^{(k+1)\\pi}|\\sin t|\\,dt=2$, so the sum is at least $\\frac{2}{\\pi}\\left(\\frac{1}{n+1}+\\dots+\\frac{1}{2n}\\right)$.",
+   "barem": "1p: substitution $t=nx$, $I_n=\\int_{n\\pi}^{2n\\pi}\\frac{|\\sin t|}{t}\\,dt$; 2p: splitting into $n$ integrals over $[k\\pi,(k+1)\\pi]$; 1p: lower bound on each piece; 1p: $\\int_{k\\pi}^{(k+1)\\pi}|\\sin t|\\,dt=2$ and conclusion",
+   "trap": "Using the wrong bound $\\frac{1}{t}$ on each interval, which gives a weaker or incorrect comparison."
+  }
+ }
+}

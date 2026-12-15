@@ -1,0 +1,231 @@
+{
+ "paper": "2017 Special session",
+ "no_barem": false,
+ "notes": "Barem and subject both read in full. Item I.5 answer recorded as the point P(3,0): the barem gives x_P=3 with y_P=0. Item II.2b answer is the set of three values from the barem.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Calculați suma numerelor întregi din intervalul $(-5,5)$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "The integers in $(-5,5)$ are $-4,-3,-2,-1,0,1,2,3,4$. Pair each negative number with its opposite: $(-4+4)+(-3+3)+(-2+2)+(-1+1)+0=0$.",
+   "barem": "3p: list of integers in the interval / sum written out; 2p: sum equals 0",
+   "trap": "Including $-5$ or $5$, which are not in the open interval."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-1$. Calculați $(f\\circ f)(1)$.",
+   "kind": "answer",
+   "answer": "-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$f(1)=1^2-1=0$. Then $(f\\circ f)(1)=f(f(1))=f(0)=0^2-1=-1$.",
+   "barem": "2p: $f(1)=0$; 3p: $(f\\circ f)(1)=f(f(1))=f(0)=-1$",
+   "trap": "Computing $f(f(1))$ as $f(1)^2-1$ without substituting correctly, or mixing up $f\\circ f$ with $f^2$."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x+3}=x-3$.",
+   "kind": "answer",
+   "answer": "x=6",
+   "accepted": [
+    "6",
+    "x=6"
+   ],
+   "solution": "Square both sides: $x+3=x^2-6x+9$, so $x^2-7x+6=0$, giving $x=1$ or $x=6$. Check $x=1$: right side is $-2<0$, so it is rejected. Check $x=6$: $\\sqrt{9}=3=6-3$, so it holds.",
+   "barem": "3p: squaring to $x^2-7x+6=0$; 2p: $x=1$ rejected, $x=6$ accepted",
+   "trap": "Forgetting to reject $x=1$ because $x-3<0$ makes the equation impossible."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea $A=\\{1,2,3,\\ldots,100\\}$, acesta să fie multiplu de 11.",
+   "kind": "answer",
+   "answer": "\\frac{9}{100}",
+   "accepted": [
+    "9/100",
+    "0.09"
+   ],
+   "solution": "There are $100$ equally likely outcomes. The multiples of 11 in $A$ are $11,22,\\ldots,99$, which are 9 numbers. So $p=\\frac{9}{100}$.",
+   "barem": "2p: 100 possible cases; 2p: 9 favourable cases; 1p: $p=\\frac{9}{100}$",
+   "trap": "Counting $100$ as a multiple of 11, which gives 10 favourable cases."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $M(2,2)$ și $N(4,2)$. Determinați coordonatele punctului $P$, situat pe axa $Ox$, astfel încât $PM=PN$.",
+   "kind": "answer",
+   "answer": "P(3,0)",
+   "accepted": [
+    "P(3,0)",
+    "(3,0)",
+    "3,0"
+   ],
+   "solution": "Since $P\\in Ox$, write $P(x_P,0)$. The condition $PM=PN$ gives $(2-x_P)^2+4=(4-x_P)^2+4$. Expanding, $4-4x_P=16-8x_P$, so $x_P=3$. Hence $P(3,0)$.",
+   "barem": "2p: $y_P=0$ and the distance equation; 3p: $x_P=3$",
+   "trap": "Forgetting that $P$ lies on $Ox$, so $y_P=0$ must be used in both distances."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați lungimea razei cercului circumscris unui triunghi $ABC$, în care $AB=6\\sqrt{2}$ și $C=\\frac{\\pi}{4}$.",
+   "kind": "answer",
+   "answer": "R=6",
+   "accepted": [
+    "6",
+    "R=6"
+   ],
+   "solution": "By the extended law of sines, $\\frac{AB}{\\sin C}=2R$. Here $\\sin\\frac{\\pi}{4}=\\frac{\\sqrt{2}}{2}$, so $2R=\\frac{6\\sqrt{2}}{\\sqrt{2}/2}=12$, giving $R=6$.",
+   "barem": "3p: $\\frac{AB}{\\sin C}=2R$ with $R=\\frac{6\\sqrt{2}}{2\\cdot\\frac{\\sqrt{2}}{2}}$; 2p: $R=6$",
+   "trap": "Using $R=\\frac{AB}{2}$ or $R=\\frac{AB}{\\sin C}$, which drop the factor 2."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix}1&1&1\\\\1&2^x&4^x\\\\1&x&2x\\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det(A(1))=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $x=1$: $A(1)=\\begin{pmatrix}1&1&1\\\\1&2&4\\\\1&1&2\\end{pmatrix}$. Expand the determinant: $1(4-4)-1(2-4)+1(1-2)=0+2-1=1$.",
+   "barem": "2p: $A(1)$ written with the determinant; 3p: value $4+1+4-2-4-2=1$",
+   "trap": "Sign errors in the cofactor expansion, or using $4^1$ and $2^1$ incorrectly."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix}1&1&1\\\\1&2^x&4^x\\\\1&x&2x\\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că $\\det(A(x))=\\left(2^x-1\\right)\\left(2^x+x-x\\cdot 2^x\\right)$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Subtract row 1 from rows 2 and 3: the first column becomes $(1,0,0)^T$. Expanding gives the $2\\times 2$ determinant $\\begin{vmatrix}2^x-1&4^x-1\\\\x-1&2x-1\\end{vmatrix}$. Use $4^x-1=(2^x-1)(2^x+1)$ to factor out $2^x-1$, then simplify the remaining factor to $2^x+x-x\\cdot 2^x$.",
+   "barem": "3p: row operations and $2\\times 2$ determinant; 2p: factoring to $(2^x-1)(2^x+x-x\\cdot 2^x)$",
+   "trap": "Leaving $4^x-1$ unfactored, so the common factor $2^x-1$ is never visible."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix}1&1&1\\\\1&2^x&4^x\\\\1&x&2x\\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(1)+A(2)+A(3)+\\ldots+A(2017)=\\begin{pmatrix}2017&2017&2017\\\\2017&2(2^{2017}-1)&\\frac{4}{3}(4^{2017}-1)\\\\2017&2017\\cdot 1009&2017\\cdot 2018\\end{pmatrix}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Add the matrices entrywise. Entry (1,1) is 2017 terms equal to 1, and entry (1,2) is also 2017. Entry (2,2) is $\\sum_{k=1}^{2017}2^k=2(2^{2017}-1)$ by the geometric sum. Entry (2,3) is $\\sum_{k=1}^{2017}4^k=\\frac{4}{3}(4^{2017}-1)$. Entry (3,2) is $\\sum k=\\frac{2017\\cdot 2018}{2}=2017\\cdot 1009$, and entry (3,3) is $\\sum 2k=2017\\cdot 2018$.",
+   "barem": "3p: entrywise sums written as geometric and arithmetic sums; 2p: simplified to the given matrix",
+   "trap": "Miscounting the geometric sum $2+2^2+\\ldots+2^{2017}$ with the wrong number of terms or the wrong ratio."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=7xy+7x+7y+6$.",
+   "statement": "Arătați că $x*y=7(x+1)(y+1)-1$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand $7(x+1)(y+1)-1=7(xy+x+y+1)-1=7xy+7x+7y+6$, which equals $x*y$ by definition.",
+   "barem": "2p: expansion of $7(x+1)(y+1)-1$; 3p: identification with $x*y$",
+   "trap": "Dropping the constant term: $7\\cdot 1-1=6$, not $7$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=7xy+7x+7y+6$.",
+   "statement": "Determinați numerele reale $x$ pentru care $x*x*x=x$.",
+   "kind": "answer",
+   "answer": "S=\\{-\\frac{8}{7},-1,-\\frac{6}{7}\\}",
+   "accepted": [
+    "-8/7,-1,-6/7",
+    "-1,-8/7,-6/7"
+   ],
+   "solution": "Using part a), $x*x*x=49(x+1)^3-1$. Setting this equal to $x$ gives $49(x+1)^3-1=x$, i.e. $(x+1)(49(x+1)^2-1)=0$ after rewriting in terms of $x+1$. So $x=-1$ or $(x+1)^2=\\frac{1}{49}$, giving $x=-\\frac{8}{7}$ or $x=-\\frac{6}{7}$.",
+   "barem": "2p: $x*x*x=7^2(x+1)^3-1$; 3p: factoring $(x+1)(7^2(x+1)^2-1)=0$ and the three solutions",
+   "trap": "Losing one of the three roots, usually $x=-1$, when factoring."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=7xy+7x+7y+6$.",
+   "statement": "Demonstrați că, dacă $a$, $b$ și $c$ sunt numere naturale astfel încât $a*b*c=48$, atunci numerele $a$, $b$ și $c$ sunt egale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By part a), $a*b*c=49(a+1)(b+1)(c+1)-1$. Setting this to 48 gives $(a+1)(b+1)(c+1)=1$. Since $a,b,c$ are natural numbers, each factor $a+1,b+1,c+1$ is at least 1, so each equals 1, hence $a=b=c=0$.",
+   "barem": "2p: $49(a+1)(b+1)(c+1)=49$; 3p: $a+1=b+1=c+1=1$, so $a=b=c$",
+   "trap": "Trying to factor 48 into integers without using that each factor is at least 1."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-3}{e^x}$.",
+   "statement": "Arătați că $f'(x)=\\frac{-x^2+2x+3}{e^x}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Apply the quotient rule: $f'(x)=\\frac{2x\\cdot e^x-(x^2-3)e^x}{(e^x)^2}$. Factor $e^x$ from the numerator to get $\\frac{e^x(2x-x^2+3)}{e^{2x}}=\\frac{-x^2+2x+3}{e^x}$.",
+   "barem": "3p: quotient rule with the correct numerator; 2p: simplification to $\\frac{-x^2+2x+3}{e^x}$",
+   "trap": "Forgetting the minus sign on $(x^2-3)e^x$ in the numerator."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-3}{e^x}$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=-1$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=-2e",
+   "accepted": [
+    "y=-2e",
+    "y=-2*e"
+   ],
+   "solution": "$f(-1)=\\frac{1-3}{e^{-1}}=-2e$. From part a), $f'(-1)=\\frac{-1-2+3}{e^{-1}}=0$. The tangent line is $y-f(-1)=f'(-1)(x+1)$, i.e. $y=-2e$.",
+   "barem": "2p: $f(-1)=-2e$ and $f'(-1)=0$; 3p: $y=-2e$",
+   "trap": "Computing $f(-1)$ as $2e$ because of the sign of $e^{-1}$ in the denominator."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-3}{e^x}$.",
+   "statement": "Demonstrați că $-2e\\le f(x)\\le\\frac{6}{e^3}$, pentru orice $x\\in[-1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From $f'(x)=\\frac{-(x+1)(x-3)}{e^x}$, $f$ increases on $[-1,3]$ and decreases on $[3,+\\infty)$. So on $[-1,+\\infty)$ the minimum is $\\min\\{f(-1),\\lim_{x\\to\\infty}f(x)\\}=-2e$ and the maximum is $f(3)=\\frac{6}{e^3}$, using $\\lim_{x\\to+\\infty}f(x)=0$.",
+   "barem": "1p: $f'(x)=0$ at $x=-1$ and $x=3$; 2p: monotonicity on both intervals; 2p: $f(-1)=-2e$, $f(3)=\\frac{6}{e^3}$, limit 0",
+   "trap": "Not checking the limit at $+\\infty$ when the minimum is found."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\sqrt{x}}{(x+1)^2}$.",
+   "statement": "Arătați că $\\int_1^2\\frac{x+1}{\\sqrt{x}}f(x)\\,dx=\\ln\\frac{3}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The integrand simplifies: $\\frac{x+1}{\\sqrt{x}}\\cdot\\frac{\\sqrt{x}}{(x+1)^2}=\\frac{1}{x+1}$. Then $\\int_1^2\\frac{dx}{x+1}=\\ln(x+1)\\Big|_1^2=\\ln 3-\\ln 2=\\ln\\frac{3}{2}$.",
+   "barem": "2p: simplification to $\\frac{1}{x+1}$; 3p: $\\ln 3-\\ln 2=\\ln\\frac{3}{2}$",
+   "trap": "Failing to cancel $\\sqrt{x}$ before integrating."
+  },
+  "III.2b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\sqrt{x}}{(x+1)^2}$.",
+   "statement": "Demonstrați că orice primitivă a funcției $f$ este strict crescătoare pe intervalul $(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $F$ be any primitive of $f$. Then $F'(x)=f(x)=\\frac{\\sqrt{x}}{(x+1)^2}>0$ for all $x>0$, since $\\sqrt{x}>0$. A function with a strictly positive derivative on an interval is strictly increasing there.",
+   "barem": "2p: $F'=f$; 3p: $F'(x)=\\frac{\\sqrt{x}}{(x+1)^2}>0$, hence strictly increasing",
+   "trap": "Only checking $f\\ge 0$ instead of $f>0$, which would give non-strict monotonicity."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\sqrt{x}}{(x+1)^2}$.",
+   "statement": "Determinați numărul real $m$, $m>0$, știind că suprafața plană delimitată de graficul funcției $g:(0,+\\infty)\\to\\mathbb{R}$, $g(x)=\\sqrt{x}(x+1)f(x)$, axa $Ox$ și dreptele de ecuații $x=1$ și $x=2$ are aria egală cu $1-\\ln\\frac{m+1}{m}$.",
+   "kind": "answer",
+   "answer": "m=2",
+   "accepted": [
+    "m=2",
+    "2"
+   ],
+   "solution": "Here $g(x)=\\frac{x}{x+1}>0$ on $[1,2]$, so the area is $\\int_1^2\\frac{x}{x+1}dx=\\left[x-\\ln(x+1)\\right]_1^2=1-\\ln\\frac{3}{2}$. Setting $1-\\ln\\frac{m+1}{m}=1-\\ln\\frac{3}{2}$ gives $\\frac{m+1}{m}=\\frac{3}{2}$, so $m=2$.",
+   "barem": "3p: area $=\\int_1^2\\frac{x}{x+1}dx=1-\\ln\\frac{3}{2}$; 2p: $m=2$",
+   "trap": "Using $g(x)=\\frac{x}{x+1}$ without checking that it is positive on $[1,2]$, or solving $\\frac{m+1}{m}=\\frac{3}{2}$ incorrectly."
+  }
+ }
+}

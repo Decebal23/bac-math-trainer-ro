@@ -1,0 +1,214 @@
+{
+ "paper": "2021 Model",
+ "no_barem": false,
+ "notes": "Subject II.2 polynomial is f = X^4 + aX^3 + \\hat{2}X + b in Z_3[X]. Items are labelled as in the standard format.",
+ "items": {
+  "I.1": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Arătați că numărul $N=\\log_2 6-2\\log_2 3+\\log_2 24$ este natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $N=\\log_2 6-\\log_2 9+\\log_2 24=\\log_2\\frac{6\\cdot 24}{9}$ using $2\\log_2 3=\\log_2 9$. Simplify the fraction to $\\frac{144}{9}=16$. Then $N=\\log_2 16=4$, which is a natural number.",
+   "barem": "3p: $N=\\log_2 6-\\log_2 9+\\log_2 24=\\log_2\\frac{6\\cdot 24}{9}$; 2p: $\\log_2 16=4$, natural number",
+   "trap": "Using $2\\log_2 3=\\log_2 3^2$ incorrectly or dropping the factor 2 on the logarithm of 3."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-x+2$. Arătați că dreapta de ecuație $y=2$ intersectează graficul funcției $f$ în două puncte distincte.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Intersection points satisfy $f(x)=2$, i.e. $x^2-x+2=2$, so $x^2-x=0$. This gives $x(x-1)=0$ with roots $x=0$ and $x=1$. Both roots are real and distinct, so the line meets the graph in two distinct points.",
+   "barem": "2p: $f(x)=2 \\Leftrightarrow x^2-x=0$; 3p: the equation has two distinct real solutions, so the line meets the graph in two distinct points",
+   "trap": "Stating the equation without showing the discriminant or distinctness of the two roots."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2-5}=\\sqrt{3x-1}$.",
+   "kind": "answer",
+   "answer": "x=4",
+   "accepted": [
+    "4",
+    "x=4"
+   ],
+   "solution": "Square both sides to get $x^2-5=3x-1$, so $x^2-3x-4=0$ with roots $x=-1$ and $x=4$. Check the domain: $x=-1$ gives $3x-1<0$, so it is rejected. For $x=4$, $x^2-5=11$ and $3x-1=11$, so it is valid.",
+   "barem": "2p: $x^2-5=3x-1 \\Rightarrow x^2-3x-4=0$; 3p: $x=-1$ rejected, $x=4$ accepted",
+   "trap": "Forgetting to check the domain condition $3x-1\\ge 0$ and keeping $x=-1$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul de elemente ale unei mulțimi $A$, știind că mulțimea $A$ are exact 15 submulțimi cu două elemente.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "If $A$ has $n$ elements, the number of its two-element subsets is $C_n^2=\\frac{n(n-1)}{2}$. Set $\\frac{n(n-1)}{2}=15$, so $n(n-1)=30$, giving $n=6$.",
+   "barem": "2p: the number of two-element subsets is $C_n^2$ and $C_n^2=15$; 3p: $\\frac{n(n-1)}{2}=15$, so $A$ has 6 elements",
+   "trap": "Solving $n(n-1)=15$ instead of $n(n-1)=30$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$ și punctele $M$, $N$ și $P$ mijloacele segmentelor $BC$, $BM$, respectiv $CM$. Arătați că $\\overrightarrow{AM}+\\overrightarrow{AN}+\\overrightarrow{AP}=\\frac{3}{2}\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $M$ is the midpoint of $BC$, $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$. Since $M$ is the midpoint of $NP$, $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AN}+\\overrightarrow{AP})$, so $\\overrightarrow{AN}+\\overrightarrow{AP}=2\\overrightarrow{AM}$. Hence $\\overrightarrow{AM}+\\overrightarrow{AN}+\\overrightarrow{AP}=3\\overrightarrow{AM}=\\frac{3}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$.",
+   "barem": "2p: $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$ and $\\overrightarrow{AM}=\\frac{1}{2}(\\overrightarrow{AN}+\\overrightarrow{AP})$; 3p: sum equals $3\\overrightarrow{AM}=\\frac{3}{2}(\\overrightarrow{AB}+\\overrightarrow{AC})$",
+   "trap": "Using the midpoint relation for $NP$ without justifying that $M$ is its midpoint."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați $x\\in(0,\\pi)$, știind că $\\sin 2x+2\\sin^2 x=0$.",
+   "kind": "answer",
+   "answer": "x=\\frac{3\\pi}{4}",
+   "accepted": [
+    "3pi/4"
+   ],
+   "solution": "Use $\\sin 2x=2\\sin x\\cos x$ to get $2\\sin x\\cos x+2\\sin^2 x=0$, i.e. $2\\sin x(\\cos x+\\sin x)=0$. Since $x\\in(0,\\pi)$, $\\sin x\\neq 0$, so $\\cos x+\\sin x=0$, i.e. $\\tan x=-1$. In $(0,\\pi)$ this gives $x=\\frac{3\\pi}{4}$.",
+   "barem": "2p: $2\\sin x(\\cos x+\\sin x)=0$; 3p: $x=\\frac{3\\pi}{4}$ since $x\\in(0,\\pi)$",
+   "trap": "Dividing by $\\sin x$ without checking $\\sin x\\neq 0$ on $(0,\\pi)$, or missing the factor $\\sin x$ and losing a solution."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a,b,c)=\\begin{pmatrix} 1 & 1 & 1 \\\\ a & b & c \\\\ bc & ac & ab \\end{pmatrix}$, unde $a$, $b$ și $c$ sunt numere reale.",
+   "statement": "Arătați că $\\det\\left(A(0,1,2)\\right)=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $a=0$, $b=1$, $c=2$ to get $A(0,1,2)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & 1 & 2 \\\\ 2 & 0 & 0 \\end{pmatrix}$. Expand the determinant (Sarrus or cofactors) to get $0+0+4-2-0-0=2$.",
+   "barem": "2p: correct matrix $A(0,1,2)$ and the determinant set up; 3p: $0+0+4-2-0-0=2$",
+   "trap": "Sign errors in the expansion of the $3\\times 3$ determinant."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a,b,c)=\\begin{pmatrix} 1 & 1 & 1 \\\\ a & b & c \\\\ bc & ac & ab \\end{pmatrix}$, unde $a$, $b$ și $c$ sunt numere reale.",
+   "statement": "Demonstrați că $\\det\\left(A(a,b,c)\\right)=(b-a)(c-a)(c-b)$, pentru orice numere reale $a$, $b$ și $c$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Subtract the first column from columns 2 and 3 to get $\\begin{vmatrix} 1 & 0 & 0 \\\\ a & b-a & c-a \\\\ bc & ac-bc & ab-bc \\end{vmatrix}$. Expanding along the first row gives the $2\\times 2$ minor $(b-a)(ab-bc)-(c-a)(ac-bc)=(b-a)\\,b(a-c)-(c-a)\\,c(a-b)$. Factoring out $(c-a)(b-a)$ gives $(b-a)(c-a)(c-b)$.",
+   "barem": "2p: column operations giving $\\begin{vmatrix} 1 & 0 & 0 \\\\ a & b-a & c-a \\\\ bc & ac-bc & ab-bc \\end{vmatrix}$; 3p: factoring out $(b-a)(c-a)$ and obtaining $(b-a)(c-a)(c-b)$",
+   "trap": "Losing a sign when factoring $c-b$ from $ab-bc$ or $ac-bc$ in the final minor."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a,b,c)=\\begin{pmatrix} 1 & 1 & 1 \\\\ a & b & c \\\\ bc & ac & ab \\end{pmatrix}$, unde $a$, $b$ și $c$ sunt numere reale.",
+   "statement": "Demonstrați că, dacă $m$, $n$ și $p$ sunt numere naturale, cu $m<n<p$, astfel încât determinantul matricei $A(m,n,p)$ este număr prim, atunci numerele $m$, $n$ și $p$ sunt termeni consecutivi ai unei progresii aritmetice.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By part b), $\\det A(m,n,p)=(n-m)(p-m)(p-n)$. Since $m<n<p$, the factors $n-m$, $p-n$ are positive integers and $p-m>n-m\\ge 1$, $p-m>p-n\\ge 1$. A product of three positive integers is prime only if two of them equal 1 and the third is prime. Since $p-m$ is the largest factor, it is the prime, so $n-m=1$ and $p-n=1$. Hence $m$, $n$, $p$ are consecutive terms of an arithmetic progression with ratio 1.",
+   "barem": "3p: $\\det A(m,n,p)=(n-m)(p-m)(p-n)$ and $p-m>p-n>0$, $p-m>n-m>0$; 2p: $p-n=n-m=1$, so $m$, $n$, $p$ are consecutive terms of an arithmetic progression",
+   "trap": "Forgetting that $n-m$ and $p-n$ must both equal 1 because the determinant is prime, not just a product of two factors."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "În mulțimea $\\mathbb{Z}_3[X]$, se consideră polinomul $f=X^4+aX^3+\\hat{2}X+b$, unde $a,b\\in\\mathbb{Z}_3$.",
+   "statement": "Pentru $a=\\hat{1}$ și $b=\\hat{2}$, arătați că $f(\\hat{0})+f(\\hat{2})=\\hat{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $a=\\hat{1}$ and $b=\\hat{2}$, $f=X^4+X^3+\\hat{2}X+\\hat{2}$. Then $f(\\hat{0})=\\hat{2}$. Also $f(\\hat{2})=\\hat{2}^4+\\hat{2}^3+\\hat{2}\\cdot\\hat{2}+\\hat{2}=\\hat{1}+\\hat{2}+\\hat{1}+\\hat{2}=\\hat{0}$. So $f(\\hat{0})+f(\\hat{2})=\\hat{2}+\\hat{0}=\\hat{2}$.",
+   "barem": "3p: $f=X^4+X^3+\\hat{2}X+\\hat{2}$, $f(\\hat{0})=\\hat{2}$ and $f(\\hat{2})=\\hat{0}$; 2p: $f(\\hat{0})+f(\\hat{2})=\\hat{2}+\\hat{0}=\\hat{2}$",
+   "trap": "Computing powers of $\\hat{2}$ in $\\mathbb{Z}_3$ incorrectly, e.g. $\\hat{2}^4=\\hat{2}$ instead of $\\hat{1}$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "În mulțimea $\\mathbb{Z}_3[X]$, se consideră polinomul $f=X^4+aX^3+\\hat{2}X+b$, unde $a,b\\in\\mathbb{Z}_3$.",
+   "statement": "Determinați perechile $(a,b)$, cu $a,b\\in\\mathbb{Z}_3$, pentru care polinomul $f$ este divizibil cu $X+\\hat{2}$.",
+   "kind": "answer",
+   "answer": "(\\hat{0},\\hat{0}),\\ (\\hat{1},\\hat{2}),\\ (\\hat{2},\\hat{1})",
+   "accepted": [
+    "(0,0),(1,2),(2,1)"
+   ],
+   "solution": "$f$ is divisible by $X+\\hat{2}=X-\\hat{1}$ iff $f(\\hat{1})=\\hat{0}$. Compute $f(\\hat{1})=\\hat{1}+a+\\hat{2}+b=a+b$ (since $\\hat{1}+\\hat{2}=\\hat{0}$), so $a+b=\\hat{0}$. In $\\mathbb{Z}_3$ the pairs with $a+b=\\hat{0}$ are $(\\hat{0},\\hat{0})$, $(\\hat{1},\\hat{2})$ and $(\\hat{2},\\hat{1})$.",
+   "barem": "3p: $f$ divisible by $X+\\hat{2}$ iff $f(\\hat{1})=\\hat{0}$, so $a+b=\\hat{0}$; 2p: the pairs $(\\hat{0},\\hat{0})$, $(\\hat{1},\\hat{2})$, $(\\hat{2},\\hat{1})$",
+   "trap": "Using $f(-\\hat{2})$ with the wrong sign, or listing pairs with $a+b=\\hat{1}$ or $\\hat{2}$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "În mulțimea $\\mathbb{Z}_3[X]$, se consideră polinomul $f=X^4+aX^3+\\hat{2}X+b$, unde $a,b\\in\\mathbb{Z}_3$.",
+   "statement": "Arătați că, pentru orice $a,b\\in\\mathbb{Z}_3$, există $x,y\\in\\mathbb{Z}_3$, cu $x\\neq y$, astfel încât $f(x)=f(y)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Note that $f(\\hat{0})+f(\\hat{1})+f(\\hat{2})=\\hat{2}$ for all $a,b$, since $\\mathbb{Z}_3$ has three elements. If $f(\\hat{0})$, $f(\\hat{1})$ and $f(\\hat{2})$ were pairwise distinct, their sum would be $\\hat{0}+\\hat{1}+\\hat{2}=\\hat{0}\\neq\\hat{2}$, a contradiction. Hence two of the values coincide, so there exist $x\\neq y$ in $\\mathbb{Z}_3$ with $f(x)=f(y)$.",
+   "barem": "3p: $f(\\hat{0})+f(\\hat{1})+f(\\hat{2})=\\hat{2}$ for all $a,b$; 2p: if the three values were distinct their sum would be $\\hat{0}\\neq\\hat{2}$, so two of them coincide",
+   "trap": "Checking only a few values of $a,b$ instead of arguing for all pairs."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{xe^x}{e^x+2}$.",
+   "statement": "Arătați că $f'(x)=\\frac{e^x\\left(e^x+2x+2\\right)}{\\left(e^x+2\\right)^2}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Apply the quotient rule with numerator $u=xe^x$, $u'=e^x(x+1)$, and denominator $v=e^x+2$, $v'=e^x$. Then $f'(x)=\\frac{e^x(x+1)(e^x+2)-xe^{2x}}{(e^x+2)^2}$. Expand the numerator to $e^{2x}+2e^x+2xe^x=e^x(e^x+2x+2)$.",
+   "barem": "3p: quotient rule with $\\left(xe^x\\right)'=e^x(x+1)$ and correct numerator; 2p: simplification to $\\frac{e^x(e^x+2x+2)}{(e^x+2)^2}$",
+   "trap": "Forgetting that $(xe^x)'=e^x(x+1)$, not $e^x$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{xe^x}{e^x+2}$.",
+   "statement": "Arătați că dreapta de ecuație $y=x$ este asimptotă oblică spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\frac{e^x}{e^x+2}=1$. Then $n=\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)=\\lim_{x\\to+\\infty}\\frac{-2x}{e^x+2}=0$. Since $m=1$ and $n=0$, the line $y=x$ is an oblique asymptote toward $+\\infty$.",
+   "barem": "2p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$; 3p: $\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)=\\lim_{x\\to+\\infty}\\frac{-2x}{e^x+2}=0$, so $y=x$ is an oblique asymptote",
+   "trap": "Dividing by $e^x$ incorrectly, or stopping after $m=1$ without computing $n=0$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{xe^x}{e^x+2}$.",
+   "statement": "Demonstrați că funcția $f$ are un unic punct de extrem.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $g(x)=e^x+2x+2$. $g$ is strictly increasing and continuous, with $\\lim_{x\\to-\\infty}g(x)=-\\infty$ and $\\lim_{x\\to+\\infty}g(x)=+\\infty$, so there is a unique $c$ with $g(c)=0$. Since $f'(x)=\\frac{e^x g(x)}{(e^x+2)^2}$, $f'<0$ on $(-\\infty,c)$ and $f'>0$ on $(c,+\\infty)$. So $f$ is strictly decreasing then strictly increasing, and has exactly one extremum, a minimum at $c$.",
+   "barem": "3p: $g(x)=e^x+2x+2$ is strictly increasing with limits $-\\infty$ and $+\\infty$, so there is a unique $c$ with $g(c)=0$; 2p: sign of $f'$ on $(-\\infty,c)$ and $(c,+\\infty)$, so $f$ has a unique extremum point",
+   "trap": "Not justifying existence and uniqueness of the root $c$ of $g$ (via strict monotonicity and limits)."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{2(x+3)}{\\sqrt{x^2+4x+5}}$.",
+   "statement": "Arătați că $\\int_0^1 f(x)\\sqrt{x^2+4x+5}\\,dx=7$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The integrand simplifies: $f(x)\\sqrt{x^2+4x+5}=2(x+3)$. Thus $\\int_0^1 2(x+3)\\,dx=\\left(x^2+6x\\right)\\Big|_0^1=1+6=7$.",
+   "barem": "3p: $f(x)\\sqrt{x^2+4x+5}=2(x+3)$ and $\\int_0^1 2(x+3)\\,dx=\\left(x^2+6x\\right)\\Big|_0^1$; 2p: $=1+6-0-0=7$",
+   "trap": "Trying to integrate $f$ and the square root separately instead of simplifying the product first."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{2(x+3)}{\\sqrt{x^2+4x+5}}$.",
+   "statement": "Arătați că $\\int_0^1 \\left(f^2(x)-4\\right)dx=4\\ln 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $f^2(x)-4=\\frac{4(x+3)^2-4(x^2+4x+5)}{x^2+4x+5}=\\frac{4(2x+4)}{x^2+4x+5}$. So the integral equals $4\\int_0^1\\frac{2x+4}{x^2+4x+5}\\,dx$. Since $(x^2+4x+5)'=2x+4$, this equals $4\\ln(x^2+4x+5)\\Big|_0^1=4(\\ln 10-\\ln 5)=4\\ln 2$.",
+   "barem": "2p: $f^2(x)-4=\\frac{4(2x+4)}{x^2+4x+5}$ and integral $=4\\int_0^1\\frac{2x+4}{x^2+4x+5}\\,dx$; 3p: $=4\\ln\\left(x^2+4x+5\\right)\\Big|_0^1=4\\ln 2$",
+   "trap": "Expanding $4(x+3)^2$ incorrectly, or forgetting the factor 4 in front of the logarithm."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{2(x+3)}{\\sqrt{x^2+4x+5}}$.",
+   "statement": "Se consideră numerele reale $a$ și $b$, cu $0\\le a<b$. Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_a^b f^n(x)\\,dx$. Demonstrați că $\\lim_{n\\to+\\infty} I_n=+\\infty$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From $f^2(x)-4\\ge 0$ and $f(x)\\ge 0$ for $x\\ge 0$, we get $f(x)\\ge 2$ on $[0,+\\infty)$. Hence $f^n(x)\\ge 2^n$ for $x\\ge 0$ and every natural $n\\ge 1$. Therefore $I_n\\ge 2^n(b-a)$ with $b-a>0$, and since $2^n\\to+\\infty$, $\\lim_{n\\to+\\infty}I_n=+\\infty$.",
+   "barem": "2p: $f^2(x)-4=\\frac{4(2x+4)}{x^2+4x+5}\\ge 0$ and $f(x)\\ge 2$ on $[0,+\\infty)$, so $f^n(x)\\ge 2^n$; 3p: $I_n\\ge 2^n(b-a)$ and $\\lim 2^n=+\\infty$, so $\\lim I_n=+\\infty$",
+   "trap": "Claiming $f(x)\\ge 2$ without checking $f(x)\\ge 0$ on $[0,+\\infty)$, or missing that $b-a>0$ is needed."
+  }
+ }
+}

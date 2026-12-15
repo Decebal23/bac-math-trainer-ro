@@ -1,0 +1,234 @@
+{
+ "paper": "2011 Model",
+ "no_barem": false,
+ "notes": "Model paper 2011. All pages read. II.1c is worded 'Demonstrați că ... și calculați inversa', so it is kind proof per the rule, with the inverse given in the solution and barem. III.2b is worded 'Verificați dacă', so it is kind answer with the value I_2-I_0 = 10/3 - pi/2 as the answer.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați modulul numărului complex $z=1-i\\sqrt{3}$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$|z|=\\sqrt{1^2+\\left(-\\sqrt{3}\\right)^2}=\\sqrt{1+3}=\\sqrt{4}=2$.",
+   "barem": "3p: $|1-i\\sqrt{3}|=\\sqrt{1+\\left(-\\sqrt{3}\\right)^2}$; 2p: $\\sqrt{4}=2$",
+   "trap": "Using $\\sqrt{1+\\sqrt{3}}$ or forgetting to square the imaginary part."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați mulțimea valorilor funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+x+1$.",
+   "kind": "answer",
+   "answer": "\\left[\\frac{3}{4},+\\infty\\right)",
+   "accepted": [
+    "[3/4,inf)",
+    "[0.75,inf)"
+   ],
+   "solution": "Let $y=f(x)$, so $x^2+x+1-y=0$ has a real solution iff $\\Delta=1-4(1-y)=4y-3\\ge0$, i.e. $y\\ge\\frac{3}{4}$. So the range is $\\left[\\frac{3}{4},+\\infty\\right)$.",
+   "barem": "1p: $x^2+x+1-y=0$; 2p: $\\Delta=4y-3\\ge0$; 2p: $\\operatorname{Im}f=\\left[\\frac{3}{4},+\\infty\\right)$",
+   "trap": "Giving the minimum value as $\\frac{1}{4}$ instead of $\\frac{3}{4}$ by miscomputing $f\\left(-\\frac{1}{2}\\right)$."
+  },
+  "I.3": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Știind că doi termeni ai unei progresii geometrice sunt $b_3=6$ și $b_5=24$, determinați termenul $b_7$.",
+   "kind": "answer",
+   "answer": "b_7=96",
+   "accepted": [
+    "96"
+   ],
+   "solution": "$q^2=\\frac{b_5}{b_3}=4$, so $b_1=\\frac{b_3}{q^2}=\\frac{3}{2}$. Then $b_7=b_3\\cdot q^4=6\\cdot16=96$.",
+   "barem": "1p: $b_1=\\frac{3}{2}$; 2p: $q^2=4$; 2p: $b_7=96$",
+   "trap": "Computing $b_7$ as $b_3q^3$ instead of $b_3q^4$, or taking $b_1=6$ from $b_3$ and forgetting to divide by $q^2$."
+  },
+  "I.4": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Determinați $x>0$, știind că $\\log_a x=2\\log_a 3-3\\log_a 2$, unde $a>0$, $a\\neq1$.",
+   "kind": "answer",
+   "answer": "x=\\frac{9}{8}",
+   "accepted": [
+    "9/8"
+   ],
+   "solution": "$2\\log_a3-3\\log_a2=\\log_a9-\\log_a8=\\log_a\\frac{9}{8}$. Since $\\log_a$ is injective, $x=\\frac{9}{8}$.",
+   "barem": "2p: $\\log_a x=\\log_a9-\\log_a8$; 3p: $\\log_a x=\\log_a\\frac{9}{8}$, so $x=\\frac{9}{8}$",
+   "trap": "Writing $3\\log_a2$ as $\\log_a6$ instead of $\\log_a8$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Scrieți ecuația dreptei care conține punctul $A(3,2)$ și este perpendiculară pe dreapta $d: x+2y+5=0$.",
+   "kind": "answer",
+   "answer": "y=2x-4",
+   "accepted": [
+    "y=2x-4",
+    "2x-y-4=0"
+   ],
+   "solution": "Line $d$ has slope $-\\frac{1}{2}$, so the perpendicular line has slope $2$. Through $A(3,2)$: $y-2=2(x-3)$, i.e. $y=2x-4$.",
+   "barem": "2p: $m_d=-\\frac{1}{2}$, $m_{d'}=2$ with $d\\perp d'$; 3p: equation of $d'$ is $y=2x-4$",
+   "trap": "Using slope $-2$ instead of $2$, or taking $d$'s slope as $\\frac{1}{2}$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Știind că $x\\in\\left(\\frac{\\pi}{2},\\pi\\right)$ și $\\sin x=\\frac{2\\sqrt{2}}{3}$, calculați $\\cos x$.",
+   "kind": "answer",
+   "answer": "-\\frac{1}{3}",
+   "accepted": [
+    "-1/3"
+   ],
+   "solution": "$\\cos^2x=1-\\sin^2x=1-\\frac{8}{9}=\\frac{1}{9}$, so $\\cos x=\\pm\\frac{1}{3}$. Since $x\\in\\left(\\frac{\\pi}{2},\\pi\\right)$, $\\cos x<0$, so $\\cos x=-\\frac{1}{3}$.",
+   "barem": "2p: $\\cos^2x=1-\\sin^2x=\\frac{1}{9}$; 1p: $\\cos x=\\pm\\frac{1}{3}$; 2p: $x\\in\\left(\\frac{\\pi}{2},\\pi\\right)\\Rightarrow\\cos x=-\\frac{1}{3}$",
+   "trap": "Keeping the positive root and missing that cosine is negative in the second quadrant."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Fie matricea $A(x)=\\begin{pmatrix} 1 & -2x & 4x^2 \\\\ 0 & 1 & -4x \\\\ 0 & 0 & 1 \\end{pmatrix}$ din mulțimea $\\mathcal{M}_3(\\mathbb{R})$.",
+   "statement": "Calculați $\\left(A(2)-A(0)\\right)^{2010}$.",
+   "kind": "answer",
+   "answer": "O_3",
+   "accepted": [
+    "O_3",
+    "O3"
+   ],
+   "solution": "$A(2)-A(0)=\\begin{pmatrix}0&-4&16\\\\0&0&-8\\\\0&0&0\\end{pmatrix}$. Its square is $\\begin{pmatrix}0&0&32\\\\0&0&0\\\\0&0&0\\end{pmatrix}$ and its cube is $O_3$. So the 2010th power is $O_3$.",
+   "barem": "2p: $A(2)-A(0)=\\begin{pmatrix}0&-4&16\\\\0&0&-8\\\\0&0&0\\end{pmatrix}$; 2p: $\\left(A(2)-A(0)\\right)^3=O_3$; 1p: $\\left(A(2)-A(0)\\right)^{2010}=O_3$",
+   "trap": "Trying to compute the 2010th power directly instead of using that the cube is zero."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Fie matricea $A(x)=\\begin{pmatrix} 1 & -2x & 4x^2 \\\\ 0 & 1 & -4x \\\\ 0 & 0 & 1 \\end{pmatrix}$ din mulțimea $\\mathcal{M}_3(\\mathbb{R})$.",
+   "statement": "Arătați că $A(x)\\cdot A(y)=A(x+y)$, oricare ar fi $x,y\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiply the matrices. The $(1,2)$ entry is $-2x-2y=-2(x+y)$. The $(1,3)$ entry is $4y^2+8xy+4x^2=4(x+y)^2$. The $(2,3)$ entry is $-4x-4y=-4(x+y)$. So $A(x)A(y)=A(x+y)$.",
+   "barem": "3p: the product $A(x)A(y)=\\begin{pmatrix}1&-2x-2y&4y^2+8xy+4x^2\\\\0&1&-4x-4y\\\\0&0&1\\end{pmatrix}$; 2p: finalization $=A(x+y)$",
+   "trap": "Sign or coefficient error in the $(1,3)$ entry $4y^2+8xy+4x^2$ when expanding the product."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Fie matricea $A(x)=\\begin{pmatrix} 1 & -2x & 4x^2 \\\\ 0 & 1 & -4x \\\\ 0 & 0 & 1 \\end{pmatrix}$ din mulțimea $\\mathcal{M}_3(\\mathbb{R})$.",
+   "statement": "Demonstrați că matricea $A(x)$ este inversabilă și calculați inversa matricei $A(x)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\det A(x)=1\\neq0$, so $A(x)$ is invertible. By part b), $A(x)A(-x)=A(0)=I_3$. So $A(x)^{-1}=A(-x)=\\begin{pmatrix}1&2x&4x^2\\\\0&1&4x\\\\0&0&1\\end{pmatrix}$.",
+   "barem": "1p: $\\det A(x)=1\\neq0$, so the matrix is invertible; 2p: $A(x)A(-x)=A(0)=I_3$; 2p: $A^{-1}(x)=A(-x)=\\begin{pmatrix}1&2x&4x^2\\\\0&1&4x\\\\0&0&1\\end{pmatrix}$",
+   "trap": "Writing the inverse with the same signs as $A(x)$ instead of replacing $x$ by $-x$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(0,1)$ se definește legea de compoziție asociativă $x*y=\\frac{xy}{2xy-x-y+1}$.",
+   "statement": "Verificați dacă $e=\\frac{1}{2}$ este elementul neutru al legii „$\\ast$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in G$: $x*\\frac{1}{2}=\\frac{x/2}{x-x-\\frac{1}{2}+1}=\\frac{x/2}{1/2}=x$. By commutativity of the law, $\\frac{1}{2}*x=x$. So $e=\\frac{1}{2}$ is the neutral element.",
+   "barem": "1p: $x*\\frac{1}{2}=\\frac{1}{2}*x=x$, $\\forall x\\in G$; 3p: verification with the formula; 1p: conclusion that $e=\\frac{1}{2}$ is neutral",
+   "trap": "Checking only one side. The law is commutative, but the check should still be explicit."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(0,1)$ se definește legea de compoziție asociativă $x*y=\\frac{xy}{2xy-x-y+1}$.",
+   "statement": "Arătați că orice element din mulțimea $G$ este simetrizabil în raport cu legea „$\\ast$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Take $x'=1-x$. Then $x*(1-x)=\\frac{x(1-x)}{2x(1-x)-x-(1-x)+1}=\\frac{x(1-x)}{2x(1-x)}=\\frac{1}{2}=e$. Since $0<x<1$, we have $0<1-x<1$, so $x'\\in G$. Hence every element is symmetrizable.",
+   "barem": "3p: symmetric element $x'=1-x$ with $x*x'=e$; 2p: $0<x'<1$, so $x'\\in G$",
+   "trap": "Forgetting to check that the symmetric element $1-x$ belongs to $G=(0,1)$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(0,1)$ se definește legea de compoziție asociativă $x*y=\\frac{xy}{2xy-x-y+1}$.",
+   "statement": "Demonstrați că funcția $f:G\\to\\mathbb{R}_+^*$, $f(x)=\\frac{1}{x}-1$ este un izomorfism de la grupul $(G,*)$ la grupul $(\\mathbb{R}_+^*,\\cdot)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f$ is bijective: it is strictly decreasing on $(0,1)$ with range $(0,+\\infty)$, and its inverse is $y\\mapsto\\frac{1}{1+y}$. Next, $f(x*y)=\\frac{2xy-x-y+1}{xy}-1=\\frac{(x-1)(y-1)}{xy}=\\left(\\frac{1}{x}-1\\right)\\left(\\frac{1}{y}-1\\right)=f(x)f(y)$. So $f$ is an isomorphism.",
+   "barem": "2p: $f$ is bijective; 2p: $f(x*y)=\\frac{1}{x*y}-1=\\frac{(x-1)(y-1)}{xy}$; 1p: $f(x)f(y)=\\frac{(x-1)(y-1)}{xy}=f(x*y)$",
+   "trap": "Verifying only the homomorphism property and forgetting to prove bijectivity."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Fie funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x-2)(x-3)(x-4)(x-5)+1$.",
+   "statement": "Calculați $f'(5)$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "$f'(5)=\\lim_{x\\to5}\\frac{f(x)-f(5)}{x-5}$. Since $f(5)=1$, this equals $\\lim_{x\\to5}(x-2)(x-3)(x-4)=3\\cdot2\\cdot1=6$.",
+   "barem": "2p: $\\lim_{x\\to5}\\frac{f(x)-f(5)}{x-5}$; 2p: $=\\lim_{x\\to5}(x-2)(x-3)(x-4)$; 1p: $=6$",
+   "trap": "Expanding $f$ fully and differentiating, which is slower and error-prone with signs."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Fie funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x-2)(x-3)(x-4)(x-5)+1$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}\\left(\\frac{f(n+1)-1}{f(n)-1}\\right)^n$.",
+   "kind": "answer",
+   "answer": "e^4",
+   "accepted": [
+    "e^4",
+    "exp(4)"
+   ],
+   "solution": "$f(n+1)-1=(n-1)(n-2)(n-3)(n-4)$ and $f(n)-1=(n-2)(n-3)(n-4)(n-5)$. So $\\frac{f(n+1)-1}{f(n)-1}=\\frac{n-1}{n-5}=1+\\frac{4}{n-5}$. Then $\\left(1+\\frac{4}{n-5}\\right)^n\\to e^4$.",
+   "barem": "1p: $\\frac{f(n+1)-1}{f(n)-1}=\\frac{n-1}{n-5}$; 1p: $\\lim_{n\\to\\infty}\\left(\\frac{n-1}{n-5}\\right)^n$; 1p: $\\lim_{n\\to\\infty}\\left(1+\\frac{4}{n-5}\\right)^n$; 2p: $=e^4$",
+   "trap": "Dropping the exponent $n$ in the limit and concluding it is $1$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Fie funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x-2)(x-3)(x-4)(x-5)+1$.",
+   "statement": "Arătați că ecuația $f'(x)=0$ are exact trei soluții reale distincte.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We have $f(2)=f(3)=f(4)=f(5)=1$. $f$ is continuous on $[2,3]$, $[3,4]$, $[4,5]$ and differentiable on the open intervals. By Rolle's theorem, $f'$ vanishes at some point in each of $(2,3)$, $(3,4)$, $(4,5)$. These are three distinct real roots. Since $f'$ has degree $3$, it has exactly three real roots.",
+   "barem": "1p: $f(2)=f(3)=f(4)=f(5)=1$; 1p: $f$ continuous on $[2,3],[3,4],[4,5]$; 1p: $f$ differentiable on $(2,3),(3,4),(4,5)$; 2p: Rolle's theorem and $\\deg f'=3$, so exactly three distinct real roots",
+   "trap": "Claiming three roots without using the degree of $f'$ to rule out more."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Fie șirul $(I_n)_{n\\ge0}$, $I_n=\\int_0^1\\frac{(x^2+x+1)^n-x}{x^2+1}\\,dx$.",
+   "statement": "Calculați $I_0$.",
+   "kind": "answer",
+   "answer": "\\frac{\\pi}{4}-\\frac{\\ln 2}{2}",
+   "accepted": [
+    "pi/4-ln(2)/2",
+    "pi/4-(ln 2)/2"
+   ],
+   "solution": "For $n=0$, $I_0=\\int_0^1\\frac{1-x}{x^2+1}\\,dx=\\int_0^1\\frac{1}{x^2+1}\\,dx-\\int_0^1\\frac{x}{x^2+1}\\,dx=\\arctan x\\Big|_0^1-\\frac{1}{2}\\ln(x^2+1)\\Big|_0^1=\\frac{\\pi}{4}-\\frac{\\ln2}{2}$.",
+   "barem": "1p: $I_0=\\int_0^1\\frac{1}{x^2+1}\\,dx$ setup; 2p: $\\int_0^1\\frac{x}{x^2+1}\\,dx=\\frac{\\ln2}{2}$; 1p: $I_0=\\frac{\\pi}{4}-\\frac{\\ln2}{2}$",
+   "trap": "Forgetting that $\\arctan 1=\\frac{\\pi}{4}$ or mishandling the $\\frac{1}{2}\\ln$ term."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Fie șirul $(I_n)_{n\\ge0}$, $I_n=\\int_0^1\\frac{(x^2+x+1)^n-x}{x^2+1}\\,dx$.",
+   "statement": "Verificați dacă $I_2-I_0\\in\\mathbb{Q}$.",
+   "kind": "answer",
+   "answer": "I_2-I_0=\\frac{10}{3}-\\frac{\\pi}{2}\\notin\\mathbb{Q}",
+   "accepted": [
+    "10/3-pi/2",
+    "nu",
+    "no"
+   ],
+   "solution": "$I_2-I_0=\\int_0^1\\frac{(x^2+x+1)^2-1}{x^2+1}\\,dx$. Since $(x^2+x+1)^2-1=(x^2+1)(x^2+2x+2)-2$, this is $\\int_0^1(x^2+2x+2)\\,dx-2\\int_0^1\\frac{dx}{x^2+1}=\\frac{10}{3}-2\\cdot\\frac{\\pi}{4}=\\frac{10}{3}-\\frac{\\pi}{2}$. Since $\\pi$ is irrational, $\\frac{10}{3}-\\frac{\\pi}{2}\\notin\\mathbb{Q}$.",
+   "barem": "1p: $I_2-I_0=\\int_0^1\\frac{(x^2+x+1)^2-1}{x^2+1}\\,dx$; 1p: $=\\int_0^1(x^2+2x+2)\\,dx-\\int_0^1\\frac{2}{x^2+1}\\,dx$; 1p: $=\\frac{10}{3}-2\\int_0^1\\frac{dx}{x^2+1}$; 2p: $=\\frac{10}{3}-\\frac{\\pi}{2}\\notin\\mathbb{Q}$",
+   "trap": "Concluding rationality without noting that $\\pi$ is irrational."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Fie șirul $(I_n)_{n\\ge0}$, $I_n=\\int_0^1\\frac{(x^2+x+1)^n-x}{x^2+1}\\,dx$.",
+   "statement": "Arătați că $I_{4n+1}\\in\\mathbb{Q}$, oricare ar fi $n\\in\\mathbb{N}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Modulo $X^2+1$ we have $X^2\\equiv-1$, so $X^2+X+1\\equiv X$ and $(X^2+X+1)^{4n+1}\\equiv X^{4n+1}$. Since $X^4\\equiv1$, $X^{4n+1}\\equiv X$. Hence $(X^2+X+1)^{4n+1}-X\\equiv0$, i.e. $X^2+1$ divides $(X^2+X+1)^{4n+1}-X$. The quotient $g$ has integer coefficients because $X^2+1$ is monic. So $I_{4n+1}=\\int_0^1g(x)\\,dx$, and this is rational since $g\\in\\mathbb{Z}[X]$.",
+   "barem": "2p: $X^2+1$ divides $(X^2+X+1)^{4n+1}-X$; 1p: $\\frac{(x^2+x+1)^{4n+1}-x}{x^2+1}=g(x)$ with $g\\in\\mathbb{Z}[X]$; 2p: $\\int_0^1g(x)\\,dx\\in\\mathbb{Q}$",
+   "trap": "Not justifying why the quotient has integer coefficients, or using the wrong power reduction modulo $X^2+1$."
+  }
+ }
+}

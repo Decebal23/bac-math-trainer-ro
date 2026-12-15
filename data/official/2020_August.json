@@ -1,0 +1,223 @@
+{
+ "paper": "2020 August",
+ "no_barem": false,
+ "notes": "This is Varianta 3 of the 2020 August session. Subject I.4 barem gives 5!=120 cases; favorable cases are 6 (the three remaining digits in any order).",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numărul complex $z=2+i$. Arătați că $z^2-4z+5=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$z^2=(2+i)^2=4+4i+i^2=3+4i$ and $-4z=-8-4i$. So $z^2-4z+5=3+4i-8-4i+5=0$.",
+   "barem": "3p: $z^2-4z+5=(2+i)^2-4(2+i)+5=4+4i+i^2-8-4i+5$; 2p: $=i^2+1=-1+1=0$",
+   "trap": "Using $i^2=1$ instead of $i^2=-1$ when expanding $(2+i)^2$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+x+a$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $M(0,2)$ aparține graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$M(0,2)$ lies on the graph iff $f(0)=2$. Since $f(0)=a$, we get $a=2$.",
+   "barem": "3p: $M(0,2)\\in G_f\\Leftrightarrow f(0)=2$; 2p: $a=2$",
+   "trap": "Substituting $x=2$ instead of $x=0$ because the point is written as $M(0,2)$."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $x=\\sqrt[3]{x^3+2x}$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Cubing both sides gives $x^3=x^3+2x$, so $2x=0$ and $x=0$. Check: $\\sqrt[3]{0}=0$.",
+   "barem": "3p: $x^3=x^3+2x\\Leftrightarrow 2x=0$; 2p: $x=0$",
+   "trap": "Dropping the check, or cancelling $x^3$ and forgetting that $2x=0$ gives only $x=0$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de cinci cifre distincte, formate cu cifre din mulțimea $\\{1,2,3,4,5\\}$, acesta să aibă cifra zecilor egală cu $2$ și cifra unităților egală cu $3$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{20}",
+   "accepted": [
+    "1/20"
+   ],
+   "solution": "The five-digit numbers with distinct digits from $\\{1,2,3,4,5\\}$ are the permutations of these digits: $5!=120$ cases. Those with tens digit $2$ and units digit $3$: the other three digits are arranged in $3!=6$ ways. So $p=\\frac{6}{120}=\\frac{1}{20}$.",
+   "barem": "2p: $5!=120$ de cazuri posibile; 2p: cifra zecilor $2$ și cifra unităților $3$, deci $6$ cazuri favorabile; 1p: $p=\\frac{6}{120}=\\frac{1}{20}$",
+   "trap": "Forgetting that the remaining three digits can be arranged in $3!$ ways, or using the wrong total count."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,1)$, $B(2,3)$ și $C(4,a)$, unde $a$ este un număr real. Determinați numărul real $a$, știind că punctul $C$ este situat pe mediatoarea segmentului $AB$.",
+   "kind": "answer",
+   "answer": "a=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$C$ lies on the perpendicular bisector of $AB$ iff $CA=CB$. So $16+(a-1)^2=4+(a-3)^2$, i.e. $16+a^2-2a+1=4+a^2-6a+9$, which gives $4a=-4$ and $a=-1$.",
+   "barem": "3p: $CA=CB\\Leftrightarrow\\sqrt{(4-0)^2+(a-1)^2}=\\sqrt{(4-2)^2+(a-3)^2}$; 2p: $16+a^2-2a+1=4+a^2-6a+9\\Leftrightarrow a=-1$",
+   "trap": "Using the midpoint condition instead of the equal-distance condition $CA=CB$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Măsurile unghiurilor $A$, $B$ și $C$ ale triunghiului $ABC$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice. Demonstrați că măsura unghiului $B$ este egală cu $\\frac{\\pi}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Consecutive terms of an arithmetic progression give $2B=A+C$. Also $A+B+C=\\pi$. Substituting, $3B=\\pi$, so $B=\\frac{\\pi}{3}$.",
+   "barem": "3p: $A+B+C=\\pi$, $2B=A+C$; 2p: $3B=\\pi\\Rightarrow B=\\frac{\\pi}{3}$",
+   "trap": "Writing the progression condition as $A+C=B$ or $A+B=2C$ instead of $2B=A+C$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 0 & 1+\\ln x \\\\ 0 & x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x\\in(0,+\\infty)$.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ is upper triangular with diagonal $1,1,1$, so $\\det A(1)=1$.",
+   "barem": "3p: $\\det\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ written out; 2p: $=1+0+0-0-0-0=1$",
+   "trap": "Expanding the determinant along the wrong row and losing the $1$ in the $(3,3)$ position."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 0 & 1+\\ln x \\\\ 0 & x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x\\in(0,+\\infty)$.",
+   "statement": "Demonstrați că $A(x)A(y)=A(y)A(x)$, pentru orice $x,y\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(x)A(y)=\\begin{pmatrix} 1 & 0 & 2+\\ln(xy) \\\\ 0 & xy & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, since the $(1,3)$ entry is $(1+\\ln x)+(1+\\ln y)$ and the $(2,2)$ entry is $xy$. This expression is symmetric in $x$ and $y$, so $A(x)A(y)=A(y)A(x)$.",
+   "barem": "2p: $A(x)A(y)=\\begin{pmatrix} 1 & 0 & 2+\\ln(xy) \\\\ 0 & xy & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$; 3p: $=\\begin{pmatrix} 1 & 0 & 2+\\ln(yx) \\\\ 0 & yx & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}=A(y)A(x)$, pentru orice $x,y\\in(0,+\\infty)$",
+   "trap": "Writing the $(1,3)$ entry as $\\ln x\\cdot\\ln y$ instead of $\\ln x+\\ln y$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & 0 & 1+\\ln x \\\\ 0 & x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x\\in(0,+\\infty)$.",
+   "statement": "Determinați numărul natural $n$ pentru care $A\\left(\\frac{1}{3}\\right)\\cdot A\\left(\\frac{1}{2}\\right)\\cdot A(1)\\cdot A(2)\\cdot A(3)=\\begin{pmatrix} 1 & 0 & n \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$.",
+   "kind": "answer",
+   "answer": "n=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "The product of the five diagonal entries is $\\frac{1}{3}\\cdot\\frac{1}{2}\\cdot1\\cdot2\\cdot3=1$, so the $(2,2)$ entry is $1$. The $(1,3)$ entry is the sum of the five values $1+\\ln x_i$, which equals $5+\\ln\\left(\\frac{1}{3}\\cdot\\frac{1}{2}\\cdot1\\cdot2\\cdot3\\right)=5+\\ln 1=5$. So $n=5$.",
+   "barem": "2p: $A\\left(\\frac{1}{3}\\right)A(3)=\\begin{pmatrix} 1 & 0 & 2 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ and $A\\left(\\frac{1}{2}\\right)A(2)=\\begin{pmatrix} 1 & 0 & 2 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$; 3p: product equals $\\begin{pmatrix} 1 & 0 & 5 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, deci $n=5$",
+   "trap": "Adding only the constants $1+\\ln x_i$ incorrectly, or miscounting the number of factors (there are 5 matrices)."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=xy-4(x+y)+a$, unde $a$ este număr real.",
+   "statement": "Pentru $a=10$, arătați că $1*2=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1*2=1\\cdot2-4(1+2)+10=2-12+10=0$.",
+   "barem": "3p: $1*2=1\\cdot2-4(1+2)+10$; 2p: $=2-12+10=0$",
+   "trap": "Sign error in $-4(x+y)$ when substituting $x=1$, $y=2$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=xy-4(x+y)+a$, unde $a$ este număr real.",
+   "statement": "Pentru $a=20$, arătați că $e=5$ este elementul neutru al legii de compoziție „$*$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=20$: $x*5=5x-4(x+5)+20=5x-4x-20+20=x$, and $5*x=5x-4(5+x)+20=x$ as well, for every real $x$. Since $*$ is commutative, $5$ is the neutral element.",
+   "barem": "2p: $x*5=5x-4(x+5)+20=x$, pentru orice număr real $x$; 3p: $5*x=x$ too, deci $e=5$ este elementul neutru",
+   "trap": "Checking only one side of the neutral element condition, or making arithmetic errors in $-4(x+5)+20$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=xy-4(x+y)+a$, unde $a$ este număr real.",
+   "statement": "Demonstrați că, dacă $a\\in[20,+\\infty)$, atunci mulțimea $H=[4,+\\infty)$ este parte stabilă a mulțimii numerelor reale în raport cu legea de compoziție „$*$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*y=(x-4)(y-4)+a-16$ for all real $x,y$. If $x,y\\in H$, then $x-4\\geq0$ and $y-4\\geq0$, so $(x-4)(y-4)\\geq0$. Since $a\\geq20$, $a-16\\geq4$, hence $x*y\\geq4$, i.e. $x*y\\in H$.",
+   "barem": "2p: $x*y=(x-4)(y-4)+a-16$, pentru orice numere reale $x$ și $y$; 3p: $x,y\\in H\\Rightarrow x-4\\geq0$, $y-4\\geq0$, $a\\geq20$, deci $x*y\\geq4$, adică $x*y\\in H$",
+   "trap": "Forgetting to check that $x*y$ lands in $H$ (not only that it is a real number), or dropping the condition $a\\geq20$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to(0,+\\infty)$, $f(x)=6^x-3^x+2^x$.",
+   "statement": "Arătați că $f'(0)=\\ln 4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=6^x\\ln6-3^x\\ln3+2^x\\ln2$, so $f'(0)=\\ln6-\\ln3+\\ln2=\\ln\\frac{6\\cdot2}{3}=\\ln4$.",
+   "barem": "3p: $f'(x)=6^x\\ln6-3^x\\ln3+2^x\\ln2$, $x\\in\\mathbb{R}$; 2p: $f'(0)=\\ln6-\\ln3+\\ln2=\\ln4$",
+   "trap": "Forgetting the factor $\\ln 3$ or $\\ln 2$ in the derivative of $3^x$ or $2^x$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to(0,+\\infty)$, $f(x)=6^x-3^x+2^x$.",
+   "statement": "Se consideră tangenta la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$. Determinați numărul real $a$ pentru care punctul $A\\left(a,\\ln(16e)\\right)$ este situat pe această tangentă.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$f(0)=1$ and $f'(0)=\\ln4$, so the tangent is $y=x\\ln4+1$. Substituting $A$: $\\ln(16e)=a\\ln4+1$, i.e. $\\ln16=a\\ln4$, so $2\\ln4=a\\ln4$ and $a=2$.",
+   "barem": "3p: $y-f(0)=f'(0)(x-0)$, deci $y=x\\ln4+1$; 2p: $\\ln(16e)=a\\ln4+1\\Leftrightarrow1+\\ln16=\\ln\\left(4^a\\right)+1$, deci $a=2$",
+   "trap": "Using $f(0)=0$ instead of $f(0)=1$ for the tangent's intercept."
+  },
+  "III.1c": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to(0,+\\infty)$, $f(x)=6^x-3^x+2^x$.",
+   "statement": "Calculați $\\lim_{x\\to0}\\frac{\\ln\\left(f(x)\\right)}{x}$.",
+   "kind": "answer",
+   "answer": "\\ln 4",
+   "accepted": [
+    "ln4",
+    "ln(4)",
+    "2ln2",
+    "2ln(2)",
+    "2*ln(2)"
+   ],
+   "solution": "Since $f(0)=1$, the limit has form $\\frac{0}{0}$. By L'Hospital's rule, $\\lim_{x\\to0}\\frac{\\ln f(x)}{x}=\\lim_{x\\to0}\\frac{f'(x)}{f(x)}=\\frac{f'(0)}{f(0)}=\\ln4$.",
+   "barem": "3p: $\\lim_{x\\to0}\\frac{f'(x)}{f(x)}=\\frac{f'(0)}{f(0)}$; 2p: $=\\frac{\\ln4}{1}=\\ln4$",
+   "trap": "Evaluating $\\ln f(0)$ as nonzero, or not recognizing the $\\frac{0}{0}$ form before applying L'Hospital."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1-\\frac{2x}{x^2+3}-\\frac{2}{x^2+3}$.",
+   "statement": "Arătați că $\\int_1^2\\left(x^2+3\\right)f(x)\\,dx=\\frac{1}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(x^2+3)f(x)=x^2+3-2x-2=x^2-2x+1=(x-1)^2$. So $\\int_1^2(x-1)^2\\,dx=\\left.\\frac{(x-1)^3}{3}\\right|_1^2=\\frac{1}{3}-0=\\frac{1}{3}$.",
+   "barem": "3p: $\\int_1^2\\left(x^2-2x+1\\right)dx=\\left.\\frac{(x-1)^3}{3}\\right|_1^2$; 2p: $=\\frac{1}{3}-0=\\frac{1}{3}$",
+   "trap": "Sign error when multiplying $-\\frac{2x}{x^2+3}$ and $-\\frac{2}{x^2+3}$ by $x^2+3$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1-\\frac{2x}{x^2+3}-\\frac{2}{x^2+3}$.",
+   "statement": "Arătați că $\\int_0^1 f(x)\\,dx=1-\\ln\\frac{4}{3}-\\frac{\\pi\\sqrt{3}}{9}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\int_0^1 f(x)\\,dx=\\left[x-\\ln(x^2+3)-\\frac{2}{\\sqrt{3}}\\arctan\\frac{x}{\\sqrt{3}}\\right]_0^1=1-\\ln4+\\ln3-\\frac{2}{\\sqrt{3}}\\cdot\\frac{\\pi}{6}=1-\\ln\\frac{4}{3}-\\frac{\\pi\\sqrt{3}}{9}$.",
+   "barem": "3p: primitive $x-\\ln(x^2+3)-\\frac{2}{\\sqrt{3}}\\arctan\\frac{x}{\\sqrt{3}}$ evaluated between $0$ and $1$; 2p: $=1-\\ln4-\\frac{2}{\\sqrt{3}}\\cdot\\frac{\\pi}{6}+\\ln3=1-\\ln\\frac{4}{3}-\\frac{\\pi\\sqrt{3}}{9}$",
+   "trap": "Dropping the $\\ln 3$ term from $\\ln(x^2+3)$ at $x=0$, or mishandling the arctangent constant $\\frac{2}{\\sqrt{3}}\\cdot\\frac{\\pi}{6}=\\frac{\\pi\\sqrt{3}}{9}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=1-\\frac{2x}{x^2+3}-\\frac{2}{x^2+3}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1 f^n(x)\\,dx$. Arătați că $\\lim_{n\\to+\\infty}I_n=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{2(x-1)(x+3)}{(x^2+3)^2}\\leq0$ on $[0,1]$, so $f$ is decreasing there. Hence $0=f(1)\\leq f(x)\\leq f(0)=\\frac{1}{3}$ on $[0,1]$. Then $0\\leq I_n\\leq\\int_0^1\\left(\\frac{1}{3}\\right)^n dx=\\left(\\frac{1}{3}\\right)^n$. Since $\\left(\\frac{1}{3}\\right)^n\\to0$, we get $\\lim_{n\\to+\\infty}I_n=0$.",
+   "barem": "2p: $f'(x)=\\frac{2(x-1)(x+3)}{(x^2+3)^2}\\leq0$ on $[0,1]$, so $0=f(1)\\leq f(x)\\leq f(0)=\\frac{1}{3}$; 3p: $0\\leq I_n\\leq\\left(\\frac{1}{3}\\right)^n\\to0$, so $\\lim_{n\\to+\\infty}I_n=0$",
+   "trap": "Bounding $f$ with the wrong endpoint values, e.g. using $f(0)=1$ instead of $\\frac{1}{3}$."
+  }
+ }
+}

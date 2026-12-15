@@ -1,0 +1,227 @@
+{
+ "paper": "2015 August",
+ "no_barem": false,
+ "notes": "Subject and barem are headed Varianta 1, Proba E. c), 2015 (August session).",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați al treilea termen al progresiei aritmetice $(a_n)_{n\\geq1}$, știind că $a_1=2$ și $a_2=5$.",
+   "kind": "answer",
+   "answer": "a_3=8",
+   "accepted": [
+    "8"
+   ],
+   "solution": "The common difference is $r=a_2-a_1=3$, so $a_3=a_2+r=5+3=8$.",
+   "barem": "3p: r=5-2=3; 2p: a_3=5+3=8",
+   "trap": "Using a_3=a_1+r instead of a_2+r, which gives 5."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați numărul real $a$, știind că punctul $A(3,5)$ aparține graficului funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=a-x$.",
+   "kind": "answer",
+   "answer": "a=8",
+   "accepted": [
+    "8"
+   ],
+   "solution": "$A(3,5)\\in G_f$ means $f(3)=5$, so $a-3=5$ and $a=8$.",
+   "barem": "3p: f(3)=5 iff a-3=5; 2p: a=8",
+   "trap": "Substituting the point with coordinates swapped, f(5)=3."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $8^{4-x}=2^{2x+2}$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Writing $8=2^3$: $2^{3(4-x)}=2^{2x+2}$, so $12-3x=2x+2$, giving $5x=10$ and $x=2$.",
+   "barem": "3p: 2^{3(4-x)}=2^{2x+2} iff 12-3x=2x+2; 2p: x=2",
+   "trap": "Forgetting to write 8 as 2^3 before comparing exponents."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $0$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{10}",
+   "accepted": [
+    "1/10",
+    "0.1"
+   ],
+   "solution": "There are 90 two-digit numbers. The ones with product of digits 0 are $10,20,\\ldots,90$: 9 numbers. So $p=\\frac{9}{90}=\\frac{1}{10}$.",
+   "barem": "1p: 90 possible cases; 2p: 9 favourable cases (10,20,...,90); 2p: p=1/10",
+   "trap": "Forgetting that 10,20,...,90 all have a zero digit, and counting only 9 or 10 of them incorrectly."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctul $M(1,1)$. Determinați ecuația dreptei care trece prin punctul $M$ și are panta egală cu $2$.",
+   "kind": "answer",
+   "answer": "y=2x-1",
+   "accepted": [
+    "y=2x-1"
+   ],
+   "solution": "Using $y-y_M=m(x-x_M)$ with $m=2$ and $M(1,1)$: $y-1=2(x-1)$, so $y=2x-1$.",
+   "barem": "2p: y-y_M=2(x-x_M); 3p: y=2x-1",
+   "trap": "Sign error when expanding 2(x-1), giving y=2x+1."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$ cu $AB=5$, $AC=12$ și $BC=13$. Arătați că $\\sin C=\\frac{5}{13}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$13^2=5^2+12^2$, so by the converse of Pythagoras the triangle is right-angled at $A$. Then $\\sin C=\\frac{AB}{BC}=\\frac{5}{13}$.",
+   "barem": "2p: 13^2=5^2+12^2, right angle at A; 3p: sin C=AB/BC=5/13",
+   "trap": "Using the sine of the wrong angle, or not justifying the right angle."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1-x & 0 & 2x \\\\ 0 & 1 & 0 \\\\ -x & 0 & 1+2x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det(A(1))=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 0 & 0 & 2 \\\\ 0 & 1 & 0 \\\\ -1 & 0 & 3 \\end{pmatrix}$. Expanding along the first row, $\\det=2\\cdot\\begin{vmatrix} 0 & 1 \\\\ -1 & 0\\end{vmatrix}=2\\cdot 1=2$.",
+   "barem": "2p: A(1) and det expansion; 3p: det A(1)=0+0+0-(-2)-0-0=2",
+   "trap": "Sign error in the cofactor of the entry 2 in position (1,3)."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1-x & 0 & 2x \\\\ 0 & 1 & 0 \\\\ -x & 0 & 1+2x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(x)A(y)=A(xy+x+y)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiplying the matrices entrywise: the (1,1) entry is $(1-x)(1-y)-2xy=1-(xy+x+y)$, the (1,3) entry is $(1-x)2y+2x(1+2y)=2(xy+x+y)$, the (3,1) entry is $-x(1-y)-y(1+2x)=-(xy+x+y)$, the (3,3) entry is $-2xy+(1+2x)(1+2y)=1+2(xy+x+y)$, and the (2,2) entry is 1. These match $A(xy+x+y)$.",
+   "barem": "3p: product A(x)A(y) computed entrywise; 2p: equals A(xy+x+y)",
+   "trap": "Error in the (1,3) or (3,3) entry of the product, usually from the 2y terms."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1-x & 0 & 2x \\\\ 0 & 1 & 0 \\\\ -x & 0 & 1+2x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$, știind că $A(x)A(x)A(x)=A(7)$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "By II.1b, $A(x)A(x)A(x)=A\\left((x+1)^3-1\\right)$, so $(x+1)^3-1=7$, i.e. $(x+1)^3=8$, which gives $x=1$ as the only real solution.",
+   "barem": "3p: A(x)A(x)A(x)=A((x+1)^3-1); 2p: (x+1)^3-1=7 gives x=1",
+   "trap": "Using A(x)A(x)=A(x^2+2x) incorrectly for the triple product."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+2X^2+X+m$, unde $m$ este număr real.",
+   "statement": "Arătați că $f(0)=m$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(0)=0^3+2\\cdot0^2+0+m=m$.",
+   "barem": "3p: f(0)=0^3+2*0^2+0+m; 2p: =m",
+   "trap": "Confusing the constant term with the coefficient of X."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+2X^2+X+m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=1$, arătați că $x_1^3+x_2^3+x_3^3=5x_1x_2x_3$, unde $x_1,x_2,x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=1$, Vieta gives $x_1+x_2+x_3=-2$, $x_1x_2+x_1x_3+x_2x_3=1$ and $x_1x_2x_3=-1$. Then $x_1^3+x_2^3+x_3^3=S^3-3SP_2+3P_3$, which equals $-5=5x_1x_2x_3$.",
+   "barem": "3p: Vieta relations for m=1; 2p: sum of cubes computed to -5 = 5x_1x_2x_3",
+   "trap": "Vieta sign errors, especially for the product x_1x_2x_3 = -m."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+2X^2+X+m$, unde $m$ este număr real.",
+   "statement": "Determinați numărul natural prim $m$, știind că polinomul $f$ are o rădăcină întreagă.",
+   "kind": "answer",
+   "answer": "m=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "If $x_1\\in\\mathbb{Z}$ is a root, then $f(x_1)=0$ gives $m=-x_1(x_1+1)^2$. Since $m$ is prime, $(x_1+1)^2$ must divide a prime, so $(x_1+1)^2=1$, i.e. $x_1=0$ (giving $m=0$, not prime) or $x_1=-2$ (giving $m=2$).",
+   "barem": "2p: integer root gives m=-x_1(x_1+1)^2; 3p: m prime gives x_1=-2 (x_1=0 rejected), so m=2",
+   "trap": "Forgetting that x_1=0 gives m=0, which is not prime, or missing the root x_1=-2."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\sqrt{x^2+1}$.",
+   "statement": "Arătați că $f'(x)=1-\\frac{x}{\\sqrt{x^2+1}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=1-\\frac{2x}{2\\sqrt{x^2+1}}=1-\\frac{x}{\\sqrt{x^2+1}}$ by the chain rule.",
+   "barem": "3p: chain rule for the square root term; 2p: f'(x)=1-x/sqrt(x^2+1)",
+   "trap": "Forgetting the factor 2 from the derivative of x^2+1."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\sqrt{x^2+1}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0",
+    "0"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x^2-(x^2+1)}{x+\\sqrt{x^2+1}}=\\lim_{x\\to+\\infty}\\frac{-1}{x+\\sqrt{x^2+1}}=0$. So $y=0$ is the horizontal asymptote.",
+   "barem": "3p: limit computed via conjugate = 0; 2p: asymptote y=0",
+   "trap": "Dropping the sign when rationalizing, which changes the limit's sign but not its value 0."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\sqrt{x^2+1}$.",
+   "statement": "Arătați că derivata funcției $f$ este descrescătoare pe $\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f''(x)=-\\frac{1}{(x^2+1)\\sqrt{x^2+1}}<0$ for all real $x$, so $f'$ is strictly decreasing on $\\mathbb{R}$.",
+   "barem": "3p: f''(x)=-1/((x^2+1)sqrt(x^2+1)); 2p: f''<0 on R, so f' is decreasing",
+   "trap": "Differentiating f' with a sign error in the quotient rule."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln x$.",
+   "statement": "Arătați că $\\int_1^e\\frac{1}{x}\\,dx=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\int_1^e\\frac{1}{x}\\,dx=\\left.\\ln x\\right|_1^e=\\ln e-\\ln 1=1$.",
+   "barem": "3p: antiderivative ln x evaluated; 2p: ln e - ln 1 = 1",
+   "trap": "Using the antiderivative of 1/x as x^{-2}, or evaluating at the wrong endpoint."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln x$.",
+   "statement": "Calculați aria suprafeței plane delimitate de graficul funcției $f$, axa $Ox$ și dreptele de ecuații $x=1$ și $x=e$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "On $[1,e]$, $\\ln x\\ge 0$, so $\\mathcal{A}=\\int_1^e\\ln x\\,dx=\\left.x\\ln x-x\\right|_1^e=(e-e)-(0-1)=1$.",
+   "barem": "3p: A=int_1^e |ln x| dx = [x ln x]_1^e - int_1^e dx; 2p: = e-e+1=1",
+   "trap": "Forgetting the absolute value or the term -x when integrating by parts."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln x$.",
+   "statement": "Determinați numărul natural nenul $n$, știind că $\\int_1^e\\frac{1}{x}\\left(f(x)\\right)^n\\,dx=\\frac{1}{2015}$.",
+   "kind": "answer",
+   "answer": "n=2014",
+   "accepted": [
+    "2014"
+   ],
+   "solution": "$\\int_1^e\\frac{(\\ln x)^n}{x}\\,dx=\\left.\\frac{(\\ln x)^{n+1}}{n+1}\\right|_1^e=\\frac{1}{n+1}$. Setting $\\frac{1}{n+1}=\\frac{1}{2015}$ gives $n=2014$.",
+   "barem": "3p: integral equals 1/(n+1); 2p: 1/(n+1)=1/2015 gives n=2014",
+   "trap": "Using exponent n instead of n+1 in the antiderivative."
+  }
+ }
+}

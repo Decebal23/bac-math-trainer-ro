@@ -1,0 +1,95 @@
+{
+ "paper": "2023 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Dezvoltăm $(2-i)^2=4-4i+i^2=3-4i$ și $i(4+i)=4i+i^2=-1+4i$. Adunând, $(3-4i)+(-1+4i)=2$.",
+   "trap_ro": "Uitarea că $i^2=-1$ în ambele produse, astfel încât termenul constant devine $4$ în loc de $2$.",
+   "barem_ro": "3p: $4-4i+i^2+4i+i^2$ dezvoltat; 2p: $=4-1-1=2$"
+  },
+  "I.2": {
+   "solution_ro": "Compunerea este $(f\\circ f)(x)=f(x+3)=x+6$. Deci $(f\\circ f)(m)=m+6$, iar $m+6=2m$ dă $m=6$.",
+   "trap_ro": "Calculul lui $f(f(m))$ ca $f(m)+3$ sau ca $f(m)\\cdot f(m)$, greșit.",
+   "barem_ro": "3p: $(f\\circ f)(m)=m+6$; 2p: $m+6=2m$, deci $m=6$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $5^{x+1}=5\\cdot5^x$, deci ecuația devine $5\\cdot5^x-3\\cdot5^x=2\\cdot5^x=10$. Astfel $5^x=5$, iar $x=1$.",
+   "trap_ro": "Scrierea lui $5^{x+1}=5^x+1$ în loc de $5\\cdot5^x$.",
+   "barem_ro": "3p: $5\\cdot5^x-3\\cdot5^x=10$, deci $2\\cdot5^x=10$ și $5^x=5$; 2p: $x=1$"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere naturale de două cifre. Ambele cifre trebuie să fie în $\\{7,8,9\\}$, dând $3\\cdot3=9$ numere favorabile: $77,78,79,87,88,89,97,98,99$. Deci $p=\\frac{9}{90}=\\frac{1}{10}$.",
+   "trap_ro": "Numărarea numerelor cu cel puțin o cifră $\\geq7$ în loc de numerelor cu ambele cifre $\\geq7$.",
+   "barem_ro": "2p: $90$ de cazuri posibile; 3p: $3\\cdot3=9$ cazuri favorabile și $p=\\frac{9}{90}=\\frac{1}{10}$"
+  },
+  "I.5": {
+   "solution_ro": "Panta lui $AB$ este $m_{AB}=\\frac{-2-4}{3-0}=-2$. Panta lui $OC$ este $m_{OC}=\\frac{a}{2a}=\\frac{1}{2}$. Deoarece $m_{AB}\\cdot m_{OC}=-2\\cdot\\frac{1}{2}=-1$, dreptele sunt perpendiculare pentru orice $a$ nenul.",
+   "trap_ro": "Calculul lui $m_{OC}$ cu semn greșit sau fără simplificarea lui $a$.",
+   "barem_ro": "2p: $m_{AB}=-2$; 3p: $m_{OC}=\\frac{1}{2}$ pentru orice $a$ nenul și $m_{AB}\\cdot m_{OC}=-1$"
+  },
+  "I.6": {
+   "solution_ro": "Substituim $x=\\frac{\\pi}{2}$: $\\sin\\frac{\\pi}{2}=1$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$ și $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$. Deci $E\\left(\\frac{\\pi}{2}\\right)=1+4\\cdot\\frac{\\sqrt{3}}{2}\\cdot\\frac{\\sqrt{3}}{2}=1+4\\cdot\\frac{3}{4}=4$.",
+   "trap_ro": "Folosirea lui $\\cos\\frac{\\pi}{3}$ în loc de $\\cos\\frac{\\pi}{6}$ la evaluarea lui $\\cos\\frac{x}{3}$ în $x=\\frac{\\pi}{2}$.",
+   "barem_ro": "3p: $\\sin\\frac{\\pi}{2}=1$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$, $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$; 2p: $E\\left(\\frac{\\pi}{2}\\right)=1+4\\cdot\\frac{3}{4}=4$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=0$: $A(0)=\\begin{pmatrix}0&-1&0\\\\1&-2&0\\\\1&1&1\\end{pmatrix}$. Dezvoltând după prima linie: $\\det A(0)=-(-1)\\cdot(1\\cdot1-0\\cdot1)=1$.",
+   "trap_ro": "Greșeală de semn la dezvoltarea după prima linie, deoarece singurul element nenul este $-1$.",
+   "barem_ro": "2p: $\\det(A(0))=\\begin{vmatrix}0&-1&0\\\\1&-2&0\\\\1&1&1\\end{vmatrix}$ dezvoltat; 3p: $=0+0+0-0-0-(-1)=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Un sistem omogen are soluție unică exact când $\\det A(a)\\neq0$. Dezvoltând, $\\det A(a)=(a+1)^2$. Acesta este nul doar pentru $a=-1$, deci mulțimea este $\\mathbb{R}\\setminus\\{-1\\}$.",
+   "trap_ro": "Dezvoltarea incorectă a determinantului, care dă alt pătrat, sau excluderea greșită a lui $a=1$.",
+   "barem_ro": "2p: $\\det(A(a))=(a+1)^2$ pentru orice $a$ real; 3p: $\\det(A(a))=0\\Leftrightarrow a=-1$, deci soluția unică există pentru $a\\in\\mathbb{R}\\setminus\\{-1\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=-1$ ecuațiile sunt $-x-y-2z=0$, $x-2y-z=0$, $x+y+2z=0$. Prima și a treia coincid, iar rezolvând obținem $y=-z$, $x=-z$. Deci soluțiile sunt $(-\\alpha,-\\alpha,\\alpha)$. Apoi $x_0^2+y_0^2+z_0^2=3\\alpha^2=3$ dă $\\alpha=\\pm1$, deci soluțiile sunt $(1,1,-1)$ și $(-1,-1,1)$.",
+   "trap_ro": "Uitarea că prima și a treia ecuație sunt identice sau luarea doar a unuia dintre semnele lui $\\alpha$.",
+   "barem_ro": "2p: soluțiile $(-\\alpha,-\\alpha,\\alpha)$; 3p: $3\\alpha^2=3$ dă $\\alpha=-1$ sau $\\alpha=1$, deci soluțiile sunt $(1,1,-1)$ și $(-1,-1,1)$"
+  },
+  "II.2a": {
+   "solution_ro": "$0*1=0^2\\cdot1^2-4(0+1)^2+1=0-4+1=-3$.",
+   "trap_ro": "Greșeală de semn la termenul $-4(x+y)^2$ sau considerarea lui $(x+y)^2$ ca $x^2+y^2$ pentru $x,y$ generici.",
+   "barem_ro": "3p: $0*1=0^2\\cdot1^2-4(0+1)^2+1$; 2p: $=0-4+1=-3$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*(-1)=x^2-4(x-1)^2+1=-3x^2+8x-3$. Apoi $2x-x*(-1)=3x^2-6x+3=3(x-1)^2\\geq0$, deci $x*(-1)\\leq2x$ pentru orice $x$ real.",
+   "trap_ro": "Dezvoltarea lui $-4(x-1)^2$ cu greșeală de semn, care strică pătratul final.",
+   "barem_ro": "2p: $x*(-1)=-3x^2+8x-3$; 3p: $=-3(x-1)^2+2x\\leq2x$ pentru orice $x$ real"
+  },
+  "II.2c": {
+   "solution_ro": "Condiția $m*n=1$ dă $m^2n^2=4(m+n)^2$, deci $mn=2(m+n)$ (ambii membri sunt nenegativi). Aceasta este $(m-2)(n-2)=4$. Cu $m\\leq n$ și $m,n\\geq1$, perechile de factori sunt $(1,4)$ și $(2,2)$, dând $(m,n)=(3,6)$ și $(4,4)$.",
+   "trap_ro": "Eliminarea perechii $(4,4)$ pentru că s-a luat în calcul doar cazul $m<n$.",
+   "barem_ro": "2p: $m^2n^2-4(m+n)^2+1=1$, deci $mn-2m-2n=0$; 3p: $(m-2)(n-2)=4$, deci $(m,n)=(3,6)$ și $(4,4)$"
+  },
+  "III.1a": {
+   "solution_ro": "Derivăm: $f'(x)=\\frac{1}{5}-\\frac{2x+1}{x^2+x+5}=\\frac{x^2+x+5-5(2x+1)}{5(x^2+x+5)}=\\frac{x^2-9x}{5(x^2+x+5)}$.",
+   "trap_ro": "Uitarea factorului $5$ din numitorul comun la combinarea celor doi termeni.",
+   "barem_ro": "3p: $f'(x)=\\frac{1}{5}-\\frac{2x+1}{x^2+x+5}$; 2p: $=\\frac{x^2+x+5-10x-5}{5(x^2+x+5)}=\\frac{x^2-9x}{5(x^2+x+5)}$"
+  },
+  "III.1b": {
+   "solution_ro": "Tangenta în $(a,f(a))$ este paralelă cu $Ox$ când $f'(a)=0$, adică $\\frac{a^2-9a}{5(a^2+a+5)}=0$. Deoarece numitorul este pozitiv, $a(a-9)=0$, deci $a=0$ sau $a=9$.",
+   "trap_ro": "Folosirea lui $f(a)=0$ ca condiție în loc de $f'(a)=0$.",
+   "barem_ro": "3p: tangenta este paralelă cu $Ox$ dacă și numai dacă $f'(a)=0$; 2p: $a^2-9a=0$, deci $a=0$ sau $a=9$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)\\geq0$ pe $(-\\infty,0]$, $f$ crește acolo. Din $f'(x)\\leq0$ pe $[0,9]$, $f$ scade acolo. Deci $f(x)\\leq f(0)=-\\ln5<0$ pentru $x\\in(-\\infty,9]$, și $f$ nu are zerouri acolo. Pe $(9,+\\infty)$, $f'(x)>0$, deci $f$ este strict crescătoare, cu $f(9)<0$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Prin continuitate și monotonie strictă există exact un zero în $(9,+\\infty)$.",
+   "trap_ro": "Verificarea doar a schimbării de semn, fără a folosi monotonia pentru a arăta unicitatea.",
+   "barem_ro": "2p: semnul lui $f'$ dă $f(x)\\leq f(0)=-\\ln5<0$ pe $(-\\infty,9]$; 3p: $f$ strict crescătoare pe $(9,+\\infty)$ cu $\\lim_{x\\to+\\infty}f(x)=+\\infty$, deci ecuația are soluție unică"
+  },
+  "III.2a": {
+   "solution_ro": "Deoarece $(x^3+8)f(x)=4x$, integrala este $\\int_0^2 4x\\,dx=\\left.2x^2\\right|_0^2=8-0=8$.",
+   "trap_ro": "Folosirea lui $4x^2$ ca primitivă în loc de $2x^2$ pentru $\\int_0^2 4x\\,dx$.",
+   "barem_ro": "3p: $\\int_0^2 4x\\,dx=\\left.2x^2\\right|_0^2$; 2p: $=8-0=8$"
+  },
+  "III.2b": {
+   "solution_ro": "Avem $xf(x)=\\frac{4x^2}{x^3+8}=\\frac{4}{3}\\cdot\\frac{(x^3+8)'}{x^3+8}$. Deci $\\int_1^4xf(x)\\,dx=\\left.\\frac{4}{3}\\ln(x^3+8)\\right|_1^4=\\frac{4}{3}\\left(\\ln72-\\ln9\\right)=\\frac{4}{3}\\ln8=4\\ln2$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{3}$ din derivata lui $x^3+8$, ceea ce dă $4\\ln8$ în loc de $4\\ln2$.",
+   "barem_ro": "3p: $\\int_1^4\\frac{4x^2}{x^3+8}\\,dx=\\frac{4}{3}\\left.\\ln(x^3+8)\\right|_1^4$; 2p: $=\\frac{4}{3}\\ln8=4\\ln2$"
+  },
+  "III.2c": {
+   "solution_ro": "Limita are forma $\\frac{0}{0}$. Prin regula lui l'Hospital, ea este egală cu $\\lim_{x\\to0}\\frac{x\\cdot f(x)}{3x^2}=\\lim_{x\\to0}\\frac{f(x)}{3x}=\\lim_{x\\to0}\\frac{4}{3(x^3+8)}=\\frac{4}{24}=\\frac{1}{6}$.",
+   "trap_ro": "Derivarea numărătorului ca $f(x)$ în loc de $x\\cdot f(x)$, sau aplicarea regulii lui l'Hospital fără a verifica dacă limita este $\\frac{0}{0}$.",
+   "barem_ro": "3p: l'Hospital dă $\\lim_{x\\to0}\\frac{x\\cdot f(x)}{3x^2}$; 2p: $=\\lim_{x\\to0}\\frac{4}{3(x^3+8)}=\\frac{1}{6}$"
+  }
+ }
+}

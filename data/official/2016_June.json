@@ -1,0 +1,222 @@
+{
+ "paper": "2016 June",
+ "no_barem": false,
+ "notes": "Varianta 8, Proba E. c) M_mate-info, 2016 (sesiunea iunie). Barem read in full (2 pages). No conflicts found; II.1c answer a=2016 verified by telescoping the product.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $\\left(\\sqrt{2}-3\\right)^2+\\left(\\sqrt{2}+3\\right)^2=22$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\left(\\sqrt2-3\\right)^2=2-6\\sqrt2+9=11-6\\sqrt2$ and $\\left(\\sqrt2+3\\right)^2=11+6\\sqrt2$. Adding gives $22$.",
+   "barem": "2p: (√2-3)^2=11-6√2; 3p: sum equals 22",
+   "trap": "Dropping the cross term $\\pm6\\sqrt2$ or mis-expanding $(\\sqrt2\\pm3)^2$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Calculați produsul $f(-1)f(0)f(1)$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+2$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$f(-1)=0$, so the product $f(-1)f(0)f(1)$ is $0$ regardless of the other values.",
+   "barem": "3p: f(-1)=0; 2p: f(-1)f(0)f(1)=0",
+   "trap": "Computing $f(0)=2$ and $f(1)=4$ and stopping, without seeing that $f(-1)=0$ kills the product."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(x^2-6x+6\\right)=\\log_3 1$.",
+   "kind": "answer",
+   "answer": "S=\\{1,5\\}",
+   "accepted": [
+    "1,5"
+   ],
+   "solution": "Since $\\log_3 1=0$ and the logarithm is injective, $x^2-6x+6=1$, i.e. $x^2-6x+5=0$. So $x=1$ or $x=5$, and both give a positive argument.",
+   "barem": "2p: x^2-6x+6=1 <=> x^2-6x+5=0; 3p: x=1 or x=5, verified",
+   "trap": "Forgetting the domain condition or solving $x^2-6x+6=0$ instead of $=1$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale pare, de trei cifre distincte, se pot forma cu cifrele $5$, $7$, $8$ și $9$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "The number is even, so its units digit must be $8$. The tens and hundreds digits are chosen from $\\{5,7,9\\}$ with distinct digits: $3\\cdot2=6$ ways.",
+   "barem": "2p: units digit 8; 3p: 3·2·1=6 numbers",
+   "trap": "Allowing an even digit other than $8$ in the units position, which is not possible from the given digits."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$ și $B(1,2)$. Determinați ecuația dreptei $d$ care trece prin punctul $O$ și este paralelă cu dreapta $AB$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x"
+   ],
+   "solution": "The slope of $AB$ is $\\frac{2-0}{1-(-1)}=1$. A line through $O(0,0)$ with slope $1$ is $y=x$.",
+   "barem": "3p: m_AB=1 and m_d=m_AB=1; 2p: d: y=x",
+   "trap": "Using $A$ instead of $O$ as the point through which $d$ passes."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin\\left(\\frac{3\\pi}{2}+x\\right)-\\sin\\left(\\frac{3\\pi}{2}-x\\right)=0$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Both terms equal $-\\cos x$: $\\sin\\left(\\frac{3\\pi}{2}+x\\right)=-\\cos x$ and $\\sin\\left(\\frac{3\\pi}{2}-x\\right)=-\\cos x$. Hence the difference is $-\\cos x-(-\\cos x)=0$ for every real $x$.",
+   "barem": "3p: sin(3π/2-x)=sin(π-(3π/2+x))=sin(3π/2+x); 2p: difference equals 0",
+   "trap": "Sign errors in the reduction formulas with $\\frac{3\\pi}{2}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x^2+x \\\\ 0 & 1 & 2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 1 & 2 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ is upper triangular, so its determinant is the product of the diagonal entries, $1\\cdot1\\cdot1=1$.",
+   "barem": "2p: det A(1) written with the entries; 3p: =1+0+0-0-0-0=1",
+   "trap": "Making a sign or arithmetic error by not noticing that the matrix is triangular."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x^2+x \\\\ 0 & 1 & 2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că $A(x)A(y)=A(x+y)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiply the matrices: the $(1,2)$ entry is $x+y$, the $(1,3)$ entry is $y^2+y+2xy+x^2+x=(x+y)^2+(x+y)$, and the $(2,3)$ entry is $2y+2x$. These are exactly the entries of $A(x+y)$.",
+   "barem": "3p: product of the matrices computed with entries y+x, y^2+y+2xy+x^2+x, 2y+2x; 2p: equals A(x+y)",
+   "trap": "Expanding $(x+y)^2$ wrongly in the $(1,3)$ entry."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x^2+x \\\\ 0 & 1 & 2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul real $a$, $a\\neq-1$, știind că $A\\left(\\frac{1}{1\\cdot2}\\right)A\\left(\\frac{1}{2\\cdot3}\\right)\\cdot\\ldots\\cdot A\\left(\\frac{1}{2016\\cdot2017}\\right)=A\\left(\\frac{a}{a+1}\\right)$.",
+   "kind": "answer",
+   "answer": "a=2016",
+   "accepted": [
+    "2016"
+   ],
+   "solution": "By part b the product equals $A(s)$ with $s=\\sum_{k=1}^{2016}\\frac{1}{k(k+1)}$. The sum telescopes to $1-\\frac{1}{2017}=\\frac{2016}{2017}$. So $\\frac{a}{a+1}=\\frac{2016}{2017}$, which gives $a=2016$.",
+   "barem": "3p: product = A(sum of 1/(k(k+1))) telescoped to A(2016/2017); 2p: A(2016/2017)=A(a/(a+1)) <=> a=2016",
+   "trap": "Ending the telescoping sum at $\\frac{1}{2016}$ or $\\frac{2017}{2016}$ instead of $\\frac{2016}{2017}$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+mX^2+2$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$, știind că $f(1)=0$.",
+   "kind": "answer",
+   "answer": "m=-3",
+   "accepted": [
+    "-3"
+   ],
+   "solution": "$f(1)=1^4+m\\cdot1^2+2=3+m=0$, so $m=-3$.",
+   "barem": "2p: f(1)=0 <=> 1^4+m·1^2+2=0; 3p: m=-3",
+   "trap": "Arithmetic slip writing $1+m+2=0$ and getting $m=-3$ by luck, or $m=3$ from a sign error."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+mX^2+2$, unde $m$ este număr real.",
+   "statement": "Demonstrați că $x_1^2+x_2^2+x_3^2+x_4^2+2\\left(x_1x_2+x_1x_3+x_1x_4+x_2x_3+x_2x_4+x_3x_4\\right)=0$, pentru orice număr real $m$, unde $x_1$, $x_2$, $x_3$ și $x_4$ sunt rădăcinile polinomului $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The expression equals $(x_1+x_2+x_3+x_4)^2$. Since $f=X^4+mX^2+2$ has no $X^3$ term, Viète gives $x_1+x_2+x_3+x_4=0$. Hence the expression is $0$ for every real $m$.",
+   "barem": "2p: x1+x2+x3+x4=0; 3p: the expression equals (x1+x2+x3+x4)^2=0",
+   "trap": "Trying to compute the roots explicitly instead of using the zero $X^3$ coefficient in Viète."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+mX^2+2$, unde $m$ este număr real.",
+   "statement": "Pentru $m=3$, descompuneți polinomul $f$ în factori ireductibili în $\\mathbb{R}[X]$.",
+   "kind": "answer",
+   "answer": "f=(X^2+1)(X^2+2)",
+   "accepted": [
+    "(X^2+1)(X^2+2)",
+    "(X^2+2)(X^2+1)"
+   ],
+   "solution": "For $m=3$, $f=X^4+3X^2+2$. Factor by grouping: $X^4+3X^2+2=(X^2+1)(X^2+2)$. Both $X^2+1$ and $X^2+2$ have real coefficients, degree $2$, and no real roots, so they are irreducible in $\\mathbb{R}[X]$.",
+   "barem": "3p: f=(X^2+1)(X^2+2); 2p: both factors have real coefficients, degree 2 and no real roots, hence irreducible",
+   "trap": "Stopping at the factorisation without justifying that each factor is irreducible over $\\mathbb{R}$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{\\sqrt{x^2+1}}$.",
+   "statement": "Arătați că $f'(x)=\\frac{1}{\\left(x^2+1\\right)\\sqrt{x^2+1}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the quotient rule, $f'(x)=\\frac{\\sqrt{x^2+1}-x\\cdot\\frac{2x}{2\\sqrt{x^2+1}}}{x^2+1}=\\frac{x^2+1-x^2}{(x^2+1)\\sqrt{x^2+1}}=\\frac{1}{(x^2+1)\\sqrt{x^2+1}}$.",
+   "barem": "3p: quotient rule with the derivative of sqrt(x^2+1) written out; 2p: simplification to 1/((x^2+1)sqrt(x^2+1))",
+   "trap": "Forgetting the factor $2x$ from differentiating $\\sqrt{x^2+1}$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{\\sqrt{x^2+1}}$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=x",
+   "accepted": [
+    "y=x"
+   ],
+   "solution": "$f(0)=0$ and $f'(0)=\\frac{1}{1\\cdot1}=1$. The tangent is $y-0=1\\cdot(x-0)$, so $y=x$.",
+   "barem": "2p: f(0)=0, f'(0)=1; 3p: y=x",
+   "trap": "Using $f'(0)=0$ because $f(0)=0$, or the wrong point."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{\\sqrt{x^2+1}}$.",
+   "statement": "Demonstrați că, pentru orice număr real $a$, $a\\in(-1,1)$, ecuația $f(x)=a$ are soluție unică.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From part a, $f'(x)>0$ for all real $x$, so $f$ is strictly increasing on $\\mathbb{R}$. Also $\\lim_{x\\to-\\infty}f(x)=-1$ and $\\lim_{x\\to+\\infty}f(x)=1$. Since $f$ is continuous and strictly increasing, it takes every value in $(-1,1)$ exactly once, so $f(x)=a$ has a unique solution.",
+   "barem": "2p: f'(x)>0 so f strictly increasing; 3p: limits -1 and 1 at ∓∞, continuity, so for a in (-1,1) the equation has a unique solution",
+   "trap": "Proving only existence with the intermediate value theorem and forgetting monotonicity for uniqueness."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x(x-1)$.",
+   "statement": "Arătați că $\\int_0^2 f(x)e^{-x}\\,dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)e^{-x}=(x-1)e^xe^{-x}=x-1$. So $\\int_0^2(x-1)\\,dx=\\left.\\left(\\frac{x^2}{2}-x\\right)\\right|_0^2=2-2=0$.",
+   "barem": "3p: integrand simplifies to x-1, primitive x^2/2-x evaluated at [0,2]; 2p: =4/2-2=0",
+   "trap": "Not cancelling $e^x e^{-x}$ and trying to integrate a product directly."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x(x-1)$.",
+   "statement": "Demonstrați că suprafața plană delimitată de graficul funcției $f$, axa $Ox$ și dreptele de ecuații $x=1$ și $x=2$ are aria egală cu $e$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "On $[1,2]$ we have $f(x)=e^x(x-1)\\ge0$, so the area is $\\int_1^2 e^x(x-1)\\,dx$. Integrate by parts: $\\left.(x-2)e^x\\right|_1^2=0-(-1)e=e$.",
+   "barem": "3p: A=∫_1^2 |f(x)|dx=∫_1^2(x-1)e^x dx=(x-2)e^x|_1^2; 2p: =0-(-1)e=e",
+   "trap": "Forgetting the absolute value; here $f$ is nonnegative on $[1,2]$, so no splitting is needed."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x(x-1)$.",
+   "statement": "Demonstrați că $\\lim_{n\\to+\\infty}\\int_{-n}^{1}\\left(f(x)+e^x\\right)dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)+e^x=xe^x$, and $\\int_{-n}^1 xe^x\\,dx=\\left.(x-1)e^x\\right|_{-n}^1=-(-n-1)e^{-n}=(n+1)e^{-n}$. Since $\\lim_{n\\to\\infty}\\frac{n+1}{e^n}=0$, the limit is $0$.",
+   "barem": "3p: ∫_{-n}^1 xe^x dx=(x-1)e^x|_{-n}^1=(n+1)e^{-n}; 2p: lim (n+1)/e^n=0",
+   "trap": "Sign error at the lower limit $x=-n$ in the evaluation of $(x-1)e^x$."
+  }
+ }
+}

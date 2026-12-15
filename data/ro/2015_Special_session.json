@@ -1,0 +1,95 @@
+{
+ "paper": "2015 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Adunăm cele două numere: $z_1+z_2=(2+3i)+(1-3i)=3+0i$. Părțile imaginare se reduc, deci suma este $3$, care este un număr real.",
+   "trap_ro": "Uitarea de a arăta că partea imaginară este zero și oprirea la calculul sumei fără a concluziona că numărul este real.",
+   "barem_ro": "3p: z_1+z_2=3; 2p: concluzia că numărul este real"
+  },
+  "I.2": {
+   "solution_ro": "Calculăm $g(1)=3\\cdot 1=3$. Apoi $(f\\circ g)(1)=f(g(1))=f(3)=3-1=2$.",
+   "trap_ro": "Calcularea în schimb a lui $(g\\circ f)(1)$, care dă $g(0)=0$.",
+   "barem_ro": "2p: g(1)=3; 3p: (f∘g)(1)=f(3)=2"
+  },
+  "I.3": {
+   "solution_ro": "Rescriem ecuația ca $4^x=64=4^3$. Deoarece $4^x$ este injectivă, $x=3$.",
+   "trap_ro": "Scrierea $x=16$ prin împărțirea exponentului sau logaritmarea greșită, care pierde relația cu baza $4$.",
+   "barem_ro": "2p: 4^x=4^3; 3p: x=3"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere naturale de două cifre ($10$ până la $99$), deci $90$ de cazuri posibile. Multiplii de două cifre ai lui $7$ sunt $14,21,\\ldots,98$, adică $13$ numere. Deci $p=\\frac{13}{90}$.",
+   "trap_ro": "Numărarea de la $1$ la $99$ sau de la $0$, ceea ce dă un total greșit de cazuri; de asemenea, omiterea lui $14$ sau $98$ la numărarea multiplilor lui $7$.",
+   "barem_ro": "1p: 90 de cazuri posibile; 2p: 13 cazuri favorabile; 2p: p=13/90"
+  },
+  "I.5": {
+   "solution_ro": "O dreaptă paralelă cu $d$ are panta $4$. Prin $A(2,0)$: $y-0=4(x-2)$, deci $y=4x-8$.",
+   "trap_ro": "Folosirea ordonatei la origine $1$ a lui $d$ în loc de trecerea prin $A$, sau o greșeală de semn la înlocuirea lui $x=2$.",
+   "barem_ro": "2p: panta dreptei paralele este 4; 3p: ecuația y=4x-8"
+  },
+  "I.6": {
+   "solution_ro": "Folosim $\\cos(\\pi-x)=-\\cos x$ pentru a obține $\\sin(\\pi-x)\\sin x-\\cos(\\pi-x)\\cos x=\\sin x\\sin x+\\cos x\\cos x=\\sin^2x+\\cos^2x$. Prin urmare expresia este egală cu $1$ pentru orice număr real $x$.",
+   "trap_ro": "Greșeli de semn în formulele de reducere pentru $\\cos(\\pi-x)$ sau $\\sin(\\pi-x)$.",
+   "barem_ro": "3p: sin(π-x)sin x - cos(π-x)cos x = -cos(π-x+x) = -cos π; 2p: = -cos π = 1"
+  },
+  "II.1a": {
+   "solution_ro": "Dezvoltăm determinantul cu regula lui Sarrus: $\\det A=1\\cdot1\\cdot1+0\\cdot0\\cdot1+1\\cdot0\\cdot0-1\\cdot1\\cdot1-0\\cdot0\\cdot1-1\\cdot0\\cdot0=1-1=0$.",
+   "trap_ro": "Greșeală de semn la termenul $-a_{13}a_{22}a_{31}$, care este $-1$ aici.",
+   "barem_ro": "2p: determinantul scris cu elementele matricei; 3p: =1+0+0-1-0-0=0"
+  },
+  "II.1b": {
+   "solution_ro": "Calculăm $A\\cdot B(x)=\\begin{pmatrix} 0 & 2x & 0 \\\\ x & 0 & x \\\\ 0 & 2x & 0 \\end{pmatrix}$ și $B(x)\\cdot A=\\begin{pmatrix} 0 & x & 0 \\\\ 2x & 0 & 2x \\\\ 0 & x & 0 \\end{pmatrix}$. Suma lor este $\\begin{pmatrix} 0 & 3x & 0 \\\\ 3x & 0 & 3x \\\\ 0 & 3x & 0 \\end{pmatrix}=3B(x)$.",
+   "trap_ro": "Greșeli aritmetice în produse, mai ales pe linia din mijloc.",
+   "barem_ro": "2p: A·B(x) și B(x)·A calculate; 3p: suma este egală cu 3B(x)"
+  },
+  "II.1c": {
+   "solution_ro": "Calculăm $B(x)^3=\\begin{pmatrix} 0 & 2x^3 & 0 \\\\ 2x^3 & 0 & 2x^3 \\\\ 0 & 2x^3 & 0 \\end{pmatrix}$, iar $B(x^2+x-2)$ are elementele $x^2+x-2$ pe aceleași poziții. Egalând elementele obținem $2x^3=x^2+x-2$, adică $(x+1)(2x^2-3x+2)=0$. Trinomul are discriminantul negativ, deci $x=-1$.",
+   "trap_ro": "Neobservarea faptului că factorul de gradul al doilea $2x^2-3x+2$ nu are rădăcini reale, deci doar $x=-1$ rămâne.",
+   "barem_ro": "3p: B(x)B(x)B(x) și B(x^2+x-2) scrise ca matrice; 2p: 2x^3=x^2+x-2 <=> x=-1"
+  },
+  "II.2a": {
+   "solution_ro": "Substituim $X=0$: $f(0)=0^3-2\\cdot0^2+2\\cdot0+m=m$.",
+   "trap_ro": "Uitarea că termenul liber este $m$ și scrierea $f(0)=0$.",
+   "barem_ro": "3p: f(0)=0^3-2·0^2+2·0+m; 2p: f(0)=m"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $m=-1$, relațiile lui Viète dau $x_1+x_2+x_3=2$, $x_1x_2+x_1x_3+x_2x_3=2$ și $x_1x_2x_3=1$. Apoi $\\frac{1}{x_1}+\\frac{1}{x_2}+\\frac{1}{x_3}=\\frac{x_1x_2+x_1x_3+x_2x_3}{x_1x_2x_3}=2$. Produsul este $2\\cdot 2=4$.",
+   "trap_ro": "Folosirea unui semn greșit pentru $m$ în relațiile lui Viète, de exemplu $x_1x_2x_3=-1$.",
+   "barem_ro": "3p: relațiile lui Viète x1+x2+x3=2, x1x2+x1x3+x2x3=2, x1x2x3=1; 2p: produsul se simplifică la 2·2/1=4"
+  },
+  "II.2c": {
+   "solution_ro": "Presupunem că toate rădăcinile sunt reale, cu $m=-1$ din partea b. Atunci $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2(x_1x_2+x_1x_3+x_2x_3)=2^2-2\\cdot2=0$. Aceasta forțează $x_1=x_2=x_3=0$, ceea ce contrazice $x_1+x_2+x_3=2$.",
+   "trap_ro": "Lucrul cu $m$ general în loc de sumele specifice ale rădăcinilor; demonstrația pornește de la relațiile lui Viète ale polinomului.",
+   "barem_ro": "2p: suma pătratelor rădăcinilor este egală cu 0; 3p: x1=x2=x3=0 contrazice x1+x2+x3=2"
+  },
+  "III.1a": {
+   "solution_ro": "Aplicăm regula câtului: $f'(x)=\\frac{(2x-1)(x^2+x+1)-(2x+1)(x^2-x+1)}{(x^2+x+1)^2}$. Dezvoltând numărătorul obținem $2x^2-2$, care se factorizează ca $2(x-1)(x+1)$.",
+   "trap_ro": "Dezvoltarea greșită a numărătorului, cu pierderea termenului constant $-2$.",
+   "barem_ro": "3p: regula câtului cu numărătorul scris explicit; 2p: simplificarea la 2(x-1)(x+1)/(x^2+x+1)^2"
+  },
+  "III.1b": {
+   "solution_ro": "Avem $f(0)=1$ și $f'(0)=\\frac{2(0-1)(0+1)}{1}=-2$. Tangenta este $y-f(0)=f'(0)(x-0)$, deci $y=-2x+1$.",
+   "trap_ro": "Folosirea lui $f'(0)=+2$ dintr-o greșeală de semn la punctul a), sau uitarea punctului $(0,1)$.",
+   "barem_ro": "2p: f(0)=1, f'(0)=-2; 3p: tangenta y=-2x+1"
+  },
+  "III.1c": {
+   "solution_ro": "Scriem $f(x)=1-\\frac{2x}{x^2+x+1}$. Atunci $\\left(f(x)\\right)^x=\\left(1-\\frac{2x}{x^2+x+1}\\right)^x$, iar exponentul $x\\cdot\\frac{-2x}{x^2+x+1}$ tinde către $-2$. Deci limita este $e^{-2}$.",
+   "trap_ro": "Eliminarea exponentului $x$ și concluzia că limita este $1$.",
+   "barem_ro": "2p: rescriere ca (1-2x/(x^2+x+1))^x; 3p: limita exp(-2x^2/(x^2+x+1)) = e^{-2}"
+  },
+  "III.2a": {
+   "solution_ro": "Deoarece $f(x)+2x=e^x$, integrala este $\\int_0^1 e^x\\,dx=\\left.e^x\\right|_0^1=e-1$.",
+   "trap_ro": "Integrarea separată a lui $f(x)$ și a lui $2x$, cu o greșeală de semn la partea $-2x$.",
+   "barem_ro": "2p: integrandul se simplifică la e^x; 3p: e^x|_0^1=e-1"
+  },
+  "III.2b": {
+   "solution_ro": "Primitiva generală este $F(x)=e^x-x^2+c$. Din $F(1)=e-1+c=e-3$ rezultă $c=-2$, deci $F(x)=e^x-x^2-2$.",
+   "trap_ro": "Uitarea constantei $c$ sau rezolvarea greșită a lui $F(1)=e-3$ dintr-o greșeală aritmetică.",
+   "barem_ro": "2p: F(x)=e^x-x^2+c; 3p: F(1)=e-3 dă c=-2, F(x)=e^x-x^2-2"
+  },
+  "III.2c": {
+   "solution_ro": "Volumul este $V=\\pi\\int_0^1 g^2(x)\\,dx=\\pi\\int_0^1\\left(e^{2x}-4xe^x+4x^2\\right)dx$. Integrăm termen cu termen: $\\int_0^1 e^{2x}dx=\\frac{e^2-1}{2}$, $\\int_0^1 xe^x dx=1$, $\\int_0^1 4x^2dx=\\frac{4}{3}$. Totalul este $\\pi\\left(\\frac{e^2-1}{2}-4+\\frac{4}{3}\\right)=\\frac{\\pi}{6}(3e^2-19)$.",
+   "trap_ro": "Uitarea ridicării lui $g$ la pătrat sau tratarea greșită a termenului dublu $-4xe^x$ din dezvoltare.",
+   "barem_ro": "2p: V=π∫(e^{2x}-4xe^x+4x^2)dx; 3p: primitiva evaluată pe [0,1] dă π(3e^2-19)/6"
+  }
+ }
+}

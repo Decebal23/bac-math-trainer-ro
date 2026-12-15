@@ -1,0 +1,95 @@
+{
+ "paper": "2025 Simulation",
+ "items": {
+  "I.1": {
+   "solution_ro": "Rația este $q=\\frac{b_4}{b_3}=2$. Atunci $b_1=\\frac{b_3}{q^2}=\\frac{40}{4}=10$.",
+   "trap_ro": "Folosirea lui $b_1=\\frac{b_3}{q}$ în loc de $\\frac{b_3}{q^2}$.",
+   "barem_ro": "2p: $q=\\frac{b_4}{b_3}=2$; 3p: $b_1=\\frac{b_3}{q^2}=\\frac{40}{4}=10$"
+  },
+  "I.2": {
+   "solution_ro": "Două rădăcini reale distincte cer ca discriminantul să fie pozitiv: $\\Delta=4-4m>0$, deci $m<1$.",
+   "trap_ro": "Folosirea lui $\\Delta\\ge0$ (include rădăcina dublă $m=1$) sau uitarea factorului $4$ din $4-4m$.",
+   "barem_ro": "3p: $f(x)=0$ are două soluții reale distincte, deci $4-4m>0$; 2p: $m\\in(-\\infty,1)$"
+  },
+  "I.3": {
+   "solution_ro": "$3^{x+1}=3\\cdot3^x$, deci $3^x+6\\cdot3^x=63$, adică $7\\cdot3^x=63$, $3^x=9$, deci $x=2$.",
+   "trap_ro": "Scrierea lui $2\\cdot3^{x+1}=2\\cdot3^x$ în loc de $6\\cdot3^x$.",
+   "barem_ro": "3p: $3^x+6\\cdot3^x=63$, deci $3^x=9$; 2p: $x=2$"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere de două cifre. $n^2$ are trei cifre dacă și numai dacă $10^2\\le n^2\\le 31^2$ (deoarece $32^2=1024$), adică $n\\in\\{10,\\dots,31\\}$: $22$ de cazuri favorabile. Deci $p=\\frac{22}{90}=\\frac{11}{45}$.",
+   "trap_ro": "Numărarea a 21 sau 23 de valori ale lui $n$, de exemplu prin tratarea greșită a limitei $31^2=961$ sau $32^2=1024$.",
+   "barem_ro": "2p: 90 cazuri posibile; 3p: $10^2\\le n^2\\le 31^2$, deci 22 cazuri favorabile, $p=\\frac{22}{90}=\\frac{11}{45}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AB}=(6,2)$, deci $\\overrightarrow{CB}=\\overrightarrow{AB}-\\overrightarrow{AC}=\\frac{1}{2}\\overrightarrow{AB}=(3,1)$. Deoarece $\\overrightarrow{OD}=\\overrightarrow{CB}$, $D$ are coordonatele $(3,1)$.",
+   "trap_ro": "Scrierea lui $\\overrightarrow{CB}=2\\overrightarrow{AB}$ sau confundarea vectorului $\\overrightarrow{OD}$ cu punctul $C$.",
+   "barem_ro": "3p: $\\overrightarrow{CB}=\\frac{1}{2}\\overrightarrow{AB}$ și $\\overrightarrow{AB}=6\\vec{i}+2\\vec{j}$; 2p: $\\overrightarrow{OD}=3\\vec{i}+\\vec{j}$, deci $D(3,1)$"
+  },
+  "I.6": {
+   "solution_ro": "În triunghiul dreptunghic $ABD$, $BD=\\sqrt{10^2-8^2}=6$. Fie $DC=x$, deci $AC=\\sqrt{64+x^2}$. Distanța de la $D$ la $AC$ este $\\frac{AD\\cdot DC}{AC}=\\frac{8x}{\\sqrt{64+x^2}}=4\\sqrt{2}$, de unde $x=8$. Atunci $BC=6+8=14$ și $\\mathcal{A}_{ABC}=\\frac{BC\\cdot AD}{2}=\\frac{14\\cdot8}{2}=56$.",
+   "trap_ro": "Calcularea greșită a lui $DC$ din condiția de distanță (erori la ridicarea la pătrat) sau uitarea faptului că $D$ se află între $B$ și $C$, deci $BC=BD+DC$.",
+   "barem_ro": "3p: $DC=8$, $BD=6$, $BC=14$; 2p: $\\mathcal{A}_{ABC}=\\frac{BC\\cdot AD}{2}=\\frac{14\\cdot8}{2}=56$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 0 & 1 & 0 \\\\ 3 & 1 & -2 \\\\ 1 & -3 & 0 \\end{pmatrix}$. Dezvoltând după prima linie: $\\det A(0)=-1\\cdot\\left(3\\cdot0-(-2)\\cdot1\\right)=-2$.",
+   "trap_ro": "Greșeală de semn la dezvoltarea după complemenți algebrici pentru elementul $1$ din poziția $(1,2)$.",
+   "barem_ro": "2p: $\\det A(0)=\\begin{vmatrix} 0 & 1 & 0 \\\\ 3 & 1 & -2 \\\\ 1 & -3 & 0 \\end{vmatrix}$; 3p: $=0-2+0-0-0-0=-2$"
+  },
+  "II.1b": {
+   "solution_ro": "$\\det A(a)=a^2+a-2=(a-1)(a+2)$. Sistemul (Cramer) are soluție unică dacă și numai dacă $\\det A(a)\\neq0$, adică $a\\in\\mathbb{R}\\setminus\\{-2,1\\}$.",
+   "trap_ro": "Includerea lui $a=1$ sau $a=-2$ în răspuns sau greșeli la calculul lui $\\det A(a)$ (verificați dezvoltarea).",
+   "barem_ro": "2p: $\\det A(a)=a^2+a-2$; 3p: $\\det A(a)=0\\Leftrightarrow a=-2$ sau $a=1$, deci $a\\in\\mathbb{R}\\setminus\\{-2,1\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=1$, soluția generală este $(\\alpha,\\alpha+1,2\\alpha)$, $\\alpha\\in\\mathbb{C}$. Scriem $(x_1,y_1,z_1)=(\\alpha_1,\\alpha_1+1,2\\alpha_1)$ și $(x_2,y_2,z_2)=(\\alpha_2,\\alpha_2+1,2\\alpha_2)$. Condițiile $y_1=x_2$ și $z_1=y_2$ dau $\\alpha_1+1=\\alpha_2$ și $2\\alpha_1=\\alpha_2+1$, deci $\\alpha_1=2$, $\\alpha_2=3$. Soluțiile sunt $(2,3,4)$ și $(3,4,6)$.",
+   "trap_ro": "Rezolvarea condițiilor $y_1=x_2$, $z_1=y_2$ cu o parametrizare greșită sau inversarea rolurilor celor două soluții.",
+   "barem_ro": "2p: soluțiile $(\\alpha,\\alpha+1,2\\alpha)$, $\\alpha\\in\\mathbb{C}$, și $\\alpha_1+1=\\alpha_2$, $2\\alpha_1=\\alpha_2+1$; 3p: $\\alpha_1=2$, $\\alpha_2=3$, soluțiile $(2,3,4)$ și $(3,4,6)$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*4=\\sqrt{4}+\\frac{1}{\\sqrt{4}}+\\frac{1+4}{2}-2=2+\\frac{1}{2}+\\frac{5}{2}-2=3$.",
+   "trap_ro": "Greșeală de calcul la $\\frac{1}{2}+\\frac{5}{2}$ sau citirea greșită a lui $\\frac{x+y}{2}$.",
+   "barem_ro": "3p: $1*4=\\sqrt{1\\cdot4}+\\frac{1}{\\sqrt{1\\cdot4}}+\\frac{1+4}{2}-2$; 2p: $=2+\\frac12+\\frac52-2=3$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*x=2x+\\frac{1}{x}-2=\\frac{2x^2-2x+1}{x}$. Egalând cu $1$: $2x^2-2x+1=x$, deci $2x^2-3x+1=0$, de unde $x=1$ sau $x=\\frac{1}{2}$, ambele în $M$.",
+   "trap_ro": "Scrierea greșită a lui $x*x$ ca $2x-2+\\frac{1}{x}$ cu semn greșit la $-2$.",
+   "barem_ro": "2p: $x*x=\\frac{2x^2-2x+1}{x}$; 3p: $\\frac{2x^2-2x+1}{x}=1$, deci $2x^2-3x+1=0$, de unde $x=\\frac{1}{2}$ sau $x=1$"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru $x,y\\ge1$: $x*y=\\frac{(\\sqrt{xy}-1)^2}{\\sqrt{xy}}+\\frac{x+y}{2}$. Primul termen este $\\ge0$ și $\\frac{x+y}{2}\\ge1$, deci $x*y\\ge1$. Prin urmare $x*y\\in[1,+\\infty)$, iar $[1,+\\infty)$ este parte stabilă a lui $M$.",
+   "trap_ro": "Verificarea doar a faptului că $xy\\ge1$ și uitarea arătării că $x*y\\ge1$ din termenul sumă.",
+   "barem_ro": "3p: $x*y=\\frac{(\\sqrt{xy}-1)^2}{\\sqrt{xy}}+\\frac{x+y}{2}\\ge\\frac{x+y}{2}$, pentru orice $x,y\\in M$; 2p: pentru $x,y\\in[1,+\\infty)$, $\\frac{x+y}{2}\\ge1$, deci $x*y\\in[1,+\\infty)$"
+  },
+  "III.1a": {
+   "solution_ro": "$\\left(\\frac{2x-2}{x+2}\\right)'=\\frac{6}{(x+2)^2}$ și $\\left(\\ln(x+2)-\\ln x\\right)'=\\frac{1}{x+2}-\\frac{1}{x}=-\\frac{2}{x(x+2)}$. Deci $f'(x)=\\frac{6}{(x+2)^2}-\\frac{2}{x(x+2)}=\\frac{6x-2(x+2)}{x(x+2)^2}=\\frac{4(x-1)}{x(x+2)^2}$.",
+   "trap_ro": "Greșeală de semn la derivata lui $\\ln\\frac{x+2}{x}$, care este $-\\frac{2}{x(x+2)}$.",
+   "barem_ro": "3p: $f'(x)=\\frac{2(x+2)-(2x-2)}{(x+2)^2}+\\frac{x}{x+2}\\cdot\\frac{x-(x+2)}{x^2}$; 2p: $=\\frac{6}{(x+2)^2}-\\frac{2}{x(x+2)}=\\frac{4(x-1)}{x(x+2)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}\\frac{2x-2}{x+2}=2$ și $\\lim_{x\\to+\\infty}\\ln\\frac{x+2}{x}=\\ln1=0$, deci $\\lim_{x\\to+\\infty}f(x)=2$ și asimptota este $y=2$.",
+   "trap_ro": "Uitarea faptului că $\\ln\\frac{x+2}{x}\\to0$ și scrierea limitei ca $\\ln 2$ sau $2\\ln$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=2+0=2$; 2p: dreapta $y=2$ este asimptotă orizontală spre $+\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=0$ dacă și numai dacă $x=1$. $f$ descrește pe $(0,1]$ de la $+\\infty$ la $f(1)=\\ln3$ și crește pe $[1,+\\infty)$ de la $\\ln3$ spre $2$ (nu este atinsă). Deci imaginea este $[\\ln3,+\\infty)$. Deoarece $1<\\ln3<2$, ecuația $f(x)=n$ nu are soluții exact pentru $n=0$ și $n=1$.",
+   "trap_ro": "Uitarea faptului că $f$ ia valori $\\ge\\ln 3$ sau includerea lui $n=2$ (limita $2$ nu este atinsă).",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=1$, monotonia pe $(0,1]$ și $[1,+\\infty)$; 3p: $\\lim_{x\\to0}f(x)=+\\infty$, $f(1)=\\ln3$, $1<\\ln3<2$, deci $n=0$ sau $n=1$"
+  },
+  "III.2a": {
+   "solution_ro": "$(2x^2+1)f(x)=x^2$, deci $\\int_{-1}^{2}x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_{-1}^{2}=\\frac{8}{3}-\\left(-\\frac{1}{3}\\right)=3$.",
+   "trap_ro": "Greșeală de semn la limita inferioară $x=-1$, deoarece $(-1)^3=-1$.",
+   "barem_ro": "3p: $\\int_{-1}^{2}x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_{-1}^{2}$; 2p: $=\\frac{8}{3}-\\left(-\\frac{1}{3}\\right)=3$"
+  },
+  "III.2b": {
+   "solution_ro": "Pentru $x\\in[0,2]$, $\\sqrt{f(x)}=\\frac{x}{\\sqrt{2x^2+1}}$. Deoarece $\\frac{x}{\\sqrt{2x^2+1}}=\\frac{1}{2}\\cdot\\frac{(2x^2+1)'}{\\sqrt{2x^2+1}}$, integrala este $\\left.\\frac{1}{2}\\sqrt{2x^2+1}\\right|_0^2=\\frac{3}{2}-\\frac{1}{2}=1$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ care provine din derivata lui $2x^2+1$.",
+   "barem_ro": "3p: $\\int_0^2\\frac{x}{\\sqrt{2x^2+1}}\\,dx=\\frac{1}{2}\\int_0^2\\frac{(2x^2+1)'}{\\sqrt{2x^2+1}}\\,dx=\\left.\\frac{1}{2}\\sqrt{2x^2+1}\\right|_0^2$; 2p: $=\\frac{3}{2}-\\frac{1}{2}=1$"
+  },
+  "III.2c": {
+   "solution_ro": "$f(\\sqrt{e^x})=\\frac{e^x}{2e^x+1}$, deci $\\frac{1}{f(\\sqrt{e^x})}=2+e^{-x}$ și $I_n=\\int_0^1x^n(2+e^{-x})\\,dx$. Apoi $(n+1)I_n-I_{n+1}=\\int_0^1\\left((n+1)x^n-x^{n+1}\\right)(2+e^{-x})\\,dx$. Partea cu $2$ dă $2-\\frac{2}{n+2}=\\frac{2(n+1)}{n+2}$. Pentru partea cu $e^{-x}$, integrăm prin părți: $\\int_0^1(x^{n+1})'e^{-x}\\,dx=\\left.x^{n+1}e^{-x}\\right|_0^1+\\int_0^1x^{n+1}e^{-x}\\,dx=e^{-1}+\\int_0^1x^{n+1}e^{-x}\\,dx$, ceea ce anulează termenul $-\\int_0^1x^{n+1}e^{-x}\\,dx$ și lasă $\\frac{1}{e}$. Deci identitatea este adevărată.",
+   "trap_ro": "Greșeală de semn la integrarea prin părți sau simplificarea greșită a lui $\\frac{1}{f(\\sqrt{e^x})}$ (este $2+e^{-x}$, nu $2+e^{x}$).",
+   "barem_ro": "2p: $(n+1)I_n-I_{n+1}=\\int_0^1\\left((n+1)x^n-x^{n+1}\\right)(2+e^{-x})\\,dx$; 3p: $=2x^{n+1}\\Big|_0^1-\\frac{2x^{n+2}}{n+2}\\Big|_0^1+\\left.x^{n+1}e^{-x}\\right|_0^1=\\frac{2(n+1)}{n+2}+\\frac{1}{e}$"
+  }
+ }
+}

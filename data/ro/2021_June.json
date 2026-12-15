@@ -1,0 +1,95 @@
+{
+ "paper": "2021 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$(1+i)^2=1+2i+i^2=2i$. Atunci $2i-2(1+i)+2=2i-2-2i+2=0$.",
+   "trap_ro": "Dezvoltarea lui $(1+i)^2$ ca $1+i^2$ și uitarea termenului de mijloc $2i$.",
+   "barem_ro": "3p: $(1+i)^2-2(1+i)+2=1+2i+i^2-2-2i+2$; 2p: $=1-1=0$"
+  },
+  "I.2": {
+   "solution_ro": "$M(1,2)$ aparține graficului, deci $f(1)=2$. Atunci $1+a-5=2$, de unde $a=6$.",
+   "trap_ro": "Greșeală de semn la trecerea lui $-5$ în celălalt membru, ceea ce dă $a=-2$.",
+   "barem_ro": "3p: $f(1)=2\\Rightarrow1+a-5=2$; 2p: $a=6$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul de existență: $x>0$. Ecuația devine $\\log_4(x^2+1)=\\log_4\\left(x(x+1)\\right)$, deci $x^2+1=x^2+x$, de unde $x=1$, care verifică $x>0$.",
+   "trap_ro": "Uitarea domeniului $x>0$ (impus de $\\log_4x$) sau dezvoltarea greșită a lui $x(x+1)$.",
+   "barem_ro": "3p: $\\log_4\\left(x^2+1\\right)=\\log_4\\left(x(x+1)\\right)$, deci $x^2+1=x^2+x$; 2p: $x=1$, care este valid"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere de două cifre, deci $90$ de cazuri posibile. Un număr divizibil simultan cu 2 și cu 5 este divizibil cu 10: $10,20,\\ldots,90$, adică $9$ numere. Deci $p=\\frac{9}{90}=\\frac{1}{10}$.",
+   "trap_ro": "Numărarea numerelor divizibile cu 2 sau cu 5, în loc de cele divizibile cu ambele (adică cu 10).",
+   "barem_ro": "2p: $90$ de cazuri posibile; 2p: $9$ cazuri favorabile (divizibile cu 2 și cu 5); 1p: $p=\\frac{9}{90}=\\frac{1}{10}$"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $MN$ este $m_{MN}=\\frac{1-4}{0-3}=1$. Dreptele paralele au pante egale, deci $m_d=1$. Prin $P(3,0)$: $y-0=1\\cdot(x-3)$, adică $y=x-3$.",
+   "trap_ro": "Calculul pantei ca $\\frac{4-1}{3-0}$ cu semnul greșit, ceea ce dă $m=-1$.",
+   "barem_ro": "3p: $m_{MN}=1$ și dreptele paralele dau $m_d=1$; 2p: $y-y_P=m_d(x-x_P)$ dă $y=x-3$"
+  },
+  "I.6": {
+   "solution_ro": "În triunghiul dreptunghic cu unghiul drept în $C$: $\\operatorname{tg}A=\\frac{BC}{AC}$ și $\\operatorname{tg}B=\\frac{AC}{BC}$. Deci $\\operatorname{tg}B=\\frac{1}{\\operatorname{tg}A}$.",
+   "trap_ro": "Scrierea lui $\\operatorname{tg}B$ cu catetele unghiului greșit (de exemplu $\\frac{BC}{AC}$), ceea ce nu dă inversul.",
+   "barem_ro": "2p: $\\operatorname{tg}A=\\frac{BC}{AC}$; 3p: $\\operatorname{tg}B=\\frac{AC}{BC}=\\frac{1}{\\operatorname{tg}A}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$ este diagonală, deci $\\det(A(0))=2\\cdot2\\cdot2=8$.",
+   "trap_ro": "Greșeala la elementul $2-3a$ pentru $a=0$ (valoarea este 2, nu 0).",
+   "barem_ro": "2p: $A(0)=\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$; 3p: $\\det(A(0))=8$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(a)-2I_3=\\begin{pmatrix}a&0&-a\\\\0&0&0\\\\3a&0&-3a\\end{pmatrix}=a\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$. Deoarece această relație are loc pentru orice număr real $a$, iar factorul $a$ este comun, $B=\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$.",
+   "trap_ro": "Împărțirea la $a$ fără verificare pentru $a=0$ sau copierea greșită a elementelor lui $A(a)-2I_3$ cu semne greșite.",
+   "barem_ro": "3p: $A(a)-2I_3=\\begin{pmatrix}a&0&-a\\\\0&0&0\\\\3a&0&-3a\\end{pmatrix}$; 2p: $aB=a\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$, deci $B=\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$"
+  },
+  "II.1c": {
+   "solution_ro": "Calculând produsul se obține $\\det\\left(A(n)A(-n)\\right)=64\\left(1-n^2\\right)$. Condiția $64(1-n^2)>0$ înseamnă $n^2<1$. Pentru $n$ natural rezultă $n=0$.",
+   "trap_ro": "Uitarea faptului că inegalitatea este strictă sau nerestrângerea lui $n$ la valori naturale.",
+   "barem_ro": "3p: $\\det\\left(A(n)A(-n)\\right)=64\\left(1-n^2\\right)$; 2p: $64(1-n^2)>0$ și $n$ natural dau $n=0$"
+  },
+  "II.2a": {
+   "solution_ro": "$2*0=\\frac12\\left(2+0+|2-0|\\right)=\\frac12(2+2)=2$.",
+   "trap_ro": "Eliminarea modulului sau calculul lui $|2-0|$ ca $-2$.",
+   "barem_ro": "3p: $2*0=\\frac12\\left(2+0+|2-0|\\right)$; 2p: $=\\frac12(2+2)=2$"
+  },
+  "II.2b": {
+   "solution_ro": "Dacă $a\\le b$, atunci $|a-b|=b-a$. Deci $a*b=\\frac12\\left(a+b+b-a\\right)=\\frac12\\cdot2b=b$.",
+   "trap_ro": "Scrierea lui $|a-b|=a-b$ când $a\\le b$, ceea ce dă $a*b=a$ în loc de $b$.",
+   "barem_ro": "2p: $a\\le b\\Rightarrow|a-b|=b-a$; 3p: $a*b=\\frac12(a+b+b-a)=b$"
+  },
+  "II.2c": {
+   "solution_ro": "Deoarece $x*y=\\max(x,y)$ (pentru că $\\frac12(x+y+|x-y|)=\\max(x,y)$), produsul este egal cu $\\max(2x,\\,x^2+1,\\,-2x)$. Deoarece $x^2+1\\ge2x$ și $x^2+1\\ge-2x$ pentru orice număr real $x$, acest maxim este $x^2+1$. Deci $x^2+1=10$, de unde $x=\\pm3$.",
+   "trap_ro": "Presupunerea că $(2x)*(x^2+1)*(-2x)$ este altceva decât $x^2+1$, de exemplu prin neverificarea ordinii comparațiilor.",
+   "barem_ro": "3p: $x^2+1\\ge2x$ și $x^2+1\\ge-2x$, deci $\\left((2x)*(x^2+1)\\right)*(-2x)=x^2+1$; 2p: $x^2+1=10$, deci $x=-3$ sau $x=3$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=1-\\frac{2x}{2\\sqrt{x^2+3}}=1-\\frac{x}{\\sqrt{x^2+3}}=\\frac{\\sqrt{x^2+3}-x}{\\sqrt{x^2+3}}$.",
+   "trap_ro": "Uitarea factorului 2 din derivata lui $\\sqrt{x^2+3}$, care dă $\\frac{2x}{\\sqrt{x^2+3}}$.",
+   "barem_ro": "3p: $f'(x)=1-\\frac{2x}{2\\sqrt{x^2+3}}$; 2p: $=1-\\frac{x}{\\sqrt{x^2+3}}=\\frac{\\sqrt{x^2+3}-x}{\\sqrt{x^2+3}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^2+3}\\right)=\\lim_{x\\to+\\infty}\\frac{x^2-(x^2+3)}{x+\\sqrt{x^2+3}}=\\lim_{x\\to+\\infty}\\frac{-3}{x+\\sqrt{x^2+3}}=0$. Deci asimptota orizontală este $y=0$.",
+   "trap_ro": "Calculul limitei ca $\\infty-\\infty$ fără raționalizare sau indicarea asimptotei pentru $x\\to-\\infty$ în loc de $+\\infty$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}\\frac{x^2-(x^2+3)}{x+\\sqrt{x^2+3}}=\\lim_{x\\to+\\infty}\\frac{-3}{x+\\sqrt{x^2+3}}=0$; 2p: asimptota $y=0$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)>0$ pentru orice număr real $x$ (deoarece $\\sqrt{x^2+3}>|x|\\ge x$), deci $f$ este strict crescătoare. $\\lim_{x\\to-\\infty}f(x)=-\\infty$ și $\\lim_{x\\to+\\infty}f(x)=0$, iar $f$ este continuă. Deci $f(x)=a$ are soluții exact când $a\\in(-\\infty,0)$.",
+   "trap_ro": "Includerea lui $a=0$ (limita în $+\\infty$ nu este atinsă) sau scrierea mulțimii ca $(-\\infty,0]$.",
+   "barem_ro": "2p: $f'(x)>0$ pe $\\mathbb{R}$, deci $f$ este strict crescătoare; 3p: $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $\\lim_{x\\to+\\infty}f(x)=0$, deci mulțimea este $(-\\infty,0)$"
+  },
+  "III.2a": {
+   "solution_ro": "$\\left(x^2+x+3\\right)f(x)=x$, deci integrala este $\\int_0^2x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^2=2$.",
+   "trap_ro": "Folosirea unor limite de integrare greșite (de exemplu $\\int_1^2$) sau uitarea faptului că factorul se simplifică la $x$.",
+   "barem_ro": "3p: $\\int_0^2\\left(x^2+x+3\\right)\\frac{x}{x^2+x+3}\\,dx=\\int_0^2x\\,dx$; 2p: $=\\left.\\frac{x^2}{2}\\right|_0^2=2$"
+  },
+  "III.2b": {
+   "solution_ro": "$g(x)=\\frac{2x+1}{x}\\cdot\\frac{x}{x^2+x+3}=\\frac{2x+1}{x^2+x+3}=\\frac{\\left(x^2+x+3\\right)'}{x^2+x+3}$. Deci $\\int_1^2g(x)\\,dx=\\left.\\ln\\left(x^2+x+3\\right)\\right|_1^2=\\ln9-\\ln5=\\ln\\frac95$.",
+   "trap_ro": "Uitarea simplificării prealabile a factorului $x$ din $\\frac{2x+1}{x}\\cdot\\frac{x}{x^2+x+3}$.",
+   "barem_ro": "3p: $\\int_1^2\\frac{2x+1}{x^2+x+3}\\,dx=\\int_1^2\\frac{\\left(x^2+x+3\\right)'}{x^2+x+3}\\,dx$; 2p: $=\\left.\\ln\\left(x^2+x+3\\right)\\right|_1^2=\\ln9-\\ln5=\\ln\\frac95$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\ge0$, $x^2+x+3\\ge2x$ (deoarece $x^2-x+3>0$), deci $0\\le f(x)\\le\\frac12$ pe $[0,+\\infty)$. Prin urmare $0\\le f^n(x)\\le\\left(\\frac12\\right)^n$ pe $[a,b]$, iar $0\\le I_n\\le\\left(\\frac12\\right)^n(b-a)$. Deoarece $\\lim_{n\\to+\\infty}\\left(\\frac12\\right)^n=0$, criteriul cleștelui dă $\\lim_{n\\to+\\infty}I_n=0$.",
+   "trap_ro": "Folosirea majorării $f(x)\\le1$ în loc de $\\frac12$, ceea ce nu duce la limita 0 pentru puterea $n$.",
+   "barem_ro": "2p: $0\\le\\frac{x}{x^2+x+3}\\le\\frac12$ pe $[0,+\\infty)$, deci $0\\le f^n(x)\\le\\left(\\frac12\\right)^n$; 3p: $0\\le I_n\\le\\left(\\frac12\\right)^n(b-a)$ și $\\lim\\left(\\frac12\\right)^n=0$, deci $\\lim I_n=0$"
+  }
+ }
+}

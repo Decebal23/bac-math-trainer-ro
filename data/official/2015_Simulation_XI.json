@@ -1,0 +1,226 @@
+{
+ "paper": "2015 Simulation XI",
+ "no_barem": false,
+ "notes": "Simulare, Clasa a XI-a, M_mate-info. Subject (2 pages) and barem (2 pages) read in full. In II.2b the statement reads I_2 but the matrices are 3x3, so I_3 is used (the barem uses I_3). Barem for II.2b gives a=8, b=7.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați numărul real $x$ pentru care numerele $5$, $2x+3$, $2x+7$ sunt termeni consecutivi ai unei progresii aritmetice.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Condiția de progresie aritmetică este $2(2x+3)=5+(2x+7)$, deci $4x+6=2x+12$, adică $x=3$.",
+   "barem": "2p: $2(2x+3)=5+(2x+7)$; 3p: $x=3$",
+   "trap": "Scrierea greșită a proprietății termenului mijlociu (de exemplu $2(2x+3)=5\\cdot(2x+7)$)."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Arătați că, pentru orice număr real $m$, graficul funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+(m-1)x-m$ intersectează axa $Ox$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Discriminantul este $\\Delta=(m-1)^2+4m=m^2+2m+1=(m+1)^2\\geq 0$ pentru orice $m$ real. Deci ecuația $f(x)=0$ are soluții reale, adică graficul intersectează axa $Ox$.",
+   "barem": "2p: $\\Delta=(m-1)^2+4m$; 3p: $\\Delta=(m+1)^2\\geq 0$, deci graficul intersectează $Ox$",
+   "trap": "Greșeală la dezvoltarea lui $(m-1)^2+4m$."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{2-x}=2x-1$.",
+   "kind": "answer",
+   "answer": "S=\\{1\\}",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Ridicând la pătrat: $2-x=(2x-1)^2=4x^2-4x+1$, deci $4x^2-3x-1=0$, cu rădăcinile $x_1=-\\frac{1}{4}$ și $x_2=1$. Pentru $x=-\\frac{1}{4}$ membrul drept este negativ, deci nu verifică ecuația. Pentru $x=1$: $\\sqrt{1}=1$ și $2\\cdot 1-1=1$, deci verifică.",
+   "barem": "2p: $2-x=(2x-1)^2 \\Leftrightarrow 4x^2-3x-1=0$; 3p: $x_1=-\\frac{1}{4}$ nu verifică, $x_2=1$ verifică",
+   "trap": "Neverificarea soluțiilor după ridicarea la pătrat (ar rămâne $x=-\\frac{1}{4}$ ca soluție falsă)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea $\\{1,2,3,4,5\\}$, acesta să verifice relația $5^{n-1}>(n+1)!$.",
+   "kind": "answer",
+   "answer": "\\frac{2}{5}",
+   "accepted": [
+    "2/5"
+   ],
+   "solution": "Verificăm: $n=1$: $1>2$ fals; $n=2$: $5>6$ fals; $n=3$: $25>24$ adevărat; $n=4$: $125>120$ adevărat; $n=5$: $625>720$ fals. Sunt $2$ cazuri favorabile din $5$, deci $p=\\frac{2}{5}$.",
+   "barem": "2p: cazurile favorabile $3$ și $4$; 1p: $5$ cazuri posibile; 2p: $p=\\frac{2}{5}$",
+   "trap": "Eroare la verificarea inegalității pentru $n=2$ sau $n=5$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Determinați numerele reale $a$ și $b$, știind că, în reperul cartezian $xOy$, punctul de intersecție a dreptelor $x+(2a+1)y-4=0$ și $3x+by-8=0$ este $M(a,-2)$.",
+   "kind": "answer",
+   "answer": "a=-2,\\ b=-7",
+   "accepted": [
+    "-2,-7"
+   ],
+   "solution": "Punctul $M(a,-2)$ aparține primei drepte: $a+(2a+1)(-2)-4=0$, deci $a=-2$. Aparține și celei de-a doua: $3\\cdot(-2)+b(-2)-8=0$, deci $b=-7$.",
+   "barem": "3p: $a+(2a+1)(-2)-4=0 \\Rightarrow a=-2$; 2p: $3\\cdot(-2)+b(-2)-8=0 \\Rightarrow b=-7$",
+   "trap": "Înlocuirea coordonatelor în ordinea greșită ($M(-2,a)$)."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\frac{\\sin 2x}{1+\\cos 2x}=\\operatorname{tg}x$, pentru orice număr real $x\\in\\left(0,\\frac{\\pi}{2}\\right)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Folosim $\\sin 2x=2\\sin x\\cos x$ și $1+\\cos 2x=2\\cos^2 x$. Raportul devine $\\frac{2\\sin x\\cos x}{2\\cos^2 x}=\\frac{\\sin x}{\\cos x}=\\operatorname{tg}x$, cu $\\cos x\\neq 0$ pe intervalul dat.",
+   "barem": "2p: $\\sin 2x=2\\sin x\\cos x$; 3p: $1+\\cos 2x=2\\cos^2 x$ și simplificarea la $\\operatorname{tg}x$",
+   "trap": "Uitarea formulei $1+\\cos 2x=2\\cos^2 x$ sau neîmpărțirea justificată la $\\cos x$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(x,y)=\\begin{vmatrix} 1 & x & \\frac{1}{x} \\\\ 1 & y & \\frac{1}{y} \\\\ 1 & \\frac{1}{2} & 2 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale nenule.",
+   "statement": "Arătați că $D\\left(2,\\frac{1}{2}\\right)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Pentru $x=2$ și $y=\\frac{1}{2}$ linia a doua devine $\\left(1,\\frac{1}{2},2\\right)$, identică cu linia a treia. Un determinant cu două linii egale este $0$.",
+   "barem": "2p: înlocuirea valorilor în determinant; 3p: două linii egale, deci $D=0$",
+   "trap": "Calculul complet al determinantului fără a observa liniile egale (lucru posibil dar lung și predispus la erori)."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(x,y)=\\begin{vmatrix} 1 & x & \\frac{1}{x} \\\\ 1 & y & \\frac{1}{y} \\\\ 1 & \\frac{1}{2} & 2 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale nenule.",
+   "statement": "Arătați că $D(x,y)=-\\frac{1}{2xy}(2x-1)(2y-1)(x-y)$, pentru orice numere reale nenule $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Scădem linia a treia din primele două: $L_1-L_3=\\left(0,\\ x-\\frac{1}{2},\\ \\frac{1}{x}-2\\right)$ și $L_2-L_3=\\left(0,\\ y-\\frac{1}{2},\\ \\frac{1}{y}-2\\right)$. Dezvoltând după prima coloană și factorizând, se obține $D(x,y)=\\left(x-\\frac{1}{2}\\right)\\left(\\frac{1}{y}-2\\right)-\\left(y-\\frac{1}{2}\\right)\\left(\\frac{1}{x}-2\\right)=-\\frac{1}{2xy}(2x-1)(2y-1)(x-y)$.",
+   "barem": "2p: scăderea liniilor și dezvoltarea; 3p: $\\left(x-\\frac{1}{2}\\right)\\left(\\frac{1}{y}-2\\right)-\\left(y-\\frac{1}{2}\\right)\\left(\\frac{1}{x}-2\\right)=-\\frac{1}{2xy}(2x-1)(2y-1)(x-y)$",
+   "trap": "Greșeli de semn la scăderea liniilor sau la factorizarea lui $\\frac{1}{y}-2=\\frac{1-2y}{y}$."
+  },
+  "II.1c": {
+   "category": "Exponentials and logarithms",
+   "stem": "Se consideră determinantul $D(x,y)=\\begin{vmatrix} 1 & x & \\frac{1}{x} \\\\ 1 & y & \\frac{1}{y} \\\\ 1 & \\frac{1}{2} & 2 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale nenule.",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $D\\left(\\log_2 x,2\\right)=0$.",
+   "kind": "answer",
+   "answer": "S=\\{\\sqrt{2},4\\}",
+   "accepted": [
+    "sqrt(2),4"
+   ],
+   "solution": "Folosind formula de la punctul b) cu $y=2$: $D(x,2)=-\\frac{1}{4x}(2x-1)\\cdot 3\\cdot(x-2)$. Înlocuind $x$ cu $\\log_2 x$ (cu $x>0$): $(2\\log_2 x-1)(\\log_2 x-2)=0$, deci $\\log_2 x=\\frac{1}{2}$ sau $\\log_2 x=2$, adică $x=\\sqrt{2}$ sau $x=4$.",
+   "barem": "3p: $(2\\log_2 x-1)(2\\cdot 2-1)(\\log_2 x-2)=0$; 2p: $x=\\sqrt{2}$ sau $x=4$",
+   "trap": "Uitarea condiției $x>0$ de existență a logaritmului sau pierderea unei soluții."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 1 & 2 & a \\\\ a & 1 & 2 \\\\ 2 & a & 1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $2A(1)-A(-1)=A(3)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 2 & 1 \\\\ 1 & 1 & 2 \\\\ 2 & 1 & 1 \\end{pmatrix}$, $A(-1)=\\begin{pmatrix} 1 & 2 & -1 \\\\ -1 & 1 & 2 \\\\ 2 & -1 & 1 \\end{pmatrix}$. Atunci $2A(1)-A(-1)=\\begin{pmatrix} 1 & 2 & 3 \\\\ 3 & 1 & 2 \\\\ 2 & 3 & 1 \\end{pmatrix}=A(3)$.",
+   "barem": "2p: calculul lui $A(1)$ și $A(-1)$; 3p: $2A(1)-A(-1)=A(3)$",
+   "trap": "Eroare de semn la elementele care depind de $a$ din $A(-1)$."
+  },
+  "II.2b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 1 & 2 & a \\\\ a & 1 & 2 \\\\ 2 & a & 1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați numerele reale $a$ și $b$ pentru care $A(a)+bI_3=2\\left(A(1)-I_3\\right)\\left(A(1)-I_3\\right)$.",
+   "kind": "answer",
+   "answer": "a=8,\\ b=7",
+   "accepted": [
+    "8,7"
+   ],
+   "solution": "$A(1)-I_3=\\begin{pmatrix} 0 & 2 & 1 \\\\ 1 & 0 & 2 \\\\ 2 & 1 & 0 \\end{pmatrix}$, iar $(A(1)-I_3)^2=\\begin{pmatrix} 4 & 1 & 4 \\\\ 4 & 4 & 1 \\\\ 1 & 4 & 4 \\end{pmatrix}$. Deci membrul drept este $\\begin{pmatrix} 8 & 2 & 8 \\\\ 8 & 8 & 2 \\\\ 2 & 8 & 8 \\end{pmatrix}$. Comparând cu $A(a)+bI_3=\\begin{pmatrix} 1+b & 2 & a \\\\ a & 1+b & 2 \\\\ 2 & a & 1+b \\end{pmatrix}$ obținem $a=8$ și $1+b=8$, deci $b=7$.",
+   "barem": "3p: calculul lui $(A(1)-I_3)^2$; 2p: comparația elementelor, $a=8$, $b=7$",
+   "trap": "Calculul pătratului $(A(1)-I_3)^2$ cu eroare; sau scrierea $I_2$ în loc de $I_3$ (matricele sunt $3\\times 3$)."
+  },
+  "II.2c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 1 & 2 & a \\\\ a & 1 & 2 \\\\ 2 & a & 1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că matricea $A(n)$ este inversabilă pentru orice număr natural $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Calculăm $\\det A(n)=\\begin{vmatrix} 1 & 2 & n \\\\ n & 1 & 2 \\\\ 2 & n & 1 \\end{vmatrix}=(n+3)(n^2-3n+3)$. Pentru $n$ natural, $n+3>0$ și $n^2-3n+3=\\left(n-\\frac{3}{2}\\right)^2+\\frac{3}{4}>0$, deci $\\det A(n)\\neq 0$ și matricea este inversabilă.",
+   "barem": "3p: $\\det A(n)=(n+3)(n^2-3n+3)$; 2p: $\\det A(n)\\neq 0$ pentru orice $n$ natural, deci inversabilă",
+   "trap": "Lipsa justificării faptului că $n^2-3n+3>0$ (discriminant negativ)."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{x+1}{x}$ și șirul de numere reale $(a_n)_{n\\geq 1}$, $a_n=f(1)+f(2)+\\dots+f(n)$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0",
+    "0"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}\\ln\\frac{x+1}{x}=\\ln 1=0$, deci dreapta $y=0$ este asimptotă orizontală spre $+\\infty$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}\\ln\\frac{x+1}{x}=\\ln 1$; 2p: ecuația asimptotei este $y=0$",
+   "trap": "Calculul limitei fără a arăta că $\\frac{x+1}{x}\\to 1$."
+  },
+  "III.1b": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{x+1}{x}$ și șirul de numere reale $(a_n)_{n\\geq 1}$, $a_n=f(1)+f(2)+\\dots+f(n)$.",
+   "statement": "Arătați că șirul $\\left(a_n\\right)_{n\\geq 1}$ este crescător.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$a_{n+1}-a_n=f(n+1)=\\ln\\left(1+\\frac{1}{n+1}\\right)>0$, deoarece $\\ln$ este strict crescătoare și $1+\\frac{1}{n+1}>1$. Deci șirul este strict crescător.",
+   "barem": "2p: $a_{n+1}-a_n=f(n+1)$; 3p: $\\ln\\left(1+\\frac{1}{n+1}\\right)>0$, deci șirul este crescător",
+   "trap": "Lipsa justificării semnului logaritmului."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{x+1}{x}$ și șirul de numere reale $(a_n)_{n\\geq 1}$, $a_n=f(1)+f(2)+\\dots+f(n)$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}(2n+1)(a_n-\\ln n)$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Telescopic: $a_n=\\ln\\frac{2}{1}+\\ln\\frac{3}{2}+\\dots+\\ln\\frac{n+1}{n}=\\ln(n+1)$. Deci $(2n+1)(a_n-\\ln n)=(2n+1)\\ln\\frac{n+1}{n}=\\ln\\left(1+\\frac{1}{n}\\right)^{2n+1}$, care tinde la $\\ln e^2=2$.",
+   "barem": "3p: $a_n=\\ln(n+1)$ și $\\lim_{n\\to+\\infty}\\ln\\left(1+\\frac{1}{n}\\right)^{2n+1}$; 2p: $=\\ln e^2=2$",
+   "trap": "Neobservarea sumei telescopice $a_n=\\ln(n+1)$."
+  },
+  "III.2a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} 2x+a+1, & x\\leq 1 \\\\ x^2+a^2x, & x>1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numerele reale $a$ pentru care funcția $f$ este continuă în $x=1$.",
+   "kind": "answer",
+   "answer": "a=-1,\\ a=2",
+   "accepted": [
+    "-1,2"
+   ],
+   "solution": "Continuitatea în $x=1$ cere $\\lim_{x\\to 1, x<1}f(x)=\\lim_{x\\to 1,x>1}f(x)=f(1)$. Avem $f(1)=a+3$ și $1+a^2$. Egalitatea $a+3=1+a^2$ dă $a^2-a-2=0$, cu $a_1=-1$ și $a_2=2$.",
+   "barem": "2p: $\\lim_{x\\to 1}f(x)=f(1)$ de ambele părți; 3p: $a+3=1+a^2$, $a_1=-1$ și $a_2=2$",
+   "trap": "Calculul greșit al limitei din dreapta ($x^2+a^2x$ în $x=1$ dă $1+a^2$)."
+  },
+  "III.2b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} 2x+a+1, & x\\leq 1 \\\\ x^2+a^2x, & x>1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=2$, calculați $\\lim_{x\\to+\\infty}\\left(\\sqrt{f(x)}-\\sqrt{f(x)+x}\\right)$.",
+   "kind": "answer",
+   "answer": "-\\frac{1}{2}",
+   "accepted": [
+    "-1/2"
+   ],
+   "solution": "Pentru $x>1$ și $a=2$: $f(x)=x^2+4x$. Diferența de rădăcini se raționalizează: $\\sqrt{x^2+4x}-\\sqrt{x^2+5x}=\\frac{-x}{\\sqrt{x^2+4x}+\\sqrt{x^2+5x}}$. Împărțind la $x$, limita este $\\frac{-1}{1+1}=-\\frac{1}{2}$.",
+   "barem": "2p: raționalizarea diferenței; 3p: $\\lim_{x\\to+\\infty}\\frac{-x}{\\sqrt{x^2+4x}+\\sqrt{x^2+5x}}=-\\frac{1}{2}$",
+   "trap": "Eroare la expresia lui $f(x)+x$ (trebuie $x^2+5x$) sau la împărțirea la $x$."
+  },
+  "III.2c": {
+   "category": "Functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} 2x+a+1, & x\\leq 1 \\\\ x^2+a^2x, & x>1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=-1$, arătați că ecuația $f(x)+2^x=0$ are cel puțin o soluție în intervalul $[-1,0]$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Pentru $a=-1$ și $x\\in[-1,0]$ avem $f(x)=2x$. Fie $g(x)=2x+2^x$, continuă pe $[-1,0]$. Avem $g(-1)=-2+\\frac{1}{2}=-\\frac{3}{2}<0$ și $g(0)=1>0$. Conform teoremei lui Bolzano, există $c\\in(-1,0)$ cu $g(c)=0$, deci ecuația are o soluție în $[-1,0]$.",
+   "barem": "2p: $g(x)=f(x)+2^x=2x+2^x$ continuă pe $[-1,0]$; 3p: $g(-1)=-\\frac{3}{2}<0$, $g(0)=1>0$, deci există soluție (Bolzano)",
+   "trap": "Calculul lui $g(-1)$ cu eroare de semn sau uitarea continuității lui $g$ pe intervalul închis."
+  }
+ }
+}

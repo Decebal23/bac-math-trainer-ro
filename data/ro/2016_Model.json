@@ -1,0 +1,95 @@
+{
+ "paper": "2016 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Într-o progresie aritmetică termenul din mijloc este media aritmetică a vecinilor: $2\\cdot3x=7+x^2+2$. Deci $x^2-6x+9=0$, adică $(x-3)^2=0$, de unde $x=3$.",
+   "trap_ro": "Scrierea lui $3x=\\frac{7+x^2+2}{2}$ sau a condiției $7+3x=x^2+2$ în loc de media termenului din mijloc.",
+   "barem_ro": "3p: 7+x^2+2=2·3x; 2p: x^2-6x+9=0 <=> x=3"
+  },
+  "I.2": {
+   "solution_ro": "Tangența la $Ox$ înseamnă că trinomul are o rădăcină dublă, deci $\\Delta=4-4m=0$. Deci $m=1$.",
+   "trap_ro": "Folosirea lui $\\Delta>0$ în loc de $\\Delta=0$.",
+   "barem_ro": "3p: Δ=0 <=> 4-4m=0; 2p: m=1"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $\\left(\\frac{1}{2}\\right)^{4x-9}=2^{9-4x}$ și $32^x=2^{5x}$. Egalând exponenții: $9-4x=5x$, deci $x=1$.",
+   "trap_ro": "Pierderea semnului minus în $\\left(\\frac{1}{2}\\right)^{4x-9}=2^{9-4x}$.",
+   "barem_ro": "3p: (2^{-1})^{4x-9}=2^{5x} <=> -4x+9=5x; 2p: x=1"
+  },
+  "I.4": {
+   "solution_ro": "$A$ are $6$ elemente, deci are $2^6=64$ de submulțimi. Submulțimile cu cel mult două elemente sunt în număr de $\\binom60+\\binom61+\\binom62=1+6+15=22$. Deci $p=\\frac{22}{64}=\\frac{11}{32}$.",
+   "trap_ro": "Numărarea doar a submulțimilor cu exact două elemente sau folosirea lui $6!$ în loc de $2^6$ pentru total.",
+   "barem_ro": "2p: 2^6=64 cazuri posibile; 2p: C(6,0)+C(6,1)+C(6,2)=22 cazuri favorabile; 1p: p=22/64=11/32"
+  },
+  "I.5": {
+   "solution_ro": "Mijlocul lui $BC$ este $M(1,2)$. Mediana $AM$ are panta $\\frac{2-0}{1-(-1)}=1$. O dreaptă prin $B(1,0)$ cu panta $1$ este $y=x-1$.",
+   "trap_ro": "Folosirea lui $C$ în loc de mijlocul $M$ la calculul pantei medianei.",
+   "barem_ro": "1p: M(1,2) este mijlocul lui BC; 2p: m_AM=(2-0)/(1-(-1))=1; 2p: y=x-1"
+  },
+  "I.6": {
+   "solution_ro": "Conform teoremei sinusurilor extinse, $\\frac{BC}{\\sin A}=2R$. Deoarece $\\sin\\frac{3\\pi}{4}=\\frac{\\sqrt2}{2}$, obținem $R=\\frac{\\sqrt2}{2\\cdot\\frac{\\sqrt2}{2}}=1$.",
+   "trap_ro": "Folosirea unei valori greșite pentru $\\sin\\frac{3\\pi}{4}$, de exemplu $\\frac{1}{2}$.",
+   "barem_ro": "3p: R=√2/(2 sin(3π/4)); 2p: R=1"
+  },
+  "II.1a": {
+   "solution_ro": "$A(10)$ este triunghiulară superior, cu diagonala $1,1,2^{10}$. Deci $\\det A(10)=1\\cdot1\\cdot2^{10}=1024$.",
+   "trap_ro": "Calcularea greșită a determinantului ca $2^{10}+10$ sau omiterea factorului din elementul $(3,3)$.",
+   "barem_ro": "2p: det A(10) scris cu elementele; 3p: =2^{10}=1024"
+  },
+  "II.1b": {
+   "solution_ro": "$A(x)A(y)=A(x+y)$, deci $A(x)A(2x)=A(3x)$. Ecuația devine $A(3x)=A(x^2+2)$, care dă $3x=x^2+2$, adică $x^2-3x+2=0$. Deci $x=1$ sau $x=2$.",
+   "trap_ro": "Omiterea unei rădăcini a ecuației $x^2-3x+2=0$.",
+   "barem_ro": "2p: A(x)A(2x)=A(3x); 3p: A(3x)=A(x^2+2) <=> x^2-3x+2=0, x1=1 și x2=2"
+  },
+  "II.1c": {
+   "solution_ro": "Din $A(x)A(y)=A(x+y)$, produsul este egal cu $A\\left(1+2+\\cdots+2016\\right)=A\\left(\\frac{2016\\cdot2017}{2}\\right)=A(2017\\cdot1008)$. Comparând elementele $(1,2)$ ale lui $A(n)$ și $A(2017\\cdot1008)$ obținem $n=2017\\cdot1008$, care este divizibil cu $2017$.",
+   "trap_ro": "Folosirea sumei greșite $\\sum k$ (de exemplu $2016$ de termeni fără factorul $\\frac{2016\\cdot2017}{2}$).",
+   "barem_ro": "3p: A(n)=A(1+2+...+2016)=A(2017·1008); 2p: n=2017·1008, deci n este divizibil cu 2017"
+  },
+  "II.2a": {
+   "solution_ro": "Substituim $X=0$: $f(0)=0^3-5\\cdot0+a=a$.",
+   "trap_ro": "Scrierea lui $f(0)=0$ pentru că termenul liber este confundat cu o rădăcină.",
+   "barem_ro": "3p: f(0)=0^3-5·0+a; 2p: f(0)=a"
+  },
+  "II.2b": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1+x_2+x_3=0$, $x_1x_2+x_1x_3+x_2x_3=-5$ și $x_1x_2x_3=-a$. Apoi $x_1^3+x_2^3+x_3^3=5(x_1+x_2+x_3)-3a=-3a$. Egalând $-3a=2016-4a$ obținem $a=2016$.",
+   "trap_ro": "Folosirea identității greșite pentru suma cuburilor, de exemplu omiterea termenului $-3a$.",
+   "barem_ro": "3p: x1+x2+x3=0 și x1^3+x2^3+x3^3=5(x1+x2+x3)-3a=-3a; 2p: -3a=2016-4a, a=2016"
+  },
+  "II.2c": {
+   "solution_ro": "Presupunem că $f$ are cel puțin două rădăcini întregi $x_1$, $x_2$. Deoarece $x_1+x_2+x_3=0$, și a treia rădăcină $x_3$ este întreagă. Din $x_1x_2+x_1x_3+x_2x_3=-5$ obținem $x_1^2+x_2^2+x_3^2=0+10=10$. Ordonând $x_1^2\\ge x_2^2\\ge x_3^2$ rezultă $x_1^2=9$, $x_2^2=1$, $x_3^2=0$, deci $|x_1|=3$, $|x_2|=1$, $x_3=0$. Dar $\\pm3\\pm1+0\\neq0$, ceea ce contrazice $x_1+x_2+x_3=0$. Deci $f$ are cel mult o rădăcină întreagă.",
+   "trap_ro": "Uitarea folosirii relației $x_1+x_2+x_3=0$ pentru a respinge tripletul candidat.",
+   "barem_ro": "1p: presupunem două rădăcini întregi x1, x2, deci x3 ∈ Z deoarece x1+x2+x3=0; 2p: x1^2+x2^2+x3^2=10 cu x1^2≥x2^2≥x3^2 dă x1^2=9, x2^2=1, x3^2=0; 2p: aceste valori nu verifică x1+x2+x3=0, deci f are cel mult o rădăcină întreagă"
+  },
+  "III.1a": {
+   "solution_ro": "Derivăm: $(e^x)'=e^x$, $\\left(\\frac12x^2\\right)'=x$, $(x)'=1$, iar derivata constantei este $0$. Deci $f'(x)=e^x-x-1$.",
+   "trap_ro": "Uitarea factorului $\\frac12$ în $\\left(\\frac12 x^2\\right)'$, ceea ce dă $e^x-2x-1$ sau $e^x-\\frac{x^2}{2}$.",
+   "barem_ro": "2p: (e^x)'-(1/2 x^2)'-x'-1'; 3p: =e^x-x-1"
+  },
+  "III.1b": {
+   "solution_ro": "Limita are forma $\\frac{\\infty}{\\infty}$. Aplicând regula lui l'Hospital de două ori la $\\frac{e^x-x-1}{e^x-\\frac12x^2-x-1}$ se reduce la $\\lim_{x\\to+\\infty}\\frac{e^x}{e^x-1}=1$.",
+   "trap_ro": "Aplicarea regulii lui l'Hospital o singură dată și concluzia cu o formă greșită, sau nerespectarea verificării condiției $\\frac{\\infty}{\\infty}$.",
+   "barem_ro": "3p: l'Hospital aplicat la (e^x-x-1)/(e^x-x^2/2-x-1); 2p: lim e^x/(e^x-1)=1"
+  },
+  "III.1c": {
+   "solution_ro": "Avem $f''(x)=e^x-1>0$ pentru $x>0$, deci $f'$ este strict crescătoare pe $(0,+\\infty)$. Deoarece $f'(0)=0$, rezultă $f'(x)>0$ pentru $x>0$, deci $f$ este strict crescătoare pe $(0,+\\infty)$. Cum $0<2\\sqrt3<3\\sqrt2$, obținem $f(2\\sqrt3)<f(3\\sqrt2)$.",
+   "trap_ro": "Compararea lui $2\\sqrt3$ cu $3\\sqrt2$ fără a verifica mai întâi că se află în $(0,+\\infty)$ și în ordinea corectă ($12$ față de $18$ sub radical).",
+   "barem_ro": "3p: f''(x)=e^x-1>0 pe (0,+inf), f' strict crescătoare, f'(0)=0 dă f'>0, deci f strict crescătoare; 2p: 0<2√3<3√2 dă f(2√3)<f(3√2)"
+  },
+  "III.2a": {
+   "solution_ro": "$I_1=\\int_0^1(1-x^2)\\,dx=\\left.\\left(x-\\frac{x^3}{3}\\right)\\right|_0^1=1-\\frac13=\\frac23$.",
+   "trap_ro": "Eliminarea lui $\\frac{1}{3}$ din primitiva $\\frac{x^3}{3}$.",
+   "barem_ro": "3p: I_1=∫_0^1(1-x^2)dx=(x-x^3/3)|_0^1; 2p: =1-1/3=2/3"
+  },
+  "III.2b": {
+   "solution_ro": "$I_{n+1}-I_n=\\int_0^1\\left(-x^2\\right)(1-x^2)^n\\,dx$. Pentru $x\\in[0,1]$ avem $-x^2\\le0$ și $(1-x^2)^n\\ge0$, deci integrandul este nepozitiv și $I_{n+1}-I_n\\le0$.",
+   "trap_ro": "Greșeală de semn în $(1-x^2)^{n+1}-(1-x^2)^n=(-x^2)(1-x^2)^n$.",
+   "barem_ro": "2p: I_{n+1}-I_n=∫_0^1(-x^2)(1-x^2)^n dx; 3p: -x^2≤0 și (1-x^2)^n≥0 pe [0,1], deci I_{n+1}≤I_n"
+  },
+  "III.2c": {
+   "solution_ro": "Integrăm prin părți cu $u=(1-x^2)^{n+1}$ și $dv=dx$: $I_{n+1}=\\left.x(1-x^2)^{n+1}\\right|_0^1+2(n+1)\\int_0^1x^2(1-x^2)^n\\,dx=2(n+1)\\left(I_n-I_{n+1}\\right)$, deoarece $x^2(1-x^2)^n=(1-x^2)^n-(1-x^2)^{n+1}$. Rearanjând obținem $(2n+3)I_{n+1}=2(n+1)I_n$.",
+   "trap_ro": "Eliminarea termenului de frontieră sau scrierea greșită $x^2=1-(1-x^2)$ în rescriere.",
+   "barem_ro": "3p: I_{n+1}=2(n+1)∫_0^1 x^2(1-x^2)^n dx=-2(n+1)(I_{n+1}-I_n); 2p: (2n+3)I_{n+1}=2(n+1)I_n"
+  }
+ }
+}

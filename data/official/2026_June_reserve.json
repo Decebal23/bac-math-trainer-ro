@@ -1,0 +1,223 @@
+{
+ "paper": "2026 June reserve",
+ "no_barem": false,
+ "notes": "Variant 7, M_mate-info. Barem read in full. Barem for III.2b integrates (4x+8)ln x after rewriting f(x)-4x^3 = 1/(x+2); consistent with the subject.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $3i\\left(2+i\\right)+2\\left(2-3i\\right)=1$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $3i(2+i)=6i+3i^2=6i-3$. Expand: $2(2-3i)=4-6i$. Add: $6i-3+4-6i=1$. Hence the identity holds.",
+   "barem": "3p: expansion and $-3+4=1$ after using $i^2=-1$; 2p: final sum $=1$ with $6i-6i$ cancelled",
+   "trap": "Forgetting that $3i^2=-3$, so the $i^2$ term is not simply 3."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x-5$. Determinați numărul real $a$ pentru care $a+f(a-1)+f(a+1)=0$.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$f(a-1)=2a-7$ and $f(a+1)=2a-3$. Then $a+(2a-7)+(2a-3)=0$, so $5a-10=0$, giving $a=2$.",
+   "barem": "2p: $f(a-1)=2a-7$ and $f(a+1)=2a-3$; 3p: $a+2a-7+2a-3=0$ and $a=2$",
+   "trap": "Computing $f(a+1)$ as $2a+1-5$ and getting $2a-4$ instead of $2a-3$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\frac{1}{2}\\log_2\\left(6x-8\\right)=\\log_2 x$.",
+   "kind": "answer",
+   "answer": "S=\\{2,4\\}",
+   "accepted": [
+    "2,4",
+    "4,2"
+   ],
+   "solution": "Use $\\frac{1}{2}\\log_2(6x-8)=\\log_2\\sqrt{6x-8}$, or multiply by 2: $\\log_2(6x-8)=\\log_2 x^2$. Then $6x-8=x^2$, so $x^2-6x+8=0$ and $x\\in\\{2,4\\}$. Both satisfy $x>0$ and $6x-8>0$.",
+   "barem": "2p: $\\log_2(6x-8)=\\log_2 x^2$ and $x^2-6x+8=0$; 3p: $x=2$ or $x=4$, both valid",
+   "trap": "Dropping the factor $\\frac{1}{2}$ or not checking the domain $x>0$, $6x-8>0$ (the roots already satisfy it)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Se consideră mulțimea $A=\\{3,6,9,\\ldots,60\\}$. Determinați probabilitatea ca, alegând un număr din mulțimea $A$, acesta să fie divizibil cu $5$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{5}",
+   "accepted": [
+    "1/5"
+   ],
+   "solution": "$A$ has $20$ elements (multiples of 3 from 3 to 60). The multiples of 15 in $A$ are $15,30,45,60$, which are 4 favourable cases. So $p=\\frac{4}{20}=\\frac{1}{5}$.",
+   "barem": "2p: $|A|=20$ and 20 possible cases; 3p: 4 favourable cases and $p=\\frac{4}{20}=\\frac{1}{5}$",
+   "trap": "Counting multiples of 5 in $A$ instead of multiples of 15 (which are divisible by both 3 and 5)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,2)$, $B(a,0)$ și $C(1,b)$, unde $a$ și $b$ sunt numere reale. Determinați numerele reale $a$ și $b$ pentru care $\\overrightarrow{OB}+\\overrightarrow{OC}=2\\overrightarrow{OA}$.",
+   "kind": "answer",
+   "answer": "a=3,\\ b=4",
+   "accepted": [
+    "3,4"
+   ],
+   "solution": "The relation gives $\\overrightarrow{OA}=\\frac{1}{2}(\\overrightarrow{OB}+\\overrightarrow{OC})$, so $A$ is the midpoint of $BC$. Then $\\frac{a+1}{2}=2$ and $\\frac{0+b}{2}=2$, so $a=3$ and $b=4$.",
+   "barem": "2p: $A$ is the midpoint of $BC$; 3p: $\\frac{a+1}{2}=2$, $\\frac{0+b}{2}=2$, so $a=3$, $b=4$",
+   "trap": "Using the vector sum instead of noticing the midpoint condition, or mixing up the coordinates of $B$ and $C$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=6$ și $B=\\frac{\\pi}{3}$. Arătați că aria triunghiului $ABC$ este egală cu $6\\sqrt{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In the right triangle, $\\tan B=\\frac{AC}{AB}$, so $\\sqrt{3}=\\frac{6}{AB}$ and $AB=\\frac{6}{\\sqrt{3}}=2\\sqrt{3}$. The area is $\\frac{AB\\cdot AC}{2}=\\frac{2\\sqrt{3}\\cdot 6}{2}=6\\sqrt{3}$.",
+   "barem": "3p: $\\tan B=\\frac{AC}{AB}$ gives $AB=2\\sqrt{3}$; 2p: $\\mathcal{A}=\\frac{AB\\cdot AC}{2}=6\\sqrt{3}$",
+   "trap": "Using $\\tan B=AB/AC$ instead of $AC/AB$, which gives the wrong side length."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 2a-1 & 2 & 1 \\\\ 0 & -1 & -a \\\\ 0 & 2 & 2a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(3)\\right)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(3)=\\begin{pmatrix} 5 & 2 & 1 \\\\ 0 & -1 & -3 \\\\ 0 & 2 & 6 \\end{pmatrix}$. Expanding along the first column: $\\det A(3)=5\\left((-1)\\cdot 6-(-3)\\cdot 2\\right)=5(-6+6)=0$.",
+   "barem": "2p: $A(3)$ written and the determinant set up; 3p: $-30+0+0-0+30-0=0$",
+   "trap": "Sign error in the $(-3)\\cdot 2$ minor term."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 2a-1 & 2 & 1 \\\\ 0 & -1 & -a \\\\ 0 & 2 & 2a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $A(a)\\cdot A(a)=(2a-1)A(a)$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute the product entry by entry: first row $\\left((2a-1)^2,\\ 4a-2,\\ 2a-1\\right)$, second row $(0,\\ 1-2a,\\ a-2a^2)$, third row $(0,\\ -2+4a,\\ -2a+4a^2)$. Factor $(2a-1)$ from each entry: the result equals $(2a-1)$ times $A(a)$, since $a-2a^2=-a(2a-1)$ and $-2a+4a^2=2a(2a-1)$.",
+   "barem": "3p: product $A(a)\\cdot A(a)$ computed entrywise; 2p: factoring $(2a-1)$ and recognizing $(2a-1)A(a)$",
+   "trap": "Arithmetic errors in entry $(2,3)$ or $(3,3)$ when expanding $a-2a^2$ and $4a^2-2a$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 2a-1 & 2 & 1 \\\\ 0 & -1 & -a \\\\ 0 & 2 & 2a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Se consideră matricea $B(n)=A(n)+nI_3$, unde $n$ este număr natural. Determinați numărul natural $n$ pentru care $A(n)\\cdot B(n)=2n^2A(n)$.",
+   "kind": "answer",
+   "answer": "n=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$A(n)\\cdot B(n)=A(n)\\cdot A(n)+nA(n)=(2n-1)A(n)+nA(n)=(3n-1)A(n)$. The condition becomes $(3n-1)A(n)=2n^2A(n)$. Since $A(n)\\neq 0$ (its entry $(1,2)$ is $2$), $2n^2-3n+1=0$, so $n=1$ or $n=\\frac{1}{2}$. Only $n=1$ is natural.",
+   "barem": "3p: $A(n)\\cdot B(n)=(3n-1)A(n)$; 2p: $(3n-1)A(n)=2n^2A(n)$ gives $n=1$ as the natural solution",
+   "trap": "Forgetting to discard the non-natural root $n=\\frac{1}{2}$, or not using $A(n)\\neq 0$ to cancel $A(n)$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4-X^3+aX^2+bX-6$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Pentru $a=4$ și $b=0$, arătați că $f(-1)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $a=4$, $b=0$: $f=X^4-X^3+4X^2-6$. Then $f(-1)=(-1)^4-(-1)^3+4(-1)^2-6=1+1+4-6=0$.",
+   "barem": "3p: $f=X^4-X^3+4X^2-6$ and substitution $X=-1$; 2p: $1+1+4-6=0$",
+   "trap": "Sign error when evaluating $-(-1)^3$, which equals $+1$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4-X^3+aX^2+bX-6$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Pentru $a=b=1$, determinați câtul și restul împărțirii polinomului $f$ la polinomul $g=X^2-X+1$.",
+   "kind": "answer",
+   "answer": "c=X^2,\\ r=X-6",
+   "accepted": [
+    "X^2,X-6"
+   ],
+   "solution": "With $a=b=1$: $f=X^4-X^3+X^2+X-6=(X^2-X+1)X^2+X-6$. Since $\\deg(X-6)<2$, the quotient is $X^2$ and the remainder is $X-6$.",
+   "barem": "3p: $f=(X^2-X+1)X^2+X-6$; 2p: quotient $X^2$ and remainder $X-6$",
+   "trap": "Writing the quotient as $X^2-X+1$, or mishandling the sign of the $-X^3$ term when grouping."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4-X^3+aX^2+bX-6$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Determinați perechile $(a,b)$ de numere naturale pentru care două dintre rădăcinile polinomului $f$ sunt numere opuse.",
+   "kind": "answer",
+   "answer": "(a,b)\\in\\{(1,2),(5,1)\\}",
+   "accepted": [
+    "(1,2),(5,1)",
+    "(5,1),(1,2)"
+   ],
+   "solution": "Let the opposite roots be $x_1$ and $-x_1$, with $x_1\\neq 0$ (as $f(0)=-6$). Then $f(x_1)+f(-x_1)=2(x_1^4+ax_1^2-6)=0$ and $f(x_1)-f(-x_1)=2(-x_1^3+bx_1)=0$, so $x_1^2=b$. Substituting gives $b(a+b)=6$. With $a,b$ natural: $b=1,a=5$ or $b=2,a=1$ (other divisors give negative $a$).",
+   "barem": "2p: $f(x_1)=f(-x_1)=0$ gives the two equations; 3p: $b(a+b)=6$ and the natural pairs $(1,2)$ and $(5,1)$",
+   "trap": "Missing one pair, or forgetting that $x_1\\neq 0$ is needed to divide by $x_1$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2\\sqrt{2x^2+1}-3\\ln\\left(2x^2+1\\right)$.",
+   "statement": "Arătați că $f'(x)=\\frac{4x\\left(\\sqrt{2x^2+1}-3\\right)}{2x^2+1}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=2\\cdot\\frac{4x}{2\\sqrt{2x^2+1}}-3\\cdot\\frac{4x}{2x^2+1}=\\frac{4x}{\\sqrt{2x^2+1}}-\\frac{12x}{2x^2+1}$. Put over the common denominator $2x^2+1$, using $\\frac{4x}{\\sqrt{2x^2+1}}=\\frac{4x\\sqrt{2x^2+1}}{2x^2+1}$: the numerator is $4x\\sqrt{2x^2+1}-12x=4x(\\sqrt{2x^2+1}-3)$.",
+   "barem": "3p: derivative of both terms ($\\frac{4x}{\\sqrt{2x^2+1}}-\\frac{3\\cdot 4x}{2x^2+1}$); 2p: common denominator and factoring $4x$",
+   "trap": "Forgetting the chain-rule factor $\\frac{1}{2}$ in the derivative of $\\sqrt{2x^2+1}$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2\\sqrt{2x^2+1}-3\\ln\\left(2x^2+1\\right)$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=2",
+   "accepted": [
+    "y=2"
+   ],
+   "solution": "$f(0)=2\\sqrt{1}-3\\ln 1=2$ and $f'(0)=\\frac{0\\cdot(\\sqrt{1}-3)}{1}=0$. The tangent is $y-f(0)=f'(0)(x-0)$, i.e. $y=2$.",
+   "barem": "2p: $f(0)=2$ and $f'(0)=0$; 3p: tangent equation $y-f(0)=f'(0)(x-0)$, which is $y=2$",
+   "trap": "Using $f'(0)\\neq 0$ from a wrong derivative, or writing the tangent as $x=0$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2\\sqrt{2x^2+1}-3\\ln\\left(2x^2+1\\right)$.",
+   "statement": "Demonstrați că ecuația $f(x)=m$ are exact două soluții, pentru orice $m\\in(2,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=0$ gives $x\\in\\{-2,0,2\\}$. The sign of $f'$ is: negative on $(-\\infty,-2)$, positive on $(-2,0)$, negative on $(0,2)$, positive on $(2,+\\infty)$. So $f$ decreases, increases, decreases, increases. Local minima are $f(\\pm 2)=6-6\\ln 3<2$, local maximum $f(0)=2$. As $x\\to\\pm\\infty$, $f\\to+\\infty$. For $m>2$, $f(x)=m$ has exactly one solution on $(-\\infty,-2)$ and one on $(2,+\\infty)$, and no solution on $[-2,2]$ where $f\\le 2$.",
+   "barem": "3p: table of signs of $f'$ and monotonicity on the intervals; 2p: limits at $\\pm\\infty$ and $f(0)=2$, conclusion of exactly two solutions",
+   "trap": "Concluding from only the sign table without checking the limits at $\\pm\\infty$, or missing that the maximum $f(0)=2$ excludes solutions on $[-2,2]$ for $m>2$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=4x^3+\\frac{1}{x+2}$.",
+   "statement": "Arătați că $\\int_1^2\\left(f(x)-\\frac{1}{x+2}\\right)dx=15$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-\\frac{1}{x+2}=4x^3$, so the integral is $\\int_1^2 4x^3\\,dx=\\left.x^4\\right|_1^2=16-1=15$.",
+   "barem": "3p: integrand reduced to $4x^3$; 2p: $\\left.x^4\\right|_1^2=16-1=15$",
+   "trap": "Forgetting that the integrand simplifies exactly to $4x^3$ before integrating."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=4x^3+\\frac{1}{x+2}$.",
+   "statement": "Arătați că $\\int_1^e\\frac{4\\ln x}{f(x)-4x^3}dx=e^2+9$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-4x^3=\\frac{1}{x+2}$, so the integrand is $4(x+2)\\ln x=(4x+8)\\ln x=(2x^2+8x)'\\ln x$. Integrate by parts: $\\left.(2x^2+8x)\\ln x\\right|_1^e-\\int_1^e(2x+8)\\,dx=2e^2+8e-\\left.(x^2+8x)\\right|_1^e=2e^2+8e-(e^2+8e-9)=e^2+9$.",
+   "barem": "3p: integrand rewritten as $(4x+8)\\ln x$ and integration by parts; 2p: evaluation to $2e^2+8e-e^2-8e+9=e^2+9$",
+   "trap": "Using $f(x)-4x^3=\\frac{1}{x+2}$ incorrectly, or forgetting the $-9$ from $x^2+8x$ at $x=1$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=4x^3+\\frac{1}{x+2}$.",
+   "statement": "Arătați că aria suprafeței plane delimitate de graficul funcției $g:(-2,+\\infty)\\to\\mathbb{R}$, $g(x)=f(e^x)-4e^{3x}$, axa $Ox$ și dreptele de ecuații $x=0$ și $x=1$ este egală cu $\\frac{1}{2}\\ln\\frac{3e}{e+2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$g(x)=4e^{3x}+\\frac{1}{e^x+2}-4e^{3x}=\\frac{1}{e^x+2}>0$ on $[0,1]$, so the area is $\\mathcal{A}=\\int_0^1\\frac{1}{e^x+2}\\,dx$. Substituting $t=e^x$ or using $\\frac{1}{e^x+2}=\\frac{1}{2}\\left(1-\\frac{e^x}{e^x+2}\\right)$ gives $\\mathcal{A}=\\frac{1}{2}\\left.\\left(x-\\ln(e^x+2)\\right)\\right|_0^1=\\frac{1}{2}\\left(1-\\ln\\frac{e+2}{3}\\right)=\\frac{1}{2}\\ln\\frac{3e}{e+2}$.",
+   "barem": "3p: $g(x)=\\frac{1}{e^x+2}$ and area as $\\int_0^1|g(x)|\\,dx$ with the antiderivative; 2p: evaluation to $\\frac{1}{2}\\left(1-\\ln\\frac{e+2}{3}\\right)=\\frac{1}{2}\\ln\\frac{3e}{e+2}$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ from the antiderivative, or the constant $\\ln 3$ from $\\ln 2$ when evaluating at $x=0$."
+  }
+ }
+}

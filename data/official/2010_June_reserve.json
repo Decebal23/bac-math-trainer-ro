@@ -1,0 +1,233 @@
+{
+ "paper": "2010 June reserve",
+ "no_barem": false,
+ "notes": "Header reads 'Proba E c) Varianta 10' (reserve session, file S1R). III.2b barem argues F'(x)=cos x/(2-cos^2 x)>=0 on [0,pi/2] from cos x in [-1,1]; the correct reason is cos x>=0 there, with F'>0 on (0,pi/2), so F is strictly increasing. III.2c answer 0 is confirmed by f(2*pi-y)=f(y) and f(x+pi)=-f(x).",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că numărul $i\\sqrt{2}-1$ este soluție a ecuației $z^2+2z+3=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $z=i\\sqrt{2}-1$. Then $z^2=(i\\sqrt2-1)^2=-2-2i\\sqrt2+1=-1-2i\\sqrt2$ and $2z=2i\\sqrt2-2$. So $z^2+2z+3=-1-2i\\sqrt2+2i\\sqrt2-2+3=0$.",
+   "barem": "1p: $(i\\sqrt2-1)^2+2(i\\sqrt2-1)+3$; 2p: expansion $2i^2-2i\\sqrt2+1+2i\\sqrt2-2+3$; 2p: result $0$",
+   "trap": "Using $i^2=1$ instead of $i^2=-1$ when expanding the square."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Fie funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+a$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x^2-a$. Determinați $a\\in\\mathbb{R}$ pentru care $(f\\circ g)(x)>0$, oricare ar fi $x\\in\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "a<0",
+   "accepted": [
+    "a<0",
+    "(-inf,0)"
+   ],
+   "solution": "$(f\\circ g)(x)=f(x^2-a)=2(x^2-a)+a=2x^2-a$. We need $2x^2-a>0$ for all $x$, which holds iff $-a>0$ (the minimum of $2x^2$ is $0$), i.e. $a<0$.",
+   "barem": "2p: $(f\\circ g)(x)=2(x^2-a)+a$; 1p: $(f\\circ g)(x)=2x^2-a$; 2p: $2x^2-a>0$ for all $x$ iff $a<0$",
+   "trap": "Forgetting that $2x^2\\geq0$ attains $0$ at $x=0$, so the strict inequality needs $-a>0$ (not $-a\\geq 0$)."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2-2x+1}=x+1$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$\\sqrt{(x-1)^2}=|x-1|$, so the equation is $|x-1|=x+1$, which requires $x+1\\geq 0$. If $x\\geq1$: $x-1=x+1$ is impossible. If $x<1$: $1-x=x+1$ gives $x=0$, which satisfies $x<1$. So $x=0$.",
+   "barem": "2p: $\\sqrt{(x-1)^2}=x+1$, i.e. $|x-1|=x+1$; 1p: case analysis; 2p: $x=0$",
+   "trap": "Writing $\\sqrt{(x-1)^2}=x-1$ without the absolute value, which gives a false solution."
+  },
+  "I.4": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați numărul elementelor mulțimii $A=\\{1,3^3,3^6,3^9,\\dots,3^{2010}\\}$.",
+   "kind": "answer",
+   "answer": "671",
+   "accepted": [
+    "671"
+   ],
+   "solution": "The exponents $0,3,6,\\dots,2010$ form an arithmetic progression with ratio $3$. The number of terms is $\\frac{2010-0}{3}+1=671$. Since the powers of $3$ are distinct, $A$ has $671$ elements.",
+   "barem": "2p: $0,3,6,9,\\dots,2010$ is an arithmetic progression with ratio $3$; 3p: $671$ elements",
+   "trap": "Answering $670$ (forgetting the term $1=3^0$), or $2010$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În sistemul de coordonate $xOy$ se consideră punctele $A(3,5)$, $B(-2,5)$ și $C(6,-3)$. Scrieți ecuația medianei corespunzătoare laturii $[BC]$, în triunghiul $ABC$.",
+   "kind": "answer",
+   "answer": "y=4x-7",
+   "accepted": [
+    "y=4x-7"
+   ],
+   "solution": "The midpoint of $[BC]$ is $M\\left(\\frac{-2+6}{2},\\frac{5-3}{2}\\right)=M(2,1)$. The median is the line $AM$, with slope $\\frac{5-1}{3-2}=4$. Through $M(2,1)$: $y-1=4(x-2)$, i.e. $y=4x-7$.",
+   "barem": "2p: midpoint $M(2,1)$ of $[BC]$; 3p: equation of $AM$: $y=4x-7$",
+   "trap": "Using the midpoint of $[AB]$ or $[AC]$ instead of $[BC]$, or the wrong slope."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați $\\sin\\frac{\\pi}{12}$.",
+   "kind": "answer",
+   "answer": "\\frac{\\sqrt{6}-\\sqrt{2}}{4}",
+   "accepted": [
+    "(sqrt(6)-sqrt(2))/4"
+   ],
+   "solution": "Write $\\frac{\\pi}{12}=\\frac{\\pi}{3}-\\frac{\\pi}{4}$. Then $\\sin\\frac{\\pi}{12}=\\sin\\frac{\\pi}{3}\\cos\\frac{\\pi}{4}-\\cos\\frac{\\pi}{3}\\sin\\frac{\\pi}{4}=\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt2}{2}-\\frac12\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt6-\\sqrt2}{4}$.",
+   "barem": "2p: $\\frac{\\pi}{12}=\\frac{\\pi}{3}-\\frac{\\pi}{4}$; 3p: $\\sin\\frac{\\pi}{12}=\\frac{\\sqrt6-\\sqrt2}{4}$",
+   "trap": "Using $\\sin\\frac{\\pi}{4}-\\sin\\frac{\\pi}{6}$ or subtracting the sines directly."
+  },
+  "II.1a": {
+   "category": "Systems of linear equations",
+   "stem": "Fie sistemul $\\begin{cases} x+y+az=1 \\\\ x+2ay+z=-1 \\\\ 2ax+y+(a+1)z=0 \\end{cases}$, unde $x,y,z\\in\\mathbb{R}$ și $a$ este parametru real.",
+   "statement": "Rezolvați sistemul pentru $a=0$.",
+   "kind": "answer",
+   "answer": "S=\\{(0,1,-1)\\}",
+   "accepted": [
+    "(0,1,-1)"
+   ],
+   "solution": "For $a=0$ the system is $x+y=1$, $x+z=-1$, $y+z=0$. Adding and solving: $x+y+z=0$, so $z=-1$, $y=1$, $x=0$. Check: $0+1=1$, $0-1=-1$, $1-1=0$.",
+   "barem": "2p: system $x+y=1$, $x+z=-1$, $y+z=0$; 3p: $S=\\{(0,1,-1)\\}$",
+   "trap": "Sign errors when adding or subtracting the equations."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Fie sistemul $\\begin{cases} x+y+az=1 \\\\ x+2ay+z=-1 \\\\ 2ax+y+(a+1)z=0 \\end{cases}$, unde $x,y,z\\in\\mathbb{R}$ și $a$ este parametru real.",
+   "statement": "Verificați dacă pentru $a=-1$ sistemul este compatibil.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=-1$ the matrix is $A=\\begin{pmatrix}1&1&-1\\\\1&-2&1\\\\-2&1&0\\end{pmatrix}$, with $\\det A=0$ (e.g. $1(0-1)-1(0+2)+(-1)(1-4)=-1-2+3=0$). The minor $\\begin{vmatrix}1&1\\\\1&-2\\end{vmatrix}=-3\\neq0$, so $\\operatorname{rang}A=2$. The extended matrix $\\overline{A}=\\begin{pmatrix}1&1&-1&1\\\\1&-2&1&-1\\\\-2&1&0&0\\end{pmatrix}$ has all third-order minors zero (columns $\\{1,2,4\\}$, $\\{1,3,4\\}$, $\\{2,3,4\\}$ give $0$, and $\\{1,2,3\\}$ gives $\\det A=0$), so $\\operatorname{rang}\\overline{A}=2$ and by Kronecker–Capelli the system is compatible.",
+   "barem": "3p: $\\det A=0$ for $a=-1$; 1p: $\\operatorname{rang}A=2$; 1p: $\\operatorname{rang}\\overline{A}=2$, so the system is compatible",
+   "trap": "Concluding incompatibility from $\\det A=0$ without checking the rank of the extended matrix."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Fie sistemul $\\begin{cases} x+y+az=1 \\\\ x+2ay+z=-1 \\\\ 2ax+y+(a+1)z=0 \\end{cases}$, unde $x,y,z\\in\\mathbb{R}$ și $a$ este parametru real.",
+   "statement": "Determinați $a\\in\\mathbb{R}$ pentru care sistemul are soluție unică.",
+   "kind": "answer",
+   "answer": "a\\in\\mathbb{R}\\setminus\\left\\{-1,\\frac{1}{2},1\\right\\}",
+   "accepted": [
+    "R-{-1,1/2,1}",
+    "R\\{-1,1/2,1}"
+   ],
+   "solution": "The determinant of the system is $\\Delta=\\begin{vmatrix}1&1&a\\\\1&2a&1\\\\2a&1&a+1\\end{vmatrix}=-2(2a-1)(a-1)(a+1)$. A unique solution requires $\\Delta\\neq0$, so $a\\neq-1$, $a\\neq\\frac12$, $a\\neq1$.",
+   "barem": "3p: $\\Delta=-2(2a-1)(a-1)(a+1)$; 2p: $a\\in\\mathbb{R}\\setminus\\left\\{\\pm1,\\frac12\\right\\}$ (as stated in the barem)",
+   "trap": "Forgetting one of the roots of $\\Delta$, e.g. $a=\\frac12$ from the factor $2a-1$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Fie $m,n\\in\\mathbb{R}$ și polinomul $f=X^3-3X^2+mX-n$ care are rădăcinile $x_1,x_2,x_3\\in\\mathbb{C}$.",
+   "statement": "Determinați valorile reale $m$ și $n$ pentru care $x_1=2+i$.",
+   "kind": "answer",
+   "answer": "m=1,\\ n=-5",
+   "accepted": [
+    "m=1,n=-5",
+    "1,-5"
+   ],
+   "solution": "Since $f$ has real coefficients, $x_2=\\overline{x_1}=2-i$. By Vieta, $x_3=3-x_1-x_2=-1$. Then $m=x_1x_2+x_1x_3+x_2x_3=5-4=1$ and $n=x_1x_2x_3=-5$.",
+   "barem": "1p: $x_2=2-i$; 2p: $x_3=3-x_1-x_2=-1$; 2p: $m=1$, $n=-5$",
+   "trap": "Sign error in $n$: Vieta gives $x_1x_2x_3=n$ for $f=X^3-3X^2+mX-n$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Fie $m,n\\in\\mathbb{R}$ și polinomul $f=X^3-3X^2+mX-n$ care are rădăcinile $x_1,x_2,x_3\\in\\mathbb{C}$.",
+   "statement": "Determinați valorile reale $m$ și $n$ pentru care restul împărțirii polinomului $f$ la polinomul $(X-1)^2$ este egal cu $0$.",
+   "kind": "answer",
+   "answer": "m=3,\\ n=1",
+   "accepted": [
+    "m=3,n=1",
+    "3,1"
+   ],
+   "solution": "Divide: $f=(X-1)^2\\cdot q+r$ with $r=\\alpha X+\\beta$. Then $r=X(m-3)+1-n$. $r=0$ iff $m-3=0$ and $1-n=0$, so $m=3$ and $n=1$. Check: $f=X^3-3X^2+3X-1=(X-1)^3$.",
+   "barem": "3p: remainder $r=X(m-3)+1-n$; 2p: $r=0$ iff $m=3$ and $n=1$",
+   "trap": "Computing the remainder incorrectly modulo $(X-1)^2$ (e.g. using $(X-1)$ only)."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Fie $m,n\\in\\mathbb{R}$ și polinomul $f=X^3-3X^2+mX-n$ care are rădăcinile $x_1,x_2,x_3\\in\\mathbb{C}$.",
+   "statement": "Arătați că, dacă toate rădăcinile polinomului $f$ sunt reale și $m>0$, $n>0$, atunci $x_1,x_2,x_3$ sunt strict pozitive.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Suppose some root $x_1\\leq0$. Then $x_1^3\\leq0$, $-3x_1^2\\leq0$, $mx_1\\leq0$ (since $m>0$) and $-n<0$. Adding: $f(x_1)=x_1^3-3x_1^2+mx_1-n<0$, contradicting $f(x_1)=0$. So every root is strictly positive.",
+   "barem": "3p: assuming $x_1\\leq0$ gives $x_1^3\\leq0$, $-3x_1^2\\leq0$, $mx_1\\leq0$, $-n<0$; 2p: adding gives $0=f(x_1)<0$, a contradiction",
+   "trap": "Forgetting that the sum must be strictly negative, which needs $n>0$."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Fie funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt[3]{x^3-3x+2}$.",
+   "statement": "Arătați că dreapta de ecuație $y=x$ este asimptotă oblică pentru graficul funcției $f$ spre $+\\infty$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$. Also $n=\\lim_{x\\to+\\infty}(f(x)-x)=\\lim_{x\\to+\\infty}\\frac{x^3-3x+2-x^3}{\\sqrt[3]{(x^3-3x+2)^2}+x\\sqrt[3]{x^3-3x+2}+x^2}=0$. So $y=x$ is an oblique asymptote as $x\\to+\\infty$.",
+   "barem": "2p: $m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=1$; 2p: $n=\\lim_{x\\to\\infty}(f(x)-x)=0$ (via $a^3-b^3$ factorization); 1p: $y=x$ is the asymptote",
+   "trap": "Using $a^3-b^3$ factorization incorrectly with cube roots, or stopping after $m$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Fie funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt[3]{x^3-3x+2}$.",
+   "statement": "Studiați derivabilitatea funcției $f$ în punctul $x=-2$.",
+   "kind": "answer",
+   "answer": "f \\text{ nu este derivabilă în } x=-2",
+   "accepted": [],
+   "solution": "$x^3-3x+2=(x-1)^2(x+2)$, so $f(x)=\\sqrt[3]{(x-1)^2(x+2)}$ and $f(-2)=0$. Then $\\frac{f(x)-f(-2)}{x+2}=\\sqrt[3]{\\frac{(x-1)^2}{(x+2)^2}}$, which tends to $+\\infty$ as $x\\to-2$. So the derivative does not exist (vertical tangent), and $f$ is not differentiable at $-2$.",
+   "barem": "1p: $x^3-3x+2=(x-1)^2(x+2)$; 2p: $\\frac{f(x)-f(-2)}{x+2}=\\sqrt[3]{\\frac{(x-1)^2}{(x+2)^2}}$; 1p: $\\lim_{x\\to-2}\\frac{f(x)-f(-2)}{x+2}=\\infty$, so $f$ is not differentiable at $-2$",
+   "trap": "Concluding derivability from $f(-2)=0$ or from the existence of the one-sided limits."
+  },
+  "III.1c": {
+   "category": "Limits of functions",
+   "stem": "Fie funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt[3]{x^3-3x+2}$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{\\ln f(x)}{\\ln x}$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$\\ln f(x)=\\frac{1}{3}\\ln(x^3-3x+2)$ and $\\ln x^3=3\\ln x$. The ratio is $\\frac{\\ln(x^3-3x+2)}{\\ln x^3}$. Since $\\frac{\\ln(x^3-3x+2)}{\\ln(x^3)}\\to1$ as $x\\to+\\infty$ (because $x^3-3x+2\\sim x^3$), the limit is $1$.",
+   "barem": "2p: $\\lim\\frac{\\ln(x^3-3x^2+2)}{\\ln x^3}$ rewriting; 3p: the limit equals $1$",
+   "trap": "Writing $f(x)$ as $x$ inside the logarithm without checking the factor $\\frac{1}{3}$ cancels, or misplacing $-3x^2$ for $-3x$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{\\cos x}{2-\\cos^2x}$.",
+   "statement": "Calculați $\\int_0^{\\pi/2}f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{\\pi}{4}",
+   "accepted": [
+    "pi/4"
+   ],
+   "solution": "Substitute $\\sin x=t$, so $\\cos x\\,dx=dt$, and $2-\\cos^2x=1+\\sin^2x=1+t^2$. The limits become $0$ and $1$: $\\int_0^1\\frac{dt}{1+t^2}=\\operatorname{arctg}t\\Big|_0^1=\\frac{\\pi}{4}$.",
+   "barem": "3p: substitution $\\sin x=t$ giving $\\int_0^1\\frac{dt}{1+t^2}$; 2p: $\\operatorname{arctg}1=\\frac{\\pi}{4}$",
+   "trap": "Forgetting to change the limits of integration when substituting."
+  },
+  "III.2b": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{\\cos x}{2-\\cos^2x}$.",
+   "statement": "Arătați că orice primitivă a funcției $f$ este strict crescătoare pe intervalul $\\left[0,\\frac{\\pi}{2}\\right]$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $F$ be a primitive of $f$. Then $F'(x)=f(x)=\\frac{\\cos x}{2-\\cos^2x}$. On $\\left[0,\\frac{\\pi}{2}\\right]$, $\\cos x\\geq0$ and $2-\\cos^2x\\geq1>0$, so $F'(x)\\geq0$, with $F'(x)>0$ for $x\\in\\left(0,\\frac{\\pi}{2}\\right)$. Hence $F$ is strictly increasing on $\\left[0,\\frac{\\pi}{2}\\right]$.",
+   "barem": "2p: $F'(x)=f(x)=\\frac{\\cos x}{2-\\cos^2x}$; 2p: $F'(x)\\geq0$ on $\\left[0,\\frac{\\pi}{2}\\right]$; 1p: $F$ strictly increasing",
+   "trap": "Claiming $F'\\geq 0$ on $\\left[0,\\frac\\pi2\\right]$ only from $\\cos x\\in[-1,1]$ (that bound does not give the sign; use $\\cos x\\geq0$ there)."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{\\cos x}{2-\\cos^2x}$.",
+   "statement": "Calculați $\\int_0^{2\\pi}x\\cdot f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Let $I=\\int_0^{2\\pi}xf(x)\\,dx$. Since $f$ is even about $0$ and $2\\pi$-periodic, $f(2\\pi-y)=f(y)$. Substituting $x=2\\pi-y$: $I=\\int_0^{2\\pi}(2\\pi-y)f(y)\\,dy=2\\pi\\int_0^{2\\pi}f(y)\\,dy-I$. Also $\\int_0^{2\\pi}f=0$, because $f(x+\\pi)=-f(x)$. So $2I=0$ and $I=0$.",
+   "barem": "1p: substitution $x=2\\pi-y$, $f(2\\pi-y)=f(y)$; 1p: $I=2\\pi\\int_0^{2\\pi}f(y)\\,dy-I$; 1p: $\\int_0^{2\\pi}f(y)\\,dy=0$; 1p: $I=0$",
+   "trap": "Assuming $f$ is odd on $[0,2\\pi]$ and getting $\\int_0^{2\\pi}x f(x)\\,dx$ wrong, or forgetting the $2\\pi$ factor."
+  }
+ }
+}

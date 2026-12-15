@@ -1,0 +1,224 @@
+{
+ "paper": "2016 Model",
+ "no_barem": false,
+ "notes": "Model paper, Proba E. c) M_mate-info, 2016. Barem read in full (2 pages). II.1b answer x in {1,2} checked: A(x)A(2x)=A(3x) and A(3x)=A(x^2+2) gives 3x=x^2+2. II.2b answer a=2016 checked with Newton sums (sum of cubes = -3a). No conflicts found.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați numărul real $x$, știind că numerele $7$, $3x$ și $x^2+2$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "In an arithmetic progression the middle term is the average of its neighbours: $2\\cdot3x=7+x^2+2$. So $x^2-6x+9=0$, i.e. $(x-3)^2=0$, giving $x=3$.",
+   "barem": "3p: 7+x^2+2=2·3x; 2p: x^2-6x+9=0 <=> x=3",
+   "trap": "Writing $3x=\\frac{7+x^2+2}{2}$ or the condition $7+3x=x^2+2$ instead of the middle-term average."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați numărul real $m$, știind că parabola asociată funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x+m$ este tangentă axei $Ox$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Tangency to $Ox$ means the quadratic has a double root, so $\\Delta=4-4m=0$. Hence $m=1$.",
+   "barem": "3p: Δ=0 <=> 4-4m=0; 2p: m=1",
+   "trap": "Using $\\Delta>0$ instead of $\\Delta=0$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\left(\\frac{1}{2}\\right)^{4x-9}=32^x$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Write $\\left(\\frac{1}{2}\\right)^{4x-9}=2^{9-4x}$ and $32^x=2^{5x}$. Equating exponents: $9-4x=5x$, so $x=1$.",
+   "barem": "3p: (2^{-1})^{4x-9}=2^{5x} <=> -4x+9=5x; 2p: x=1",
+   "trap": "Losing the minus sign in $\\left(\\frac{1}{2}\\right)^{4x-9}=2^{9-4x}$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând o submulțime a mulțimii $A=\\left\\{\\sqrt1,\\sqrt2,\\sqrt3,\\sqrt4,\\sqrt5,\\sqrt6\\right\\}$, aceasta să aibă cel mult două elemente.",
+   "kind": "answer",
+   "answer": "\\frac{11}{32}",
+   "accepted": [
+    "11/32",
+    "0.34375"
+   ],
+   "solution": "$A$ has $6$ elements, so it has $2^6=64$ subsets. Subsets with at most two elements number $\\binom60+\\binom61+\\binom62=1+6+15=22$. So $p=\\frac{22}{64}=\\frac{11}{32}$.",
+   "barem": "2p: 2^6=64 possible cases; 2p: C(6,0)+C(6,1)+C(6,2)=22 favourable cases; 1p: p=22/64=11/32",
+   "trap": "Counting only subsets with exactly two elements, or using $6!$ instead of $2^6$ for the total."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$, $B(1,0)$ și $C(1,4)$. Determinați ecuația dreptei care trece prin punctul $B$ și este paralelă cu mediana din $A$ a triunghiului $ABC$.",
+   "kind": "answer",
+   "answer": "y=x-1",
+   "accepted": [
+    "y=x-1"
+   ],
+   "solution": "The midpoint of $BC$ is $M(1,2)$. The median $AM$ has slope $\\frac{2-0}{1-(-1)}=1$. A line through $B(1,0)$ with slope $1$ is $y=x-1$.",
+   "barem": "1p: M(1,2) is the midpoint of BC; 2p: m_AM=(2-0)/(1-(-1))=1; 2p: y=x-1",
+   "trap": "Using $C$ instead of the midpoint $M$ when computing the median slope."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$ în care $A=\\frac{3\\pi}{4}$ și $BC=\\sqrt2$.",
+   "kind": "answer",
+   "answer": "R=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "By the extended law of sines, $\\frac{BC}{\\sin A}=2R$. Since $\\sin\\frac{3\\pi}{4}=\\frac{\\sqrt2}{2}$, we get $R=\\frac{\\sqrt2}{2\\cdot\\frac{\\sqrt2}{2}}=1$.",
+   "barem": "3p: R=√2/(2 sin(3π/4)); 2p: R=1",
+   "trap": "Using the wrong value of $\\sin\\frac{3\\pi}{4}$, for example $\\frac{1}{2}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 2^x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(10)\\right)=1024$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(10)$ is upper triangular with diagonal $1,1,2^{10}$. So $\\det A(10)=1\\cdot1\\cdot2^{10}=1024$.",
+   "barem": "2p: det A(10) written with entries; 3p: =2^{10}=1024",
+   "trap": "Miscomputing the determinant as $2^{10}+10$ or missing the factor from the $(3,3)$ entry."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 2^x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$, știind că $A(x)\\cdot A(2x)=A\\left(x^2+2\\right)$.",
+   "kind": "answer",
+   "answer": "x\\in\\{1,2\\}",
+   "accepted": [
+    "1,2"
+   ],
+   "solution": "$A(x)A(y)=A(x+y)$, so $A(x)A(2x)=A(3x)$. The equation becomes $A(3x)=A(x^2+2)$, which gives $3x=x^2+2$, i.e. $x^2-3x+2=0$. Hence $x=1$ or $x=2$.",
+   "barem": "2p: A(x)A(2x)=A(3x); 3p: A(3x)=A(x^2+2) <=> x^2-3x+2=0, x1=1 and x2=2",
+   "trap": "Missing one root of the quadratic $x^2-3x+2=0$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 2^x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Știind că $A(n)=A(1)\\cdot A(2)\\cdot A(3)\\cdot\\ldots\\cdot A(2016)$, demonstrați că $n$ este număr natural divizibil cu $2017$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By $A(x)A(y)=A(x+y)$, the product equals $A(1+2+\\cdots+2016)=A\\left(\\frac{2016\\cdot2017}{2}\\right)=A(2017\\cdot1008)$. Comparing the $(1,2)$ entries of $A(n)$ and $A(2017\\cdot1008)$ gives $n=2017\\cdot1008$, which is divisible by $2017$.",
+   "barem": "3p: A(n)=A(1+2+...+2016)=A(2017·1008); 2p: n=2017·1008, so n is divisible by 2017",
+   "trap": "Using the wrong sum $\\sum k$ (for example $2016$ terms without the factor $\\frac{2016\\cdot2017}{2}$)."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-5X+a$, unde $a$ este număr real.",
+   "statement": "Arătați că $f(0)=a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $X=0$: $f(0)=0^3-5\\cdot0+a=a$.",
+   "barem": "3p: f(0)=0^3-5·0+a; 2p: f(0)=a",
+   "trap": "Writing $f(0)=0$ because the constant term is mistaken for a root."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-5X+a$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care $x_1^3+x_2^3+x_3^3=2016-4a$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "a=2016",
+   "accepted": [
+    "2016"
+   ],
+   "solution": "By Viète, $x_1+x_2+x_3=0$ and $x_1x_2+x_1x_3+x_2x_3=-5$, $x_1x_2x_3=-a$. Then $x_1^3+x_2^3+x_3^3=5(x_1+x_2+x_3)-3a=-3a$. Setting $-3a=2016-4a$ gives $a=2016$.",
+   "barem": "3p: x1+x2+x3=0 and x1^3+x2^3+x3^3=5(x1+x2+x3)-3a=-3a; 2p: -3a=2016-4a, a=2016",
+   "trap": "Using the wrong identity for the sum of cubes, for example omitting the $-3a$ term."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-5X+a$, unde $a$ este număr real.",
+   "statement": "Demonstrați că polinomul $f$ are cel mult o rădăcină în mulțimea numerelor întregi.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Suppose $f$ has at least two integer roots $x_1$, $x_2$. Since $x_1+x_2+x_3=0$, the third root $x_3$ is also an integer. From $x_1x_2+x_1x_3+x_2x_3=-5$ we get $x_1^2+x_2^2+x_3^2=0+10=10$. Ordering $x_1^2\\ge x_2^2\\ge x_3^2$ forces $x_1^2=9$, $x_2^2=1$, $x_3^2=0$, so $|x_1|=3$, $|x_2|=1$, $x_3=0$. But $\\pm3\\pm1+0\\neq0$, contradicting $x_1+x_2+x_3=0$. So $f$ has at most one integer root.",
+   "barem": "1p: assume two integer roots x1, x2, so x3 in Z since x1+x2+x3=0; 2p: x1^2+x2^2+x3^2=10 with x1^2≥x2^2≥x3^2 gives x1^2=9, x2^2=1, x3^2=0; 2p: these values do not satisfy x1+x2+x3=0, so f has at most one integer root",
+   "trap": "Forgetting to use the relation $x_1+x_2+x_3=0$ to reject the candidate triple."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x-\\frac{1}{2}x^2-x-1$.",
+   "statement": "Arătați că $f'(x)=e^x-x-1$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Differentiate: $(e^x)'=e^x$, $\\left(\\frac12x^2\\right)'=x$, $(x)'=1$, constant derivative $0$. So $f'(x)=e^x-x-1$.",
+   "barem": "2p: (e^x)'-(1/2 x^2)'-x'-1'; 3p: =e^x-x-1",
+   "trap": "Forgetting the factor $\\frac12$ in $\\left(\\frac12 x^2\\right)'$, which gives $e^x-2x-1$ or $e^x-\\frac{x^2}{2}$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x-\\frac{1}{2}x^2-x-1$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{f'(x)}{f(x)}$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "The limit has the form $\\frac{\\infty}{\\infty}$. Applying l'Hospital's rule twice to $\\frac{e^x-x-1}{e^x-\\frac12x^2-x-1}$ reduces it to $\\lim_{x\\to+\\infty}\\frac{e^x}{e^x-1}=1$.",
+   "barem": "3p: l'Hospital applied to (e^x-x-1)/(e^x-x^2/2-x-1); 2p: lim e^x/(e^x-1)=1",
+   "trap": "Applying l'Hospital once and concluding with a wrong form, or not checking the $\\frac{\\infty}{\\infty}$ condition."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x-\\frac{1}{2}x^2-x-1$.",
+   "statement": "Demonstrați că $f(2\\sqrt3)<f(3\\sqrt2)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We have $f''(x)=e^x-1>0$ for $x>0$, so $f'$ is strictly increasing on $(0,+\\infty)$. Since $f'(0)=0$, $f'(x)>0$ for $x>0$, so $f$ is strictly increasing on $(0,+\\infty)$. As $0<2\\sqrt3<3\\sqrt2$, we get $f(2\\sqrt3)<f(3\\sqrt2)$.",
+   "barem": "3p: f''(x)=e^x-1>0 on (0,+inf), f' strictly increasing, f'(0)=0 gives f'>0, so f strictly increasing; 2p: 0<2√3<3√2 gives f(2√3)<f(3√2)",
+   "trap": "Comparing $2\\sqrt3$ and $3\\sqrt2$ without first checking they are in $(0,+\\infty)$ and in the right order ($12$ versus $18$ under the root)."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\left(1-x^2\\right)^n\\,dx$.",
+   "statement": "Arătați că $I_1=\\frac{2}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$I_1=\\int_0^1(1-x^2)\\,dx=\\left.\\left(x-\\frac{x^3}{3}\\right)\\right|_0^1=1-\\frac13=\\frac23$.",
+   "barem": "3p: I_1=∫_0^1(1-x^2)dx=(x-x^3/3)|_0^1; 2p: =1-1/3=2/3",
+   "trap": "Dropping the $\\frac{1}{3}$ in the primitive $\\frac{x^3}{3}$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\left(1-x^2\\right)^n\\,dx$.",
+   "statement": "Demonstrați că $I_{n+1}\\leq I_n$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$I_{n+1}-I_n=\\int_0^1\\left(-x^2\\right)(1-x^2)^n\\,dx$. For $x\\in[0,1]$ we have $-x^2\\le0$ and $(1-x^2)^n\\ge0$, so the integrand is nonpositive and $I_{n+1}-I_n\\le0$.",
+   "barem": "2p: I_{n+1}-I_n=∫_0^1(-x^2)(1-x^2)^n dx; 3p: -x^2≤0 and (1-x^2)^n≥0 on [0,1], so I_{n+1}≤I_n",
+   "trap": "Sign error in $(1-x^2)^{n+1}-(1-x^2)^n=(-x^2)(1-x^2)^n$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\left(1-x^2\\right)^n\\,dx$.",
+   "statement": "Demonstrați că $(2n+3)I_{n+1}=2(n+1)I_n$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=(1-x^2)^{n+1}$ and $dv=dx$: $I_{n+1}=\\left.x(1-x^2)^{n+1}\\right|_0^1+2(n+1)\\int_0^1x^2(1-x^2)^n\\,dx=2(n+1)\\left(I_n-I_{n+1}\\right)$, since $x^2(1-x^2)^n=(1-x^2)^n-(1-x^2)^{n+1}$. Rearranging gives $(2n+3)I_{n+1}=2(n+1)I_n$.",
+   "barem": "3p: I_{n+1}=2(n+1)∫_0^1 x^2(1-x^2)^n dx=-2(n+1)(I_{n+1}-I_n); 2p: (2n+3)I_{n+1}=2(n+1)I_n",
+   "trap": "Dropping the boundary term or mis-writing $x^2=1-(1-x^2)$ in the rewrite."
+  }
+ }
+}

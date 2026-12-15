@@ -1,0 +1,95 @@
+{
+ "paper": "2023 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "Calculăm $z_1^2=(1+2i)^2=1+4i+4i^2=1+4i-4=-3+4i$. Apoi $4z_2=4-4i$. Adunând, $z_1^2+4z_2=(-3+4i)+(4-4i)=1$.",
+   "trap_ro": "Uitarea că $i^2=-1$ la dezvoltarea lui $(1+2i)^2$, ceea ce dă $5$ în loc de $-3$.",
+   "barem_ro": "3p: $z_1^2=1+4i+4i^2+4-4i$, adică $(1+2i)^2+4(1-i)$ dezvoltat; 2p: $=5+4\\cdot(-1)=1$"
+  },
+  "I.2": {
+   "solution_ro": "Punctele comune satisfac $f(x)=g(x)$, adică $x^2-2x+m-1=0$. Un singur punct comun înseamnă discriminant nul: $\\Delta=4-4(m-1)=8-4m=0$, deci $m=2$.",
+   "trap_ro": "Scrierea ecuației ca $x^2+x+m=3x+1$ și obținerea greșită a coeficientului lui $x$.",
+   "barem_ro": "2p: $f(x)=g(x)\\Rightarrow x^2-2x+m-1=0$; 3p: $\\Delta=0$ dă $8-4m=0$, deci $m=2$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniu: $x\\sqrt{10}>0$, deci $x>0$. Rescriem $2\\lg(x\\sqrt{10})=\\lg(10x^2)$, deci $x^2+9=10x^2$, adică $x^2=1$. Rădăcinile sunt $x=\\pm1$, iar doar $x=1$ satisface $x>0$.",
+   "trap_ro": "Uitarea condiției de existență $x>0$ și păstrarea lui $x=-1$.",
+   "barem_ro": "3p: $x^2+9=10x^2$, deci $x^2-1=0$; 2p: $x=-1$ se respinge, $x=1$ se acceptă"
+  },
+  "I.4": {
+   "solution_ro": "$A=\\{0,1,\\dots,99\\}$ are $100$ de elemente. Multiplii lui $9$ din $A$ sunt $9\\cdot0,9\\cdot1,\\dots,9\\cdot11$, adică $12$ numere. Deci $p=\\frac{12}{100}=\\frac{3}{25}$.",
+   "trap_ro": "Excluderea lui $0$ din $A$, ceea ce dă $11$ multipli și $\\frac{11}{99}$.",
+   "barem_ro": "2p: $|A|=100$ cazuri posibile; 3p: $9\\cdot0,\\dots,9\\cdot11$ dă $12$ cazuri favorabile și $p=\\frac{12}{100}=\\frac{3}{25}$"
+  },
+  "I.5": {
+   "solution_ro": "Scriem $\\overrightarrow{MD}=\\overrightarrow{MA}+\\overrightarrow{AD}$ și $\\overrightarrow{ME}=\\overrightarrow{MC}+\\overrightarrow{CB}+\\overrightarrow{BE}$. Adunând și folosind $\\overrightarrow{MA}+\\overrightarrow{MC}=\\overrightarrow{0}$ (deoarece $M$ este mijlocul lui $AC$) și $\\overrightarrow{AD}+\\overrightarrow{BE}=\\overrightarrow{0}$ (deoarece $AD=BE$, cu $D,E$ pe $AB$ în sensuri opuse), obținem $\\overrightarrow{MD}+\\overrightarrow{ME}=\\overrightarrow{CB}$.",
+   "trap_ro": "Tratarea vectorilor $\\overrightarrow{AD}$ și $\\overrightarrow{BE}$ ca fiind egali în loc de opuși, ceea ce strică reducerea.",
+   "barem_ro": "2p: $\\overrightarrow{MD}=\\overrightarrow{MA}+\\overrightarrow{AD}$ și $\\overrightarrow{ME}=\\overrightarrow{MC}+\\overrightarrow{CB}+\\overrightarrow{BE}$; 3p: suma $=\\overrightarrow{0}+\\overrightarrow{0}+\\overrightarrow{CB}=\\overrightarrow{CB}$"
+  },
+  "I.6": {
+   "solution_ro": "Folosim $\\sin2x=2\\sin x\\cos x$ și $1+\\cos2x=2\\cos^2x$: $2\\sin x\\cos x=2\\cos^2x$, deci $2\\cos x(\\sin x-\\cos x)=0$. Astfel $\\cos x=0$, dând $x=\\frac{\\pi}{2}$ pe $[0,\\pi]$, sau $\\sin x=\\cos x$, dând $x=\\frac{\\pi}{4}$ pe $[0,\\pi]$.",
+   "trap_ro": "Împărțirea la $\\cos x$ și pierderea soluției $x=\\frac{\\pi}{2}$.",
+   "barem_ro": "2p: $2\\sin x\\cos x=2\\cos^2x\\Leftrightarrow2\\cos x(\\sin x-\\cos x)=0$; 3p: $x=\\frac{\\pi}{2}$ sau $x=\\frac{\\pi}{4}$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=0$: $A(0)=\\begin{pmatrix}0&1&2\\\\1&0&-1\\\\2&2&1\\end{pmatrix}$. Dezvoltăm după prima linie: $\\det A(0)=0-1\\cdot(1\\cdot1-(-1)\\cdot2)+2\\cdot(1\\cdot2-0\\cdot2)=-3+4=1$.",
+   "trap_ro": "Greșeli de semn la termenul $-1\\cdot(1\\cdot1-(-1)\\cdot2)$ la dezvoltarea primei linii.",
+   "barem_ro": "3p: dezvoltarea $0\\cdot0\\cdot1+1\\cdot(-1)\\cdot2+1\\cdot2\\cdot2-2\\cdot0\\cdot2-1\\cdot1\\cdot1-(-1)\\cdot2\\cdot0$; 2p: $=0-2+4-0-1-0=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Sistemul are soluție unică exact când $\\det A(a)\\neq0$. Dezvoltând, $\\det A(a)=a(a+2)-3+2(2-2a)=a^2-2a+1=(a-1)^2$. Acesta este nul doar pentru $a=1$, deci mulțimea valorilor pentru care sistemul are soluție unică este $\\mathbb{R}\\setminus\\{1\\}$.",
+   "trap_ro": "Dezvoltarea incorectă a lui $\\det A(a)$; o greșeală de semn dă un alt pătrat sau un non-pătrat.",
+   "barem_ro": "3p: $\\det(A(a))=(a-1)^2$; 2p: $\\det(A(a))=0\\Leftrightarrow a=1$, deci sistemul are soluție unică pentru $a\\in\\mathbb{R}\\setminus\\{1\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=1$, scăzând a doua ecuație din prima obținem $3z=-6$, deci $z=-2$. Apoi $x+y=2$, iar soluția generală este $(\\alpha,2-\\alpha,-2)$. Condiția $\\alpha>2-\\alpha>-2$ cu $\\alpha$ întreg dă $\\alpha\\in\\{2,3\\}$.",
+   "trap_ro": "Folosirea inegalităților greșite pentru $x_0>y_0>z_0$ sau nerealizarea faptului că $z_0=-2$ este forțat.",
+   "barem_ro": "2p: soluțiile $(\\alpha,2-\\alpha,-2)$; 3p: $\\alpha>2-\\alpha>-2$ dă $\\alpha=2$ sau $\\alpha=3$, deci soluțiile sunt $(2,0,-2)$ și $(3,-1,-2)$"
+  },
+  "II.2a": {
+   "solution_ro": "Deoarece $1-1^2=0$, radicalul este $0$. Deci $1*\\frac{1}{2}=\\frac{1\\cdot\\frac{1}{2}}{1+\\sqrt{0\\cdot\\left(1-\\frac{1}{4}\\right)}}=\\frac{\\frac{1}{2}}{1}=\\frac{1}{2}$.",
+   "trap_ro": "Uitarea că $1-1^2=0$ face radicandul nul, deci numitorul este $1$.",
+   "barem_ro": "3p: $1*\\frac{1}{2}=\\frac{\\frac{1}{2}}{1+\\sqrt{(1-1^2)(1-(\\frac{1}{2})^2)}}$; 2p: $=\\frac{\\frac{1}{2}}{1+\\sqrt{0}}=\\frac{1}{2}$"
+  },
+  "II.2b": {
+   "solution_ro": "Avem $x*(-x)=\\frac{-x^2}{1+|1-x^2|}=\\frac{-x^2}{2-x^2}$, deoarece $1-x^2\\geq0$ pe $M$. Apoi $x*(-x)+x^2=\\frac{-x^2+x^2(2-x^2)}{2-x^2}=\\frac{x^2(1-x^2)}{2-x^2}\\geq0$, deoarece $2-x^2>0$ și $1-x^2\\geq0$ pe $M$. Deci $x*(-x)\\geq-x^2$.",
+   "trap_ro": "Simplificarea lui $\\sqrt{(1-x^2)^2}$ ca $1-x^2$ fără a observa că $1-x^2\\geq0$ pe $M$ (sau scrierea greșită a lui $|1-x^2|$).",
+   "barem_ro": "3p: $x*(-x)=\\frac{-x^2}{2-x^2}$; 2p: $x*(-x)+x^2=\\frac{x^2(1-x^2)}{2-x^2}\\geq0$, deci $x*(-x)\\geq-x^2$"
+  },
+  "II.2c": {
+   "solution_ro": "Dacă $a*b=1$, atunci din numitor $\\sqrt{(1-a^2)(1-b^2)}=ab-1$, deci $ab-1\\geq0$. Deoarece $a,b\\in[-1,1]$, $ab\\leq1$, deci $ab=1$. Atunci $a=b=\\pm1$, iar $(1,1)$ și $(-1,-1)$ verifică $a*b=1$.",
+   "trap_ro": "Pierderea perechii $(-1,-1)$ din cauza semnului lui $ab$.",
+   "barem_ro": "3p: $a*b=1\\Rightarrow\\sqrt{(1-a^2)(1-b^2)}=ab-1$, deci $ab\\geq1$; 2p: $ab=1$ cu $a,b\\in M$ dă perechile $(-1,-1)$ și $(1,1)$"
+  },
+  "III.1a": {
+   "solution_ro": "Derivăm: $f'(x)=1-\\frac{e^x+2x}{e^x+x^2}=\\frac{e^x+x^2-e^x-2x}{e^x+x^2}=\\frac{x^2-2x}{e^x+x^2}=\\frac{x(x-2)}{e^x+x^2}$.",
+   "trap_ro": "Uitarea factorului $2x$ din derivata lui $x^2$ din interiorul logaritmului.",
+   "barem_ro": "3p: $f'(x)=1-\\frac{1}{e^x+x^2}\\cdot(e^x+2x)$; 2p: $=\\frac{x^2-2x}{e^x+x^2}=\\frac{x(x-2)}{e^x+x^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "Tangenta în $(a,f(a))$ este paralelă cu $Ox$ când $f'(a)=0$, adică $\\frac{a(a-2)}{e^a+a^2}=0$. Deoarece numitorul este pozitiv, $a(a-2)=0$, deci $a=0$ sau $a=2$.",
+   "trap_ro": "Scrierea condiției de tangență ca $f(a)=0$ în loc de $f'(a)=0$.",
+   "barem_ro": "3p: tangenta este paralelă cu $Ox$ dacă și numai dacă $f'(a)=0$; 2p: $\\frac{a(a-2)}{e^a+a^2}=0\\Leftrightarrow a=0$ sau $a=2$"
+  },
+  "III.1c": {
+   "solution_ro": "Semnul lui $f'$ dă: $f$ este crescătoare pe $(-\\infty,0]$, descrescătoare pe $[0,2]$ și crescătoare pe $[2,+\\infty)$. De asemenea, $f(0)=-1$, $\\lim_{x\\to-\\infty}f(x)=-\\infty$ și $\\lim_{x\\to+\\infty}f(x)=-1$. Maximul local este $f(0)=-1$, iar $f$ ia toate valorile până la $-1$, deci imaginea este $(-\\infty,-1]$.",
+   "trap_ro": "Oprirea la minimul local $f(2)$ și ratarea limitelor la infinit.",
+   "barem_ro": "2p: intervalele de monotonie din semnul lui $f'$; 3p: $f(0)=-1$, $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $\\lim_{x\\to+\\infty}f(x)=-1$, deci imaginea este $(-\\infty,-1]$"
+  },
+  "III.2a": {
+   "solution_ro": "Deoarece $f(x)\\sqrt{x+3}=x^2+1$, integrala este $\\int_0^3(x^2+1)\\,dx=\\left.\\left(\\frac{x^3}{3}+x\\right)\\right|_0^3=9+3=12$.",
+   "trap_ro": "Uitarea simplificării lui $f(x)\\sqrt{x+3}$ înainte sau o greșeală aritmetică în $x=3$.",
+   "barem_ro": "3p: $\\int_0^3(x^2+1)\\,dx=\\left.\\left(\\frac{x^3}{3}+x\\right)\\right|_0^3$; 2p: $=9+3=12$"
+  },
+  "III.2b": {
+   "solution_ro": "Avem $\\frac{f(x)}{x^2+1}=\\frac{1}{\\sqrt{x+3}}=\\frac{(x+3)'}{\\sqrt{x+3}}$. Deci integrala este $\\left.2\\sqrt{x+3}\\right|_{-2}^{1}=2\\cdot2-2\\cdot1=2$.",
+   "trap_ro": "Folosirea lui $\\sqrt{x+3}$ ca primitivă în loc de $2\\sqrt{x+3}$ (lipsa factorului $2$).",
+   "barem_ro": "3p: $\\int_{-2}^{1}\\frac{(x+3)'}{\\sqrt{x+3}}\\,dx=\\left.2\\sqrt{x+3}\\right|_{-2}^{1}$; 2p: $=4-2=2$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\in[0,1]$, $\\sqrt{x+3}\\leq2$, deci $\\frac{1}{f(x)}=\\frac{\\sqrt{x+3}}{x^2+1}\\leq\\frac{2}{x^2+1}$. Integrând, $\\int_0^1\\frac{1}{f(x)}\\,dx\\leq2\\int_0^1\\frac{1}{x^2+1}\\,dx=\\left.2\\operatorname{arctg}x\\right|_0^1=\\frac{\\pi}{2}$.",
+   "trap_ro": "Folosirea lui $\\sqrt{x+3}\\leq2$ fără verificarea pe $[0,1]$ sau uitarea factorului $2$ din fața integralei.",
+   "barem_ro": "3p: $\\frac{1}{f(x)}=\\frac{\\sqrt{x+3}}{x^2+1}\\leq\\frac{2}{x^2+1}$ pe $[0,1]$, deci $\\int_0^1\\frac{1}{f(x)}\\,dx\\leq2\\int_0^1\\frac{1}{x^2+1}\\,dx$; 2p: $=2\\operatorname{arctg}x\\Big|_0^1=\\frac{\\pi}{2}$"
+  }
+ }
+}

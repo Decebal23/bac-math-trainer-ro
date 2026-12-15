@@ -1,0 +1,95 @@
+{
+ "paper": "2017 June reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "1. $3z_1=15+6i$. 2. $2z_2=6-6i$. 3. Suma: $15+6i+6-6i=21$. Prin urmare $3z_1+2z_2=21$.",
+   "trap_ro": "Eroare de semn la părțile imaginare: $2(3-3i)$ dă $-6i$, care anulează $+6i$.",
+   "barem_ro": "3p: $3z_1+2z_2=3(5+2i)+2(3-3i)=15+6i+6-6i$; 2p: $=15+6=21$"
+  },
+  "I.2": {
+   "solution_ro": "1. Intersecția: $f(x)=g(x)$, adică $x+1=x^2-x+2$. 2. Simplificăm: $x^2-2x+1=0$, adică $(x-1)^2=0$. 3. Deci $x=1$.",
+   "trap_ro": "Eroare de calcul la trecerea termenilor într-un singur membru, ceea ce dă o rădăcină dublă diferită de 1.",
+   "barem_ro": "2p: $x+1=x^2-x+2 \\Leftrightarrow x^2-2x+1=0$; 3p: $x=1$"
+  },
+  "I.3": {
+   "solution_ro": "1. Rescriem ca $3^{x^2+3}=3^{1+3x}$. 2. Baze egale: $x^2+3=1+3x$, adică $x^2-3x+2=0$. 3. Rădăcinile: $x=1$ și $x=2$.",
+   "trap_ro": "Scrierea lui $3\\cdot 3^{3x}=3^{3x}$ (eliminarea factorului 3) sau erori de semn în ecuația de gradul al doilea.",
+   "barem_ro": "3p: $3^{x^2+3}=3^{1+3x} \\Leftrightarrow x^2+3=1+3x \\Leftrightarrow x^2-3x+2=0$; 2p: $x=1$ sau $x=2$"
+  },
+  "I.4": {
+   "solution_ro": "1. Numere naturale de două cifre: 90 de cazuri posibile. 2. Numere de două cifre divizibile cu 15: 15, 30, 45, 60, 75, 90, deci 6 cazuri favorabile. 3. $p=\\frac{6}{90}=\\frac{1}{15}$.",
+   "trap_ro": "Numărarea numerelor divizibile doar cu 3 sau doar cu 5, în loc de divizibile cu ambele (condiția este divizibilitatea cu 15).",
+   "barem_ro": "2p: 90 de cazuri posibile; 2p: 6 cazuri favorabile; 1p: $p=\\frac{6}{90}=\\frac{1}{15}$"
+  },
+  "I.5": {
+   "solution_ro": "1. Dreapta $AB$: panta $\\frac{4-2}{2-0}=1$, deci $y=x+2$. 2. $C(m,0)$ aparține ei: $0=m+2$. 3. Deci $m=-2$.",
+   "trap_ro": "Folosirea unei pante sau a unei ordonate la origine greșite pentru dreapta $AB$, sau inversarea coordonatelor punctului $C$ la substituție.",
+   "barem_ro": "2p: ecuația dreptei $AB$ este $y=x+2$; 3p: $C$ aparține lui $AB \\Leftrightarrow m=-2$"
+  },
+  "I.6": {
+   "solution_ro": "1. Teorema cosinusului: $BC^2=AB^2+AC^2-2\\cdot AB\\cdot AC\\cos A$. 2. $BC^2=16+64-2\\cdot 4\\cdot 8\\cdot\\frac{1}{2}=48$. 3. $BC=\\sqrt{48}=4\\sqrt{3}$.",
+   "trap_ro": "Folosirea lui $\\cos A=\\frac{\\sqrt{3}}{2}$ sau uitarea factorului 2 din termenul teoremei cosinusului.",
+   "barem_ro": "3p: $BC^2=16+64-2\\cdot4\\cdot8\\cdot\\frac{1}{2}=48$; 2p: $BC=4\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "1. $A(2)=\\begin{pmatrix} 0 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ -2 & 0 & 3 \\end{pmatrix}$. 2. Dezvoltăm după prima linie sau cu regula lui Sarrus: $\\det A(2)=0+0+0-(-2)-0-0=2$.",
+   "trap_ro": "Eroare de semn la scăderea termenului $-2$ din dezvoltarea după regula lui Sarrus.",
+   "barem_ro": "3p: $\\det A(2)=\\begin{vmatrix} 0 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ -2 & 0 & 3 \\end{vmatrix}$; 2p: $=0+0+0-(-2)-0-0=2$"
+  },
+  "II.1b": {
+   "solution_ro": "1. $A(x)+B(x)=\\begin{pmatrix} x & 0 & x \\\\ 0 & 2x & 0 \\\\ 2 & 0 & 1 \\end{pmatrix}$. 2. Dezvoltând după linia a doua: $\\det\\left(A(x)+B(x)\\right)=2x\\cdot\\begin{vmatrix} x & x \\\\ 2 & 1 \\end{vmatrix}=2x(x-2x)=-2x^2$. 3. $\\det B(x)=-2x^2$, deci cele două determinanți sunt egali.",
+   "trap_ro": "Uitarea elementului $x$ de pe poziția $(1,3)$ din $A(x)+B(x)$ sau erori de semn în dezvoltare.",
+   "barem_ro": "3p: $\\det\\left(A(x)+B(x)\\right)=\\begin{vmatrix} x & 0 & x \\\\ 0 & 2x & 0 \\\\ 2 & 0 & 1 \\end{vmatrix}=2x^2-4x^2$; 2p: $=-2x^2=\\det B(x)$"
+  },
+  "II.1c": {
+   "solution_ro": "1. Calculăm $A(m)A(n)=A(mn)$. 2. Deci $A(mn)=A(2)$, de unde $mn=2$ (comparând elementele de pe poziția $(1,3)$: $mn-1=1$). 3. Pentru numere naturale, $\\{m,n\\}=\\{1,2\\}$, deci $m+n=3$.",
+   "trap_ro": "Uitarea faptului că $m$ și $n$ sunt numere naturale, ceea ce exclude alte descompuneri în factori sau soluții negative.",
+   "barem_ro": "3p: $A(m)A(n)=A(mn)$; 2p: $A(mn)=A(2)$, deci $mn=2$, deci $m+n=3$"
+  },
+  "II.2a": {
+   "solution_ro": "1. $f(1)=1+2+a+1=0$. 2. Deci $a+4=0$, adică $a=-4$.",
+   "trap_ro": "Eroare de calcul la suma $1+2+1$, care dă 3 în loc de 4.",
+   "barem_ro": "2p: $f(1)=0 \\Leftrightarrow 1^3+2\\cdot1^2+a\\cdot1+1=0$; 3p: $a=-4$"
+  },
+  "II.2b": {
+   "solution_ro": "1. Pentru $a=2$: $f=X^3+2X^2+2X+1$. 2. Împărțim la $X^2+X+1$: $X^3+2X^2+2X+1=(X+1)(X^2+X+1)$. 3. Câtul este $X+1$, iar restul $0$.",
+   "trap_ro": "Împărțire greșită, din care rezultă un rest nenul, sau indicarea doar a câtului.",
+   "barem_ro": "3p: $f=X^3+2X^2+2X+1$ și câtul $X+1$; 2p: restul $0$"
+  },
+  "II.2c": {
+   "solution_ro": "1. Din relațiile lui Viète, $x_1x_2x_3=-1$, deci $|x_1|=|x_2|=|x_3|=1$. 2. O rădăcină reală trebuie să fie $\\pm1$. Dacă $x_1=-1$: $f(-1)=2-a=0$, deci $a=2$; atunci $f=(X+1)(X^2+X+1)$ are rădăcini de modul $1$, deci este valid. 3. Dacă $x_1=1$: $f(1)=0$ dă $a=-4$, dar atunci $|x_2|\\neq|x_3|$, ceea ce este imposibil. Deci $a=2$.",
+   "trap_ro": "Uitarea verificării cazului $x_1=1$ și respingerea lui sau neverificarea faptului că $a=2$ dă toate rădăcinile de modul 1.",
+   "barem_ro": "2p: $x_1x_2x_3=-1$, deci $|x_1|=|x_2|=|x_3|=1$; 1p: o rădăcină reală este $-1$ sau $1$; 1p: $x_1=-1 \\Rightarrow f(-1)=0 \\Rightarrow a=2$ (valid); 1p: $x_1=1 \\Rightarrow a=-4$ (respins)"
+  },
+  "III.1a": {
+   "solution_ro": "1. Derivata lui $e^x-1$ este $e^x$. 2. Derivata lui $\\ln(x+2)$ este $\\frac{1}{x+2}$. 3. Deci $f'(x)=e^x-\\frac{1}{x+2}$.",
+   "trap_ro": "Uitarea factorului derivatei compuse pentru $\\ln(x+2)$ sau scrierea lui $\\frac{1}{x}$ în loc de $\\frac{1}{x+2}$.",
+   "barem_ro": "2p: $f'(x)=\\left(e^x\\right)'-1'-\\left(\\ln(x+2)\\right)'$; 3p: $=e^x-\\frac{1}{x+2}$"
+  },
+  "III.1b": {
+   "solution_ro": "1. $f''(x)=e^x+\\frac{1}{(x+2)^2}$ pe $(-2,+\\infty)$. 2. Ambii termeni sunt pozitivi, deci $f''(x)\\geq 0$. 3. Prin urmare $f$ este convexă pe $(-2,+\\infty)$.",
+   "trap_ro": "Eroare de semn în derivata a doua a lui $-\\ln(x+2)$, ceea ce dă $-\\frac{1}{(x+2)^2}$ în loc de $+$.",
+   "barem_ro": "2p: $f''(x)=e^x+\\frac{1}{(x+2)^2}$; 3p: $f''(x)\\geq 0$, deci $f$ este convexă"
+  },
+  "III.1c": {
+   "solution_ro": "1. $\\frac{f(x)}{x}=\\frac{e^x-1}{x}-\\frac{\\ln(x+2)}{x}$. 2. $\\lim_{x\\to+\\infty}\\frac{e^x-1}{x}=+\\infty$. 3. $\\lim_{x\\to+\\infty}\\frac{\\ln(x+2)}{x}=0$. 4. Deci $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=+\\infty$.",
+   "trap_ro": "Afirmarea că limita este finită, deoarece $\\frac{\\ln(x+2)}{x}$ tinde la zero, uitând că $\\frac{e^x-1}{x}$ diverge.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}\\frac{e^x-1}{x}=\\lim_{x\\to+\\infty}e^x=+\\infty$; 2p: $\\lim_{x\\to+\\infty}\\frac{\\ln(x+2)}{x}=0$; 1p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=+\\infty$"
+  },
+  "III.2a": {
+   "solution_ro": "1. O primitivă a lui $x$ este $\\frac{x^2}{2}$. 2. $\\int_1^e x\\,dx=\\frac{x^2}{2}\\Big|_1^e=\\frac{e^2}{2}-\\frac{1}{2}=\\frac{e^2-1}{2}$.",
+   "trap_ro": "Folosirea unor limite de integrare greșite sau uitarea scăderii valorii în $x=1$.",
+   "barem_ro": "3p: $\\int_1^e x\\,dx=\\frac{x^2}{2}\\Big|_1^e$; 2p: $=\\frac{e^2}{2}-\\frac{1}{2}=\\frac{e^2-1}{2}$"
+  },
+  "III.2b": {
+   "solution_ro": "1. Pentru $x\\in[1,e]$: $0\\leq\\ln x\\leq 1$, deci $\\ln x-1\\leq 0$. 2. $I_{n+1}-I_n=\\int_1^e x\\ln^n x\\,(\\ln x-1)\\,dx\\leq 0$, deoarece funcția integrată este nepozitivă. 3. Deci $I_{n+1}\\leq I_n$.",
+   "trap_ro": "Uitarea faptului că $\\ln^n x\\geq 0$ pe $[1,e]$, necesar pentru semnul funcției integrate.",
+   "barem_ro": "2p: $x\\in[1,e] \\Rightarrow 0\\leq\\ln x\\leq 1 \\Rightarrow \\ln x-1\\leq 0$; 3p: $I_{n+1}-I_n=\\int_1^e x\\ln^n x(\\ln x-1)\\,dx\\leq 0$"
+  },
+  "III.2c": {
+   "solution_ro": "1. Integrăm $I_{n+1}$ prin părți cu $u=\\ln^{n+1}x$ și $dv=x\\,dx$: $I_{n+1}=\\frac{x^2}{2}\\ln^{n+1}x\\Big|_1^e-\\frac{n+1}{2}\\int_1^e x\\ln^n x\\,dx$. 2. Termenul din afara integralei este $\\frac{e^2}{2}$, iar integrala este $I_n$. 3. Deci $I_{n+1}=\\frac{e^2}{2}-\\frac{n+1}{2}I_n$, adică $2I_{n+1}+(n+1)I_n=e^2$.",
+   "trap_ro": "Semn greșit sau factor greșit $\\frac{n+1}{2}$ la integrarea prin părți.",
+   "barem_ro": "3p: integrarea prin părți $I_{n+1}=\\frac{x^2}{2}\\ln^{n+1}x\\Big|_1^e-\\frac{n+1}{2}I_n$; 2p: $=\\frac{e^2}{2}-\\frac{n+1}{2}I_n$, deci $2I_{n+1}+(n+1)I_n=e^2$"
+  }
+ }
+}

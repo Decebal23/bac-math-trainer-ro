@@ -1,0 +1,95 @@
+{
+ "paper": "2024 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "În progresia aritmetică, $a_2=\\frac{a_1+a_3}{2}$. Deci $12=\\frac{2+a_3}{2}$, de unde $a_3=22$.",
+   "trap_ro": "Folosirea lui $a_3=a_2+a_1$ în locul proprietății mediei aritmetice sau confundarea indicilor.",
+   "barem_ro": "3p: $a_2=\\frac{a_1+a_3}{2}\\Rightarrow 12=\\frac{2+a_3}{2}$; 2p: $a_3=22$"
+  },
+  "I.2": {
+   "solution_ro": "$f(1+m)=(1+m)-8=m-7$. Din $m-7=1-m$ rezultă $2m=8$, deci $m=4$.",
+   "trap_ro": "Substituție greșită, de exemplu scrierea $f(1+m)=1+m-8$ și apoi eliminarea termenului în $m$.",
+   "barem_ro": "2p: $f(1+m)=m-7$ pentru orice număr real $m$; 3p: $m-7=1-m$, de unde $m=4$"
+  },
+  "I.3": {
+   "solution_ro": "Logaritmii egali dau $x^2-3x+5=5$, deci $x^2-3x=0$, adică $x(x-3)=0$. Soluțiile sunt $x=0$ și $x=3$, ambele valide deoarece argumentul $x^2-3x+5=5>0$.",
+   "trap_ro": "Pierderea uneia dintre cele două rădăcini la factorizarea lui $x(x-3)=0$.",
+   "barem_ro": "3p: $x^2-3x+5=5$, de unde $x^2-3x=0$; 2p: $x=0$ sau $x=3$, care convin"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere naturale de două cifre, deci $90$ de cazuri egal posibile. $\\sqrt{n+1}$ este număr natural dacă și numai dacă $n+1$ este pătrat perfect cu $11\\le n+1\\le 100$. Pătratele sunt $16,25,36,49,64,81,100$, care dau $7$ valori favorabile ale lui $n$. Deci $p=\\frac{7}{90}$.",
+   "trap_ro": "Folosirea lui $n$ în loc de $n+1$ în condiția de pătrat perfect sau omiterea lui $n+1=100$.",
+   "barem_ro": "2p: $90$ cazuri posibile; 3p: $7$ numere $n$ pentru care $\\sqrt{n+1}$ este natural, deci $p=\\frac{7}{90}$"
+  },
+  "I.5": {
+   "solution_ro": "Drepte paralele au pante egale. Panta lui $OA$ este $m_{OA}=\\frac{2-0}{1-0}=2$. Panta lui $BC$ este $m_{BC}=\\frac{a-0}{5-3}=\\frac{a}{2}$. Deci $\\frac{a}{2}=2$, de unde $a=4$.",
+   "trap_ro": "Calcularea pantei lui $BC$ cu numitorul greșit, $5-0$ în loc de $5-3$.",
+   "barem_ro": "2p: $m_{OA}=2$, $m_{BC}=\\frac{a}{2}$; 3p: $m_{OA}=m_{BC}$, deci $a=4$"
+  },
+  "I.6": {
+   "solution_ro": "În triunghiul dreptunghic $ABC$ cu unghiul drept în $A$, $\\operatorname{tg}B=\\frac{AC}{AB}$. Deoarece $\\operatorname{tg}\\frac{\\pi}{3}=\\sqrt{3}$, obținem $\\sqrt{3}=\\frac{9}{AB}$. Deci $AB=\\frac{9}{\\sqrt{3}}=3\\sqrt{3}$.",
+   "trap_ro": "Folosirea lui $\\operatorname{tg}$ pe catetul greșit, astfel încât $AC$ ajunge la numitor.",
+   "barem_ro": "3p: $\\operatorname{tg}B=\\frac{AC}{AB}$, deci $\\sqrt{3}=\\frac{9}{AB}$; 2p: $AB=\\frac{9}{\\sqrt{3}}=3\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(2)=\\begin{pmatrix} 2 & 1 & 4 \\\\ 2 & 1 & 0 \\\\ 1 & 1 & -2 \\end{pmatrix}$. Dezvoltând prin Sarrus: $\\det=0+0+4-0-1-0=3$.",
+   "trap_ro": "Greșeală de semn în termenii Sarrus, mai ales în $-a_{13}a_{22}a_{31}$.",
+   "barem_ro": "2p: $A(2)$ și determinantul ei; 3p: $0+0+4-0-1-0=3$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & 0 & 0 \\\\ 1 & 1 & 1 \\end{pmatrix}$, deci $A(x)\\cdot A(1)=\\begin{pmatrix} 1+x & 1+x & 1+x \\\\ x-1 & x-1 & x-1 \\\\ x+1 & x+1 & x+1 \\end{pmatrix}$. Egalând cu $2A(x)=\\begin{pmatrix} 2 & 2x & 2x \\\\ 0 & 0 & 2x-2 \\\\ 2x & 2 & 2 \\end{pmatrix}$ și comparând elementul $(1,1)$ se obține $1+x=2$, deci $x=1$. Pentru $x=1$ toate elementele coincid.",
+   "trap_ro": "Uitarea verificării tuturor elementelor după ce $x$ a fost determinat dintr-un singur element.",
+   "barem_ro": "3p: $A(x)\\cdot A(1)=\\begin{pmatrix} 1+x & 1+x & 1+x \\\\ x-1 & x-1 & x-1 \\\\ x+1 & x+1 & x+1 \\end{pmatrix}$; 2p: comparând cu $2A(x)$, de unde $x=1$"
+  },
+  "II.1c": {
+   "solution_ro": "Dezvoltând după a doua linie se obține $\\det A(x)=(x-1)^2(x+1)$. Deci $A(x)$ este inversabilă dacă și numai dacă $x\\notin\\{-1,1\\}$. Apoi $\\det A(-x)=(-x-1)^2(-x+1)=(x+1)^2(1-x)$, care este nenul exact când $x\\notin\\{-1,1\\}$. Deci, dacă $A(x)$ este inversabilă, atunci și $A(-x)$ este inversabilă.",
+   "trap_ro": "Necalcularea separată a lui $\\det A(-x)$ sau tratarea greșită a semnului din $(-x-1)^2$.",
+   "barem_ro": "3p: $\\det A(x)=(x-1)^2(x+1)\\ne 0$ dacă și numai dacă $x\\in\\mathbb{R}\\setminus\\{-1,1\\}$; 2p: $\\det A(-x)\\ne 0$, deci $A(-x)$ este inversabilă"
+  },
+  "II.2a": {
+   "solution_ro": "$1\\circ 1=1\\cdot 1+\\frac{2\\cdot 1+2\\cdot 1-1}{4}=1+\\frac{3}{4}=\\frac{7}{4}$.",
+   "trap_ro": "Greșeală de semn sau de calcul în $2+2-1=3$.",
+   "barem_ro": "3p: $1\\circ 1=1\\cdot 1+\\frac{2\\cdot 1+2\\cdot 1-1}{4}$; 2p: $=1+\\frac{3}{4}=\\frac{7}{4}$"
+  },
+  "II.2b": {
+   "solution_ro": "$x\\circ\\frac{1}{2}=\\frac{x}{2}+\\frac{2x+1-1}{4}=\\frac{x}{2}+\\frac{x}{2}=x$ pentru orice $x$ real. Din comutativitatea legii, $\\frac{1}{2}\\circ x=x$ de asemenea. Deci $e=\\frac{1}{2}$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a unei părți a identității elementului neutru.",
+   "barem_ro": "2p: $x\\circ\\frac{1}{2}=x\\cdot\\frac{1}{2}+\\frac{2x+2\\cdot\\frac{1}{2}-1}{4}=x$; 3p: $\\frac{1}{2}\\circ x=x$, deci $e=\\frac{1}{2}$ este elementul neutru"
+  },
+  "II.2c": {
+   "solution_ro": "$\\left(\\frac{1}{2}-x\\right)\\circ\\left(\\frac{1}{2}+x\\right)=\\left(\\frac{1}{4}-x^2\\right)+\\frac{1}{4}=\\frac{1}{2}-x^2$. Apoi $\\left(\\frac{1}{2}-x^2\\right)\\circ\\left(\\frac{1}{2}+x^2\\right)=\\frac{1}{4}-x^4+\\frac{1}{4}=\\frac{1}{2}-x^4$. Ecuația devine $\\frac{1}{2}-x^4=\\frac{1}{2}-x^2$, adică $x^4=x^2$, deci $x\\in\\{-1,0,1\\}$.",
+   "trap_ro": "Pierderea lui $x=0$ la rezolvarea lui $x^4=x^2$ sau tratarea greșită a compunerii primilor doi factori.",
+   "barem_ro": "2p: $\\left(\\frac{1}{2}-x\\right)\\circ\\left(\\frac{1}{2}+x\\right)=\\frac{1}{2}-x^2$ și $\\left(\\frac{1}{2}-x\\right)\\circ\\left(\\frac{1}{2}+x\\right)\\circ\\left(\\frac{1}{2}+x^2\\right)=\\frac{1}{2}-x^4$; 3p: $x=-1$ sau $x=0$ sau $x=1$"
+  },
+  "III.1a": {
+   "solution_ro": "Prin regula câtului, $f'(x)=\\frac{12x^2(x-1)^2-4x^3\\cdot 2(x-1)}{(x-1)^4}$. Scoatem factorul $(x-1)$ de la numărător: $\\frac{12x^2(x-1)-8x^3}{(x-1)^3}=\\frac{12x^3-12x^2-8x^3}{(x-1)^3}=\\frac{4x^3-12x^2}{(x-1)^3}=\\frac{4x^2(x-3)}{(x-1)^3}$.",
+   "trap_ro": "Eliminarea greșită a unui factor $(x-1)$ la simplificare, ceea ce dă exponentul greșit al numitorului.",
+   "barem_ro": "3p: $f'(x)=\\frac{12x^2(x-1)^2-4x^3\\cdot 2(x-1)}{(x-1)^4}$; 2p: $=\\frac{12x^3-12x^2-8x^3}{(x-1)^3}=\\frac{4x^2(x-3)}{(x-1)^3}$"
+  },
+  "III.1b": {
+   "solution_ro": "Panta: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\frac{4x^2}{(x-1)^2}=4$. Ordonata la origine: $n=\\lim_{x\\to+\\infty}\\left(f(x)-4x\\right)=\\lim_{x\\to+\\infty}\\frac{8x^2-4x}{(x-1)^2}=8$. Deci asimptota oblică este $y=4x+8$.",
+   "trap_ro": "Calcularea corectă a pantei, dar greșeală în limita $\\lim(f(x)-4x)$ la dezvoltarea lui $(x-1)^2$.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=4$; 3p: $\\lim_{x\\to+\\infty}(f(x)-4x)=8$, deci $y=4x+8$"
+  },
+  "III.1c": {
+   "solution_ro": "Din punctul a), $f'(x)=0$ dacă și numai dacă $x=3$. $f'(x)<0$ pe $(1,3)$, deci $f$ este strict descrescătoare acolo, iar $f'(x)>0$ pe $(3,+\\infty)$, deci $f$ este strict crescătoare acolo. Valoarea minimă este $f(3)=\\frac{4\\cdot 27}{4}=27$. De asemenea, $\\lim_{x\\to 1}f(x)=+\\infty$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Pentru $m>27$, ecuația $f(x)=m$ are o soluție în $(1,3)$ și una în $(3,+\\infty)$, deci exact două soluții.",
+   "trap_ro": "Uitarea folosirii continuității pe fiecare porțiune monotonă sau indicarea minimului drept $f(3)$ fără verificarea limitei în $x=1$.",
+   "barem_ro": "2p: $f'(x)=0\\Rightarrow x=3$, $f'<0$ pe $(1,3)$, $f'>0$ pe $(3,+\\infty)$; 3p: $\\lim_{x\\to 1}f(x)=+\\infty$, $f(3)=27$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, deci exact două soluții pentru $m\\in(27,+\\infty)$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-x\\ln x=x+1$, deci $\\int_1^3(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_1^3=\\frac{15}{2}-\\frac{3}{2}=6$.",
+   "trap_ro": "Evaluarea greșită a primitivei în $3$ și $1$, de exemplu scrierea lui $\\frac{9}{2}+3$ drept $\\frac{15}{2}$ fără calcul corect.",
+   "barem_ro": "3p: $\\int_1^3(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_1^3$; 2p: $=\\frac{15}{2}-\\frac{3}{2}=6$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-x-1=x\\ln x$. Se integrează prin părți, sau se observă că $x\\ln x=\\left(\\frac{x^2}{2}\\right)'\\ln x$: $\\int_1^e x\\ln x\\,dx=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx=\\frac{e^2}{2}-\\left.\\frac{x^2}{4}\\right|_1^e=\\frac{e^2}{2}-\\frac{e^2}{4}+\\frac{1}{4}=\\frac{e^2+1}{4}$.",
+   "trap_ro": "Uitarea constantei $\\frac{1}{4}$ provenită din limita inferioară $x=1$ în $\\frac{x^2}{4}$.",
+   "barem_ro": "3p: $\\int_1^e\\left(\\frac{x^2}{2}\\right)'\\ln x\\,dx=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx$; 2p: $\\frac{e^2}{2}-\\frac{e^2}{4}+\\frac{1}{4}=\\frac{e^2+1}{4}$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $f(x)-x\\ln x=x+1$, avem $g(x)=\\frac{1}{(x+1)^2}$. Volumul este $V=\\pi\\int_1^3 g^2(x)\\,dx=\\pi\\int_1^3\\frac{1}{(x+1)^4}\\,dx=\\pi\\left.\\left(-\\frac{1}{3(x+1)^3}\\right)\\right|_1^3=\\pi\\left(\\frac{1}{24}-\\frac{1}{192}\\right)=\\frac{7\\pi}{192}$. Din $\\frac{7\\pi}{192}=\\frac{7\\pi}{24a}$ rezultă $24a=192$, deci $a=8$.",
+   "trap_ro": "Folosirea lui $g(x)$ în loc de $g^2(x)$ în formula volumului sau uitarea factorului $\\pi$.",
+   "barem_ro": "3p: $V=\\pi\\int_1^3\\frac{1}{(x+1)^4}\\,dx=\\pi\\left.\\left(-\\frac{1}{3(x+1)^3}\\right)\\right|_1^3=\\frac{7\\pi}{192}$; 2p: $\\frac{7\\pi}{192}=\\frac{7\\pi}{24a}$, de unde $a=8$"
+  }
+ }
+}

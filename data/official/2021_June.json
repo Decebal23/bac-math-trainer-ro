@@ -1,0 +1,223 @@
+{
+ "paper": "2021 June",
+ "no_barem": false,
+ "notes": "Varianta 2, national exam 2021 (E.c) M_mate-info, subject 02 (June session). Barem read from both barem pages; no discrepancies found.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $(1+i)^2-2(1+i)+2=0$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(1+i)^2=1+2i+i^2=2i$. Then $2i-2(1+i)+2=2i-2-2i+2=0$.",
+   "barem": "3p: $(1+i)^2-2(1+i)+2=1+2i+i^2-2-2i+2$; 2p: $=1-1=0$",
+   "trap": "Expanding $(1+i)^2$ as $1+i^2$ and forgetting the middle term $2i$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+ax-5$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $M(1,2)$ aparține graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "a=6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "$M(1,2)$ is on the graph, so $f(1)=2$. Then $1+a-5=2$, giving $a=6$.",
+   "barem": "3p: $f(1)=2\\Rightarrow1+a-5=2$; 2p: $a=6$",
+   "trap": "Sign error when moving $-5$ to the other side, giving $a=-2$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_4\\left(x^2+1\\right)=\\log_4x+\\log_4\\left(x+1\\right)$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Domain: $x>0$. The equation becomes $\\log_4(x^2+1)=\\log_4\\left(x(x+1)\\right)$, so $x^2+1=x^2+x$, giving $x=1$, which satisfies $x>0$.",
+   "barem": "3p: $\\log_4\\left(x^2+1\\right)=\\log_4\\left(x(x+1)\\right)$, so $x^2+1=x^2+x$; 2p: $x=1$, which is valid",
+   "trap": "Forgetting the domain $x>0$ (required by $\\log_4x$), or expanding $x(x+1)$ incorrectly."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $2$ și cu $5$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{10}",
+   "accepted": [
+    "1/10",
+    "0.1"
+   ],
+   "solution": "There are $90$ two-digit numbers, so $90$ possible cases. A number divisible by both 2 and 5 is divisible by 10: $10,20,\\ldots,90$, which are $9$ numbers. So $p=\\frac{9}{90}=\\frac{1}{10}$.",
+   "barem": "2p: $90$ possible cases; 2p: $9$ favourable cases (divisible by 2 and 5); 1p: $p=\\frac{9}{90}=\\frac{1}{10}$",
+   "trap": "Counting numbers divisible by 2 or by 5, instead of by both (divisible by 10)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $M(3,4)$, $N(0,1)$ și $P(3,0)$. Determinați ecuația dreptei $d$ care trece prin punctul $P$ și este paralelă cu dreapta $MN$.",
+   "kind": "answer",
+   "answer": "y=x-3",
+   "accepted": [
+    "y=x-3"
+   ],
+   "solution": "The slope of $MN$ is $m_{MN}=\\frac{1-4}{0-3}=1$. Parallel lines have equal slopes, so $m_d=1$. Through $P(3,0)$: $y-0=1\\cdot(x-3)$, i.e. $y=x-3$.",
+   "barem": "3p: $m_{MN}=1$ and parallel lines give $m_d=1$; 2p: $y-y_P=m_d(x-x_P)$ gives $y=x-3$",
+   "trap": "Computing the slope as $\\frac{4-1}{3-0}$ with the wrong sign, giving $m=-1$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $C$. Arătați că $\\operatorname{tg}B=\\frac{1}{\\operatorname{tg}A}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In the right triangle with right angle at $C$: $\\operatorname{tg}A=\\frac{BC}{AC}$ and $\\operatorname{tg}B=\\frac{AC}{BC}$. Hence $\\operatorname{tg}B=\\frac{1}{\\operatorname{tg}A}$.",
+   "barem": "2p: $\\operatorname{tg}A=\\frac{BC}{AC}$; 3p: $\\operatorname{tg}B=\\frac{AC}{BC}=\\frac{1}{\\operatorname{tg}A}$",
+   "trap": "Writing $\\operatorname{tg}B$ with the sides of the wrong angle (for example $\\frac{BC}{AC}$), which does not give the reciprocal."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} a+2 & 0 & -a \\\\ 0 & 2 & 0 \\\\ 3a & 0 & 2-3a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(0)\\right)=8$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$ is diagonal, so $\\det(A(0))=2\\cdot2\\cdot2=8$.",
+   "barem": "2p: $A(0)=\\begin{pmatrix}2&0&0\\\\0&2&0\\\\0&0&2\\end{pmatrix}$; 3p: $\\det(A(0))=8$",
+   "trap": "Making a mistake in the entry $2-3a$ when $a=0$ (it is 2, not 0)."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} a+2 & 0 & -a \\\\ 0 & 2 & 0 \\\\ 3a & 0 & 2-3a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați matricea $B\\in\\mathcal{M}_3(\\mathbb{R})$, știind că $aB=A(a)-2I_3$, pentru orice număr real $a$.",
+   "kind": "answer",
+   "answer": "B=\\begin{pmatrix} 1 & 0 & -1 \\\\ 0 & 0 & 0 \\\\ 3 & 0 & -3 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(a)-2I_3=\\begin{pmatrix}a&0&-a\\\\0&0&0\\\\3a&0&-3a\\end{pmatrix}=a\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$. Since this holds for all real $a$, and the factor $a$ is common, $B=\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$.",
+   "barem": "3p: $A(a)-2I_3=\\begin{pmatrix}a&0&-a\\\\0&0&0\\\\3a&0&-3a\\end{pmatrix}$; 2p: $aB=a\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$, so $B=\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\3&0&-3\\end{pmatrix}$",
+   "trap": "Dividing by $a$ at $a=0$ without checking, or copying the entries of $A(a)-2I_3$ with wrong signs."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} a+2 & 0 & -a \\\\ 0 & 2 & 0 \\\\ 3a & 0 & 2-3a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul natural $n$ pentru care $\\det\\left(A(n)\\cdot A(-n)\\right)>0$.",
+   "kind": "answer",
+   "answer": "n=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Computing the product gives $\\det\\left(A(n)A(-n)\\right)=64\\left(1-n^2\\right)$. The condition $64(1-n^2)>0$ means $n^2<1$. For natural $n$ this gives $n=0$.",
+   "barem": "3p: $\\det\\left(A(n)A(-n)\\right)=64\\left(1-n^2\\right)$; 2p: $64(1-n^2)>0$ and $n$ natural give $n=0$",
+   "trap": "Forgetting that the condition is strict, or failing to restrict $n$ to natural values."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=\\frac12\\left(x+y+|x-y|\\right)$.",
+   "statement": "Arătați că $2*0=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$2*0=\\frac12\\left(2+0+|2-0|\\right)=\\frac12(2+2)=2$.",
+   "barem": "3p: $2*0=\\frac12\\left(2+0+|2-0|\\right)$; 2p: $=\\frac12(2+2)=2$",
+   "trap": "Dropping the absolute value, or computing $|2-0|$ as $-2$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=\\frac12\\left(x+y+|x-y|\\right)$.",
+   "statement": "Demonstrați că, dacă $a$ și $b$ sunt numere reale astfel încât $a\\le b$, atunci $a*b=b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "If $a\\le b$ then $|a-b|=b-a$. So $a*b=\\frac12\\left(a+b+b-a\\right)=\\frac12\\cdot2b=b$.",
+   "barem": "2p: $a\\le b\\Rightarrow|a-b|=b-a$; 3p: $a*b=\\frac12(a+b+b-a)=b$",
+   "trap": "Writing $|a-b|=a-b$ when $a\\le b$, which gives $a*b=a$ instead of $b$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=\\frac12\\left(x+y+|x-y|\\right)$.",
+   "statement": "Determinați numerele reale $x$ pentru care $(2x)*(x^2+1)*(-2x)=10$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-3,3\\}",
+   "accepted": [
+    "-3,3",
+    "3,-3"
+   ],
+   "solution": "Since $x*y=\\max(x,y)$ (because $\\frac12(x+y+|x-y|)=\\max(x,y)$), the product equals $\\max(2x,\\,x^2+1,\\,-2x)$. Since $x^2+1\\ge2x$ and $x^2+1\\ge-2x$ for every real $x$, this maximum is $x^2+1$. So $x^2+1=10$, giving $x=\\pm3$.",
+   "barem": "3p: $x^2+1\\ge2x$ and $x^2+1\\ge-2x$, so $\\left((2x)*(x^2+1)\\right)*(-2x)=x^2+1$; 2p: $x^2+1=10$, so $x=-3$ or $x=3$",
+   "trap": "Assuming $(2x)*(x^2+1)*(-2x)$ equals something other than $x^2+1$, for example by not checking the order of comparisons."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\sqrt{x^2+3}$.",
+   "statement": "Arătați că $f'(x)=\\frac{\\sqrt{x^2+3}-x}{\\sqrt{x^2+3}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=1-\\frac{2x}{2\\sqrt{x^2+3}}=1-\\frac{x}{\\sqrt{x^2+3}}=\\frac{\\sqrt{x^2+3}-x}{\\sqrt{x^2+3}}$.",
+   "barem": "3p: $f'(x)=1-\\frac{2x}{2\\sqrt{x^2+3}}$; 2p: $=1-\\frac{x}{\\sqrt{x^2+3}}=\\frac{\\sqrt{x^2+3}-x}{\\sqrt{x^2+3}}$",
+   "trap": "Forgetting the factor 2 in the derivative of $\\sqrt{x^2+3}$, which gives $\\frac{2x}{\\sqrt{x^2+3}}$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\sqrt{x^2+3}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^2+3}\\right)=\\lim_{x\\to+\\infty}\\frac{x^2-(x^2+3)}{x+\\sqrt{x^2+3}}=\\lim_{x\\to+\\infty}\\frac{-3}{x+\\sqrt{x^2+3}}=0$. So the horizontal asymptote is $y=0$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}\\frac{x^2-(x^2+3)}{x+\\sqrt{x^2+3}}=\\lim_{x\\to+\\infty}\\frac{-3}{x+\\sqrt{x^2+3}}=0$; 2p: asymptote $y=0$",
+   "trap": "Computing the limit as $\\infty-\\infty$ without rationalizing, or giving the asymptote for $x\\to-\\infty$ instead."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\sqrt{x^2+3}$.",
+   "statement": "Determinați mulțimea valorilor reale ale lui $a$ pentru care ecuația $f(x)=a$ are soluție.",
+   "kind": "answer",
+   "answer": "a\\in(-\\infty,0)",
+   "accepted": [
+    "(-inf,0)"
+   ],
+   "solution": "$f'(x)>0$ for all real $x$ (since $\\sqrt{x^2+3}>|x|\\ge x$), so $f$ is strictly increasing. $\\lim_{x\\to-\\infty}f(x)=-\\infty$ and $\\lim_{x\\to+\\infty}f(x)=0$, and $f$ is continuous. So $f(x)=a$ has solutions exactly when $a\\in(-\\infty,0)$.",
+   "barem": "2p: $f'(x)>0$ on $\\mathbb{R}$, so $f$ is strictly increasing; 3p: $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $\\lim_{x\\to+\\infty}f(x)=0$, so the set is $(-\\infty,0)$",
+   "trap": "Including $a=0$ (the limit at $+\\infty$ is not attained) or writing the set as $(-\\infty,0]$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+x+3}$.",
+   "statement": "Arătați că $\\int_0^2\\left(x^2+x+3\\right)f(x)\\,dx=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\left(x^2+x+3\\right)f(x)=x$, so the integral is $\\int_0^2x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^2=2$.",
+   "barem": "3p: $\\int_0^2\\left(x^2+x+3\\right)\\frac{x}{x^2+x+3}\\,dx=\\int_0^2x\\,dx$; 2p: $=\\left.\\frac{x^2}{2}\\right|_0^2=2$",
+   "trap": "Using the wrong limits of integration (for example $\\int_1^2$) or forgetting that the factor simplifies to $x$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+x+3}$.",
+   "statement": "Arătați că $\\int_1^2g(x)\\,dx=\\ln\\frac95$, unde $g:(0,+\\infty)\\to\\mathbb{R}$, $g(x)=\\frac{2x+1}{x}\\cdot f(x)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$g(x)=\\frac{2x+1}{x}\\cdot\\frac{x}{x^2+x+3}=\\frac{2x+1}{x^2+x+3}=\\frac{\\left(x^2+x+3\\right)'}{x^2+x+3}$. So $\\int_1^2g(x)\\,dx=\\left.\\ln\\left(x^2+x+3\\right)\\right|_1^2=\\ln9-\\ln5=\\ln\\frac95$.",
+   "barem": "3p: $\\int_1^2\\frac{2x+1}{x^2+x+3}\\,dx=\\int_1^2\\frac{\\left(x^2+x+3\\right)'}{x^2+x+3}\\,dx$; 2p: $=\\left.\\ln\\left(x^2+x+3\\right)\\right|_1^2=\\ln9-\\ln5=\\ln\\frac95$",
+   "trap": "Forgetting to cancel the factor $x$ in $\\frac{2x+1}{x}\\cdot\\frac{x}{x^2+x+3}$ first."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+x+3}$.",
+   "statement": "Se consideră numerele reale $a$ și $b$, cu $0\\le a<b$. Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_a^bf^n(x)\\,dx$. Demonstrați că $\\lim_{n\\to+\\infty}I_n=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\ge0$, $x^2+x+3\\ge2x$ (since $x^2-x+3>0$), so $0\\le f(x)\\le\\frac12$ on $[0,+\\infty)$. Hence $0\\le f^n(x)\\le\\left(\\frac12\\right)^n$ on $[a,b]$, and $0\\le I_n\\le\\left(\\frac12\\right)^n(b-a)$. Since $\\lim_{n\\to+\\infty}\\left(\\frac12\\right)^n=0$, the squeeze theorem gives $\\lim_{n\\to+\\infty}I_n=0$.",
+   "barem": "2p: $0\\le\\frac{x}{x^2+x+3}\\le\\frac12$ on $[0,+\\infty)$, so $0\\le f^n(x)\\le\\left(\\frac12\\right)^n$; 3p: $0\\le I_n\\le\\left(\\frac12\\right)^n(b-a)$ and $\\lim\\left(\\frac12\\right)^n=0$, so $\\lim I_n=0$",
+   "trap": "Using the bound $f(x)\\le1$ instead of $\\frac12$, which gives no limit to 0 with the power $n$."
+  }
+ }
+}

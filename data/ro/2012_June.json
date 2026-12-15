@@ -1,0 +1,95 @@
+{
+ "paper": "2012 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$(1+i)^2=1+2i+i^2=2i$. Modulul său este $|2i|=2$.",
+   "trap_ro": "Calcularea lui $|1+i|^2=2$ și oprirea acolo sau confundarea modulului cu pătratul.",
+   "barem_ro": "3p: $(1+i)^2=2i$; 2p: $|2i|=2$"
+  },
+  "I.2": {
+   "solution_ro": "$f(x)=g(x)$ dă $x^2+3x+2=0$, deci $x=-1$ sau $x=-2$. Pentru $x_1=-1$, $y_1=g(-1)=-1$. Pentru $x_2=-2$, $y_2=g(-2)=0$. Punctele sunt $(-1,-1)$ și $(-2,0)$.",
+   "trap_ro": "Asocierea fiecărui $x$ cu o valoare greșită a lui $y$ sau indicarea doar a coordonatelor $x$.",
+   "barem_ro": "1p: $f(x)=g(x) \\Rightarrow x^2+3x+2=0$; 2p: $x_1=-1 \\Rightarrow y_1=-1$; 2p: $x_2=-2 \\Rightarrow y_2=0$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $4=2^2$. Deoarece baza $2>1$, $2^{x+1}\\leq 2^2$ este echivalent cu $x+1\\leq2$, deci $x\\leq1$. Mulțimea soluțiilor este $(-\\infty,1]$.",
+   "trap_ro": "Excluderea lui $x=1$ prin scrierea unui interval deschis.",
+   "barem_ro": "1p: $2^{x+1}\\leq 2^2$; 2p: $x+1\\leq2$; 2p: $S=(-\\infty,1]$"
+  },
+  "I.4": {
+   "solution_ro": "Există $C_5^3=10$ submulțimi cu trei elemente. Cele favorabile, adică termeni consecutivi ai unei progresii aritmetice, sunt $\\{1,2,3\\}$, $\\{2,3,4\\}$, $\\{3,4,5\\}$ și $\\{1,3,5\\}$, deci $4$ cazuri. Prin urmare $p=\\frac{4}{10}=\\frac{2}{5}$.",
+   "trap_ro": "Omiterea progresiei $\\{1,3,5\\}$ cu rația 2.",
+   "barem_ro": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: 4 cazuri favorabile; 1p: 10 cazuri posibile; 1p: $p=\\frac{2}{5}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\vec{u}\\cdot\\vec{v}=1\\cdot a+(-2)(-1)=a+2$. Din $a+2=3$ rezultă $a=1$.",
+   "trap_ro": "Eroare de semn la produsul $(-2)(-1)=+2$.",
+   "barem_ro": "4p: $\\vec{u}\\cdot\\vec{v}=3 \\Leftrightarrow a+2=3$; 1p: $a=1$"
+  },
+  "I.6": {
+   "solution_ro": "Conform teoremei cosinusului, $\\cos A=\\frac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}=\\frac{16+25-49}{40}=\\frac{-8}{40}=-\\frac{1}{5}$.",
+   "trap_ro": "Folosirea lui $BC^2$ cu semnul greșit la numărător.",
+   "barem_ro": "2p: $\\cos A=\\frac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}$; 3p: $\\cos A=-\\frac{1}{5}$"
+  },
+  "II.1a": {
+   "solution_ro": "Matricea este $\\begin{pmatrix}2&1&3\\\\1&2&3\\\\1&1&m\\end{pmatrix}$. Dezvoltând, $\\det=2(2m-3)-1(m-3)+3(1-2)=4m-6-m+3-3=3m-6$.",
+   "trap_ro": "Erori de semn la dezvoltarea determinantului după prima linie.",
+   "barem_ro": "2p: dezvoltarea determinantului; 3p: $\\det A=3m-6$"
+  },
+  "II.1b": {
+   "solution_ro": "Un sistem omogen are soluție unică dacă și numai dacă $\\det A\\neq0$. Din punctul a), $3m-6\\neq0$, deci $m\\neq2$.",
+   "trap_ro": "Indicarea lui $m=2$ ca răspuns în loc de complementara sa.",
+   "barem_ro": "2p: soluție unică $\\Leftrightarrow \\det A\\neq0$; 3p: $m\\in\\mathbb{R}\\setminus\\{2\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $m=2$ rangul este $2$, deoarece $\\det A=0$ și $\\begin{vmatrix}2&1\\\\1&2\\end{vmatrix}\\neq0$. Notăm $z=\\alpha$: atunci $2x+y=-3\\alpha$ și $x+2y=-3\\alpha$, de unde $x=y=-\\alpha$. Condiția $3\\alpha^2=3$ dă $\\alpha=\\pm1$, iar $x_0=-\\alpha>0$ impune $\\alpha=-1$. Deci soluția este $(1,1,-1)$.",
+   "trap_ro": "Uitarea condiției $x_0>0$ și păstrarea ambelor valori $\\alpha=\\pm1$.",
+   "barem_ro": "1p: rangul matricei sistemului este doi; 2p: $z=\\alpha \\Rightarrow x=-\\alpha$, $y=-\\alpha$; 1p: $\\alpha\\in\\{-1,1\\}$; 1p: soluția $(1,1,-1)$"
+  },
+  "II.2a": {
+   "solution_ro": "$A^2=A$, deci $X(p)X(q)=I_2+(p+q+pq)A=X(p+q+pq)$. Deoarece $p,q\\neq-1$, $(p+1)(q+1)\\neq0$, deci $p+q+pq\\neq-1$. Prin urmare $X(p)X(q)\\in G$.",
+   "trap_ro": "Uitarea verificării faptului că $p+q+pq\\neq-1$.",
+   "barem_ro": "3p: $X(p)\\cdot X(q)=X(p+q+pq)$; 2p: $(p+1)(q+1)\\neq0 \\Rightarrow p+q+pq\\neq-1$, deci $X(p+q+pq)\\in G$"
+  },
+  "II.2b": {
+   "solution_ro": "Căutăm $q$ cu $p+q+pq=0$, adică $q(1+p)=-p$, deci $q=-\\frac{p}{1+p}$. Acest $q$ este $\\neq-1$ (deoarece $-p\\neq-1-p$), deci $X(q)\\in G$, iar $X(p)X(q)=X(0)$. Prin urmare inversul lui $X(p)$ este $X\\left(-\\frac{p}{1+p}\\right)$.",
+   "trap_ro": "Rezolvarea greșită a ecuației $p+q+pq=0$ din cauza unei erori de semn sau neverificarea faptului că inversul aparține lui $G$.",
+   "barem_ro": "3p: $X(p)\\cdot X\\left(-\\frac{p}{1+p}\\right)=X(0)$; 2p: $-\\frac{p}{1+p}\\neq-1$, deci $X\\left(-\\frac{p}{1+p}\\right)\\in G$ este inversul lui $X(p)$"
+  },
+  "II.2c": {
+   "solution_ro": "$I_2+7A=X(7)$ și $(X(p))^3=X((p+1)^3-1)$, folosind repetat regula $X(p)X(q)=X(p+q+pq)$. Deci $(p+1)^3-1=7$, adică $(p+1)^3=8$, ceea ce dă $p=1$. Soluția este $X(1)$.",
+   "trap_ro": "Calculul direct al lui $X(p)^3$ cu erori de calcul, în loc de utilizarea regulii de compunere.",
+   "barem_ro": "1p: $(X(p))^3=X(7)$; 3p: $X((p+1)^3-1)=X(7) \\Rightarrow (p+1)^3=8$; 1p: $p=1$, soluția $X(1)$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=3x^2-12=3(x^2-4)$. Pentru $x\\geq2$, $x^2\\geq4$, deci $f'(x)\\geq0$, cu egalitate doar în $x=2$. Prin urmare $f$ este crescătoare pe $[2,+\\infty)$.",
+   "trap_ro": "Verificarea semnului lui $f'$ pe un interval greșit, de exemplu $(-2,2)$.",
+   "barem_ro": "3p: $f'(x)=3x^2-12$; 2p: $f'(x)\\geq0$ pentru orice $x\\in[2,+\\infty)$, deci $f$ crescătoare"
+  },
+  "III.1b": {
+   "solution_ro": "Deoarece $f(x)\\to+\\infty$, limita are forma $\\frac{\\infty}{\\infty}$. Aplicăm regula l'Hôpital de trei ori: $\\frac{e^x}{3x^2-12}\\to\\frac{e^x}{6x}\\to\\frac{e^x}{6}\\to+\\infty$.",
+   "trap_ro": "Aplicarea regulii l'Hôpital o singură dată și concluzia greșită sau nejustificarea faptului că $f(x)\\to+\\infty$.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: l'Hôpital: $\\lim\\frac{e^x}{3x^2-12}=\\lim\\frac{e^x}{6x}=\\lim\\frac{e^x}{6}=+\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "Fie $g(x)=f(x)-a$. Șirul lui Rolle al lui $g$ este $-\\infty,\\ 16-a,\\ -16-a,\\ +\\infty$, folosind $f(-2)=16$ și $f(2)=-16$. Trei rădăcini reale distincte cer o schimbare de semn la fiecare pas, deci $16-a>0$ și $-16-a<0$, adică $a\\in(-16,16)$.",
+   "trap_ro": "Folosirea inegalităților nestricte, astfel încât $a=\\pm16$ este inclus greșit.",
+   "barem_ro": "3p: șirul lui Rolle pentru $g(x)=f(x)-a$ este $-\\infty,\\ 16-a,\\ -16-a,\\ +\\infty$; 2p: $a\\in(-16,16)$"
+  },
+  "III.2a": {
+   "solution_ro": "Fie $F$ o primitivă oarecare a lui $f$, deci $F'(x)=f(x)$. Pe $(-1,+\\infty)$, $2x+3>0$ și $x+2>0$, deci $f(x)>0$. Prin urmare $F'(x)>0$ și $F$ este strict crescătoare.",
+   "trap_ro": "Uitarea justificării faptului că $f(x)>0$ pe întregul interval.",
+   "barem_ro": "2p: $F'(x)=f(x)$; 1p: $f(x)>0$ pentru orice $x\\in(-1,+\\infty)$; 2p: $F$ strict crescătoare"
+  },
+  "III.2b": {
+   "solution_ro": "$\\frac{f(x)}{x+1}=\\frac{2x+3}{(x+1)(x+2)}=\\frac{1}{x+1}+\\frac{1}{x+2}$. Integrând: $\\left.\\ln(x+1)\\right|_0^1+\\left.\\ln(x+2)\\right|_0^1=\\ln2+\\ln\\frac{3}{2}=\\ln3$.",
+   "trap_ro": "Descompunerea greșită în fracții simple, care este $\\frac{1}{x+1}+\\frac{1}{x+2}$.",
+   "barem_ro": "3p: $\\frac{2x+3}{(x+1)(x+2)}=\\frac{1}{x+1}+\\frac{1}{x+2}$; 2p: $\\left.\\ln(x+1)\\right|_0^1+\\left.\\ln(x+2)\\right|_0^1=\\ln3$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $f(t)=2-\\frac{1}{t+2}$, o primitivă este $2t-\\ln(t+2)$. Deci $\\int_x^{2x}f(t)\\,dt=2x-\\ln\\frac{2x+2}{x+2}$. Împărțind la $x$ și observând că $\\frac{1}{x}\\ln\\frac{2x+2}{x+2}\\to0$, limita este $2$.",
+   "trap_ro": "Uitarea termenului cu $\\ln$ la calculul integralei, ceea ce schimbă limita.",
+   "barem_ro": "3p: $\\int_x^{2x}f(t)\\,dt=\\left.(2t-\\ln(t+2))\\right|_x^{2x}=2x-\\ln\\frac{2x+2}{x+2}$; 2p: limita este $2$"
+  }
+ }
+}

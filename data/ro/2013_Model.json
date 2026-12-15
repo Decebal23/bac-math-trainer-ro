@@ -1,0 +1,95 @@
+{
+ "paper": "2013 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "$\\left(\\sqrt{5}-1\\right)^2=5-2\\sqrt{5}+1=6-2\\sqrt{5}$. Adunând $2\\sqrt{5}$ rezultă $n=6\\in\\mathbb{N}$.",
+   "trap_ro": "Omiterea termenului dublu $-2\\sqrt{5}$ la dezvoltarea pătratului.",
+   "barem_ro": "3p: $\\left(\\sqrt{5}-1\\right)^2=6-2\\sqrt{5}$; 2p: $n=6\\in\\mathbb{N}$"
+  },
+  "I.2": {
+   "solution_ro": "Graficul intersectează $Ox$ în două puncte distincte când $f(x)=0$ are două rădăcini reale distincte, deci $\\Delta=m^2-16>0$. Prin urmare $m\\in(-\\infty,-4)\\cup(4,+\\infty)$.",
+   "trap_ro": "Scrierea lui $m^2>16$ doar ca $m>4$ sau folosirea lui $\\Delta\\geq 0$ în loc de $\\Delta>0$.",
+   "barem_ro": "2p: $f(x)=0$ are două soluții reale distincte; 1p: $\\Delta=m^2-16>0$; 2p: $m\\in(-\\infty,-4)\\cup(4,+\\infty)$"
+  },
+  "I.3": {
+   "solution_ro": "Bazele egale dau $2-x^2=x$, adică $x^2+x-2=0$, cu rădăcinile $x_1=1$ și $x_2=-2$. Domeniul impune $x>0$, deci $x=-2$ este respinsă, iar $x=1$ este singura soluție.",
+   "trap_ro": "Păstrarea lui $x=-2$ fără verificarea condiției $x>0$ pentru $\\log_2 x$.",
+   "barem_ro": "1p: $2-x^2=x$; 2p: $x_1=1$, $x_2=-2$; 2p: $x_1$ convine, $x_2$ nu convine"
+  },
+  "I.4": {
+   "solution_ro": "Submulțimile cu cel mult un element sunt mulțimea vidă și cele 7 submulțimi cu un element, deci $C_7^0+C_7^1=8$ cazuri favorabile. Mulțimea $A$ are $2^7=128$ submulțimi, deci $p=\\frac{8}{128}=\\frac{1}{16}$.",
+   "trap_ro": "Uitarea mulțimii vide, ceea ce dă $7$ în loc de $8$ submulțimi favorabile.",
+   "barem_ro": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: $C_7^0+C_7^1=8$ cazuri favorabile; 1p: $2^7=128$ cazuri posibile; 1p: $p=\\frac{1}{16}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=5\\vec{i}+12\\vec{j}$. Deci $AC=\\sqrt{5^2+12^2}=13$.",
+   "trap_ro": "Scăderea celor doi vectori în loc de adunarea lor.",
+   "barem_ro": "3p: $\\overrightarrow{AC}=5\\vec{i}+12\\vec{j}$; 2p: $AC=\\sqrt{5^2+12^2}=13$"
+  },
+  "I.6": {
+   "solution_ro": "Scriem $b=\\frac{\\pi}{3}-a$. Atunci $\\cos b=\\cos\\frac{\\pi}{3}\\cos a+\\sin\\frac{\\pi}{3}\\sin a=\\frac{1}{2}\\cos a+\\frac{\\sqrt{3}}{2}\\sin a$. Înmulțind cu $2$ rezultă $2\\cos b=\\cos a+\\sqrt{3}\\sin a$.",
+   "trap_ro": "Uitarea înmulțirii întregii părți drepte cu $2$.",
+   "barem_ro": "2p: $\\cos b=\\cos\\left(\\frac{\\pi}{3}-a\\right)$; 3p: $=\\frac{1}{2}\\cos a+\\frac{\\sqrt{3}}{2}\\sin a$, deci identitatea"
+  },
+  "II.1a": {
+   "solution_ro": "$D(-1,2)=\\begin{vmatrix}-1&1&2\\\\2&-1&1\\\\1&2&-1\\end{vmatrix}=-1+1+8+2+2+2=14$ (regula lui Sarrus).",
+   "trap_ro": "Erori de semn în produsele Sarrus care conțin elemente $-1$.",
+   "barem_ro": "1p: determinantul scris; 3p: $D(-1,2)=-1+1+8+2+2+2$; 1p: $D(-1,2)=14$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(2,q)=\\begin{pmatrix}2&1&2\\\\2&2&1\\\\1&q&2\\end{pmatrix}$. Minorul $\\begin{vmatrix}2&1\\\\2&2\\end{vmatrix}=2\\neq 0$, deci rangul este cel puțin 2. Rangul exact 2 cere $D(2,q)=0$, ceea ce dă $q=-\\frac{1}{2}$.",
+   "trap_ro": "Uitarea faptului că rangul $2$ cere $D(2,q)=0$, nu doar un minor nenul.",
+   "barem_ro": "1p: $A(2,q)$ scrisă; 1p: minorul $d=2\\neq 0$, deci $\\text{rang}\\,A(2,q)\\geq 2$; 1p: rang $2 \\Rightarrow D(2,q)=0$; 2p: $q=-\\frac{1}{2}$"
+  },
+  "II.1c": {
+   "solution_ro": "Dezvoltând, $D(x,y)=x^3-xy-4x+4y+1$, deci $D(x,y)-D(y,x)=(x-y)(x^2+xy+y^2-8)$. Pentru $x\\neq y$, egalitatea $D(x,y)=D(y,x)$ înseamnă $x^2+xy+y^2=8$. Perechea $(x,y)=(0,2\\sqrt{2})$ verifică $0+0+8=8$ și $x\\neq y$.",
+   "trap_ro": "Uitarea excluderii cazului $x=y$ sau propunerea unei perechi care face $x^2+xy+y^2-8\\neq 0$.",
+   "barem_ro": "1p: $D(x,y)=x^3+4y-4x-xy+1$; 1p: $D(y,x)=y^3+4x-4y-yx+1$; 2p: $(x-y)(x^2+xy+y^2-8)=0$, deci $x^2+xy+y^2-8=0$; 1p: exemplul $(x,y)=(0,2\\sqrt{2})$"
+  },
+  "II.2a": {
+   "solution_ro": "Prin teorema restului, restul este $f(1)=1+1-m=2-m$. Impunând $2-m=8$ rezultă $m=-6$.",
+   "trap_ro": "Calculul $f(1)=1-m$, uitând că termenul $X$ contribuie cu $1$.",
+   "barem_ro": "2p: $f(1)=2-m$; 2p: $f(1)=8$; 1p: $m=-6$"
+  },
+  "II.2b": {
+   "solution_ro": "Din relațiile lui Viète, $x_1+x_2+x_3=0$ și $x_1x_2+x_2x_3+x_3x_1=1$. Deci $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2(x_1x_2+x_2x_3+x_3x_1)=-2\\in\\mathbb{Z}$.",
+   "trap_ro": "Folosirea unui semn greșit în relațiile lui Viète, de exemplu $x_1+x_2+x_3=-1$ sau $x_1x_2+x_2x_3+x_3x_1=-1$.",
+   "barem_ro": "2p: $x_1+x_2+x_3=0$ și $x_1x_2+x_2x_3+x_3x_1=1$; 3p: $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2(x_1x_2+x_2x_3+x_3x_1)=-2\\in\\mathbb{Z}$"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru $m=2$, $f=X^3+X-2$ cu rădăcinile $x_1,x_2,x_3$. Polinomul cu rădăcinile $\\frac{1}{x_i}$ este $-2X^3+X^2+1$ (polinomul reciproc al lui $f$). Înmulțind cu $-1$ se obține $2X^3-X^2-1$, deci $a=2$, $b=-1$, $c=0$, $d=-1$ (un exemplu valid; $a>0$).",
+   "trap_ro": "Uitarea inversării polinomului (folosirea directă a lui $X^3+X-2$) sau alegerea lui $a<0$.",
+   "barem_ro": "2p: rădăcinile lui $-2X^3+X^2+1$ sunt $\\frac{1}{x_i}$; 2p: $g=2X^3-X^2-1$ până la semn, cu $a>0$; 1p: un exemplu $a=2,\\ b=-1,\\ c=0,\\ d=-1$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=e^x-1$ pentru orice $x$ real, deci $f'(0)=e^0-1=0$.",
+   "trap_ro": "Scrierea lui $f'(x)=e^x-x$ (uitând că derivata lui $-x$ este $-1$).",
+   "barem_ro": "3p: $f'(x)=e^x-1$; 2p: $f'(0)=0$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=1<n$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$, iar $f$ este continuă, deci $f(x)=n$ are cel puțin o soluție în $(0,+\\infty)$. Deoarece $f'(x)=e^x-1>0$ pentru $x>0$, $f$ este strict crescătoare acolo, deci injectivă, prin urmare soluția este unică.",
+   "trap_ro": "Demonstrarea existenței fără unicitate (uitând monotonia strictă).",
+   "barem_ro": "3p: $f(0)=1$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$ și continuitatea dau existența; 2p: $f'(x)>0$ pe $(0,+\\infty)$ dă unicitatea"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f(x_n)=n$ obținem $e^{x_n}=n+x_n>n$, deci $x_n>\\ln n$ deoarece $x_n>0$. Cum $\\ln n\\to+\\infty$, prin comparație $\\lim_{n\\to+\\infty}x_n=+\\infty$.",
+   "trap_ro": "Afirmarea că $x_n\\to+\\infty$ fără un argument de comparație care folosește $x_n>\\ln n$.",
+   "barem_ro": "2p: $e^{x_n}=n+x_n>n$; 3p: $x_n>\\ln n$ și $\\lim_{n\\to+\\infty}x_n=+\\infty$"
+  },
+  "III.2a": {
+   "solution_ro": "Pe $\\left[0,\\frac{\\pi}{2}\\right]$, $f(x)=\\cos x\\geq 0$. Deci $A=\\int_0^{\\pi/2}\\cos x\\,dx=\\left.\\sin x\\right|_0^{\\pi/2}=1$.",
+   "trap_ro": "Folosirea lui $\\int_0^{\\pi/2}\\cos x\\,dx=\\cos$ evaluat în capete în loc de $\\sin$ (sau $-1$ drept răspuns).",
+   "barem_ro": "2p: $A=\\int_0^{\\pi/2}|f(x)|\\,dx=\\int_0^{\\pi/2}\\cos x\\,dx$; 3p: $=\\sin x\\big|_0^{\\pi/2}=1$"
+  },
+  "III.2b": {
+   "solution_ro": "$V=\\pi\\int_0^{\\pi/2}\\cos^2x\\,dx=\\frac{\\pi}{2}\\int_0^{\\pi/2}(1+\\cos 2x)\\,dx=\\frac{\\pi}{2}\\left.\\left(x+\\frac{1}{2}\\sin 2x\\right)\\right|_0^{\\pi/2}=\\frac{\\pi^2}{4}$.",
+   "trap_ro": "Uitarea factorului $\\pi$ din formula volumului sau folosirea lui $\\cos x$ în loc de $\\cos^2 x$.",
+   "barem_ro": "1p: $V=\\pi\\int_0^{\\pi/2}\\cos^2x\\,dx$; 4p: $\\frac{\\pi}{2}\\int_0^{\\pi/2}(1+\\cos 2x)\\,dx=\\frac{\\pi^2}{4}$"
+  },
+  "III.2c": {
+   "solution_ro": "Substituim $t=kx$: $\\int_0^{2\\pi}\\cos^n(kx)\\,dx=\\frac{1}{k}\\int_0^{2k\\pi}\\cos^n t\\,dt$. Împărțim $[0,2k\\pi]$ în $k$ intervale de lungime $2\\pi$; deoarece $\\cos^n$ este $2\\pi$-periodică, fiecare bucată este egală cu $\\int_0^{2\\pi}\\cos^n t\\,dt$. Deci membrul stâng este $\\frac{1}{k}\\cdot k\\int_0^{2\\pi}\\cos^n t\\,dt=\\int_0^{2\\pi}\\cos^n t\\,dt$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{k}$ din substituția $t=kx$ sau nejustificarea periodicității lui $\\cos^n$.",
+   "barem_ro": "2p: $t=kx$ dă $\\frac{1}{k}\\int_0^{2k\\pi}\\cos^n t\\,dt$; 2p: împărțirea în $k$ integrale pe intervale de lungime $2\\pi$; 1p: $=k\\int_0^{2\\pi}\\cos^n t\\,dt$ prin periodicitatea lui $g_n(x)=\\cos^n x$, deci concluzia"
+  }
+ }
+}

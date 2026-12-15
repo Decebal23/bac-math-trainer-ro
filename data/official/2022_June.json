@@ -1,0 +1,217 @@
+{
+ "paper": "2022 June",
+ "no_barem": false,
+ "notes": "Paper is Varianta 1 (S1). In I.6 the isosceles triangle is taken with AB=AC (apex A), as in the barem, since cos A=0 gives a right angle at A and area 10*10/2=50.",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Arătați că $8-6\\sqrt{6}+6\\left(\\sqrt{6}-1\\right)=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Distribute: $6(\\sqrt{6}-1)=6\\sqrt{6}-6$. Then $8-6\\sqrt{6}+6\\sqrt{6}-6$; the $\\sqrt{6}$ terms cancel, leaving $8-6=2$.",
+   "barem": "3p: $8-6\\sqrt{6}+6\\sqrt{6}-6$; 2p: $=8-6=2$",
+   "trap": "Dropping the minus sign in front of $6$ when distributing $6(\\sqrt{6}-1)$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care $(f\\circ f)(0)=4$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$f(0)=m$ and $(f\\circ f)(0)=f(m)=3m+m=4m$. The condition $4m=4$ gives $m=1$.",
+   "barem": "3p: $f(0)=m$ and $(f\\circ f)(0)=4m$; 2p: $4m=4$, so $m=1$",
+   "trap": "Computing $f(f(0))$ as $3\\cdot 0+m+m$ or as $f(0)+m$ instead of $3m+m$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $3\\cdot 2^{2x}+4^x=4$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Since $2^{2x}=4^x$, the equation becomes $3\\cdot 4^x+4^x=4$, i.e. $4\\cdot 4^x=4$, so $4^x=1$ and $x=0$.",
+   "barem": "3p: $3\\cdot 4^x+4^x=4$, so $4\\cdot 4^x=4$; 2p: $x=0$",
+   "trap": "Writing $2^{2x}$ as $2^{x}$ or $4^{2x}$ instead of $4^x$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifra zecilor divizor al numărului $6$.",
+   "kind": "answer",
+   "answer": "\\frac{4}{9}",
+   "accepted": [
+    "4/9"
+   ],
+   "solution": "There are $90$ two-digit numbers. The divisors of $6$ are $1,2,3,6$, so the tens digit can be $1,2,3,6$, and the units digit is any of $10$ digits. This gives $4\\cdot 10=40$ favourable numbers, so $p=\\frac{40}{90}=\\frac{4}{9}$.",
+   "barem": "2p: $90$ two-digit numbers; 3p: tens digit in $\\{1,2,3,6\\}$ gives $4\\cdot 10=40$, so $p=\\frac{40}{90}=\\frac{4}{9}$",
+   "trap": "Forgetting that $6$ itself is a divisor of $6$, giving $3\\cdot 10=30$ favourable numbers."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=3x-2$ și punctul $A(a,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $A$ aparține dreptei $d$.",
+   "kind": "answer",
+   "answer": "a=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$A(a,a)\\in d$ means $a=3a-2$, so $2a=2$ and $a=1$.",
+   "barem": "3p: $a=3a-2$; 2p: $a=1$",
+   "trap": "Using $A(a,a)$ with the roles of $x$ and $y$ mixed up, e.g. writing $a=3a+2$ from $y=3x-2$ with a sign error."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul isoscel $ABC$, cu $AB=10$ și $\\cos A=0$. Arătați că aria triunghiului $ABC$ este egală cu $50$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\cos A=0$ gives $A=\\frac{\\pi}{2}$, so the triangle is right-angled at $A$. Being isosceles with apex $A$, $AC=AB=10$. The area is $\\mathcal{A}=\\frac{AB\\cdot AC}{2}=\\frac{10\\cdot 10}{2}=50$.",
+   "barem": "2p: $A=\\frac{\\pi}{2}$ and $AC=AB$; 3p: $\\mathcal{A}=\\frac{10\\cdot 10}{2}=50$",
+   "trap": "Using $\\sin A$ or a different apex, which gives the wrong area formula."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & -x & x^2 \\\\ 0 & 1 & -2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det(A(1))=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & -1 & 1 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ is upper triangular, so its determinant is the product of the diagonal entries, $1\\cdot 1\\cdot 1=1$.",
+   "barem": "2p: $A(1)$ and the determinant set up; 3p: $1+0+0-0-0-0=1$",
+   "trap": "Overcomplicating the calculation when the matrix is upper triangular."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & -x & x^2 \\\\ 0 & 1 & -2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(x)\\cdot A(y)=A(x+y)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The product $A(x)\\cdot A(y)$ has entries $\\begin{pmatrix} 1 & -(x+y) & y^2+2xy+x^2 \\\\ 0 & 1 & -2(x+y) \\\\ 0 & 0 & 1 \\end{pmatrix}$. Since $y^2+2xy+x^2=(x+y)^2$, this equals $A(x+y)$.",
+   "barem": "3p: $A(x)\\cdot A(y)=\\begin{pmatrix} 1 & -y-x & y^2+2xy+x^2 \\\\ 0 & 1 & -2y-2x \\\\ 0 & 0 & 1 \\end{pmatrix}$; 2p: $=A(x+y)$",
+   "trap": "Expanding $(x+y)^2$ incorrectly, e.g. as $x^2+y^2$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & -x & x^2 \\\\ 0 & 1 & -2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul natural $n$ pentru care $A(n)\\cdot A(n+1)\\cdot A(n+2)\\cdot A(n+3)=A(2n^2)$.",
+   "kind": "answer",
+   "answer": "n=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "By part b), the left side equals $A(n+(n+1)+(n+2)+(n+3))=A(4n+6)$. So $A(4n+6)=A(2n^2)$ gives $4n+6=2n^2$, i.e. $n^2-2n-3=0$, with roots $n=3$ and $n=-1$. Since $n$ is natural, $n=3$.",
+   "barem": "3p: $A(n)\\cdot A(n+1)\\cdot A(n+2)\\cdot A(n+3)=A(4n+6)$; 2p: $4n+6=2n^2$, so $n^2-2n-3=0$ and $n=3$",
+   "trap": "Keeping the root $n=-1$, which is not a natural number."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{2x}{y+2}+\\frac{2y}{x+2}$.",
+   "statement": "Arătați că $1*0=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1*0=\\frac{2\\cdot 1}{0+2}+\\frac{2\\cdot 0}{1+2}=1+0=1$.",
+   "barem": "3p: $1*0=\\frac{2\\cdot 1}{0+2}+\\frac{2\\cdot 0}{1+2}$; 2p: $=1+0=1$",
+   "trap": "Swapping the roles of $x$ and $y$ in the two fractions."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{2x}{y+2}+\\frac{2y}{x+2}$.",
+   "statement": "Arătați că $e=0$ este elementul neutru al legii de compoziție „*”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*0=\\frac{2x}{0+2}+\\frac{2\\cdot 0}{x+2}=x$ for all $x\\in M$. Also $0*x=\\frac{2\\cdot 0}{x+2}+\\frac{2x}{0+2}=x$. So $e=0$ is the neutral element.",
+   "barem": "2p: $x*0=\\frac{2x}{0+2}+\\frac{2\\cdot 0}{x+2}=x$ for all $x\\in M$; 3p: $0*x=x$, so $e=0$ is neutral",
+   "trap": "Checking only $x*0=x$ and forgetting the other side $0*x=x$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{2x}{y+2}+\\frac{2y}{x+2}$.",
+   "statement": "Determinați $x\\in M$, $x$ nenul, pentru care $x*\\frac{4}{x}=x$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$x*\\frac{4}{x}=\\frac{2x}{\\frac{4}{x}+2}+\\frac{8}{x(x+2)}=\\frac{x^2}{x+2}+\\frac{8}{x(x+2)}=\\frac{x^3+8}{x(x+2)}$. Setting this equal to $x$ gives $x^3+8=x^3+2x^2$, so $x^2=4$, and since $x\\ge 0$, $x=2$.",
+   "barem": "3p: $x*\\frac{4}{x}=\\frac{x^3+8}{x(x+2)}$; 2p: $\\frac{x^3+8}{x(x+2)}=x$, so $x=2$",
+   "trap": "Simplifying $\\frac{2x}{4/x+2}$ incorrectly, or forgetting that $x\\ge 0$ rules out the negative root."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2+\\frac{x}{e^x-x}$.",
+   "statement": "Arătați că $f'(x)=\\frac{e^x(1-x)}{\\left(e^x-x\\right)^2}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the quotient rule, $f'(x)=\\frac{(e^x-x)-x(e^x-1)}{(e^x-x)^2}=\\frac{e^x-xe^x}{(e^x-x)^2}=\\frac{e^x(1-x)}{(e^x-x)^2}$.",
+   "barem": "3p: $f'(x)=\\frac{(e^x-x)-x(e^x-1)}{(e^x-x)^2}$; 2p: $=\\frac{e^x-xe^x}{(e^x-x)^2}=\\frac{e^x(1-x)}{(e^x-x)^2}$",
+   "trap": "Forgetting that $(e^x-x)'=e^x-1$, not $e^x$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2+\\frac{x}{e^x-x}$.",
+   "statement": "Determinați intervalele de monotonie a funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ este crescătoare pe } (-\\infty,1],\\ f \\text{ este descrescătoare pe } [1,+\\infty)",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{e^x(1-x)}{(e^x-x)^2}$ and $e^x>0$, so $f'(x)$ has the sign of $1-x$. Hence $f'(x)=0$ only at $x=1$, $f'>0$ on $(-\\infty,1)$ and $f'<0$ on $(1,+\\infty)$. So $f$ is strictly increasing on $(-\\infty,1]$ and strictly decreasing on $[1,+\\infty)$.",
+   "barem": "3p: $f'(x)=0\\Leftrightarrow x=1$ and $f'(x)\\ge 0$ on $(-\\infty,1]$, so $f$ is strictly increasing on $(-\\infty,1]$; 2p: $f'(x)\\le 0$ on $[1,+\\infty)$, so $f$ is strictly decreasing on $[1,+\\infty)$",
+   "trap": "Writing the intervals with the wrong endpoint inclusion, or forgetting that $e^x-x>0$ always."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2+\\frac{x}{e^x-x}$.",
+   "statement": "Demonstrați că, pentru orice $m\\in(1,2]$, ecuația $f(x)=m$ are soluție unică.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\lim_{x\\to-\\infty}f(x)=1$, $f(1)=2+\\frac{1}{e-1}$ and $\\lim_{x\\to+\\infty}f(x)=2$. On $(-\\infty,1]$ $f$ is strictly increasing and continuous, with values covering $\\left(1,2+\\frac{1}{e-1}\\right]$, which contains each $m\\in(1,2]$ exactly once. On $(1,+\\infty)$ $f$ is strictly decreasing with values in $(2,f(1))$, so it does not reach $m\\le 2$ there. Hence $f(x)=m$ has a unique solution.",
+   "barem": "3p: $\\lim_{x\\to-\\infty}f(x)=1$, $f(1)=2+\\frac{1}{e-1}$, $\\lim_{x\\to+\\infty}f(x)=2$; 2p: monotonicity on $(-\\infty,1)$ and $(1,+\\infty)$ gives a unique solution for $m\\in(1,2]$",
+   "trap": "Checking only the endpoints without using strict monotonicity on both intervals."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3-x+\\sqrt{x^2+9}$.",
+   "statement": "Arătați că $\\int_1^5\\left(f(x)-\\sqrt{x^2+9}\\right)dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-\\sqrt{x^2+9}=3-x$. So the integral is $\\int_1^5(3-x)\\,dx=\\left(3x-\\frac{x^2}{2}\\right)\\Big|_1^5=\\left(15-\\frac{25}{2}\\right)-\\left(3-\\frac{1}{2}\\right)=\\frac{5}{2}-\\frac{5}{2}=0$.",
+   "barem": "3p: $f(x)-\\sqrt{x^2+9}=3-x$ and $\\int_1^5(3-x)\\,dx=\\left(3x-\\frac{x^2}{2}\\right)\\Big|_1^5$; 2p: $=15-\\frac{25}{2}-3+\\frac{1}{2}=0$",
+   "trap": "Arithmetic slip in $\\frac{25}{2}$ or $\\frac{1}{2}$ when evaluating the antiderivative at the endpoints."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3-x+\\sqrt{x^2+9}$.",
+   "statement": "Arătați că $\\int_0^4\\frac{x}{f(x)+x-3}\\,dx=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $f(x)+x-3=\\sqrt{x^2+9}$, the integrand is $\\frac{x}{\\sqrt{x^2+9}}=\\frac{1}{2}\\cdot\\frac{(x^2+9)'}{\\sqrt{x^2+9}}$. The integral is $\\sqrt{x^2+9}\\Big|_0^4=5-3=2$.",
+   "barem": "3p: $\\int_0^4\\frac{x}{\\sqrt{x^2+9}}\\,dx=\\sqrt{x^2+9}\\Big|_0^4$; 2p: $=5-3=2$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ in the derivative of $\\sqrt{x^2+9}$ when recognising the integral."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3-x+\\sqrt{x^2+9}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1\\frac{x^n}{f(x)}\\,dx$. Demonstrați că $\\lim_{n\\to+\\infty}I_n=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $0\\le x\\le 1$, $3-x\\ge 2$ and $\\sqrt{x^2+9}\\ge 0$, so $f(x)\\ge 2$. Hence $0\\le\\frac{x^n}{f(x)}\\le\\frac{x^n}{2}$, and integrating gives $0\\le I_n\\le\\frac{1}{2(n+1)}$. Since $\\frac{1}{2(n+1)}\\to 0$, the squeeze theorem gives $\\lim_{n\\to+\\infty}I_n=0$.",
+   "barem": "2p: $0\\le x\\le 1$ gives $f(x)\\ge 2$, so $0\\le\\frac{x^n}{f(x)}\\le\\frac{x^n}{2}$; 3p: $0\\le I_n\\le\\frac{1}{2(n+1)}$ and $\\lim_{n\\to+\\infty}\\frac{1}{2(n+1)}=0$, so $\\lim I_n=0$",
+   "trap": "Bounding $f(x)$ from above instead of below, which loses the squeeze."
+  }
+ }
+}

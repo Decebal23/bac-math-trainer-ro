@@ -1,0 +1,95 @@
+{
+ "paper": "2021 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "$(2+3i)(2-3i)=4-9i^2=13$, deci $z=13-(9-3i)=4+3i$. Atunci $|z|=\\sqrt{4^2+3^2}=5$.",
+   "trap_ro": "Eroare de semn la dezvoltarea lui $(2+3i)(2-3i)$, de exemplu obținând $-5$ sau $4-9i$ în loc de $13$.",
+   "barem_ro": "3p: $z=2^2-(3i)^2-9+3i=4+3i$; 2p: $|z|=\\sqrt{4^2+3^2}=5$"
+  },
+  "I.2": {
+   "solution_ro": "$f(2)=2-2=0$, deci $(g\\circ f)(2)=g(f(2))=g(0)=5\\cdot 0+20=20$.",
+   "trap_ro": "Calcularea lui $f(g(2))$ în loc de $g(f(2))$.",
+   "barem_ro": "2p: $f(2)=0$; 3p: $(g\\circ f)(2)=g(f(2))=5\\cdot 0+20=20$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $\\frac{1}{16}=4^{-2}$, deci $4^{x-5}=4^{-2}$. Deoarece baza este injectivă, $x-5=-2$, de unde $x=3$.",
+   "trap_ro": "Scrierea lui $\\frac{1}{16}$ ca $2^{-4}$ și apoi amestecarea greșită a bazelor.",
+   "barem_ro": "3p: $4^{x-5}=4^{-2}\\Leftrightarrow x-5=-2$; 2p: $x=3$"
+  },
+  "I.4": {
+   "solution_ro": "Există $900$ de numere naturale de trei cifre. Cele cu produsul cifrelor egal cu $8$ sunt $118,181,811,124,142,214,241,412,421,222$, adică $10$ numere. Deci $p=\\frac{10}{900}=\\frac{1}{90}$.",
+   "trap_ro": "Omiterea numerelor cu cifre repetate, precum $222$ sau $118$, sau considerarea lui $0$ ca cifră validă pe prima poziție.",
+   "barem_ro": "2p: $900$ de numere de trei cifre; 2p: cele $10$ numere favorabile $118,181,811,124,142,214,241,412,421,222$; 1p: $p=\\frac{10}{900}=\\frac{1}{90}$"
+  },
+  "I.5": {
+   "solution_ro": "$M$ este și mijlocul lui $AC$, deci $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AC}$. Conform teoremei cosinusului, $AC^2=4^2+6^2-2\\cdot 4\\cdot 6\\cos 120^\\circ=16+36+24=76$, deci $AC=2\\sqrt{19}$ și $AM=\\sqrt{19}$.",
+   "trap_ro": "Folosirea lui $\\cos 60^\\circ$ în locul lui $\\cos 120^\\circ$ în teorema cosinusului, ceea ce dă semnul greșit al termenului $2AB\\cdot BC$.",
+   "barem_ro": "2p: $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AC}$; 3p: $AC^2=76$, $AC=2\\sqrt{19}$, $AM=\\sqrt{19}$"
+  },
+  "I.6": {
+   "solution_ro": "Deoarece $12^2+16^2=400=20^2$, triunghiul este dreptunghic în $A$. Deci $R=\\frac{BC}{2}=10$. Perimetrul este $P=48$, iar aria este $\\mathcal{A}=\\frac{12\\cdot 16}{2}=96$, deci $r=\\frac{2\\mathcal{A}}{P}=\\frac{96}{24}=4$. Atunci $\\frac{r}{R}=\\frac{4}{10}=\\frac{2}{5}$.",
+   "trap_ro": "Folosirea unei formule greșite pentru raza cercului înscris, de exemplu $r=\\frac{\\mathcal{A}}{P}$ în loc de $r=\\frac{2\\mathcal{A}}{P}$.",
+   "barem_ro": "2p: $BC^2=AB^2+AC^2$, deci triunghiul este dreptunghic în $A$ și $R=10$; 3p: $P=48$, $\\mathcal{A}=96$, $r=4$, deci $\\frac{r}{R}=\\frac{2}{5}$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=4$, $A(4)=\\begin{pmatrix} 4 & 1 & -2 \\\\ 2 & 1 & 3 \\\\ 7 & 2 & 1 \\end{pmatrix}$. Dezvoltând, obținem $4+21-8-(-14)-2-24=5$.",
+   "trap_ro": "Greșeli de semn cu elementul negativ $-2$ în dezvoltarea Sarrus.",
+   "barem_ro": "2p: matricea corectă $A(4)$; 3p: $4+21+(-8)-(-14)-2-24=5$"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând, $\\det A(a)=5a-15$. O matrice nu este inversabilă dacă și numai dacă determinantul său este $0$, deci $5a-15=0$, de unde $a=3$.",
+   "trap_ro": "Calcularea incorectă a determinantului în funcție de $a$, deoarece $a$ apare în două poziții.",
+   "barem_ro": "2p: $\\det A(a)=5a-15$; 3p: $A(a)$ nu este inversabilă dacă și numai dacă $\\det A(a)=0$, deci $a=3$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=3$, soluțiile sistemului sunt $(1+5\\alpha,\\,-1-13\\alpha,\\,\\alpha)$, $\\alpha\\in\\mathbb{R}$. Condiția $z_0^2=x_0+y_0$ dă $\\alpha^2=-8\\alpha$, deci $\\alpha^2+8\\alpha=0$, adică $\\alpha=0$ sau $\\alpha=-8$. Acestea dau $(1,-1,0)$ și $(-39,103,-8)$.",
+   "trap_ro": "Rezolvarea incorectă a sistemului și obținerea unei alte parametrizări, sau listarea doar a uneia dintre cele două soluții.",
+   "barem_ro": "3p: soluțiile sistemului sunt $(1+5\\alpha,-1-13\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$; 2p: $\\alpha^2+8\\alpha=0$, deci $\\alpha=-8$ sau $\\alpha=0$, dând $(-39,103,-8)$ sau $(1,-1,0)$"
+  },
+  "II.2a": {
+   "solution_ro": "$4*3=\\sqrt{4^{\\log_3 3}}=\\sqrt{4^1}=\\sqrt{4}=2$, deoarece $\\log_3 3=1$.",
+   "trap_ro": "Citirea exponentului $\\log_3 y$ ca $\\log_y 3$.",
+   "barem_ro": "3p: $4*3=\\sqrt{4^{\\log_3 3}}$; 2p: $=\\sqrt{4}=2$"
+  },
+  "II.2b": {
+   "solution_ro": "Verificăm ambele părți: $x*9=\\sqrt{x^{\\log_3 9}}=\\sqrt{x^2}=x$ pentru orice $x\\in G$. De asemenea, $9*x=\\sqrt{9^{\\log_3 x}}=\\sqrt{3^{2\\log_3 x}}=\\sqrt{x^2}=x$. Deci $e=9$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a unei singure părți a proprietății de element neutru.",
+   "barem_ro": "2p: $x*9=\\sqrt{x^{\\log_3 9}}=\\sqrt{x^2}=x$; 3p: $9*x=\\sqrt{3^{2\\log_3 x}}=\\sqrt{x^2}=x$, deci $e=9$ este neutru"
+  },
+  "II.2c": {
+   "solution_ro": "Elementul neutru este $e=9$. $x$ coincide cu simetricul său dacă și numai dacă $x*x=9$, adică $\\sqrt{x^{\\log_3 x}}=9$, deci $x^{\\log_3 x}=81$. Aplicând $\\log_3$, obținem $(\\log_3 x)^2=4$, deci $\\log_3 x=2$ sau $\\log_3 x=-2$. Deoarece $x>1$, avem $\\log_3 x>0$, deci $\\log_3 x=2$ și $x=9$.",
+   "trap_ro": "Păstrarea rădăcinii $x=\\frac{1}{9}$, care nu aparține lui $G=(1,+\\infty)$.",
+   "barem_ro": "3p: $x*x=9\\Rightarrow x^{\\log_3 x}=81\\Rightarrow (\\log_3 x)^2=4$; 2p: $\\log_3 x=-2$ dă $x=\\frac{1}{9}\\notin G$, iar $\\log_3 x=2$ dă $x=9\\in G$"
+  },
+  "III.1a": {
+   "solution_ro": "Conform regulii produsului, $f'(x)=2x(x^2-4)+(x^2-9)\\cdot 2x=2x(x^2-4+x^2-9)=2x(2x^2-13)$.",
+   "trap_ro": "Uitarea derivatei factorului interior $x^2$, scriind $2x$ pentru fiecare termen.",
+   "barem_ro": "3p: $f'(x)=2x(x^2-4)+(x^2-9)\\cdot 2x$; 2p: $=2x(2x^2-13)$"
+  },
+  "III.1b": {
+   "solution_ro": "Deoarece $f(3)=3$, scriem $\\frac{\\sin(x-3)}{f(x)-3}=\\frac{\\sin(x-3)}{x-3}\\cdot\\frac{x-3}{(x^2-9)(x^2-4)}=\\frac{\\sin(x-3)}{x-3}\\cdot\\frac{1}{(x+3)(x^2-4)}$. Când $x\\to 3$, primul factor tinde la $1$, iar al doilea la $\\frac{1}{6\\cdot 5}=\\frac{1}{30}$.",
+   "trap_ro": "Descompunerea greșită a lui $f(x)-3=(x^2-9)(x^2-4)$ sau omiterea factorului $x-3$, necesar pentru limita standard $\\frac{\\sin t}{t}\\to 1$.",
+   "barem_ro": "2p: $\\lim_{x\\to 3}\\frac{\\sin(x-3)}{x-3}\\cdot\\frac{1}{(x+3)(x^2-4)}$; 3p: $=1\\cdot\\frac{1}{(3+3)(3^2-4)}=\\frac{1}{30}$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=0$ rezultă $x=0$ sau $x=\\pm\\sqrt{\\frac{13}{2}}$. Analiza semnelor arată maxime locale în $x=0$, cu $f(0)=39$, și minime locale în $x=\\pm\\sqrt{\\frac{13}{2}}$, cu $f=-\\frac{13}{4}$. Ecuația $f(x)=m$ are exact patru soluții reale dacă și numai dacă $m\\in\\left(-\\frac{13}{4},39\\right)$.",
+   "trap_ro": "Folosirea unui interval închis la capete, ceea ce dă doar trei soluții în acele cazuri.",
+   "barem_ro": "3p: $f'(x)=0$ în $x=-\\sqrt{\\frac{13}{2}}$, $x=0$, $x=\\sqrt{\\frac{13}{2}}$, cu semnele lui $f'$; 2p: $f\\left(\\pm\\sqrt{\\frac{13}{2}}\\right)=-\\frac{13}{4}$, $f(0)=39$, deci $m\\in\\left(-\\frac{13}{4},39\\right)$"
+  },
+  "III.2a": {
+   "solution_ro": "Pentru $x\\in[1,2]$, $\\frac{f(x)}{\\operatorname{arctg}x}=2x$. Deci $\\int_1^2 2x\\,dx=x^2\\Big|_1^2=4-1=3$.",
+   "trap_ro": "Neefectuarea simplificării lui $\\frac{f(x)}{\\operatorname{arctg}x}$ la $2x$ înainte de integrare.",
+   "barem_ro": "3p: $\\frac{f(x)}{\\operatorname{arctg}x}=2x$, $\\int_1^2 2x\\,dx=x^2\\Big|_1^2$; 2p: $=4-1=3$"
+  },
+  "III.2b": {
+   "solution_ro": "Integrăm prin părți cu $\\left(x^2+1\\right)'=2x$: $\\int_0^{\\sqrt3}2x\\operatorname{arctg}x\\,dx=\\left(x^2+1\\right)\\operatorname{arctg}x\\Big|_0^{\\sqrt3}-\\int_0^{\\sqrt3}1\\,dx=4\\cdot\\frac{\\pi}{3}-\\sqrt{3}$. Comparând cu $\\frac{\\pi}{a}-\\sqrt{3}$, rezultă $\\frac{\\pi}{a}=\\frac{4\\pi}{3}$, deci $a=\\frac{3}{4}$.",
+   "trap_ro": "Uitarea scăderii integralei $\\int_0^{\\sqrt3}1\\,dx=\\sqrt3$ după integrarea prin părți, sau citirea greșită a lui $\\frac{\\pi}{a}$.",
+   "barem_ro": "3p: $\\int_0^{\\sqrt3}2x\\operatorname{arctg}x\\,dx=\\left(x^2+1\\right)\\operatorname{arctg}x\\Big|_0^{\\sqrt3}-\\int_0^{\\sqrt3}1\\,dx=\\frac{4\\pi}{3}-\\sqrt{3}$; 2p: $\\frac{\\pi}{a}=\\frac{4\\pi}{3}$, deci $a=\\frac{3}{4}$"
+  },
+  "III.2c": {
+   "solution_ro": "$x f(x)=2x^2\\operatorname{arctg}x$. Deoarece $\\operatorname{arctg}$ este impară, $(-x)^2\\operatorname{arctg}(-x)=-x^2\\operatorname{arctg}x$, deci $xf(x)$ este impară. Integrala unei funcții impare pe $[-1,1]$ este $0$.",
+   "trap_ro": "Uitarea faptului că $\\operatorname{arctg}$ este impară, deci $x^2\\operatorname{arctg}x$ este impară și nu pară.",
+   "barem_ro": "3p: $\\int_{-1}^1 xf(x)\\,dx=2\\int_{-1}^1 x^2\\operatorname{arctg}x\\,dx=2\\int_1^{-1}(-x)^2\\operatorname{arctg}(-x)(-1)\\,dx=-2\\int_{-1}^1 x^2\\operatorname{arctg}x\\,dx=-\\int_{-1}^1 xf(x)\\,dx$; 2p: $2\\int_{-1}^1 xf(x)\\,dx=0$, deci $\\int_{-1}^1 xf(x)\\,dx=0$"
+  }
+ }
+}

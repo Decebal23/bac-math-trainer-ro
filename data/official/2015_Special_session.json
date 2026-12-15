@@ -1,0 +1,205 @@
+{
+ "paper": "2015 Special session",
+ "no_barem": false,
+ "notes": "Varianta 9, Proba E. c) M_mate-info, sesiunea speciala 2015. Barem read in full (2 pages). Subject I.5 and II.1c values checked against the barem; no conflicts found.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numerele complexe $z_1=2+3i$ și $z_2=1-3i$. Arătați că numărul $z_1+z_2$ este real.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Add the two numbers: $z_1+z_2=(2+3i)+(1-3i)=3+0i$. The imaginary parts cancel, so the sum is $3$, which is a real number.",
+   "barem": "3p: z_1+z_2=3; 2p: conclusion that the number is real",
+   "trap": "Forgetting to show the imaginary part is zero, and stopping at the sum without concluding that it is real."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Calculați $(f\\circ g)(1)$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-1$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=3x$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": ["2"],
+   "solution": "Compute $g(1)=3\\cdot 1=3$. Then $(f\\circ g)(1)=f(g(1))=f(3)=3-1=2$.",
+   "barem": "2p: g(1)=3; 3p: (f∘g)(1)=f(3)=2",
+   "trap": "Computing $(g\\circ f)(1)$ instead, which gives $g(0)=0$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $4^x-64=0$.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": ["3", "x=3"],
+   "solution": "Rewrite the equation as $4^x=64=4^3$. Since $4^x$ is injective, $x=3$.",
+   "barem": "2p: 4^x=4^3; 3p: x=3",
+   "trap": "Writing $x=16$ by dividing the exponent, or taking logs incorrectly and losing the base 4 relation."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $7$.",
+   "kind": "answer",
+   "answer": "\\frac{13}{90}",
+   "accepted": ["13/90"],
+   "solution": "There are $90$ two-digit natural numbers ($10$ to $99$), so $90$ possible cases. The two-digit multiples of $7$ are $14,21,\\ldots,98$, which are $13$ numbers. Hence $p=\\frac{13}{90}$.",
+   "barem": "1p: 90 possible cases; 2p: 13 favourable cases; 2p: p=13/90",
+   "trap": "Counting from 1 to 99 or from 0, which gives a wrong total of cases; also missing 14 or 98 when counting multiples of 7."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=4x+1$ și punctul $A(2,0)$. Determinați ecuația paralelei duse prin punctul $A$ la dreapta $d$.",
+   "kind": "answer",
+   "answer": "y=4x-8",
+   "accepted": ["y=4x-8"],
+   "solution": "A line parallel to $d$ has slope $4$. Through $A(2,0)$: $y-0=4(x-2)$, so $y=4x-8$.",
+   "barem": "2p: slope of parallel line is 4; 3p: equation y=4x-8",
+   "trap": "Using the intercept $1$ of $d$ instead of passing through $A$, or a sign error when substituting $x=2$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin(\\pi-x)\\sin x-\\cos(\\pi-x)\\cos x=1$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Use $\\cos(\\pi-x)=-\\cos x$ to get $\\sin(\\pi-x)\\sin x-\\cos(\\pi-x)\\cos x=\\sin x\\sin x+\\cos x\\cos x=\\sin^2x+\\cos^2x$. Hence the expression is $1$ for every real $x$.",
+   "barem": "3p: sin(π-x)sin x - cos(π-x)cos x = -cos(π-x+x) = -cos π; 2p: = -cos π = 1",
+   "trap": "Sign errors in the reduction formulas for $\\cos(\\pi-x)$ or $\\sin(\\pi-x)$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 0 & x & 0 \\\\ x & 0 & x \\\\ 0 & x & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det A=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand the determinant with the rule of Sarrus: $\\det A=1\\cdot1\\cdot1+0\\cdot0\\cdot1+1\\cdot0\\cdot0-1\\cdot1\\cdot1-0\\cdot0\\cdot1-1\\cdot0\\cdot0=1-1=0$.",
+   "barem": "2p: determinant written with the entries; 3p: =1+0+0-1-0-0=0",
+   "trap": "Sign mistake on the term $-a_{13}a_{22}a_{31}$, which is $-1$ here."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 0 & x & 0 \\\\ x & 0 & x \\\\ 0 & x & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A\\cdot B(x)+B(x)\\cdot A=3B(x)$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $A\\cdot B(x)=\\begin{pmatrix} 0 & 2x & 0 \\\\ x & 0 & x \\\\ 0 & 2x & 0 \\end{pmatrix}$ and $B(x)\\cdot A=\\begin{pmatrix} 0 & x & 0 \\\\ 2x & 0 & 2x \\\\ 0 & x & 0 \\end{pmatrix}$. Their sum is $\\begin{pmatrix} 0 & 3x & 0 \\\\ 3x & 0 & 3x \\\\ 0 & 3x & 0 \\end{pmatrix}=3B(x)$.",
+   "barem": "2p: A·B(x) and B(x)·A computed; 3p: sum equals 3B(x)",
+   "trap": "Arithmetic slips in the products, especially in the middle row."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 0 & x & 0 \\\\ x & 0 & x \\\\ 0 & x & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$ pentru care $B(x)\\cdot B(x)\\cdot B(x)=B\\left(x^2+x-2\\right)$.",
+   "kind": "answer",
+   "answer": "x=-1",
+   "accepted": ["-1"],
+   "solution": "Compute $B(x)^3=\\begin{pmatrix} 0 & 2x^3 & 0 \\\\ 2x^3 & 0 & 2x^3 \\\\ 0 & 2x^3 & 0 \\end{pmatrix}$ and $B(x^2+x-2)$ has the entries $x^2+x-2$ in the same positions. Equating entries gives $2x^3=x^2+x-2$, i.e. $(x+1)(2x^2-3x+2)=0$. The quadratic has negative discriminant, so $x=-1$.",
+   "barem": "3p: B(x)B(x)B(x) and B(x^2+x-2) written as matrices; 2p: 2x^3=x^2+x-2 <=> x=-1",
+   "trap": "Missing that the quadratic factor $2x^2-3x+2$ has no real roots, so only $x=-1$ survives."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-2X^2+2X+m$, unde $m$ este număr real.",
+   "statement": "Arătați că $f(0)=m$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $X=0$: $f(0)=0^3-2\\cdot0^2+2\\cdot0+m=m$.",
+   "barem": "3p: f(0)=0^3-2·0^2+2·0+m; 2p: f(0)=m",
+   "trap": "Forgetting that the constant term is $m$ and writing $f(0)=0$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-2X^2+2X+m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=-1$, demonstrați că $\\left(x_1+x_2+x_3\\right)\\left(\\frac{1}{x_1}+\\frac{1}{x_2}+\\frac{1}{x_3}\\right)=4$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=-1$, Viète gives $x_1+x_2+x_3=2$, $x_1x_2+x_1x_3+x_2x_3=2$, and $x_1x_2x_3=1$. Then $\\frac{1}{x_1}+\\frac{1}{x_2}+\\frac{1}{x_3}=\\frac{x_1x_2+x_1x_3+x_2x_3}{x_1x_2x_3}=2$. The product is $2\\cdot 2=4$.",
+   "barem": "3p: Viète relations x1+x2+x3=2, x1x2+x1x3+x2x3=2, x1x2x3=1; 2p: the product simplifies to 2·2/1=4",
+   "trap": "Using the wrong sign for $m$ in the Viète relations, for example $x_1x_2x_3=-1$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-2X^2+2X+m$, unde $m$ este număr real.",
+   "statement": "Arătați că polinomul $f$ nu are toate rădăcinile reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Assume all roots are real, with $m=-1$ from part b. Then $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2(x_1x_2+x_1x_3+x_2x_3)=2^2-2\\cdot2=0$. This forces $x_1=x_2=x_3=0$, contradicting $x_1+x_2+x_3=2$.",
+   "barem": "2p: sum of squares of roots equals 0; 3p: x1=x2=x3=0 contradicts x1+x2+x3=2",
+   "trap": "Arguing with the general $m$ instead of using the specific sums of roots; the proof works from the Viète relations of the polynomial."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-x+1}{x^2+x+1}$.",
+   "statement": "Arătați că $f'(x)=\\frac{2(x-1)(x+1)}{\\left(x^2+x+1\\right)^2}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Apply the quotient rule: $f'(x)=\\frac{(2x-1)(x^2+x+1)-(2x+1)(x^2-x+1)}{(x^2+x+1)^2}$. Expanding the numerator gives $2x^2-2$, which factors as $2(x-1)(x+1)$.",
+   "barem": "3p: quotient rule with numerator written out; 2p: simplification to 2(x-1)(x+1)/(x^2+x+1)^2",
+   "trap": "Expanding the numerator incorrectly, losing the $-2$ constant term."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-x+1}{x^2+x+1}$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=-2x+1",
+   "accepted": ["y=-2x+1"],
+   "solution": "We have $f(0)=1$ and $f'(0)=\\frac{2(0-1)(0+1)}{1}=-2$. The tangent is $y-f(0)=f'(0)(x-0)$, so $y=-2x+1$.",
+   "barem": "2p: f(0)=1, f'(0)=-2; 3p: tangent y=-2x+1",
+   "trap": "Using $f'(0)=+2$ from a sign error in part a, or forgetting the point $(0,1)$."
+  },
+  "III.1c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-x+1}{x^2+x+1}$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\left(f(x)\\right)^x$.",
+   "kind": "answer",
+   "answer": "e^{-2}",
+   "accepted": ["e^-2", "1/e^2"],
+   "solution": "Write $f(x)=1-\\frac{2x}{x^2+x+1}$. Then $\\left(f(x)\\right)^x=\\left(1-\\frac{2x}{x^2+x+1}\\right)^x$, and the exponent $x\\cdot\\frac{-2x}{x^2+x+1}$ tends to $-2$. So the limit is $e^{-2}$.",
+   "barem": "2p: rewrite as (1-2x/(x^2+x+1))^x; 3p: limit exp(-2x^2/(x^2+x+1)) = e^{-2}",
+   "trap": "Dropping the exponent $x$ and concluding the limit is $1$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x-2x$.",
+   "statement": "Arătați că $\\int_0^1\\left(f(x)+2x\\right)dx=e-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $f(x)+2x=e^x$, the integral is $\\int_0^1 e^x\\,dx=\\left.e^x\\right|_0^1=e-1$.",
+   "barem": "2p: integrand simplifies to e^x; 3p: e^x|_0^1=e-1",
+   "trap": "Integrating $f(x)$ and $2x$ separately with a sign slip on the $-2x$ part."
+  },
+  "III.2b": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x-2x$.",
+   "statement": "Determinați primitiva $F$ a funcției $f$ pentru care $F(1)=e-3$.",
+   "kind": "answer",
+   "answer": "F(x)=e^x-x^2-2",
+   "accepted": ["e^x-x^2-2"],
+   "solution": "The general primitive is $F(x)=e^x-x^2+c$. From $F(1)=e-1+c=e-3$ we get $c=-2$, so $F(x)=e^x-x^2-2$.",
+   "barem": "2p: F(x)=e^x-x^2+c; 3p: F(1)=e-3 gives c=-2, F(x)=e^x-x^2-2",
+   "trap": "Forgetting the constant $c$ or solving $F(1)=e-3$ with an arithmetic slip."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x-2x$.",
+   "statement": "Arătați că volumul corpului obținut prin rotirea în jurul axei $Ox$ a graficului funcției $g:[0,1]\\to\\mathbb{R}$, $g(x)=f(x)$, este egal cu $\\frac{\\pi}{6}\\left(3e^2-19\\right)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The volume is $V=\\pi\\int_0^1 g^2(x)\\,dx=\\pi\\int_0^1\\left(e^{2x}-4xe^x+4x^2\\right)dx$. Integrate term by term: $\\int_0^1 e^{2x}dx=\\frac{e^2-1}{2}$, $\\int_0^1 xe^x dx=1$, $\\int_0^1 4x^2dx=\\frac{4}{3}$. The total is $\\pi\\left(\\frac{e^2-1}{2}-4+\\frac{4}{3}\\right)=\\frac{\\pi}{6}(3e^2-19)$.",
+   "barem": "2p: V=π∫(e^{2x}-4xe^x+4x^2)dx; 3p: primitive evaluated on [0,1] gives π(3e^2-19)/6",
+   "trap": "Forgetting to square $g$ or mishandling the cross term $-4xe^x$ in the expansion."
+  }
+ }
+}

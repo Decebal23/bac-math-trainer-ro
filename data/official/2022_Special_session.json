@@ -1,0 +1,222 @@
+{
+ "paper": "2022 Special session",
+ "no_barem": false,
+ "notes": "Paper is titled 'Varianta 3' in the header (special session). Barem matches the subject.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $5(1+2i)-2i(5-i)=3$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $5+10i-10i+2i^2=5+2i^2=5-2=3$.",
+   "barem": "3p: $5+10i-10i+2i^2$; 2p: $5+2\\cdot(-1)=3$",
+   "trap": "Sign error in $-2i\\cdot(-i)=+2i^2$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x-3$. Determinați numărul real $a$ pentru care $f(a)=1+a^2$.",
+   "kind": "answer",
+   "answer": "a=-2",
+   "accepted": [
+    "-2"
+   ],
+   "solution": "$f(a)=a^2-2a-3=1+a^2$ gives $-2a=4$, so $a=-2$.",
+   "barem": "3p: $a^2-2a-3=1+a^2$; 2p: $-2a=4$, $a=-2$",
+   "trap": "Dropping the $a^2$ terms incorrectly when subtracting."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(2x^2+1\\right)=2$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-2,2\\}",
+   "accepted": [
+    "-2,2"
+   ],
+   "solution": "$2x^2+1=3^2=9$, so $x^2=4$ and $x=\\pm 2$. Both satisfy the equation.",
+   "barem": "3p: $2x^2+1=3^2\\Rightarrow x^2-4=0$; 2p: $x=-2$ sau $x=2$, care convin",
+   "trap": "Keeping only the positive root $x=2$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele impare și distincte.",
+   "kind": "answer",
+   "answer": "p=\\frac{2}{9}",
+   "accepted": [
+    "2/9"
+   ],
+   "solution": "There are 90 two-digit numbers. Both digits odd and distinct: tens digit has 5 choices (1,3,5,7,9), units digit has 4 choices. That gives 20 favorable cases, so $p=\\frac{20}{90}=\\frac{2}{9}$.",
+   "barem": "2p: 90 de cazuri posibile; 3p: 20 de cazuri favorabile, $p=\\frac{20}{90}=\\frac{2}{9}$",
+   "trap": "Forgetting that the units digit must differ from the tens digit (giving 25 instead of 20)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,0)$, $B(1,6)$ și $C(4,2)$. Determinați coordonatele punctului $D$, știind că $\\overrightarrow{AB}=\\overrightarrow{DC}$.",
+   "kind": "answer",
+   "answer": "D(5,-4)",
+   "accepted": [
+    "(5,-4)",
+    "5,-4"
+   ],
+   "solution": "$\\overrightarrow{AB}=(-1,6)$ and $\\overrightarrow{DC}=(4-x_D,\\,2-y_D)$. So $4-x_D=-1$ and $2-y_D=6$, giving $D(5,-4)$. Equivalently, ABCD is a parallelogram and the diagonals AC and BD share a midpoint $(3,1)$.",
+   "barem": "2p: ABCD parallelogram, diagonals AC and BD share midpoint $(3,1)$; 3p: $D(5,-4)$",
+   "trap": "Mixing up the direction of the vector equality and computing $D$ as $C-\\overrightarrow{AB}$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, astfel încât $BC=10$ și $\\sin B=2\\sin C$. Arătați că lungimea laturii $AB$ este egală cu $2\\sqrt{5}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Right angle at A: $\\sin B=\\frac{AC}{BC}$ and $\\sin C=\\frac{AB}{BC}$. From $\\sin B=2\\sin C$: $AC=2AB$. Pythagoras: $AB^2+AC^2=BC^2=100$, so $5AB^2=100$ and $AB=2\\sqrt{5}$.",
+   "barem": "2p: $\\sin B=\\frac{AC}{BC}$, $\\sin C=\\frac{AB}{BC}$, so $AC=2AB$; 3p: $AB^2+AC^2=100$, $AB=2\\sqrt{5}$",
+   "trap": "Swapping AC and AB in the sine ratios."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $O_3=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x+1 & -x & 0 \\\\ x & 1-x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 2 & -1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Expanding along the last row or column: $\\det A(1)=2\\cdot 0-(-1)\\cdot 1=1$.",
+   "barem": "2p: $A(1)=\\begin{pmatrix} 2 & -1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ and the determinant; 3p: $0+0+0-0-0-(-1)=1$",
+   "trap": "Sign error when subtracting the term $(-1)\\cdot 1$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $O_3=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x+1 & -x & 0 \\\\ x & 1-x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\left(A(x)-I_3\\right)\\left(A(x)-I_3\\right)=O_3$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(x)-I_3=\\begin{pmatrix} x & -x & 0 \\\\ x & -x & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. Its square has entries $x^2-x^2=0$ and $-x^2+x^2=0$ in the top-left block, so the product is $O_3$.",
+   "barem": "2p: $A(x)-I_3=\\begin{pmatrix} x & -x & 0 \\\\ x & -x & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$; 3p: the product equals $O_3$",
+   "trap": "Computing $A(x)-I_3$ with the wrong sign in the $(3,3)$ entry."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $O_3=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x+1 & -x & 0 \\\\ x & 1-x & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$ pentru care $A(x)\\cdot A(x)=xA(x)-(x-1)I_3$.",
+   "kind": "answer",
+   "answer": "x\\in\\{0,2\\}",
+   "accepted": [
+    "0,2"
+   ],
+   "solution": "From part b, $A(x)^2=2A(x)-I_3$. The equation becomes $2A(x)-I_3=xA(x)-(x-1)I_3$, i.e. $(x-2)\\left(A(x)-I_3\\right)=O_3$. So $x=2$ or $A(x)=I_3$; since $A(0)=I_3$, the solutions are $x=0$ and $x=2$.",
+   "barem": "2p: $A(x)\\cdot A(x)=2A(x)-I_3$; 3p: $(x-2)(A(x)-I_3)=O_3$, de unde $x=0$ sau $x=2$",
+   "trap": "Using the wrong identity for $A(x)^2$ (e.g. not using part b), which yields the wrong $x$ values."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=(x+y)^2-2(x-y)-3$.",
+   "statement": "Arătați că $0*2=5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$0*2=(0+2)^2-2(0-2)-3=4+4-3=5$.",
+   "barem": "3p: $(0+2)^2-2(0-2)-3$; 2p: $4+4-3=5$",
+   "trap": "Sign error in $-2(0-2)$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=(x+y)^2-2(x-y)-3$.",
+   "statement": "Determinați numerele reale $x$ pentru care $x*(x+1)=8$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-2,1\\}",
+   "accepted": [
+    "-2,1"
+   ],
+   "solution": "$x*(x+1)=(2x+1)^2-2(-1)-3=4x^2+4x$. Setting $4x^2+4x=8$ gives $x^2+x-2=0$, so $x=-2$ or $x=1$.",
+   "barem": "2p: $x*(x+1)=4x^2+4x$; 3p: $x^2+x-2=0$, de unde $x=-2$ sau $x=1$",
+   "trap": "Arithmetic error in expanding $(2x+1)^2-2(-1)-3$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=(x+y)^2-2(x-y)-3$.",
+   "statement": "Determinați perechile $(m,n)$ de numere naturale pentru care $m*n=2mn$.",
+   "kind": "answer",
+   "answer": "(m,n)\\in\\{(0,1),(2,1),(3,0)\\}",
+   "accepted": [
+    "(0,1),(2,1),(3,0)"
+   ],
+   "solution": "$m*n=2mn$ becomes $m^2+n^2-2m+2n-3=0$, i.e. $(m-1)^2+(n+1)^2=5$. With $m,n\\in\\mathbb{N}$: $(m-1)^2=1$ and $(n+1)^2=4$ give $(0,1),(2,1)$; $(m-1)^2=4$ and $(n+1)^2=1$ give $(3,0)$.",
+   "barem": "2p: $m^2+n^2-2m+2n-3=0$; 3p: $(m-1)^2+(n+1)^2=5$, so the pairs $(0,1)$, $(2,1)$, $(3,0)$",
+   "trap": "Forgetting to restrict to natural numbers and including a solution such as $m=-1$."
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\left(x^2-5x+10\\right)\\sqrt{x}$.",
+   "statement": "Arătați că $f'(x)=\\frac{5\\left(x^2-3x+2\\right)}{2\\sqrt{x}}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=(2x-5)\\sqrt{x}+\\left(x^2-5x+10\\right)\\cdot\\frac{1}{2\\sqrt{x}}=\\frac{2x(2x-5)+x^2-5x+10}{2\\sqrt{x}}=\\frac{5x^2-15x+10}{2\\sqrt{x}}=\\frac{5(x^2-3x+2)}{2\\sqrt{x}}$.",
+   "barem": "3p: $(2x-5)\\sqrt{x}+\\left(x^2-5x+10\\right)\\cdot\\frac{1}{2\\sqrt{x}}$; 2p: $\\frac{5x^2-15x+10}{2\\sqrt{x}}=\\frac{5(x^2-3x+2)}{2\\sqrt{x}}$",
+   "trap": "Forgetting the $\\frac{1}{2\\sqrt{x}}$ factor when differentiating $\\sqrt{x}$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\left(x^2-5x+10\\right)\\sqrt{x}$.",
+   "statement": "Determinați intervalele de monotonie ale funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ crescătoare pe } (0,1]\\cup[2,+\\infty),\\ f \\text{ descrescătoare pe } [1,2]",
+   "accepted": [],
+   "solution": "$f'(x)=0$ gives $x=1$ or $x=2$. Since $f'(x)\\ge 0$ on $(0,1]$, $f$ is increasing there; $f'(x)\\le 0$ on $[1,2]$, so $f$ is decreasing; $f'(x)\\ge 0$ on $[2,+\\infty)$, so $f$ is increasing.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=1$ sau $x=2$; 3p: sign of $f'$ on $(0,1]$, $[1,2]$, $[2,+\\infty)$ and the monotonicity intervals",
+   "trap": "Writing the decreasing interval as open $(1,2)$ or forgetting $[2,+\\infty)$ is increasing."
+  },
+  "III.1c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\left(x^2-5x+10\\right)\\sqrt{x}$.",
+   "statement": "Arătați că $\\lim_{x\\to+\\infty}\\left(\\frac{f(x)}{x^2\\sqrt{x}}\\right)^{\\frac{x}{5}}=\\frac{1}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{f(x)}{x^2\\sqrt{x}}=1+\\frac{-5x+10}{x^2}$. The base is $1+u$ with $u\\to 0$, and $u\\cdot\\frac{x}{5}=\\frac{-5x+10}{5x}$ tends to $-1$. Hence the limit is $e^{-1}=\\frac{1}{e}$.",
+   "barem": "3p: $\\left(1+\\frac{-5x+10}{x^2}\\right)^{\\frac{x^2}{-5x+10}\\cdot\\frac{-5x+10}{x^2}\\cdot\\frac{x}{5}}$ with the exponent limit $\\lim_{x\\to+\\infty}\\frac{-5x+10}{5x}=-1$; 2p: $e^{-1}=\\frac{1}{e}$",
+   "trap": "Dropping the $\\frac{1}{5}$ in the exponent $\\frac{x}{5}$ when passing to the limit."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+e^x+\\frac{1}{e^x+1}$.",
+   "statement": "Arătați că $\\int_0^2\\left(f(x)-\\frac{1}{e^x+1}\\right)dx=e^2+1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The integrand simplifies to $x+e^x$, so $\\int_0^2(x+e^x)dx=\\left.\\left(\\frac{x^2}{2}+e^x\\right)\\right|_0^2=2+e^2-1=e^2+1$.",
+   "barem": "3p: $\\int_0^2(x+e^x)dx=\\left.\\left(\\frac{x^2}{2}+e^x\\right)\\right|_0^2$; 2p: $2+e^2-1=e^2+1$",
+   "trap": "Forgetting the $-1$ from $e^0$ at the lower limit."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+e^x+\\frac{1}{e^x+1}$.",
+   "statement": "Arătați că $\\int_{-1}^{1}e^x\\left(f(x)-x-e^x\\right)dx=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$e^x\\left(f(x)-x-e^x\\right)=\\frac{e^x}{e^x+1}=\\left(\\ln(e^x+1)\\right)'$. So the integral is $\\left.\\ln(e^x+1)\\right|_{-1}^{1}=\\ln(e+1)-\\ln\\frac{1+e}{e}=\\ln e=1$.",
+   "barem": "3p: $\\int_{-1}^{1}\\frac{e^x}{e^x+1}dx=\\left.\\ln(e^x+1)\\right|_{-1}^{1}$; 2p: $\\ln(e+1)-\\ln\\frac{1+e}{e}=\\ln e=1$",
+   "trap": "Losing the $\\frac{1}{e^x+1}$ term when expanding $e^x\\cdot\\frac{1}{e^x+1}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+e^x+\\frac{1}{e^x+1}$.",
+   "statement": "Determinați numărul real $m$ pentru care $\\int_0^1 x\\left(f(x)+f(-x)\\right)dx=\\frac{m}{2}-\\frac{2}{e}$.",
+   "kind": "answer",
+   "answer": "m=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "$f(x)+f(-x)=e^x+e^{-x}+1$. Then $\\int_0^1 x\\left(e^x+e^{-x}+1\\right)dx=\\left.x\\left(e^x-e^{-x}+x\\right)\\right|_0^1-\\int_0^1\\left(e^x-e^{-x}+x\\right)dx=e-\\frac{1}{e}+1-\\left.\\left(e^x+e^{-x}+\\frac{x^2}{2}\\right)\\right|_0^1$ which equals $\\frac{5}{2}-\\frac{2}{e}$, so $m=5$.",
+   "barem": "3p: $\\int_0^1 x(e^x+e^{-x}+1)dx$ by parts, giving $e-\\frac{1}{e}+1-\\left.\\left(e^x+e^{-x}+\\frac{x^2}{2}\\right)\\right|_0^1$; 2p: $\\frac{5}{2}-\\frac{2}{e}=\\frac{m}{2}-\\frac{2}{e}$, so $m=5$",
+   "trap": "Sign error in $e^{-x}$ when integrating by parts or when evaluating at $x=0$."
+  }
+ }
+}

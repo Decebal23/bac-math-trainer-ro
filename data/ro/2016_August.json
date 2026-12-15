@@ -1,0 +1,95 @@
+{
+ "paper": "2016 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Pentru o progresie aritmetică, $a_n=a_1+(n-1)r$. Deci $a_3=a_1+2r=2016+2\\cdot2=2020$.",
+   "trap_ro": "Folosirea lui $a_3=a_1+3r$ (eroare de indice), care dă $2022$.",
+   "barem_ro": "3p: a_3=2016+2·2; 2p: a_3=2020"
+  },
+  "I.2": {
+   "solution_ro": "$A(1,2)$ aparține graficului, deci $f(1)=2$. Atunci $1+m=2$, de unde $m=1$.",
+   "trap_ro": "Înlocuirea coordonatelor în ordinea greșită, folosind $f(2)=1$.",
+   "barem_ro": "3p: f(1)=2 deci 1+m=2; 2p: m=1"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $4^{3x-4}=2^{2(3x-4)}=2^{6x-8}$. Egalând exponenții obținem $4x-6=6x-8$, deci $x=1$.",
+   "trap_ro": "Uitarea ridicării bazei $2$ la pătrat în $4=2^2$, ceea ce duce la exponentul greșit $3x-4$.",
+   "barem_ro": "3p: 2^{4x-6}=(2^2)^{3x-4} <=> 4x-6=6x-8; 2p: x=1"
+  },
+  "I.4": {
+   "solution_ro": "$A$ are $40$ de elemente, deci $40$ de cazuri posibile. Numerele care conțin cifra $4$ sunt $4,14,24,34,40$, adică $5$ cazuri favorabile. Deci $p=\\frac{5}{40}=\\frac{1}{8}$.",
+   "trap_ro": "Omiterea lui $40$ din lista cazurilor favorabile sau numărarea lui $44$ de două ori; mulțimea favorabilă are exact cinci numere.",
+   "barem_ro": "1p: 40 de cazuri posibile; 2p: 5 cazuri favorabile (4,14,24,34,40); 2p: p=5/40=1/8"
+  },
+  "I.5": {
+   "solution_ro": "Dreapta prin $A(1,2)$ și $B(4,5)$ are panta $\\frac{5-2}{4-1}=1$. Deci $y-2=1\\cdot(x-1)$, adică $y=x+1$.",
+   "trap_ro": "Calcularea pantei ca $\\frac{4-1}{5-2}$ (coordonatele inversate), ceea ce dă ecuații greșite de tipul $y=3x-1$.",
+   "barem_ro": "3p: y-2=((5-2)/(4-1))(x-1); 2p: y=x+1"
+  },
+  "I.6": {
+   "solution_ro": "Deoarece $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, $\\cos x>0$. Din $\\cos^2x=1-\\sin^2x=\\frac{9}{25}$ obținem $\\cos x=\\frac{3}{5}$. Apoi $\\sin 2x=2\\sin x\\cos x=2\\cdot\\frac{4}{5}\\cdot\\frac{3}{5}=\\frac{24}{25}$.",
+   "trap_ro": "Uitarea că $\\cos x$ este pozitiv pe $\\left(0,\\frac{\\pi}{2}\\right)$ și păstrarea lui $\\pm\\frac{3}{5}$ fără justificare.",
+   "barem_ro": "3p: cos x=sqrt(1-sin^2 x)=3/5; 2p: sin 2x=2 sin x cos x=24/25"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & -1 \\\\ 1 & 1 & -2 \\end{pmatrix}$. Dezvoltând, $\\det A(0)=1\\cdot(1\\cdot(-2)-(-1)\\cdot1)-0+1\\cdot(0\\cdot1-1\\cdot1)=-1-1=-2$.",
+   "trap_ro": "Greșeală de semn în termenul $-(-1)\\cdot1$ din dezvoltare.",
+   "barem_ro": "2p: det A(0) scris cu elementele; 3p: =-2+0+0-1-(-1)-0=-2"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând obținem $\\det A(a)=2(a-1)(a+1)$. Pentru $a\\neq-1$ și $a\\neq1$ această valoare este nenulă, deci $A(a)$ este inversabilă.",
+   "trap_ro": "Dezvoltarea greșită a determinantului, astfel încât factorizarea este greșită, sau omiterea condiției de nenulitate.",
+   "barem_ro": "3p: det A(a)=2(a-1)(a+1); 2p: det A(a) != 0 pentru a != -1, a != 1, deci A(a) este inversabilă"
+  },
+  "II.1c": {
+   "solution_ro": "Sistemul are soluție unică pentru $a\\neq\\pm1$, iar atunci $(x_0,y_0,z_0)=\\left(-\\frac{1}{a-1},\\frac{1}{a-1},0\\right)$. Pentru ca $x_0$ să fie întreg trebuie ca $a-1$ să dividă $1$, deci $a-1\\in\\{-1,1\\}$, adică $a\\in\\{0,2\\}$. Ambele verifică $a\\neq\\pm1$.",
+   "trap_ro": "Uitarea verificării condiției $a\\neq\\pm1$ sau omiterea divizorului negativ $a-1=-1$, care dă $a=0$.",
+   "barem_ro": "3p: soluție unică pentru a≠-1, a≠1, de forma (-1/(a-1), 1/(a-1), 0); 2p: a-1 divide 1, deci a=0 sau a=2"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm: $3(x+1)(y+1)-1=3(xy+x+y+1)-1=3xy+3x+3y+2=x\\circ y$.",
+   "trap_ro": "Greșeală la termenul liber: $3\\cdot1-1=2$, deci constanta trebuie să fie $2$, nu $3$.",
+   "barem_ro": "3p: x∘y=3xy+3x+3y+3-1; 2p: =3(x+1)(y+1)-1"
+  },
+  "II.2b": {
+   "solution_ro": "Conform punctului a), $f(x\\circ y)=3(x\\circ y)+3=9(x+1)(y+1)$. Pe de altă parte $f(x)f(y)=(3x+3)(3y+3)=9(x+1)(y+1)$. Cele două părți sunt egale.",
+   "trap_ro": "Nefolosirea identității de la punctul a) și încercarea de a dezvolta direct $x\\circ y$, cu greșeli.",
+   "barem_ro": "3p: f(x∘y)=3(x∘y)+3=9(x+1)(y+1); 2p: =(3x+3)(3y+3)=f(x)f(y)"
+  },
+  "II.2c": {
+   "solution_ro": "Conform punctului b), $f(a^{\\circ 2016})=f(a)^{2016}$. Deoarece $f(3^{2015}-1)=3^{2016}$, obținem $f(a)^{2016}=3^{2016}$, deci $f(a)=\\pm3$. Apoi $3a+3=3$ dă $a=0$, iar $3a+3=-3$ dă $a=-2$.",
+   "trap_ro": "Păstrarea doar a rădăcinii $f(a)=3$ și eliminarea rădăcinii negative $f(a)=-3$, ceea ce dă $a=-2$.",
+   "barem_ro": "3p: f(a^{∘2016})=f(3^{2015}-1)=3^{2016}, deci (f(a))^{2016}=3^{2016} <=> f(a)=-3 sau f(a)=3; 2p: a=-2 sau a=0"
+  },
+  "III.1a": {
+   "solution_ro": "Scriem $f(x)=\\ln(x+1)-\\ln(x-1)$. Derivăm: $f'(x)=\\frac{1}{x+1}-\\frac{1}{x-1}$ pentru $x>1$.",
+   "trap_ro": "Folosirea regulii câtului pe $\\frac{x+1}{x-1}$ fără simplificare, care este corectă dar lungă și ușor de greșit.",
+   "barem_ro": "2p: f(x)=ln(x+1)-ln(x-1) deci f'(x)=(ln(x+1))'-(ln(x-1))'; 3p: =1/(x+1)-1/(x-1)"
+  },
+  "III.1b": {
+   "solution_ro": "Calculăm $f''(x)=-\\frac{1}{(x+1)^2}+\\frac{1}{(x-1)^2}=\\frac{4x}{(x-1)^2(x+1)^2}$. Pentru $x>1$ aceasta este pozitivă, deci $f$ este convexă pe $(1,+\\infty)$.",
+   "trap_ro": "Greșeală de semn în $f''$, care inversează concluzia privind convexitatea.",
+   "barem_ro": "2p: f''(x)=4x/((x-1)^2(x+1)^2); 3p: f''(x)>0 pentru orice x din (1,+inf), deci f este convexă"
+  },
+  "III.1c": {
+   "solution_ro": "Folosind $f'(k)=\\frac{1}{k+1}-\\frac{1}{k-1}$, suma este telescopică: $\\sum_{k=2}^{n}f'(k)=\\left(-1-\\frac12+\\frac1n+\\frac1{n+1}\\right)$. Când $n\\to+\\infty$ aceasta tinde la $-1-\\frac12=-\\frac32$.",
+   "trap_ro": "Uitarea celor doi termeni care nu se reduc: $-1$ și $-\\frac{1}{2}$ de la începutul sumei.",
+   "barem_ro": "3p: suma telescopică (1/3-1/1)+(1/4-1/2)+...+(1/(n+1)-1/(n-1)) = -1-1/2+1/n+1/(n+1); 2p: limita = -3/2"
+  },
+  "III.2a": {
+   "solution_ro": "Deoarece $\\sqrt{x}\\,f(x)=\\sqrt{x}\\cdot\\sqrt{x}+\\sqrt{x}\\cdot\\frac{1}{\\sqrt{x}}=x+1$, integrala este $\\int_1^2(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_1^2=4-\\frac{3}{2}=\\frac{5}{2}$.",
+   "trap_ro": "Nesimplificarea lui $\\sqrt{x}\\cdot\\frac{1}{\\sqrt{x}}$ la $1$ și integrarea unei expresii greșite.",
+   "barem_ro": "3p: integrandul se simplifică la x+1, primitiva x^2/2+x evaluată; 2p: =4-3/2=5/2"
+  },
+  "III.2b": {
+   "solution_ro": "Integrandul este $\\frac{1}{\\sqrt{x}}\\ln x$. Integrăm prin părți cu $u=\\ln x$ și $dv=\\frac{dx}{\\sqrt{x}}$, deci $v=2\\sqrt{x}$: $\\int_1^{e^2}\\frac{\\ln x}{\\sqrt{x}}dx=\\left.2\\sqrt{x}\\ln x\\right|_1^{e^2}-\\int_1^{e^2}\\frac{2}{\\sqrt{x}}dx=4e-4e+4=4$.",
+   "trap_ro": "Alegerea greșită a factorului $u$ sau uitarea parantezei $-2\\sqrt{x}$ din a doua integrală.",
+   "barem_ro": "3p: integrare prin părți care dă 2√x ln x |_1^{e^2} - 2∫1/√x dx; 2p: =4e-4e+4=4"
+  },
+  "III.2c": {
+   "solution_ro": "Volumul este $V=\\pi\\int_1^a\\left(x+2+\\frac{1}{x}\\right)dx=\\pi\\left(\\frac{a^2}{2}+2a+\\ln a-\\frac{5}{2}\\right)$. Egalând cu $\\pi\\left(\\ln a+\\frac{7}{2}\\right)$ obținem $\\frac{a^2}{2}+2a-6=0$, adică $a^2+4a-12=0$. Cu $a>1$, rezultă $a=2$.",
+   "trap_ro": "Dezvoltarea greșită a lui $g^2$; $\\left(\\sqrt{x}+\\frac{1}{\\sqrt{x}}\\right)^2=x+2+\\frac{1}{x}$ are termenul dublu $2$.",
+   "barem_ro": "3p: V=π∫_1^a(x+2+1/x)dx=π(a^2/2+2a+ln a-5/2); 2p: a^2+4a-12=0, cu a>1 dă a=2"
+  }
+ }
+}

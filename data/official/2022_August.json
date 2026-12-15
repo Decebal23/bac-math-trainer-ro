@@ -1,0 +1,220 @@
+{
+ "paper": "2022 August",
+ "no_barem": false,
+ "notes": "Paper is Varianta 7 of the 2022 August session (S2). III.1 uses the function f(x)=(x^2-3x+1)/e^x; the barem gives f(4)=5/e^4 < 1 for the uniqueness argument in III.1c.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $2i(3-i)-6i=2$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $2i(3-i)-6i=6i-2i^2-6i=-2i^2$. Since $i^2=-1$, this equals $-2\\cdot(-1)=2$.",
+   "barem": "3p: $6i-2i^2-6i=-2i^2$; 2p: $-2\\cdot(-1)=2$",
+   "trap": "Dropping the sign of $-2i^2$, so the result becomes $-2$ instead of $2$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-mx$, unde $m$ este număr real. Determinați numărul real $m$ pentru care $f(-1)=f(1)$.",
+   "kind": "answer",
+   "answer": "m=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$f(-1)=1+m$ and $f(1)=1-m$. The condition $1+m=1-m$ gives $2m=0$, so $m=0$.",
+   "barem": "2p: $f(-1)=1+m$ and $f(1)=1-m$; 3p: $1+m=1-m$, so $m=0$",
+   "trap": "Sign error in $f(-1)=1+m$, since $-m\\cdot(-1)=+m$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $27^{x-1}=9^x$.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Write $27^{x-1}=3^{3x-3}$ and $9^x=3^{2x}$. Equal bases give $3x-3=2x$, so $x=3$.",
+   "barem": "3p: $3^{3x-3}=3^{2x}$, so $3x-3=2x$; 2p: $x=3$",
+   "trap": "Writing $27=3^2$ instead of $3^3$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați probabilitatea ca, alegând un element din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele mai mici sau egale cu 3.",
+   "kind": "answer",
+   "answer": "\\frac{2}{15}",
+   "accepted": [
+    "2/15"
+   ],
+   "solution": "There are $90$ two-digit numbers. For both digits to be at most $3$, the tens digit is $1,2,3$ (3 choices) and the units digit is $0,1,2,3$ (4 choices), giving $12$ numbers. So $p=\\frac{12}{90}=\\frac{2}{15}$.",
+   "barem": "2p: $90$ two-digit numbers; 3p: $3\\cdot 4=12$ favourable cases, so $p=\\frac{12}{90}=\\frac{2}{15}$",
+   "trap": "Forgetting that the tens digit cannot be $0$, so there are only 3 choices for it."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(3,2)$ și $B(1,-1)$. Determinați coordonatele punctului $C$ pentru care $\\overrightarrow{AC}=2\\overrightarrow{BC}$.",
+   "kind": "answer",
+   "answer": "C(-1,-4)",
+   "accepted": [
+    "(-1,-4)",
+    "-1,-4"
+   ],
+   "solution": "$\\overrightarrow{AC}=2\\overrightarrow{BC}$ means $B$ is the midpoint of $AC$. Then $x_C=2\\cdot 1-3=-1$ and $y_C=2\\cdot(-1)-2=-4$, so $C(-1,-4)$.",
+   "barem": "3p: $B$ is the midpoint of $AC$, so $\\frac{x_C+3}{2}=1$ and $\\frac{y_C+2}{2}=-1$; 2p: $x_C=-1$, $y_C=-4$",
+   "trap": "Treating $\\overrightarrow{AC}=2\\overrightarrow{BC}$ as $C$ being the midpoint of $AB$, or using the wrong vector equation."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră expresia $E(x)=\\sin 2x-2\\tg x\\cdot\\sin\\frac{2x}{3}$, unde $x\\in\\left(0,\\frac{\\pi}{2}\\right)$. Arătați că $E\\left(\\frac{\\pi}{4}\\right)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "At $x=\\frac{\\pi}{4}$: $\\sin\\frac{\\pi}{2}=1$, $\\tg\\frac{\\pi}{4}=1$ and $\\sin\\frac{\\pi}{6}=\\frac{1}{2}$. So $E\\left(\\frac{\\pi}{4}\\right)=1-2\\cdot 1\\cdot\\frac{1}{2}=0$.",
+   "barem": "3p: $\\sin\\frac{\\pi}{2}=1$, $\\tg\\frac{\\pi}{4}=1$, $\\sin\\frac{\\pi}{6}=\\frac{1}{2}$; 2p: $E\\left(\\frac{\\pi}{4}\\right)=1-2\\cdot 1\\cdot\\frac{1}{2}=0$",
+   "trap": "Evaluating $\\sin\\frac{2x}{3}$ incorrectly, e.g. as $\\sin\\frac{\\pi}{4}$ instead of $\\sin\\frac{\\pi}{6}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x & 1-x & 1 \\\\ 1-x & x & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det(A(0))=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Expanding gives $0+1+1-0-0-0=2$.",
+   "barem": "2p: $A(0)$ and the determinant set up; 3p: $0+1+1-0-0-0=2$",
+   "trap": "Sign mistakes in the $3\\times 3$ expansion with the zero diagonal."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x & 1-x & 1 \\\\ 1-x & x & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(1)\\cdot A(x)-A(x-1)=2I_3$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$, so $A(1)\\cdot A(x)=\\begin{pmatrix} x+1 & 2-x & 1 \\\\ 2-x & x+1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$. Also $A(x-1)=\\begin{pmatrix} x-1 & 2-x & 1 \\\\ 2-x & x-1 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Subtracting gives $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}=2I_3$.",
+   "barem": "3p: $A(1)\\cdot A(x)=\\begin{pmatrix} x+1 & 2-x & 1 \\\\ 2-x & x+1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$; 2p: $A(x-1)$ and the difference equals $2I_3$",
+   "trap": "Computing the product $A(1)\\cdot A(x)$ with the wrong entry in the bottom-right corner (it is $2$, not $0$)."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x & 1-x & 1 \\\\ 1-x & x & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul real $x$ pentru care $A(1)\\cdot A(1)\\cdot A(x)=3A(1)+2I_3$.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "By part b), $A(1)\\cdot A(x)=A(x-1)+2I_3$. So $A(1)\\cdot A(1)\\cdot A(x)=A(1)\\cdot A(x-1)+2A(1)=A(x-2)+2I_3+2A(1)$. The equation becomes $A(x-2)+2I_3+2A(1)=3A(1)+2I_3$, i.e. $A(x-2)=A(1)$. Comparing entries gives $x-2=1$, so $x=3$.",
+   "barem": "3p: $A(1)\\cdot A(1)\\cdot A(x)=A(x-2)+2I_3+2A(1)$; 2p: $A(x-2)=A(1)$, so $x-2=1$ and $x=3$",
+   "trap": "Using part b) with the wrong shift, e.g. $A(1)\\cdot A(x)=A(x+1)+2I_3$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{xy(x+y)}{xy+1}$.",
+   "statement": "Arătați că $1*3=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1*3=\\frac{1\\cdot 3\\cdot(1+3)}{1\\cdot 3+1}=\\frac{12}{4}=3$.",
+   "barem": "3p: $1*3=\\frac{1\\cdot 3\\,(1+3)}{1\\cdot 3+1}$; 2p: $=\\frac{3\\cdot 4}{4}=3$",
+   "trap": "Arithmetic slips in $1\\cdot 3\\cdot(1+3)$ or in the denominator $1\\cdot 3+1$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{xy(x+y)}{xy+1}$.",
+   "statement": "Arătați că $e=1$ este elementul neutru al legii de compoziție „*”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*1=\\frac{x\\cdot 1\\cdot(x+1)}{x\\cdot 1+1}=\\frac{x(x+1)}{x+1}=x$ for all $x\\in M$. Since the law is commutative, $1*x=x$ as well. So $e=1$ is the neutral element.",
+   "barem": "2p: $x*1=\\frac{x(x+1)}{x+1}=x$ for all $x\\in M$; 3p: $1*x=\\frac{x(x+1)}{x+1}=x$, so $e=1$ is neutral",
+   "trap": "Checking only one side of the neutral element property."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{xy(x+y)}{xy+1}$.",
+   "statement": "Determinați perechile $(m,n)$ de numere naturale nenule, cu $m\\le n$, pentru care $\\frac{1}{m}*\\frac{1}{n}=\\frac{1}{16}\\cdot(m*n)$.",
+   "kind": "answer",
+   "answer": "(m,n)\\in\\{(1,4),(2,2)\\}",
+   "accepted": [
+    "(1,4),(2,2)"
+   ],
+   "solution": "Compute $\\frac{1}{m}*\\frac{1}{n}=\\frac{m+n}{mn(mn+1)}$ and $m*n=\\frac{mn(m+n)}{mn+1}$. The equation becomes $\\frac{m+n}{mn(mn+1)}=\\frac{mn(m+n)}{16(mn+1)}$. Cancelling $\\frac{m+n}{mn+1}$ gives $\\frac{1}{mn}=\\frac{mn}{16}$, so $(mn)^2=16$ and $mn=4$. With $m\\le n$ the pairs are $(1,4)$ and $(2,2)$.",
+   "barem": "3p: $\\frac{1}{m}*\\frac{1}{n}=\\frac{m+n}{mn(mn+1)}$ and $\\frac{1}{16}(m*n)=\\frac{mn(m+n)}{16(mn+1)}$, so $m^2n^2=16$; 2p: $mn=4$ with $m\\le n$ gives $(1,4)$ and $(2,2)$",
+   "trap": "Forgetting that $m\\le n$ removes the symmetric pair $(4,1)$, or losing the factor $\\frac{1}{16}$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-3x+1}{e^x}$.",
+   "statement": "Arătați că $f'(x)=\\frac{(x-1)(4-x)}{e^x}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the quotient rule, $f'(x)=\\frac{(2x-3)e^x-(x^2-3x+1)e^x}{(e^x)^2}=\\frac{-x^2+5x-4}{e^x}$. Since $-x^2+5x-4=(x-1)(4-x)$, the result follows.",
+   "barem": "3p: $f'(x)=\\frac{(2x-3)e^x-(x^2-3x+1)e^x}{(e^x)^2}$; 2p: $=\\frac{-x^2+5x-4}{e^x}=\\frac{(x-1)(4-x)}{e^x}$",
+   "trap": "Sign error when subtracting $(x^2-3x+1)e^x$ in the numerator."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-3x+1}{e^x}$.",
+   "statement": "Arătați că axa $Ox$ este asimptotă orizontală spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x^2-3x+1}{e^x}$. Applying l'Hôpital twice gives $\\lim_{x\\to+\\infty}\\frac{2x-3}{e^x}=\\lim_{x\\to+\\infty}\\frac{2}{e^x}=0$. So the line $y=0$, which is the axis $Ox$, is a horizontal asymptote toward $+\\infty$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{2x-3}{e^x}=\\lim_{x\\to+\\infty}\\frac{2}{e^x}$; 2p: $=0$, so $y=0$ (the axis $Ox$) is a horizontal asymptote",
+   "trap": "Stopping after one application of l'Hôpital, or not identifying $y=0$ with the axis $Ox$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2-3x+1}{e^x}$.",
+   "statement": "Demonstrați că ecuația $f(x)=n$ are soluție unică, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From $f'(x)=\\frac{(x-1)(4-x)}{e^x}$, $f$ is strictly decreasing on $(-\\infty,1)$, strictly increasing on $(1,4)$, and strictly decreasing on $(4,+\\infty)$. On $(-\\infty,1)$, $f$ takes all values in $\\left(-\\frac{1}{e},+\\infty\\right)$, which contains $n$ exactly once. On $[1,+\\infty)$, $f\\le f(4)=\\frac{5}{e^4}<1\\le n$, so there is no solution there. Hence $f(x)=n$ has a unique solution.",
+   "barem": "3p: sign of $f'$ and monotonicity of $f$ on $(-\\infty,1)$, $(1,4)$, $(4,+\\infty)$; 2p: $\\lim_{x\\to-\\infty}f(x)=+\\infty$ and $f(4)=\\frac{5}{e^4}<1$, so $f(x)=n$ has a unique solution",
+   "trap": "Forgetting that $f(4)=\\frac{5}{e^4}<1$ is needed to rule out solutions on $(1,+\\infty)$, or missing the limit at $-\\infty$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x\\sqrt{x^2+4}$.",
+   "statement": "Arătați că $\\int_0^2\\frac{f(x)}{\\sqrt{x^2+4}}\\,dx=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{f(x)}{\\sqrt{x^2+4}}=x$. So $\\int_0^2 x\\,dx=\\frac{x^2}{2}\\Big|_0^2=\\frac{4}{2}-0=2$.",
+   "barem": "3p: $\\frac{f(x)}{\\sqrt{x^2+4}}=x$ and $\\int_0^2 x\\,dx=\\frac{x^2}{2}\\Big|_0^2$; 2p: $=\\frac{4}{2}-0=2$",
+   "trap": "Not simplifying $\\frac{x\\sqrt{x^2+4}}{\\sqrt{x^2+4}}$ to $x$ before integrating."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x\\sqrt{x^2+4}$.",
+   "statement": "Arătați că $\\int_0^{\\sqrt5}f(x)\\,dx=\\frac{19}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Note $x\\,dx=\\frac{1}{2}d(x^2+4)$. So $\\int_0^{\\sqrt5}x\\sqrt{x^2+4}\\,dx=\\frac{1}{2}\\int_0^{\\sqrt5}(x^2+4)^{1/2}(x^2+4)'\\,dx=\\frac{1}{3}(x^2+4)^{3/2}\\Big|_0^{\\sqrt5}=\\frac{1}{3}(27-8)=\\frac{19}{3}$.",
+   "barem": "3p: $\\int_0^{\\sqrt5}x\\sqrt{x^2+4}\\,dx=\\frac{1}{3}\\left(x^2+4\\right)\\sqrt{x^2+4}\\Big|_0^{\\sqrt5}$; 2p: $=\\frac{1}{3}(27-8)=\\frac{19}{3}$",
+   "trap": "Using the wrong power after integrating $\\sqrt{x^2+4}$, e.g. writing $(x^2+4)^{1/2}$ instead of $\\frac{1}{3}(x^2+4)^{3/2}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x\\sqrt{x^2+4}$.",
+   "statement": "Pentru fiecare număr natural $n$, $n\\ge 2$, se consideră numărul $I_n=\\int_1^2\\frac{x^n}{f^2(x)}\\,dx$. Determinați numărul natural $n$, $n\\ge 2$, pentru care $I_{n+2}+4I_n=\\frac{3}{n-1}$.",
+   "kind": "answer",
+   "answer": "n=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Since $f^2(x)=x^2(x^2+4)$, $\\frac{x^n}{f^2(x)}=\\frac{x^{n-2}}{x^2+4}$. Then $I_{n+2}+4I_n=\\int_1^2\\frac{x^{n}(x^2+4)}{x^2(x^2+4)}\\,dx=\\int_1^2 x^{n-2}\\,dx=\\frac{2^{n-1}-1}{n-1}$. The equation $\\frac{2^{n-1}-1}{n-1}=\\frac{3}{n-1}$ gives $2^{n-1}=4$, so $n=3$.",
+   "barem": "2p: $I_n=\\int_1^2\\frac{x^{n-2}}{x^2+4}\\,dx$ and $I_{n+2}+4I_n=\\int_1^2 x^{n-2}\\,dx$; 3p: $\\frac{2^{n-1}-1}{n-1}=\\frac{3}{n-1}$, so $2^{n-1}=4$ and $n=3$",
+   "trap": "Forgetting that $f^2(x)=x^2(x^2+4)$, so the common factor $x^2+4$ cancels only after the $x^2$ is accounted for."
+  }
+ }
+}

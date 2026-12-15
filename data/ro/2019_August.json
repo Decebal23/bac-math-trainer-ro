@@ -1,0 +1,95 @@
+{
+ "paper": "2019 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "$n-1\\le4$ dă $n\\le5$, iar $n\\in\\mathbb{N}$, deci $A=\\{0,1,2,3,4,5\\}$. Suma elementelor sale este $0+1+2+3+4+5=15$.",
+   "trap_ro": "Începerea mulțimii de la 1 în loc de 0 (deoarece $0\\in\\mathbb{N}$), obținând 15 din întâmplare, sau omiterea valorii $n=5$.",
+   "barem_ro": "3p: $n\\le5\\Rightarrow A=\\{0,1,2,3,4,5\\}$; 2p: suma $=15$"
+  },
+  "I.2": {
+   "solution_ro": "Discriminantul este $\\Delta=4-4m$. Ordonata vârfului este $-\\frac{\\Delta}{4}=\\frac{4m-4}{4}=m-1$. Punând $m-1=2$, obținem $m=3$.",
+   "trap_ro": "Folosirea lui $y_V=\\frac{-\\Delta}{4a}$ cu semnul greșit, ceea ce dă $m=-1$.",
+   "barem_ro": "2p: $\\Delta=4-4m$; 3p: $\\frac{4m-4}{4}=2$, deci $m=3$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicând la pătrat obținem $x+3=9-x$, deci $2x=6$ și $x=3$. Verificare: $\\sqrt{6}=\\sqrt{6}$, deci $x=3$ este valid.",
+   "trap_ro": "Neverificarea condițiilor de existență $x\\ge-3$ și $x\\le9$ (aici $x=3$ le verifică oricum).",
+   "barem_ro": "3p: $x+3=9-x\\Rightarrow 2x=6$; 2p: $x=3$, care verifică ecuația"
+  },
+  "I.4": {
+   "solution_ro": "Submulțimile cu cel puțin 8 elemente au 8, 9 sau 10 elemente: $C_{10}^8+C_{10}^9+C_{10}^{10}=45+10+1=56$.",
+   "trap_ro": "Folosirea lui $C_{10}^7$ sau omiterea submulțimii cu 10 elemente.",
+   "barem_ro": "3p: $C_{10}^8+C_{10}^9+C_{10}^{10}$; 2p: $=45+10+1=56$"
+  },
+  "I.5": {
+   "solution_ro": "Mijlocul segmentului este $D=\\left(\\frac{5-1}{2},\\frac{1+3}{2}\\right)=(2,2)$. Apoi $CD=\\sqrt{(8-2)^2+(10-2)^2}=\\sqrt{100}=10$.",
+   "trap_ro": "Calculul greșit al coordonatelor mijlocului, de exemplu considerarea lui $D=(2,2)$ ca fiind $(1,2)$.",
+   "barem_ro": "2p: $D(2,2)$; 3p: $CD=10$"
+  },
+  "I.6": {
+   "solution_ro": "$\\cos2k\\pi=1$ și $\\cos(2k+1)\\pi=-1$ pentru orice număr întreg $k$. Suma este $\\sum_{k=0}^{2019}\\cos k\\pi=\\sum_{k=0}^{2019}(-1)^k$, care are 2020 de termeni. Se grupează în $1010$ perechi consecutive $1+(-1)$, fiecare egală cu $0$, deci suma este $0$.",
+   "trap_ro": "Numărarea greșită a termenilor: suma merge de la $\\cos0=1$ până la $\\cos2019\\pi$, adică are 2020 de termeni, astfel încât perechile se reduc exact.",
+   "barem_ro": "2p: $\\cos2k\\pi=1$ și $\\cos(2k+1)\\pi=-1$; 3p: suma $1+(-1)+1+\\ldots+(-1)+1+(-1)=0$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 2 \\end{pmatrix}$. Dezvoltând după prima linie, $\\det A(1)=2\\cdot\\det\\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}=2\\cdot2=4$.",
+   "trap_ro": "Copierea greșită a elementului $1$ de pe linia din mijloc a lui $A(1)$ ca $0$, ceea ce schimbă determinantul.",
+   "barem_ro": "2p: $\\det A(1)=\\begin{vmatrix} 2 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 2 \\end{vmatrix}$; 3p: $=4$"
+  },
+  "II.1b": {
+   "solution_ro": "Înmulțind, elementele de pe diagonala lui $A(a)A(b)$ sunt $ab+a+b+1$, elementul $(2,1)$ este $a+b+1$, iar elementul $(2,3)$ este $a+b+1$. Descompunând acest lucru ca $\\begin{pmatrix} ab & 0 & 0 \\\\ 0 & ab & 0 \\\\ 0 & 0 & ab \\end{pmatrix}+\\begin{pmatrix} a+b+1 & 0 & 0 \\\\ a+b+1 & 0 & a+b+1 \\\\ 0 & 0 & a+b+1 \\end{pmatrix}$ se obține $abI_3+(a+b+1)A(0)$, deoarece $A(0)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$.",
+   "trap_ro": "Scrierea elementelor de pe diagonală doar ca $ab$, uitând termenul $a+b+1$, care este coeficientul lui $A(0)$.",
+   "barem_ro": "3p: produsul $A(a)A(b)$ scris ca suma a două matrice, cu elementele $ab$, $a+b+1$ și $ab+a+b+1$; 2p: $=abI_3+(a+b+1)A(0)$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului II.1b cu $a=0$ și $b=a$: $A(0)A(a)=(a+1)A(0)$. Deci $A(0)A(1)\\cdots A(2019)=(2\\cdot3\\cdots2020)A(0)=2020!\\,A(0)$, deci $n=2020$.",
+   "trap_ro": "Obținerea lui $n=2019$ prin uitarea faptului că produsul factorilor $(a+1)$ pentru $a=0,\\ldots,2019$ începe de la $1$ și se termină la $2020$.",
+   "barem_ro": "2p: $A(0)A(a)=(a+1)A(0)$; 3p: produsul $=2\\cdot3\\cdot\\ldots\\cdot2020\\,A(0)$, deci $n=2020$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(1)=1-m+2+3-m=6-2m$. Punând $6-2m=0$, obținem $m=3$.",
+   "trap_ro": "Greșeală de calcul la $f(1)$, de exemplu omiterea termenului liber $3-m$.",
+   "barem_ro": "3p: $f(1)=6-2m$; 2p: $6-2m=0$, $m=3$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $m=3$, $f=X^3-3X^2+2X=X(X^2-3X+2)=X(X-1)(X-2)$. Rădăcinile sunt $0$, $1$ și $2$.",
+   "trap_ro": "Uitarea rădăcinii $X=0$ din factorul $X$ și listarea doar a valorilor $1$ și $2$.",
+   "barem_ro": "2p: $f=X(X^2-3X+2)$; 3p: rădăcinile $x_1=0$, $x_2=1$, $x_3=2$"
+  },
+  "II.2c": {
+   "solution_ro": "Relațiile lui Viète: $x_1+x_2+x_3=m$, $x_1x_2+x_1x_3+x_2x_3=2$, $x_1x_2x_3=m-3$. Apoi $x_1^3+x_2^3+x_3^3=m^3-3m\\cdot2+3(m-3)=m^3-3m-9$. Ecuația devine $m^3-3m-9=m^3-12$, deci $m=1$.",
+   "trap_ro": "Folosirea semnului greșit pentru $x_1x_2x_3=m-3$ în relațiile lui Viète.",
+   "barem_ro": "3p: $x_1^3+x_2^3+x_3^3=m^3-3m-9$; 2p: $m^3-3m-9=m^3-12$, deci $m=1$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=\\frac{2}{(x+1)^2}-\\left(\\frac{1}{x}-\\frac{1}{x+1}\\right)=\\frac{2}{(x+1)^2}-\\frac{1}{x(x+1)}=\\frac{2x-(x+1)}{x(x+1)^2}=\\frac{x-1}{x(x+1)^2}$.",
+   "trap_ro": "Greșeală de semn în derivata lui $\\ln\\frac{x}{x+1}$, care trebuie să fie $\\frac{1}{x(x+1)}$.",
+   "barem_ro": "2p: $f'(x)=\\frac{2}{(x+1)^2}-\\frac{1}{x(x+1)}$; 3p: aducerea la același numitor, $f'(x)=\\frac{x-1}{x(x+1)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}\\frac{2}{x+1}=0$ și $\\lim_{x\\to+\\infty}\\ln\\frac{x}{x+1}=\\ln1=0$. Deci $\\lim_{x\\to+\\infty}f(x)=1$, iar asimptota orizontală spre $+\\infty$ este $y=1$.",
+   "trap_ro": "Scrierea lui $\\ln\\frac{x}{x+1}\\to\\infty$ sau uitarea în întregime a termenului cu $\\ln$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=1-0-0=1$; 2p: asimptota $y=1$"
+  },
+  "III.1c": {
+   "solution_ro": "$f=g-h$, deci punctele comune ale graficelor lui $g$ și $h$ sunt zerourile lui $f$. Din $f'(x)=\\frac{x-1}{x(x+1)^2}$, $f$ descrește pe $(0,1]$ și crește pe $[1,+\\infty)$, deci $f(x)\\ge f(1)=\\ln2>0$ pentru orice $x>0$. Prin urmare $g(x)\\ne h(x)$ pentru orice $x>0$.",
+   "trap_ro": "Verificarea semnului lui $f$ doar în câteva puncte, în loc de folosirea valorii minime $f(1)=\\ln2$.",
+   "barem_ro": "3p: $f$ descrescătoare pe $(0,1]$ și crescătoare pe $[1,+\\infty)$, deci $f(x)\\ge f(1)$; 2p: $f(1)=\\ln2>0$, deci $g(x)=h(x)$ nu are soluții în $(0,+\\infty)$"
+  },
+  "III.2a": {
+   "solution_ro": "$f^2(x)=x^2+4$, deci $\\int_0^1f^2(x)\\,dx=\\left.\\left(\\frac{x^3}{3}+4x\\right)\\right|_0^1=\\frac{1}{3}+4=\\frac{13}{3}$.",
+   "trap_ro": "Scrierea pătratului lui $\\sqrt{x^2+4}$ ca $x+4$ în loc de $x^2+4$.",
+   "barem_ro": "3p: $\\int_0^1(x^2+4)\\,dx=\\left.\\left(\\frac{x^3}{3}+4x\\right)\\right|_0^1$; 2p: $=\\frac{1}{3}+4=\\frac{13}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "Aria este $\\int_{-1}^1|g(x)|\\,dx=-\\int_{-1}^0x\\sqrt{x^2+4}\\,dx+\\int_0^1x\\sqrt{x^2+4}\\,dx$, deoarece $g\\le0$ pe $[-1,0]$ și $g\\ge0$ pe $[0,1]$. Fiecare integrală este $\\frac{1}{3}\\left(5\\sqrt{5}-8\\right)$, deci totalul este $\\frac{2}{3}(5\\sqrt{5}-8)=\\frac{10\\sqrt{5}-16}{3}$.",
+   "trap_ro": "Integrarea lui $g$ fără modul pe $[-1,0]$, ceea ce dă o arie greșită, eventual negativă.",
+   "barem_ro": "2p: $\\mathcal{A}=\\int_{-1}^1|g(x)|\\,dx=-\\int_{-1}^0x\\sqrt{x^2+4}\\,dx+\\int_0^1x\\sqrt{x^2+4}\\,dx$; 3p: $=-\\frac{1}{3}(8-5\\sqrt{5})+\\frac{1}{3}(5\\sqrt{5}-8)=\\frac{10\\sqrt{5}-16}{3}$"
+  },
+  "III.2c": {
+   "solution_ro": "Limita are forma $\\frac{0}{0}$. Conform regulii lui l'Hôpital, cu derivata integralei $x^3f(x)$, obținem $\\lim_{x\\to0}\\frac{x^3f(x)}{4x^3}=\\lim_{x\\to0}\\frac{f(x)}{4}=\\frac{f(0)}{4}=\\frac{2}{4}=\\frac{1}{2}$.",
+   "trap_ro": "Uitarea derivării integralei în raport cu limita superioară sau folosirea lui $f(0)=0$ în loc de $f(0)=2$.",
+   "barem_ro": "3p: $\\lim_{x\\to0}\\frac{1}{x^4}\\int_0^x t^3f(t)\\,dt=\\lim_{x\\to0}\\frac{x^3f(x)}{4x^3}$; 2p: $=\\lim_{x\\to0}\\frac{\\sqrt{x^2+4}}{4}=\\frac{1}{2}$"
+  }
+ }
+}

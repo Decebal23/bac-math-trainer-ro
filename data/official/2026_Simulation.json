@@ -1,0 +1,228 @@
+{
+ "paper": "2026 Simulation",
+ "no_barem": false,
+ "notes": "Simulare, M_mate-info. Barem read in full. The barem gives the III.1c answer as m in (1/2,+infinity); the open left endpoint is consistent with g(2)=1/2 being attained once.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numărul complex $z=2+i$. Arătați că $z+\\overline{z}+z\\cdot\\overline{z}=9$, unde $\\overline{z}$ este conjugatul numărului complex $z$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\overline{z}=2-i$, so $z+\\overline{z}=4$ and $z\\cdot\\overline{z}=(2+i)(2-i)=4-i^2=5$. Hence $z+\\overline{z}+z\\cdot\\overline{z}=4+5=9$.",
+   "barem": "2p: $z\\cdot\\overline{z}=4-i^2$ and $2+i+2-i$; 3p: $4+4-i^2=8+1=9$",
+   "trap": "Writing $i^2=+1$ or forgetting that $z\\cdot\\overline{z}=|z|^2$ is real and equals 5."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x-1$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x^2-4x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care graficele funcțiilor $f$ și $g$ au exact un punct comun.",
+   "kind": "answer",
+   "answer": "m=8",
+   "accepted": [
+    "8"
+   ],
+   "solution": "Common points satisfy $f(x)=g(x)$, i.e. $x^2-6x+m+1=0$. Exactly one common point means the discriminant is zero: $\\Delta=36-4(m+1)=32-4m=0$, so $m=8$.",
+   "barem": "2p: $x^2-6x+m+1=0$ and unique solution means $\\Delta=0$; 3p: $\\Delta=32-4m$, $m=8$",
+   "trap": "Computing the discriminant of $x^2-4x+m$ instead of the equation $f(x)=g(x)$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\left(1+\\log_x 2\\right)\\log_2 x=5$.",
+   "kind": "answer",
+   "answer": "S=\\{16\\}",
+   "accepted": [
+    "16"
+   ],
+   "solution": "Domain: $x>0$, $x\\neq 1$. Since $\\log_x 2\\cdot\\log_2 x=1$, the equation becomes $\\log_2 x+1=5$, so $\\log_2 x=4$ and $x=16$, which is in the domain.",
+   "barem": "3p: $\\log_2 x+\\log_x 2\\cdot\\log_2 x=5$ and $\\log_2 x=4$; 2p: $x=16$ valid",
+   "trap": "Forgetting that $\\log_x 2\\cdot\\log_2 x=1$ (the change of base cancels)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Se consideră $A$, mulțimea numerelor naturale de două cifre, formate cu cifre nenule. Determinați probabilitatea ca, alegând un număr din mulțimea $A$, acesta să aibă produsul cifrelor divizibil cu $5$.",
+   "kind": "answer",
+   "answer": "\\frac{17}{81}",
+   "accepted": [
+    "17/81"
+   ],
+   "solution": "$A$ has $9\\cdot 9=81$ elements (both digits from $1,\\ldots,9$). The product of digits is divisible by 5 iff one digit is 5: tens digit 5 gives 9 numbers, units digit 5 gives 9 numbers, both give 1 number, so $9+9-1=17$ favourable cases. Thus $p=\\frac{17}{81}$.",
+   "barem": "2p: $|A|=81$ cases; 3p: 17 favourable numbers and $p=\\frac{17}{81}$",
+   "trap": "Counting the 17 favourable numbers without subtracting the number $55$ counted twice, or using 10 instead of 9 digits."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,5)$ și $B(4,2)$. Determinați ecuația dreptei care trece prin punctul $A$ și este perpendiculară pe dreapta $OB$.",
+   "kind": "answer",
+   "answer": "y=-2x+5",
+   "accepted": [
+    "y=-2x+5",
+    "y=5-2x",
+    "2x+y-5=0",
+    "2x+y=5"
+   ],
+   "solution": "$m_{OB}=\\frac{2}{4}=\\frac{1}{2}$, so the perpendicular has slope $m_d=-2$. Through $A(0,5)$: $y-5=-2(x-0)$, i.e. $y=-2x+5$.",
+   "barem": "3p: $m_{OB}=\\frac{1}{2}$ and $m_{OB}\\cdot m_d=-1$, so $m_d=-2$; 2p: $y-5=-2x$, i.e. $y=-2x+5$",
+   "trap": "Using slope $\\frac{1}{2}$ instead of its negative reciprocal."
+  },
+  "I.6": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AB=9$ și $AC=12$. Punctul $M$ este mijlocul segmentului $BC$. Arătați că distanța de la punctul $C$ la dreapta $AM$ este egală cu $7{,}2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In a right triangle the midpoint of the hypotenuse is equidistant from the vertices, so $AM=CM$ and triangle $AMC$ is isosceles. Then $d(C,AM)=d(A,CM)=AD$, where $AD$ is the altitude from $A$ in $ABC$. $BC=\\sqrt{81+144}=15$, and $AD=\\frac{AB\\cdot AC}{BC}=\\frac{9\\cdot 12}{15}=7{,}2$.",
+   "barem": "3p: $AM=CM$ and $d(C,AM)=d(A,CM)=AD$; 2p: $BC=15$ and $\\frac{15\\cdot AD}{2}=\\frac{9\\cdot 12}{2}$ gives $AD=7{,}2$",
+   "trap": "Computing $d(C,AM)$ as the altitude from $C$ in the wrong triangle, or using $AM$ as the altitude."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & -1 & a \\\\ 3 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații liniare $\\begin{cases} ax+y+z=2a \\\\ x-y+az=-4 \\\\ 3x+2y+z=8 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 3 & 2 & 1 \\end{pmatrix}$. Expanding: $\\det A(1)=1(-1-2)-1(1-3)+1(2+3)=-3+2+5=4$.",
+   "barem": "2p: $A(1)$ and the determinant set up; 3p: $-1+2+3+3-2-1=4$",
+   "trap": "Sign error in the cofactor expansion of the second column."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & -1 & a \\\\ 3 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații liniare $\\begin{cases} ax+y+z=2a \\\\ x-y+az=-4 \\\\ 3x+2y+z=8 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați mulțimea numerelor reale $a$ pentru care matricea $A(a)$ este inversabilă.",
+   "kind": "answer",
+   "answer": "a\\in\\mathbb{R}\\setminus\\{-1,2\\}",
+   "accepted": [
+    "R-{-1,2}",
+    "(-inf,-1)U(-1,2)U(2,inf)",
+    "R\\{-1,2}"
+   ],
+   "solution": "$\\det A(a)=-2a^2+2a+4=-2(a-2)(a+1)$. The matrix is invertible iff $\\det A(a)\\neq 0$, i.e. $a\\neq -1$ and $a\\neq 2$.",
+   "barem": "3p: $\\det A(a)=-2a^2+2a+4$; 2p: $\\det A(a)=0\\iff a\\in\\{-1,2\\}$, so $a\\in\\mathbb{R}\\setminus\\{-1,2\\}$",
+   "trap": "Losing the sign when expanding, which gives the wrong roots $a=1$, $a=-2$."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & -1 & a \\\\ 3 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații liniare $\\begin{cases} ax+y+z=2a \\\\ x-y+az=-4 \\\\ 3x+2y+z=8 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Considerăm $(x_1,y_1,z_1)$ soluția sistemului de ecuații liniare pentru $a=1$. Pentru $a=2$, determinați soluțiile $(x_0,y_0,z_0)$ ale sistemului de ecuații liniare pentru care $x_0y_0=y_1$.",
+   "kind": "answer",
+   "answer": "(x_0,y_0,z_0)\\in\\{(1,3,-1),\\ (3,1,-3)\\}",
+   "accepted": [
+    "(1,3,-1),(3,1,-3)"
+   ],
+   "solution": "For $a=2$ the system $2x+y+z=4$, $x-y+2z=-4$, $3x+2y+z=8$ has solutions $(\\alpha,\\,4-\\alpha,\\,-\\alpha)$, $\\alpha\\in\\mathbb{R}$ (checked in each equation). For $a=1$: subtracting the first two equations of $x+y+z=2$ and $x-y+z=-4$ gives $y_1=3$. The condition $x_0y_0=3$ gives $\\alpha(4-\\alpha)=3$, so $\\alpha^2-4\\alpha+3=0$, $\\alpha\\in\\{1,3\\}$. The solutions are $(1,3,-1)$ and $(3,1,-3)$.",
+   "barem": "2p: general solution $(\\alpha,4-\\alpha,-\\alpha)$ for $a=2$; 3p: $y_1=3$, $\\alpha(4-\\alpha)=3$, solutions $(1,3,-1)$ and $(3,1,-3)$",
+   "trap": "Using $y_1$ from the wrong value of $a$, or keeping only one of the two solutions."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=\\sqrt{\\left(x^2+2\\right)\\left(y^2+2\\right)+m}$, unde $m\\in[-4,+\\infty)$.",
+   "statement": "Pentru $m=3$, arătați că $0*1=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$0*1=\\sqrt{(0^2+2)(1^2+2)+3}=\\sqrt{2\\cdot 3+3}=\\sqrt{9}=3$.",
+   "barem": "3p: $\\sqrt{(0^2+2)(1^2+2)+3}$; 2p: $\\sqrt{9}=3$",
+   "trap": "Computing $(1^2+2)$ as $1$ or forgetting the $+3$ inside the root."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=\\sqrt{\\left(x^2+2\\right)\\left(y^2+2\\right)+m}$, unde $m\\in[-4,+\\infty)$.",
+   "statement": "Pentru $m=7$, determinați numerele reale $x$ pentru care $x*(2x)=5$.",
+   "kind": "answer",
+   "answer": "x\\in\\{-1,1\\}",
+   "accepted": [
+    "-1,1"
+   ],
+   "solution": "$x*(2x)=\\sqrt{(x^2+2)(4x^2+2)+7}=5$ gives $(x^2+2)(4x^2+2)+7=25$, i.e. $4x^4+10x^2-14=0$, or $2x^4+5x^2-7=0$. Factoring: $(x^2-1)(2x^2+7)=0$, so $x=\\pm 1$.",
+   "barem": "2p: $\\sqrt{(x^2+2)(4x^2+2)+7}=5$ and $2x^4+5x^2-7=0$; 3p: $x=-1$ or $x=1$",
+   "trap": "Dropping the negative root $x=-1$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=\\sqrt{\\left(x^2+2\\right)\\left(y^2+2\\right)+m}$, unde $m\\in[-4,+\\infty)$.",
+   "statement": "Determinați $m\\in[-4,+\\infty)$ pentru care legea de compoziție \"$*$\" este asociativă.",
+   "kind": "answer",
+   "answer": "m=-2",
+   "accepted": [
+    "-2"
+   ],
+   "solution": "Associativity means $(x*y)*z=x*(y*z)$. Squaring both sides: $\\left((x^2+2)(y^2+2)+m+2\\right)(z^2+2)+m=(x^2+2)\\left((y^2+2)(z^2+2)+m+2\\right)+m$, which simplifies to $(m+2)(z^2+2)=(x^2+2)(m+2)$ for all real $x,z$. This holds for all $x,z$ iff $m+2=0$, so $m=-2$, which lies in $[-4,+\\infty)$.",
+   "barem": "3p: $(x*y)*z=x*(y*z)$ reduced to $(m+2)(z^2+2)=(x^2+2)(m+2)$; 2p: $m=-2$",
+   "trap": "Only testing particular values of $x,y,z$ and not requiring the identity for all real numbers."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{e^{x-2}}{\\sqrt{x-1}}$.",
+   "statement": "Arătați că $f'(x)=\\frac{e^{x-2}\\left(2x-3\\right)}{2\\left(x-1\\right)\\sqrt{x-1}}$, $x\\in(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the quotient rule, $f'(x)=\\frac{e^{x-2}\\sqrt{x-1}-e^{x-2}\\cdot\\frac{1}{2\\sqrt{x-1}}}{x-1}$. Multiplying numerator and denominator by $2\\sqrt{x-1}$ gives the numerator $e^{x-2}(2(x-1)-1)=e^{x-2}(2x-3)$, so $f'(x)=\\frac{e^{x-2}(2x-3)}{2(x-1)\\sqrt{x-1}}$.",
+   "barem": "3p: quotient rule with $\\left(\\sqrt{x-1}\\right)'=\\frac{1}{2\\sqrt{x-1}}$; 2p: simplification to $\\frac{e^{x-2}(2x-3)}{2(x-1)\\sqrt{x-1}}$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ in the derivative of $\\sqrt{x-1}$, or the algebra $2(x-1)-1=2x-3$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{e^{x-2}}{\\sqrt{x-1}}$.",
+   "statement": "Arătați că $\\lim_{x\\to 2}\\left(f(x)\\right)^{\\frac{1}{x-2}}=\\sqrt{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(2)=1$, so the limit has form $1^\\infty$. Write it as $e^{L}$ with $L=\\lim_{x\\to 2}\\frac{\\ln f(x)}{x-2}=\\lim_{x\\to 2}\\frac{f(x)-1}{x-2}=f'(2)$ (the derivative at 2, since $f(2)=1$ and $\\ln f(x)\\sim f(x)-1$). Then $f'(2)=\\frac{1\\cdot(4-3)}{2\\cdot 1\\cdot 1}=\\frac{1}{2}$, so the limit is $e^{1/2}=\\sqrt{e}$.",
+   "barem": "3p: rewrite as $\\left(1+(f(x)-1)\\right)^{\\frac{1}{x-2}}$ and $\\lim_{x\\to 2}\\frac{f(x)-1}{x-2}=f'(2)$; 2p: $f'(2)=\\frac{1}{2}$, limit $e^{1/2}=\\sqrt{e}$",
+   "trap": "Using $f(2)$ incorrectly, or forgetting that the limit is of type $1^\\infty$ and must be converted with $e$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{e^{x-2}}{\\sqrt{x-1}}$.",
+   "statement": "Determinați mulțimea numerelor reale $m$ pentru care ecuația $f(x)=mx$ are exact două soluții.",
+   "kind": "answer",
+   "answer": "m\\in\\left(\\frac{1}{2},+\\infty\\right)",
+   "accepted": [
+    "(1/2,inf)"
+   ],
+   "solution": "$f(x)=mx$ with $x>1$ is equivalent to $g(x)=m$ where $g(x)=\\frac{f(x)}{x}=\\frac{e^{x-2}}{x\\sqrt{x-1}}$. $g'(x)=\\frac{e^{x-2}(2x^2-5x+2)}{2x^2(x-1)\\sqrt{x-1}}$, which is negative on $(1,2)$ and positive on $(2,+\\infty)$. So $g$ decreases from $+\\infty$ to $g(2)=\\frac{1}{2}$, then increases to $+\\infty$. The equation $g(x)=m$ has exactly two solutions iff $m>\\frac{1}{2}$.",
+   "barem": "3p: $g(x)=\\frac{f(x)}{x}$ and the sign of $g'$ with $g(2)=\\frac{1}{2}$; 2p: limits $+\\infty$ at $1$ and $+\\infty$, conclusion $m\\in\\left(\\frac{1}{2},+\\infty\\right)$",
+   "trap": "Including $m=\\frac{1}{2}$, which gives only one solution $x=2$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\left(4x+\\frac{6}{x^2}\\right)\\ln x$.",
+   "statement": "Arătați că $\\int_2^3\\frac{f(x)}{\\ln x}\\,dx=11$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{f(x)}{\\ln x}=4x+\\frac{6}{x^2}$ for $x\\in[2,3]$, so the integral is $\\int_2^3\\left(4x+\\frac{6}{x^2}\\right)dx=\\left.\\left(2x^2-\\frac{6}{x}\\right)\\right|_2^3=\\left(18-2\\right)-\\left(8-3\\right)=16-5=11$.",
+   "barem": "3p: $\\int_2^3\\left(4x+\\frac{6}{x^2}\\right)dx=\\left.2x^2-\\frac{6}{x}\\right|_2^3$; 2p: $10+1=11$",
+   "trap": "Getting the primitive of $\\frac{6}{x^2}$ wrong: it is $-\\frac{6}{x}$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\left(4x+\\frac{6}{x^2}\\right)\\ln x$.",
+   "statement": "Arătați că $\\int_1^e x\\left(f(x)-4x\\ln x\\right)dx=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-4x\\ln x=\\frac{6}{x^2}\\ln x$, so $x(f(x)-4x\\ln x)=\\frac{6\\ln x}{x}$. The integral is $\\int_1^e\\frac{6\\ln x}{x}dx=\\left.3\\ln^2 x\\right|_1^e=3-0=3$.",
+   "barem": "3p: $\\int_1^e\\frac{6\\ln x}{x}dx=6\\int_1^e\\ln x\\,(\\ln x)'\\,dx$; 2p: $3\\ln^2 e-3\\ln^2 1=3$",
+   "trap": "Forgetting the factor $x$ when simplifying $x\\cdot\\frac{6}{x^2}\\ln x$."
+  },
+  "III.2c": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\left(4x+\\frac{6}{x^2}\\right)\\ln x$.",
+   "statement": "Determinați primitiva $F:(0,+\\infty)\\to\\mathbb{R}$ a funcției $f$, pentru care axa $Ox$ este tangentă la graficul funcției $F$.",
+   "kind": "answer",
+   "answer": "F(x)=\\left(2x^2-\\frac{6}{x}\\right)\\ln x-x^2-\\frac{6}{x}+7",
+   "accepted": [],
+   "solution": "Let $F(a)=0$ and $F'(a)=f(a)=0$ at the tangency point. Since $4a+\\frac{6}{a^2}>0$, $f(a)=0$ gives $\\ln a=0$, so $a=1$. Take $F(x)=\\int_1^x f(t)\\,dt$, which satisfies $F(1)=0$. Integrating by parts: $F(x)=\\left.\\left(2t^2-\\frac{6}{t}\\right)\\ln t-t^2-\\frac{6}{t}\\right|_1^x=\\left(2x^2-\\frac{6}{x}\\right)\\ln x-x^2-\\frac{6}{x}+7$.",
+   "barem": "2p: $F(a)=0$ and $F'(a)=f(a)=0$ give $a=1$; 3p: $F(x)=\\left(2x^2-\\frac{6}{x}\\right)\\ln x-x^2-\\frac{6}{x}+7$",
+   "trap": "Integrating by parts incorrectly: the term $\\int\\left(2t-\\frac{6}{t^2}\\right)dt$ gives $-t^2-\\frac{6}{t}$, and the constant $+7$ is needed so that $F(1)=0$."
+  }
+ }
+}

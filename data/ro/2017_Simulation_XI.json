@@ -1,0 +1,95 @@
+{
+ "paper": "2017 Simulation XI",
+ "items": {
+  "I.1": {
+   "solution_ro": "1. $\\overline{z}=4+i$. 2. $z\\cdot\\overline{z}=(4-i)(4+i)=16-i^2=17$. 3. $z+\\overline{z}=8$. 4. $17-8=9$.",
+   "trap_ro": "Eroare de semn cu $i^2=-1$: $(4-i)(4+i)$ este egal cu $17$, nu $15$.",
+   "barem_ro": "2p: $(4-i)(4+i)-(4-i)-(4+i)$; 3p: $=4^2-i^2-8=9$"
+  },
+  "I.2": {
+   "solution_ro": "1. Tangența la $Ox$ înseamnă că discriminantul este nul. 2. $\\Delta=(2m+1)^2-4(m^2-m+2)=8m-7$. 3. $8m-7=0$, deci $m=\\frac{7}{8}$.",
+   "trap_ro": "Eroare de calcul în discriminant, de exemplu $4m^2+4m+1-4m^2+4m-8$ simplificat greșit.",
+   "barem_ro": "2p: $\\Delta=(2m+1)^2-4(m^2-m+2)=8m-7$; 3p: $\\Delta=0 \\Leftrightarrow m=\\frac{7}{8}$"
+  },
+  "I.3": {
+   "solution_ro": "1. Notăm $t=\\log_5 x$, deci $\\log_x 5=\\frac{1}{t}$ și $\\log_5(5x)=1+t$. 2. Ecuația devine $\\frac{3}{t}+t-4=0$, adică $t^2-4t+3=0$. 3. $t=1$ sau $t=3$, deci $x=5$ sau $x=125$. Ambele valori satisfac condițiile $x>0$, $x\\neq1$.",
+   "trap_ro": "Uitarea condiției de bază $x\\neq1$ (sau $x>0$) pentru $\\log_x 5$, sau inversarea greșită a lui $\\log_x 5$.",
+   "barem_ro": "3p: $\\frac{3}{\\log_5 x}+1+\\log_5 x=5 \\Leftrightarrow(\\log_5 x-1)(\\log_5 x-3)=0$; 2p: $x=5$ sau $x=125$"
+  },
+  "I.4": {
+   "solution_ro": "1. Numere naturale de trei cifre: $900$ de cazuri posibile. 2. Multipli de 11 de trei cifre: $10\\cdot11,\\dots,90\\cdot11$, adică 81 de numere. 3. $p=\\frac{81}{900}=\\frac{9}{100}$.",
+   "trap_ro": "Numărarea multiplilor de 11 începând de la $11$ în loc de $110$ (primul multiplu de trei cifre este $110=10\\cdot11$), dând 82 de cazuri.",
+   "barem_ro": "2p: $900$ de cazuri posibile; 2p: $81$ de cazuri favorabile ($10\\cdot11,\\dots,90\\cdot11$); 1p: $p=\\frac{81}{900}=\\frac{9}{100}$"
+  },
+  "I.5": {
+   "solution_ro": "1. $N$ este mijlocul lui $AM$, deci $\\overrightarrow{BN}=\\frac{1}{2}\\left(\\overrightarrow{BA}+\\overrightarrow{BM}\\right)$. 2. $\\overrightarrow{BM}=\\frac{1}{2}\\overrightarrow{BC}=\\frac{1}{2}\\left(\\overrightarrow{AC}-\\overrightarrow{AB}\\right)$. 3. Înlocuind, $\\overrightarrow{BN}=\\frac{1}{2}\\left(-\\overrightarrow{AB}+\\frac{1}{2}\\overrightarrow{AC}-\\frac{1}{2}\\overrightarrow{AB}\\right)=-\\frac{3}{4}\\overrightarrow{AB}+\\frac{1}{4}\\overrightarrow{AC}$.",
+   "trap_ro": "Folosirea lui $\\overrightarrow{BC}=\\overrightarrow{AB}-\\overrightarrow{AC}$ (sens greșit), ceea ce schimbă semnul termenului în $\\overrightarrow{AC}$.",
+   "barem_ro": "3p: $\\overrightarrow{BN}=\\frac{1}{2}\\left(\\overrightarrow{BA}+\\overrightarrow{BM}\\right)=\\frac{1}{2}\\overrightarrow{BA}+\\frac{1}{4}\\overrightarrow{BC}$; 2p: $=-\\frac{3}{4}\\overrightarrow{AB}+\\frac{1}{4}\\overrightarrow{AC}$"
+  },
+  "I.6": {
+   "solution_ro": "1. Dezvoltăm: $\\sin^2x+\\cos^2x+9\\cos^2y+9\\sin^2y+6(\\sin x\\cos y-\\cos x\\sin y)=10+6\\sin(x-y)$. 2. Ipoteza dă $6\\sin(x-y)=0$. 3. Deoarece $x,y\\in\\left(0,\\frac{\\pi}{2}\\right)$, $x-y\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, deci $x-y=0$, adică $x=y$.",
+   "trap_ro": "Uitarea restricției $x-y\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, necesară pentru a concluziona din $\\sin(x-y)=0$ că $x=y$.",
+   "barem_ro": "3p: $\\sin^2x+6\\sin x\\cos y+9\\cos^2y+\\cos^2x-6\\cos x\\sin y+9\\sin^2y=10 \\Leftrightarrow 6\\sin(x-y)=0$; 2p: $x-y\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, deci $x-y=0$"
+  },
+  "II.1a": {
+   "solution_ro": "1. $\\Delta(0,2)=\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 3 & 2 \\\\ 0 & 6 & 2 \\end{vmatrix}$. 2. Sarrus: $6+6+0-0-2-12=-2$.",
+   "trap_ro": "Substituirea greșită a lui $y=2$ în $y+1$ sau $y^2+y$ (dând 3 și 6, nu 2 și 4).",
+   "barem_ro": "2p: $\\Delta(0,2)=\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 3 & 2 \\\\ 0 & 6 & 2 \\end{vmatrix}$; 3p: $=6+6+0-0-2-12=-2$"
+  },
+  "II.1b": {
+   "solution_ro": "1. Scădem din liniile 2 și 3 de $2\\times$ linia 1: coloana a treia devine $(0,0,0)$ cu excepția primului element $1$, iar primele două elemente ale liniilor 2 și 3 devin $x-1$, $y-1$ și $(x-1)(x+2)$, $(y-1)(y+2)$. 2. Dezvoltând după coloana a treia: $\\Delta(x,y)=\\begin{vmatrix} x-1 & y-1 \\\\ (x-1)(x+2) & (y-1)(y+2) \\end{vmatrix}$. 3. Scoatem factorul $(x-1)(y-1)$ și obținem $(x-1)(y-1)\\left[(y+2)-(x+2)\\right]=(x-1)(y-1)(y-x)$.",
+   "trap_ro": "Operații pe linii greșite care pierd descompunerea în factori, sau eroare de semn în $(y+2)-(x+2)$.",
+   "barem_ro": "3p: $\\Delta(x,y)=\\begin{vmatrix} 0 & 0 & 1 \\\\ x-1 & y-1 & 2 \\\\ (x-1)(x+2) & (y-1)(y+2) & 2 \\end{vmatrix}$ (după operații pe linii); 2p: $=(x-1)(y-1)\\begin{vmatrix} 1 & 1 \\\\ x+2 & y+2 \\end{vmatrix}=(x-1)(y-1)(y-x)$"
+  },
+  "II.1c": {
+   "solution_ro": "1. Conform b), $\\Delta(m,n)=(m-1)(n-1)(n-m)$. 2. Dacă $m$ și $n$ au aceeași paritate, atunci $n-m$ este par. 3. Dacă au paritate diferită, unul dintre $m-1$, $n-1$ este par. În ambele cazuri produsul este par, deci $\\Delta(m,n)$ este divizibil cu $2$.",
+   "trap_ro": "Încercarea unui argument direct de paritate fără a folosi descompunerea din b), ceea ce face mai greu de urmărit împărțirea pe cazuri.",
+   "barem_ro": "1p: $\\Delta(m,n)$ scris cu $m(m+1)$ și $n(n+1)$; 2p: $m(m+1)$ și $n(n+1)$ sunt pare; 2p: $\\Delta(m,n)=2\\cdot(\\text{întreg})$"
+  },
+  "II.2a": {
+   "solution_ro": "1. $A(0)=\\begin{pmatrix} 0 & 0 & -1 \\\\ 0 & 1 & 0 \\\\ -1 & 0 & 0 \\end{pmatrix}$ și $A(2)=\\begin{pmatrix} 2 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 2 \\end{pmatrix}$. 2. Suma: $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$.",
+   "trap_ro": "Eroare de semn la elementele nediagonale $a-1$ când $a=0$ (este $-1$).",
+   "barem_ro": "2p: $A(0)$ și $A(2)$ scrise explicit; 3p: $A(0)+A(2)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$"
+  },
+  "II.2b": {
+   "solution_ro": "1. Înmulțim: elementul $(1,1)$ este $ab+(a-1)(b-1)=2ab-a-b+1$. 2. Elementul $(1,3)$ este $a(b-1)+(a-1)b=2ab-a-b$. 3. Elementul $(3,3)$ este egal cu elementul $(1,1)$, iar elementul $(2,2)$ este $1$. Astfel $A(a)A(b)$ are forma lui $A(c)$ cu $c=2ab-a-b+1$, deoarece $c-1=2ab-a-b$.",
+   "trap_ro": "Greșeală la elementul $(1,3)$: este $a(b-1)+(a-1)b$, nu $ab+(a-1)b$.",
+   "barem_ro": "3p: $A(a)A(b)=\\begin{pmatrix} 2ab-a-b+1 & 0 & 2ab-a-b \\\\ 0 & 1 & 0 \\\\ 2ab-a-b & 0 & 2ab-a-b+1 \\end{pmatrix}$; 2p: $=A(2ab-a-b+1)$"
+  },
+  "II.2c": {
+   "solution_ro": "1. Conform b) cu $a=\\frac{1}{2}$: $A\\left(\\frac{1}{2}\\right)A(b)=A\\left(2\\cdot\\frac{1}{2}b-\\frac{1}{2}-b+1\\right)=A\\left(\\frac{1}{2}\\right)$ pentru orice real $b$. 2. Deci $A\\left(\\frac{1}{2}\\right)A\\left(\\frac{3}{2}\\right)=A\\left(\\frac{1}{2}\\right)$, iar prin inducție produsul întreg este egal cu $A\\left(\\frac{1}{2}\\right)$.",
+   "trap_ro": "Neobservarea faptului că $A\\left(\\frac{1}{2}\\right)$ absoarbe fiecare factor, astfel încât produsul nu trebuie calculat efectiv.",
+   "barem_ro": "2p: $A\\left(\\frac{1}{2}\\right)A(a)=A\\left(2\\cdot\\frac{1}{2}\\cdot a-\\frac{1}{2}-a+1\\right)=A\\left(\\frac{1}{2}\\right)$; 3p: produsul factorilor rămași se reduce la $A\\left(\\frac{1}{2}\\right)$"
+  },
+  "III.1a": {
+   "solution_ro": "1. $\\frac{1}{x^3}-\\frac{1}{(x+1)^3}=\\frac{(x+1)^3-x^3}{x^3(x+1)^3}$. 2. $(x+1)^3-x^3=3x^2+3x+1$. 3. Deci identitatea este adevărată.",
+   "trap_ro": "Dezvoltarea greșită a lui $(x+1)^3$, de exemplu eliminarea termenului $3x$.",
+   "barem_ro": "3p: $f(x)=\\frac{(x+1)^3-x^3}{x^3(x+1)^3}$; 2p: $=\\frac{1}{x^3}-\\frac{1}{(x+1)^3}$"
+  },
+  "III.1b": {
+   "solution_ro": "1. $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(\\frac{1}{x^3}-\\frac{1}{(x+1)^3}\\right)=0-0=0$. 2. Deci asimptota orizontală este $y=0$.",
+   "trap_ro": "Enunțarea asimptotei fără calculul lui $\\lim_{x\\to+\\infty}f(x)$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(\\frac{1}{x^3}-\\frac{1}{(x+1)^3}\\right)=0$; 2p: asimptota $y=0$"
+  },
+  "III.1c": {
+   "solution_ro": "1. Conform a), $f(k)=\\frac{1}{k^3}-\\frac{1}{(k+1)^3}$, deci suma se reduce telescopic: $f(1)+\\dots+f(n)=1-\\frac{1}{(n+1)^3}$. 2. Expresia devine $\\left(1-\\frac{1}{(n+1)^3}\\right)^{2n^3}$. 3. Deoarece $\\left(1-\\frac{1}{(n+1)^3}\\right)^{(n+1)^3}\\to e^{-1}$ și $\\frac{2n^3}{(n+1)^3}\\to 2$, limita este $e^{-2}$.",
+   "trap_ro": "Considerarea expresiei $\\left(1-\\frac{1}{(n+1)^3}\\right)^{2n^3}$ ca tinzând la $1$ deoarece baza tinde la $1$, ceea ce ratează factorul $e^{-2}$.",
+   "barem_ro": "1p: $f(1)+\\dots+f(n)=\\lim 1-\\frac{1}{(n+1)^3}=1$; 2p: $\\left(1-\\frac{1}{(n+1)^3}\\right)^{2n^3}=\\left[\\left(1-\\frac{1}{(n+1)^3}\\right)^{(n+1)^3}\\right]^{\\frac{2n^3}{(n+1)^3}}$; 2p: $=e^{\\lim\\frac{-2n^3}{(n+1)^3}}=\\frac{1}{e^2}$"
+  },
+  "III.2a": {
+   "solution_ro": "1. $\\lim_{x\\to-\\infty}\\frac{f(x)}{x^3}$: pentru $x\\le0$, $\\frac{f(x)}{x^3}=\\frac{x^3+3x^2-x+a}{x^3}=1+\\frac{3}{x}-\\frac{1}{x^2}+\\frac{a}{x^3}$. 2. Când $x\\to-\\infty$, toți termenii în afară de $1$ tind la $0$. Deci limita este $1$.",
+   "trap_ro": "Folosirea ramurii greșite a lui $f$ (a doua ramură este pentru $x>0$, nu pentru $x\\to-\\infty$).",
+   "barem_ro": "3p: $\\lim_{x\\to-\\infty}\\frac{x^3+3x^2-x+a}{x^3}=\\lim_{x\\to-\\infty}\\left(1+\\frac{3}{x}-\\frac{1}{x^2}+\\frac{a}{x^3}\\right)$; 2p: $=1$"
+  },
+  "III.2b": {
+   "solution_ro": "1. Continuitatea în $0$: $\\lim_{x\\to0^{-}}f(x)=\\lim_{x\\to0^{+}}f(x)=f(0)$. 2. Limita la stânga și $f(0)$ sunt egale cu $a$. 3. Limita la dreapta: $\\lim_{x\\to0^{+}}\\frac{e^{4x}-1}{e^{3x}-1}=\\lim_{x\\to0}\\frac{4x}{3x}=\\frac{4}{3}$. 4. Deci $a=\\frac{4}{3}$.",
+   "trap_ro": "Substituirea lui $x=0$ în $\\frac{e^{4x}-1}{e^{3x}-1}$ (formă $\\frac{0}{0}$) în loc de calculul limitei; de remarcat că $f(0)=a$ provine din prima ramură.",
+   "barem_ro": "1p: $\\lim_{x\\to0^{-}}f(x)=\\lim_{x\\to0^{+}}f(x)=f(0)$; 3p: $\\lim_{x\\to0^{-}}f(x)=a$ și $\\lim_{x\\to0^{+}}f(x)=\\frac{4}{3}$; 1p: $f(0)=a$, deci $a=\\frac{4}{3}$"
+  },
+  "III.2c": {
+   "solution_ro": "1. Pe $(-\\infty,0]$, $f(x)=x^3+3x^2-x+a$ este polinomială, deci continuă. 2. $f(-3)=3+a<0$, $f(-2)=6+a>0$ (deoarece $a>-6$), $f(-1)=3+a<0$. 3. Conform teoremei valorilor intermediare, $f$ are o rădăcină în $(-3,-2)$ și una în $(-2,-1)$. Cele două rădăcini sunt distincte.",
+   "trap_ro": "Calculul lui $f(-2)$ sau $f(-3)$ cu semne greșite ale termenilor $3x^2$ sau $-x$.",
+   "barem_ro": "3p: $f(-3)=3+a<0$, $f(-1)=3+a<0$, $f(-2)=6+a>0$; 2p: continuitatea pe $(-\\infty,0)$ dă o rădăcină în $(-3,-2)$ și una în $(-2,-1)$"
+  }
+ }
+}

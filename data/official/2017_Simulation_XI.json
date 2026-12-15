@@ -1,0 +1,227 @@
+{
+ "paper": "2017 Simulation XI",
+ "no_barem": false,
+ "notes": "Simulare, Clasa a XI-a, Proba E. c) M_mate-info, 2017. Barem read from all three pages. Labels match the standard 18-item structure.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numărul complex $z=4-i$. Calculați $z\\cdot\\overline{z}-z-\\overline{z}$, unde $\\overline{z}$ este conjugatul lui $z$.",
+   "kind": "answer",
+   "answer": "9",
+   "accepted": [
+    "9"
+   ],
+   "solution": "1. $\\overline{z}=4+i$. 2. $z\\cdot\\overline{z}=(4-i)(4+i)=16-i^2=17$. 3. $z+\\overline{z}=8$. 4. $17-8=9$.",
+   "barem": "2p: $(4-i)(4+i)-(4-i)-(4+i)$; 3p: $=4^2-i^2-8=9$",
+   "trap": "Sign error with $i^2=-1$: $(4-i)(4+i)$ equals $17$, not $15$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați numărul real $m$, știind că axa $Ox$ este tangentă graficului funcției $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=x^2-(2m+1)x+m^2-m+2$.",
+   "kind": "answer",
+   "answer": "m=\\frac{7}{8}",
+   "accepted": [
+    "7/8"
+   ],
+   "solution": "1. Tangency to $Ox$ means the discriminant is zero. 2. $\\Delta=(2m+1)^2-4(m^2-m+2)=8m-7$. 3. $8m-7=0$, so $m=\\frac{7}{8}$.",
+   "barem": "2p: $\\Delta=(2m+1)^2-4(m^2-m+2)=8m-7$; 3p: $\\Delta=0 \\Leftrightarrow m=\\frac{7}{8}$",
+   "trap": "Arithmetic error in the discriminant, e.g. $4m^2+4m+1-4m^2+4m-8$ simplified incorrectly."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $3\\log_x 5+\\log_5(5x)=5$.",
+   "kind": "answer",
+   "answer": "S=\\{5,125\\}",
+   "accepted": [
+    "5,125",
+    "125,5"
+   ],
+   "solution": "1. Let $t=\\log_5 x$, so $\\log_x 5=\\frac{1}{t}$ and $\\log_5(5x)=1+t$. 2. The equation becomes $\\frac{3}{t}+t-4=0$, i.e. $t^2-4t+3=0$. 3. $t=1$ or $t=3$, so $x=5$ or $x=125$. Both satisfy the domain $x>0$, $x\\neq1$.",
+   "barem": "3p: $\\frac{3}{\\log_5 x}+1+\\log_5 x=5 \\Leftrightarrow(\\log_5 x-1)(\\log_5 x-3)=0$; 2p: $x=5$ or $x=125$",
+   "trap": "Forgetting the base condition $x\\neq1$ (or $x>0$) for $\\log_x 5$, or inverting $\\log_x 5$ incorrectly."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să fie multiplu de 11.",
+   "kind": "answer",
+   "answer": "\\frac{9}{100}",
+   "accepted": [
+    "9/100",
+    "0.09"
+   ],
+   "solution": "1. Three-digit natural numbers: $900$ possible cases. 2. Multiples of 11 with three digits: $10\\cdot11,\\dots,90\\cdot11$, which is 81 numbers. 3. $p=\\frac{81}{900}=\\frac{9}{100}$.",
+   "barem": "2p: $900$ possible cases; 2p: $81$ favourable cases ($10\\cdot11,\\dots,90\\cdot11$); 1p: $p=\\frac{81}{900}=\\frac{9}{100}$",
+   "trap": "Counting the multiples of 11 starting at $11$ instead of $110$ (the first three-digit multiple is $110=10\\cdot11$), giving 82 cases."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, punctul $M$ mijlocul laturii $BC$ și punctul $N$ mijlocul medianei $AM$. Demonstrați că $\\overrightarrow{BN}=-\\frac{3}{4}\\overrightarrow{AB}+\\frac{1}{4}\\overrightarrow{AC}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. $N$ is the midpoint of $AM$, so $\\overrightarrow{BN}=\\frac{1}{2}\\left(\\overrightarrow{BA}+\\overrightarrow{BM}\\right)$. 2. $\\overrightarrow{BM}=\\frac{1}{2}\\overrightarrow{BC}=\\frac{1}{2}\\left(\\overrightarrow{AC}-\\overrightarrow{AB}\\right)$. 3. Substituting, $\\overrightarrow{BN}=\\frac{1}{2}\\left(-\\overrightarrow{AB}+\\frac{1}{2}\\overrightarrow{AC}-\\frac{1}{2}\\overrightarrow{AB}\\right)=-\\frac{3}{4}\\overrightarrow{AB}+\\frac{1}{4}\\overrightarrow{AC}$.",
+   "barem": "3p: $\\overrightarrow{BN}=\\frac{1}{2}\\left(\\overrightarrow{BA}+\\overrightarrow{BM}\\right)=\\frac{1}{2}\\overrightarrow{BA}+\\frac{1}{4}\\overrightarrow{BC}$; 2p: $=-\\frac{3}{4}\\overrightarrow{AB}+\\frac{1}{4}\\overrightarrow{AC}$",
+   "trap": "Using $\\overrightarrow{BC}=\\overrightarrow{AB}-\\overrightarrow{AC}$ (wrong direction), which flips the sign of the $\\overrightarrow{AC}$ term."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că, dacă $\\left(\\sin x+3\\cos y\\right)^2+\\left(\\cos x-3\\sin y\\right)^2=10$ și $x,y\\in\\left(0,\\frac{\\pi}{2}\\right)$, atunci $x=y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. Expand: $\\sin^2x+\\cos^2x+9\\cos^2y+9\\sin^2y+6(\\sin x\\cos y-\\cos x\\sin y)=10+6\\sin(x-y)$. 2. The hypothesis gives $6\\sin(x-y)=0$. 3. Since $x,y\\in\\left(0,\\frac{\\pi}{2}\\right)$, $x-y\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, so $x-y=0$, i.e. $x=y$.",
+   "barem": "3p: $\\sin^2x+6\\sin x\\cos y+9\\cos^2y+\\cos^2x-6\\cos x\\sin y+9\\sin^2y=10 \\Leftrightarrow 6\\sin(x-y)=0$; 2p: $x-y\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, so $x-y=0$",
+   "trap": "Forgetting to restrict $x-y$ to $\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, which is needed to conclude $\\sin(x-y)=0 \\Rightarrow x=y$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $\\Delta(x,y)=\\begin{vmatrix} 1 & 1 & 1 \\\\ x+1 & y+1 & 2 \\\\ x^2+x & y^2+y & 2 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Arătați că $\\Delta(0,2)=-2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. $\\Delta(0,2)=\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 3 & 2 \\\\ 0 & 6 & 2 \\end{vmatrix}$. 2. Sarrus: $6+6+0-0-2-12=-2$.",
+   "barem": "2p: $\\Delta(0,2)=\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 3 & 2 \\\\ 0 & 6 & 2 \\end{vmatrix}$; 3p: $=6+6+0-0-2-12=-2$",
+   "trap": "Substituting $y=2$ incorrectly into $y+1$ or $y^2+y$ (giving 3 and 6, not 2 and 4)."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $\\Delta(x,y)=\\begin{vmatrix} 1 & 1 & 1 \\\\ x+1 & y+1 & 2 \\\\ x^2+x & y^2+y & 2 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Arătați că $\\Delta(x,y)=(x-1)(y-1)(y-x)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. Subtract $2\\times$row 1 from rows 2 and 3: the third column becomes $(0,0,0)$ except for the first entry $1$, and the first two entries of rows 2 and 3 become $x-1$, $y-1$ and $(x-1)(x+2)$, $(y-1)(y+2)$. 2. Expanding along the third column: $\\Delta(x,y)=\\begin{vmatrix} x-1 & y-1 \\\\ (x-1)(x+2) & (y-1)(y+2) \\end{vmatrix}$. 3. Factor $(x-1)(y-1)$ to get $(x-1)(y-1)\\left[(y+2)-(x+2)\\right]=(x-1)(y-1)(y-x)$.",
+   "barem": "3p: $\\Delta(x,y)=\\begin{vmatrix} 0 & 0 & 1 \\\\ x-1 & y-1 & 2 \\\\ (x-1)(x+2) & (y-1)(y+2) & 2 \\end{vmatrix}$ (after row operations); 2p: $=(x-1)(y-1)\\begin{vmatrix} 1 & 1 \\\\ x+2 & y+2 \\end{vmatrix}=(x-1)(y-1)(y-x)$",
+   "trap": "Wrong row operations that lose the factorisation, or a sign error in $(y+2)-(x+2)$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $\\Delta(x,y)=\\begin{vmatrix} 1 & 1 & 1 \\\\ x+1 & y+1 & 2 \\\\ x^2+x & y^2+y & 2 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Demonstrați că numărul $\\Delta(m,n)$ este divizibil cu $2$, pentru orice numere întregi $m$ și $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. By b), $\\Delta(m,n)=(m-1)(n-1)(n-m)$. 2. If $m$ and $n$ have the same parity, then $n-m$ is even. 3. If they have different parities, one of $m-1$, $n-1$ is even. In both cases the product is even, so $\\Delta(m,n)$ is divisible by $2$.",
+   "barem": "1p: $\\Delta(m,n)$ written with $m(m+1)$ and $n(n+1)$; 2p: $m(m+1)$ and $n(n+1)$ are even; 2p: $\\Delta(m,n)=2\\cdot(\\text{integer})$",
+   "trap": "Trying a direct parity argument without using the factorisation from b), which obscures the case split."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 0 & a-1 \\\\ 0 & 1 & 0 \\\\ a-1 & 0 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Calculați $A(0)+A(2)$.",
+   "kind": "answer",
+   "answer": "\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}",
+   "accepted": [
+    "2*I3"
+   ],
+   "solution": "1. $A(0)=\\begin{pmatrix} 0 & 0 & -1 \\\\ 0 & 1 & 0 \\\\ -1 & 0 & 0 \\end{pmatrix}$ and $A(2)=\\begin{pmatrix} 2 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 2 \\end{pmatrix}$. 2. Sum: $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$.",
+   "barem": "2p: $A(0)$ and $A(2)$ written out; 3p: $A(0)+A(2)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$",
+   "trap": "Sign error in the off-diagonal entries $a-1$ when $a=0$ (it is $-1$)."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 0 & a-1 \\\\ 0 & 1 & 0 \\\\ a-1 & 0 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $A(a)A(b)=A(2ab-a-b+1)$, pentru orice numere reale $a$ și $b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. Multiply: the $(1,1)$ entry is $ab+(a-1)(b-1)=2ab-a-b+1$. 2. The $(1,3)$ entry is $a(b-1)+(a-1)b=2ab-a-b$. 3. The $(3,3)$ entry equals the $(1,1)$ entry and the $(2,2)$ entry is $1$. Thus $A(a)A(b)$ has the form of $A(c)$ with $c=2ab-a-b+1$, since $c-1=2ab-a-b$.",
+   "barem": "3p: $A(a)A(b)=\\begin{pmatrix} 2ab-a-b+1 & 0 & 2ab-a-b \\\\ 0 & 1 & 0 \\\\ 2ab-a-b & 0 & 2ab-a-b+1 \\end{pmatrix}$; 2p: $=A(2ab-a-b+1)$",
+   "trap": "Mistake in the $(1,3)$ entry: it is $a(b-1)+(a-1)b$, not $ab+(a-1)b$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 0 & a-1 \\\\ 0 & 1 & 0 \\\\ a-1 & 0 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $A\\left(\\frac{1}{2}\\right)A\\left(\\frac{3}{2}\\right)A\\left(\\frac{5}{2}\\right)\\cdot\\ldots\\cdot A\\left(\\frac{2017}{2}\\right)=A\\left(\\frac{1}{2}\\right)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. By b) with $a=\\frac{1}{2}$: $A\\left(\\frac{1}{2}\\right)A(b)=A\\left(2\\cdot\\frac{1}{2}b-\\frac{1}{2}-b+1\\right)=A\\left(\\frac{1}{2}\\right)$ for every real $b$. 2. Hence $A\\left(\\frac{1}{2}\\right)A\\left(\\frac{3}{2}\\right)=A\\left(\\frac{1}{2}\\right)$, and by induction the whole product equals $A\\left(\\frac{1}{2}\\right)$.",
+   "barem": "2p: $A\\left(\\frac{1}{2}\\right)A(a)=A\\left(2\\cdot\\frac{1}{2}\\cdot a-\\frac{1}{2}-a+1\\right)=A\\left(\\frac{1}{2}\\right)$; 3p: the product of the remaining factors reduces to $A\\left(\\frac{1}{2}\\right)$",
+   "trap": "Not noticing that $A\\left(\\frac{1}{2}\\right)$ absorbs every factor, so the product does not need to be computed."
+  },
+  "III.1a": {
+   "category": "Functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\rightarrow\\mathbb{R}$, $f(x)=\\dfrac{3x^2+3x+1}{x^3(x+1)^3}$.",
+   "statement": "Arătați că $f(x)=\\dfrac{1}{x^3}-\\dfrac{1}{(x+1)^3}$, pentru orice $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. $\\frac{1}{x^3}-\\frac{1}{(x+1)^3}=\\frac{(x+1)^3-x^3}{x^3(x+1)^3}$. 2. $(x+1)^3-x^3=3x^2+3x+1$. 3. Hence the identity holds.",
+   "barem": "3p: $f(x)=\\frac{(x+1)^3-x^3}{x^3(x+1)^3}$; 2p: $=\\frac{1}{x^3}-\\frac{1}{(x+1)^3}$",
+   "trap": "Expanding $(x+1)^3$ incorrectly, e.g. dropping the $3x$ term."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\rightarrow\\mathbb{R}$, $f(x)=\\dfrac{3x^2+3x+1}{x^3(x+1)^3}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0"
+   ],
+   "solution": "1. $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(\\frac{1}{x^3}-\\frac{1}{(x+1)^3}\\right)=0-0=0$. 2. So the horizontal asymptote is $y=0$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(\\frac{1}{x^3}-\\frac{1}{(x+1)^3}\\right)=0$; 2p: asymptote $y=0$",
+   "trap": "Stating the asymptote without computing $\\lim_{x\\to+\\infty}f(x)$."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\rightarrow\\mathbb{R}$, $f(x)=\\dfrac{3x^2+3x+1}{x^3(x+1)^3}$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}\\left(f(1)+f(2)+f(3)+\\dots+f(n)\\right)^{2n^3}$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{e^2}",
+   "accepted": [
+    "1/e^2",
+    "e^-2",
+    "exp(-2)"
+   ],
+   "solution": "1. By a), $f(k)=\\frac{1}{k^3}-\\frac{1}{(k+1)^3}$, so the sum telescopes: $f(1)+\\dots+f(n)=1-\\frac{1}{(n+1)^3}$. 2. Thus the expression is $\\left(1-\\frac{1}{(n+1)^3}\\right)^{2n^3}$. 3. Since $\\left(1-\\frac{1}{(n+1)^3}\\right)^{(n+1)^3}\\to e^{-1}$ and $\\frac{2n^3}{(n+1)^3}\\to 2$, the limit is $e^{-2}$.",
+   "barem": "1p: $f(1)+\\dots+f(n)=\\lim 1-\\frac{1}{(n+1)^3}=1$; 2p: $\\left(1-\\frac{1}{(n+1)^3}\\right)^{2n^3}=\\left[\\left(1-\\frac{1}{(n+1)^3}\\right)^{(n+1)^3}\\right]^{\\frac{2n^3}{(n+1)^3}}$; 2p: $=e^{\\lim\\frac{-2n^3}{(n+1)^3}}=\\frac{1}{e^2}$",
+   "trap": "Treating $\\left(1-\\frac{1}{(n+1)^3}\\right)^{2n^3}$ as tending to $1$ because the base tends to $1$, which misses the factor $e^{-2}$."
+  },
+  "III.2a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=\\begin{cases} x^3+3x^2-x+a, & x\\leq 0 \\\\ \\dfrac{e^{4x}-1}{e^{3x}-1}, & x>0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Calculați $\\lim_{x\\to-\\infty}\\dfrac{f(x)}{x^3}$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "1. For $x\\le0$: $\\frac{f(x)}{x^3}=\\frac{x^3+3x^2-x+a}{x^3}=1+\\frac{3}{x}-\\frac{1}{x^2}+\\frac{a}{x^3}$. 2. As $x\\to-\\infty$ every term except $1$ tends to $0$. So the limit is $1$.",
+   "barem": "3p: $\\lim_{x\\to-\\infty}\\frac{x^3+3x^2-x+a}{x^3}=\\lim_{x\\to-\\infty}\\left(1+\\frac{3}{x}-\\frac{1}{x^2}+\\frac{a}{x^3}\\right)$; 2p: $=1$",
+   "trap": "Using the wrong branch of $f$ (the second branch is for $x>0$, not for $x\\to-\\infty$)."
+  },
+  "III.2b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=\\begin{cases} x^3+3x^2-x+a, & x\\leq 0 \\\\ \\dfrac{e^{4x}-1}{e^{3x}-1}, & x>0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care funcția $f$ este continuă în punctul $x=0$.",
+   "kind": "answer",
+   "answer": "a=\\frac{4}{3}",
+   "accepted": [
+    "4/3"
+   ],
+   "solution": "1. Continuity at $0$: $\\lim_{x\\to0^{-}}f(x)=\\lim_{x\\to0^{+}}f(x)=f(0)$. 2. Left limit and $f(0)$ both equal $a$. 3. Right limit: $\\lim_{x\\to0^{+}}\\frac{e^{4x}-1}{e^{3x}-1}=\\lim_{x\\to0}\\frac{4x}{3x}=\\frac{4}{3}$. 4. So $a=\\frac{4}{3}$.",
+   "barem": "1p: $\\lim_{x\\to0^{-}}f(x)=\\lim_{x\\to0^{+}}f(x)=f(0)$; 3p: $\\lim_{x\\to0^{-}}f(x)=a$ and $\\lim_{x\\to0^{+}}f(x)=\\frac{4}{3}$; 1p: $f(0)=a$, so $a=\\frac{4}{3}$",
+   "trap": "Substituting $x=0$ into $\\frac{e^{4x}-1}{e^{3x}-1}$ (a $\\frac{0}{0}$ form) instead of computing the limit; note $f(0)=a$ comes from the first branch."
+  },
+  "III.2c": {
+   "category": "Functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\rightarrow\\mathbb{R}$, $f(x)=\\begin{cases} x^3+3x^2-x+a, & x\\leq 0 \\\\ \\dfrac{e^{4x}-1}{e^{3x}-1}, & x>0 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că, dacă $a\\in(-6,-3)$, atunci ecuația $f(x)=0$ are cel puțin două soluții reale distincte în intervalul $(-3,-1)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "1. On $(-\\infty,0]$, $f(x)=x^3+3x^2-x+a$ is a polynomial, hence continuous. 2. $f(-3)=3+a<0$, $f(-2)=6+a>0$ (since $a>-6$), $f(-1)=3+a<0$. 3. By the intermediate value theorem, $f$ has a root in $(-3,-2)$ and another in $(-2,-1)$. These two roots are distinct.",
+   "barem": "3p: $f(-3)=3+a<0$, $f(-1)=3+a<0$, $f(-2)=6+a>0$; 2p: continuity on $(-\\infty,0)$ gives a root in $(-3,-2)$ and one in $(-2,-1)$",
+   "trap": "Computing $f(-2)$ or $f(-3)$ with wrong signs of the terms $3x^2$ or $-x$."
+  }
+ }
+}

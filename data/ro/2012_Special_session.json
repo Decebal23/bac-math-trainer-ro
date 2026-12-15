@@ -1,0 +1,95 @@
+{
+ "paper": "2012 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "$A=B$ cere ca $2$ să fie rădăcină: $4+2m+4=0$, deci $m=-4$. Atunci $x^2-4x+4=(x-2)^2=0$ are singura rădăcină $2$, deci $B=\\{2\\}=A$.",
+   "trap_ro": "Oprirea la $m=-4$ fără verificarea faptului că $B$ nu are alte rădăcini.",
+   "barem_ro": "3p: $x=2$ este soluție $\\Rightarrow m=-4$; 2p: pentru $m=-4$ mulțimile sunt egale"
+  },
+  "I.2": {
+   "solution_ro": "$x_V=-\\frac{b}{2a}=\\frac{3}{2}$. Discriminantul este $\\Delta=9-8=1$, deci $y_V=-\\frac{\\Delta}{4a}=-\\frac{1}{4}$.",
+   "trap_ro": "Calculul lui $y_V=f(x_V)$ cu o greșeală aritmetică sau uitarea semnului din $-\\frac{\\Delta}{4a}$.",
+   "barem_ro": "2p: $x_V=\\frac{3}{2}$; 1p: $\\Delta=1$; 2p: $y_V=-\\frac{1}{4}$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul impune $x>0$. Atunci $3^{\\log_3 x}=x$, deci inecuația este $x<1$. Intersectând cu $x>0$ rezultă $x\\in(0,1)$.",
+   "trap_ro": "Uitarea condiției de existență $x>0$.",
+   "barem_ro": "2p: condiția $x>0$; 2p: $3^{\\log_3 x}<3^0\\Leftrightarrow x<1$; 1p: $x\\in(0,1)$"
+  },
+  "I.4": {
+   "solution_ro": "Numerele naturale de două cifre sunt $90$ în total. Cele cu ambele cifre impare: prima cifră are $5$ alegeri ($1,3,5,7,9$) și a doua are $5$, deci $25$. Prin urmare $p=\\frac{25}{90}=\\frac{5}{18}$.",
+   "trap_ro": "Folosirea lui $99$ sau $100$ ca total al numerelor de două cifre.",
+   "barem_ro": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: $25$ de cazuri favorabile; 1p: $90$ de cazuri posibile; 1p: $p=\\frac{5}{18}$"
+  },
+  "I.5": {
+   "solution_ro": "Coliniaritatea înseamnă $\\frac{3}{a}=\\frac{a}{2a-3}$, adică $3(2a-3)=a^2$, deci $a^2-6a+9=0$. Astfel $(a-3)^2=0$ și $a=3$. Verificare: $\\vec{u}=\\vec{v}=3\\vec{i}+3\\vec{j}$.",
+   "trap_ro": "Împărțirea la $a$ fără a lua în considerare cazul în care coordonata este nulă.",
+   "barem_ro": "2p: condiția $\\frac{3}{a}=\\frac{a}{2a-3}$; 2p: $a^2-6a+9=0$; 1p: $a=3$"
+  },
+  "I.6": {
+   "solution_ro": "Înălțimea din $A$ este $\\sqrt{25-9}=4$, deci aria este $S_{ABC}=\\frac{6\\cdot4}{2}=12$. Raza cercului circumscris este $R=\\frac{abc}{4S}=\\frac{5\\cdot5\\cdot6}{4\\cdot12}=\\frac{25}{8}$.",
+   "trap_ro": "Folosirea înălțimii dintr-un alt vârf sau a formulei $R=\\frac{abc}{S}$ fără factorul $4$.",
+   "barem_ro": "2p: $S_{ABC}=12$; 2p: $R=\\frac{abc}{4S}$; 1p: $R=\\frac{25}{8}$"
+  },
+  "II.1a": {
+   "solution_ro": "Deoarece $\\cos\\pi=-1$ și $\\sin\\pi=0$, $A(\\pi)=\\begin{pmatrix}-1&0&0\\\\0&1&0\\\\0&0&-1\\end{pmatrix}$. Determinantul său este $(-1)(1)(-1)=1$.",
+   "trap_ro": "Folosirea lui $\\cos\\pi=1$ în loc de $-1$.",
+   "barem_ro": "3p: $A(\\pi)=\\begin{pmatrix}-1&0&0\\\\0&1&0\\\\0&0&-1\\end{pmatrix}$; 2p: $\\det A(\\pi)=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Înmulțim matricele. Elementul $(1,1)$ este $\\cos x\\cos y-\\sin x\\sin y=\\cos(x+y)$, iar elementul $(1,3)$ este $i(\\cos x\\sin y+\\sin x\\cos y)=i\\sin(x+y)$. Elementul $(3,1)$ este $i(\\sin x\\cos y+\\cos x\\sin y)=i\\sin(x+y)$, iar elementul $(3,3)$ este $\\cos(x+y)$. Linia și coloana din mijloc dau $1$ și $0$. Deci $A(x)A(y)=A(x+y)$.",
+   "trap_ro": "Eroare de semn în $\\cos x\\cos y-\\sin x\\sin y$.",
+   "barem_ro": "3p: calculul produsului $A(x)\\cdot A(y)$ cu cele patru intrări nenule; 1p: $A(x+y)$; 1p: finalizare"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului b), $A(x)^{2012}=A(2012x)$. Deci $A(2012x)=I_3$ dacă și numai dacă $\\cos(2012x)=1$ și $\\sin(2012x)=0$, adică $2012x=2k\\pi$. Prin urmare $x=\\frac{k\\pi}{1006}$ cu $k\\in\\mathbb{Z}$.",
+   "trap_ro": "Scrierea greșită a lui $x=\\frac{k\\pi}{2012}$ sau $\\frac{2k\\pi}{2012}$.",
+   "barem_ro": "2p: $A^{2012}(x)=A(2012x)$; 1p: $A(2012x)=I_3\\Leftrightarrow\\cos(2012x)=1$ și $\\sin(2012x)=0$; 2p: $x=\\frac{k\\pi}{1006}$, $k\\in\\mathbb{Z}$"
+  },
+  "II.2a": {
+   "solution_ro": "$x\\circ\\frac{1}{2}=\\frac{x/2}{2x\\cdot\\frac{1}{2}-x-\\frac{1}{2}+1}=\\frac{x/2}{\\frac{1}{2}}=x$. Prin comutativitate, $\\frac{1}{2}\\circ x=x$ de asemenea. Deci $e=\\frac{1}{2}$ este elementul neutru.",
+   "trap_ro": "Simplificarea greșită a numitorului, de exemplu $2x\\cdot\\frac{1}{2}=2x$.",
+   "barem_ro": "2p: $x\\circ\\frac{1}{2}=x$, pentru orice $x\\in G$; 2p: $\\frac{1}{2}\\circ x=x$, pentru orice $x\\in G$; 1p: finalizare"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $x\\in G$ luăm $x'=1-x\\in(0,1)$. Atunci $x\\circ x'=\\frac{x(1-x)}{2x(1-x)-x-(1-x)+1}=\\frac{x(1-x)}{2x(1-x)}=\\frac{1}{2}=e$. Deoarece $\\circ$ este comutativă, $x'$ este inversul și din cealaltă parte. Deci orice element este simetrizabil.",
+   "trap_ro": "Uitarea verificării faptului că $x'=1-x$ aparține lui $G=(0,1)$.",
+   "barem_ro": "1p: $x\\circ x'=\\frac{1}{2}\\Rightarrow x'=1-x$; 3p: verificarea $x\\circ x'=x'\\circ x=\\frac{1}{2}$; 1p: $x'\\in(0,1)$"
+  },
+  "II.2c": {
+   "solution_ro": "$f$ este bijectivă: pentru $t>0$, $f(x)=t$ dă unic $x=\\frac{1}{1+t}\\in(0,1)$. De asemenea $f(x\\circ y)=\\frac{1}{x\\circ y}-1=\\frac{(x-1)(y-1)}{xy}$, iar $f(x)f(y)=\\left(\\frac{1}{x}-1\\right)\\left(\\frac{1}{y}-1\\right)=\\frac{(x-1)(y-1)}{xy}$. Deci $f(x\\circ y)=f(x)f(y)$ și $f$ este izomorfism.",
+   "trap_ro": "Verificarea doar a proprietății de morfism, fără bijectivitatea.",
+   "barem_ro": "2p: $f$ bijectivă; 2p: $f(x\\circ y)=\\frac{1}{x\\circ y}-1=\\frac{(x-1)(y-1)}{xy}$; 1p: $f(x)f(y)=\\frac{(x-1)(y-1)}{xy}$"
+  },
+  "III.1a": {
+   "solution_ro": "$\\frac{x}{f(x)}=\\frac{2x}{e^x+e^{-x}}$, care are forma $\\frac{\\infty}{\\infty}$. Conform regulii l'Hôpital, $\\lim\\frac{2}{e^x-e^{-x}}=0$.",
+   "trap_ro": "Uitarea derivării corecte a numitorului $e^{-x}$ ca $-e^{-x}$.",
+   "barem_ro": "3p: l'Hôpital: $\\lim_{x\\to+\\infty}\\frac{2x}{e^x+e^{-x}}=\\lim_{x\\to+\\infty}\\frac{2}{e^x-e^{-x}}$; 2p: limita este $0$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=\\frac{e^x-e^{-x}}{2}$ și $f''(x)=\\frac{e^x+e^{-x}}{2}>0$ pentru orice număr real $x$. O funcție cu derivata a doua pozitivă este convexă pe $\\mathbb{R}$.",
+   "trap_ro": "Semn greșit la derivarea de două ori a lui $e^{-x}$.",
+   "barem_ro": "1p: $f'(x)=\\frac{e^x-e^{-x}}{2}$; 2p: $f''(x)=\\frac{e^x+e^{-x}}{2}$; 2p: $f''(x)>0$ pentru orice $x$, deci $f$ este convexă"
+  },
+  "III.1c": {
+   "solution_ro": "$g(x)=\\frac{e^{\\sqrt{x}}+e^{-\\sqrt{x}}}{2}$, deci $g'(x)=\\frac{e^{\\sqrt{x}}-e^{-\\sqrt{x}}}{4\\sqrt{x}}$ pentru $x>0$. Pentru $x>0$, $\\sqrt{x}>0$, deci $e^{\\sqrt{x}}>e^{-\\sqrt{x}}$, de unde $g'(x)>0$ și $g$ este strict crescătoare.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2\\sqrt{x}}$ la derivarea lui $\\sqrt{x}$.",
+   "barem_ro": "2p: $g'(x)=\\frac{e^{\\sqrt{x}}-e^{-\\sqrt{x}}}{4\\sqrt{x}}$; 2p: $\\sqrt{x}>0\\Rightarrow e^{\\sqrt{x}}>e^{-\\sqrt{x}}$; 1p: $g'(x)>0\\Rightarrow g$ strict crescătoare"
+  },
+  "III.2a": {
+   "solution_ro": "$J_1=\\int_0^{\\pi/2}\\sin t\\,dt=\\left.-\\cos t\\right|_0^{\\pi/2}=-\\cos\\frac{\\pi}{2}+\\cos0=0+1=1$.",
+   "trap_ro": "Folosirea lui $\\cos\\frac{\\pi}{2}$ cu semnul greșit, care dă $-1$.",
+   "barem_ro": "1p: $J_1=\\int_0^{\\frac{\\pi}{2}}\\sin t\\,dt$; 2p: $J_1=-\\cos t\\big|_0^{\\frac{\\pi}{2}}$; 2p: $J_1=1$"
+  },
+  "III.2b": {
+   "solution_ro": "$I_1=\\int_0^1 x\\sqrt{1-x^2}\\,dx=\\left.-\\frac{1}{3}\\sqrt{(1-x^2)^3}\\right|_0^1=0-\\left(-\\frac{1}{3}\\right)=\\frac{1}{3}$.",
+   "trap_ro": "Eliminarea semnului minus din primitiva $-\\frac{1}{3}\\sqrt{(1-x^2)^3}$.",
+   "barem_ro": "1p: $I_1=\\int_0^1x\\sqrt{1-x^2}\\,dx$; 3p: $I_1=\\left.-\\frac{1}{3}\\sqrt{(1-x^2)^3}\\right|_0^1$; 1p: $I_1=\\frac{1}{3}$"
+  },
+  "III.2c": {
+   "solution_ro": "$J_{2n}-J_{2n+2}=\\int_0^{\\pi/2}\\sin^{2n}x\\,(1-\\sin^2x)\\,dx=\\int_0^{\\pi/2}\\sin^{2n}x\\cos^2x\\,dx$. Substituim $t=\\sin x$, deci $dt=\\cos x\\,dx$ și $\\cos x=\\sqrt{1-t^2}$. Limitele devin $0$ și $1$, deci se obține $\\int_0^1t^{2n}\\sqrt{1-t^2}\\,dt=I_{2n}$.",
+   "trap_ro": "Uitarea transformării limitelor de integrare la substituția $t=\\sin x$.",
+   "barem_ro": "2p: $J_{2n}-J_{2n+2}=\\int_0^{\\frac{\\pi}{2}}\\sin^{2n}x\\cos^2x\\,dx$; 3p: schimbarea de variabilă $\\sin x=t$ dă $\\int_0^1t^{2n}\\sqrt{1-t^2}\\,dt=I_{2n}$"
+  }
+ }
+}

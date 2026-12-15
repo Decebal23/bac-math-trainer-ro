@@ -1,0 +1,95 @@
+{
+ "paper": "2017 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "1. $z_1z_2=(2+3i)(4-6i)=8-12i+12i-18i^2=8+18=26$. 2. $2z_1+z_2=4+6i+4-6i=8$. 3. Suma: $26+8=34\\in\\mathbb{R}$. Deci numărul este real.",
+   "trap_ro": "Uitarea lui $i^2=-1$ în $(2+3i)(4-6i)$, ceea ce lasă un termen nereal.",
+   "barem_ro": "2p: $(2+3i)(4-6i)+2(2+3i)+4-6i$ dezvoltat; 3p: $=34$, care este real"
+  },
+  "I.2": {
+   "solution_ro": "1. $g(0)=0+0+1=1$. 2. $(f\\circ g)(0)=f(g(0))=f(1)=2\\cdot1-1=1$.",
+   "trap_ro": "Calculul lui $(g\\circ f)(0)$ în loc de $(f\\circ g)(0)$, adică aplicarea mai întâi a lui $f$ asupra lui $0$ și apoi a lui $g$.",
+   "barem_ro": "2p: $g(0)=1$; 3p: $(f\\circ g)(0)=f(1)=1$"
+  },
+  "I.3": {
+   "solution_ro": "1. Logaritmi egali: $x^2-4=5x-8$, adică $x^2-5x+4=0$, cu rădăcinile $x=1$ și $x=4$. 2. Domeniu: $x^2-4>0$ și $5x-8>0$. Pentru $x=1$, $5x-8=-3<0$, deci $x=1$ se respinge. 3. $x=4$: $x^2-4=12=5x-8$, valid.",
+   "trap_ro": "Neverificarea domeniului, astfel încât se păstrează rădăcina falsă $x=1$.",
+   "barem_ro": "3p: $x^2-4=5x-8 \\Leftrightarrow x^2-5x+4=0$; 2p: $x=1$ respins, $x=4$ valid, deci $S=\\{4\\}$"
+  },
+  "I.4": {
+   "solution_ro": "1. Numere naturale de două cifre: 90 de cazuri posibile. 2. Multipli de 7 de două cifre: $14,21,\\dots,98$, adică 13 numere. 3. $p=\\frac{13}{90}$.",
+   "trap_ro": "Numărare greșită a multiplilor de 7, de exemplu uitarea lui $14$ sau $98$ (dând 11 sau 12 în loc de 13).",
+   "barem_ro": "1p: 90 de cazuri posibile; 2p: 13 cazuri favorabile; 2p: $p=\\frac{13}{90}$"
+  },
+  "I.5": {
+   "solution_ro": "1. Paralelele au aceeași pantă, $m=3$. 2. Dreapta prin $A(1,0)$: $y-0=3(x-1)$. 3. Deci $y=3x-3$.",
+   "trap_ro": "Folosirea ordonatei la origine a dreptei $d$ ($-2017$) în loc de trecerea prin $A$.",
+   "barem_ro": "2p: panta paralelei este $3$; 3p: $y=3x-3$"
+  },
+  "I.6": {
+   "solution_ro": "1. Membrul stâng este $\\cos\\left(\\left(\\frac{\\pi}{2}+x\\right)-x\\right)$, conform formulei cosinusului diferenței $\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$. 2. Deci este egal cu $\\cos\\frac{\\pi}{2}=0$.",
+   "trap_ro": "Eroare de semn în formula diferenței, scriind $\\cos(a+b)$ în loc de $\\cos(a-b)$.",
+   "barem_ro": "3p: $\\cos\\left(\\frac{\\pi}{2}+x-x\\right)$ prin formula diferenței; 2p: $=\\cos\\frac{\\pi}{2}=0$"
+  },
+  "II.1a": {
+   "solution_ro": "1. $A(2)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, care este diagonală. 2. $\\det A(2)=2\\cdot2\\cdot1=4$.",
+   "trap_ro": "Confuzia dintre $A(2)$ și un alt tipar de elemente, sau înmulțirea doar a două elemente de pe diagonală.",
+   "barem_ro": "3p: $\\det A(2)=\\begin{vmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 1 \\end{vmatrix}$; 2p: $=4$"
+  },
+  "II.1b": {
+   "solution_ro": "1. $A(x)+B(x)=\\begin{pmatrix} x & 0 & x \\\\ 0 & 2x & 0 \\\\ 2 & 0 & 1 \\end{pmatrix}$. 2. Dezvoltând după linia a doua: $\\det\\left(A(x)+B(x)\\right)=2x\\cdot\\begin{vmatrix} x & x \\\\ 2 & 1 \\end{vmatrix}=2x(x-2x)=-2x^2$. 3. $\\det B(x)=-2x^2$, deci cele două determinante sunt egale.",
+   "trap_ro": "Uitarea elementului $x$ de pe poziția $(1,3)$ din $A(x)+B(x)$ sau erori de semn în dezvoltare.",
+   "barem_ro": "3p: $\\det\\left(A(x)+B(x)\\right)=\\begin{vmatrix} x & 0 & x \\\\ 0 & 2x & 0 \\\\ 2 & 0 & 1 \\end{vmatrix}=2x^2-4x^2$; 2p: $=-2x^2=\\det B(x)$"
+  },
+  "II.1c": {
+   "solution_ro": "1. $A(n)B(p)=\\begin{pmatrix} 0 & 0 & np \\\\ 0 & np & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$ și $B(3)=\\begin{pmatrix} 0 & 0 & 3 \\\\ 0 & 3 & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$. 2. Egalitatea dă $np=3$. 3. Pentru numere naturale: $n=1,p=3$ sau $n=3,p=1$.",
+   "trap_ro": "Indicarea unei singure perechi de soluții, sau uitarea faptului că atât $n$, cât și $p$ sunt numere naturale, ceea ce duce la pierderea perechii simetrice.",
+   "barem_ro": "2p: $A(n)B(p)=\\begin{pmatrix} 0 & 0 & np \\\\ 0 & np & 0 \\\\ 2 & 0 & 0 \\end{pmatrix}$ și $B(3)$; 3p: $np=3$, deci $n=1,p=3$ sau $n=3,p=1$"
+  },
+  "II.2a": {
+   "solution_ro": "1. $f(1)=1+a+8+3=a+12$. 2. $a+12=0$, deci $a=-12$.",
+   "trap_ro": "Eroare de calcul la suma $1+8+3$ (este 12, nu 11).",
+   "barem_ro": "2p: $f(1)=0 \\Leftrightarrow 1^3+a\\cdot1^2+8\\cdot1+3=0$; 3p: $a=-12$"
+  },
+  "II.2b": {
+   "solution_ro": "1. Pentru $a=6$: $f=X^3+6X^2+8X+3$. 2. Verificare: $(X+1)(X^2+5X+3)=X^3+6X^2+8X+3$. 3. Câtul este $X+1$, iar restul $0$.",
+   "trap_ro": "Calculul câtului cu un coeficient greșit, care lasă un rest nenul.",
+   "barem_ro": "3p: $f=X^3+6X^2+8X+3$ și câtul $X+1$; 2p: restul $0$"
+  },
+  "II.2c": {
+   "solution_ro": "1. Din relațiile lui Viète: $x_1+x_2+x_3=-a$, $x_1x_2+x_1x_3+x_2x_3=8$. 2. $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2\\cdot8=a^2-16$. 3. Pentru $a\\in(-4,4)$, $a^2-16<0$, dar o sumă de pătrate ale unor numere reale nu poate fi negativă. Deci nu toate rădăcinile sunt reale.",
+   "trap_ro": "Folosirea lui $x_1+x_2+x_3=a$ în loc de $-a$, sau uitarea faptului că suma pătratelor folosește $2\\cdot8$ și nu $2\\cdot(-8)$.",
+   "barem_ro": "3p: $x_1^2+x_2^2+x_3^2=a^2-16$ prin relațiile lui Viète; 2p: $a^2-16<0$, deci $x_1^2+x_2^2+x_3^2<0$, imposibil pentru rădăcini reale"
+  },
+  "III.1a": {
+   "solution_ro": "1. $(x^{2018})'=2018x^{2017}$. 2. $(2018x)'=2018$. 3. Suma: $f'(x)=2018x^{2017}+2018=2018\\left(x^{2017}+1\\right)$.",
+   "trap_ro": "Eliminarea factorului 2018 la derivarea lui $x^{2018}$.",
+   "barem_ro": "2p: $\\left(x^{2018}\\right)'+(2018x)'+2'$; 3p: $=2018x^{2017}+2018=2018\\left(x^{2017}+1\\right)$"
+  },
+  "III.1b": {
+   "solution_ro": "1. $f(0)=2$ și $f'(0)=2018$. 2. Tangenta în $x=0$: $y=2018x+2$. 3. $A(a,2020)$ aparține ei: $2020=2018a+2$, deci $a=1$.",
+   "trap_ro": "Folosirea greșită a lui $f'(0)$ (de exemplu $f'(0)=2018\\cdot1$ cu o constantă greșită) sau luarea lui $f(0)=0$.",
+   "barem_ro": "3p: tangenta $y-f(0)=f'(0)(x-0)$, adică $y=2018x+2$; 2p: $2020=2018a+2 \\Leftrightarrow a=1$"
+  },
+  "III.1c": {
+   "solution_ro": "1. $f'(x)=2018(x^{2017}+1)=0$ dacă și numai dacă $x=-1$. 2. $f$ este descrescătoare pe $(-\\infty,-1]$ și crescătoare pe $[-1,\\infty)$. 3. $f(-1)=1-2018+2=-2015<0$, iar $\\lim_{x\\to\\pm\\infty}f(x)=+\\infty$. 4. Prin urmare $f$ are exact două rădăcini reale, câte una în fiecare dintre intervalele $(-\\infty,-1)$ și $(-1,\\infty)$.",
+   "trap_ro": "Oprirea la semnul lui $f(-1)$ fără a invoca monotonia pe ambele intervale, sau uitarea limitei în $-\\infty$.",
+   "barem_ro": "2p: $f'(x)=0 \\Leftrightarrow x=-1$; 3p: $f(-1)=-2015<0$, limite $+\\infty$ la ambele capete, deci exact două rădăcini reale distincte"
+  },
+  "III.2a": {
+   "solution_ro": "1. Primitiva: $\\frac{x^3}{3}+x^2+2x$. 2. Calculăm: $\\left(\\frac{1}{3}+1+2\\right)-0=\\frac{10}{3}$.",
+   "trap_ro": "Eroare de calcul în $\\frac{1}{3}+1+2$ sau uitarea primitivei $\\frac{x^3}{3}$.",
+   "barem_ro": "3p: $\\left(\\frac{x^3}{3}+2\\cdot\\frac{x^2}{2}+2x\\right)\\Big|_0^1$; 2p: $=\\frac{1}{3}+1+2=\\frac{10}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "1. Combinăm funcțiile integrate: $\\frac{x^{n+1}+2x^n+2x^{n-1}}{x^2+2x+2}=\\frac{x^{n-1}\\left(x^2+2x+2\\right)}{x^2+2x+2}=x^{n-1}$. 2. Deci membrul stâng este $\\int_0^1 x^{n-1}\\,dx=\\frac{x^n}{n}\\Big|_0^1=\\frac{1}{n}$.",
+   "trap_ro": "Pierderea factorului $x^{n-1}$ la factorizarea numărătorului sau exponent greșit în $I_{n-1}$.",
+   "barem_ro": "2p: $I_{n+1}+2I_n+2I_{n-1}=\\int_0^1\\frac{x^{n+1}+2x^n+2x^{n-1}}{x^2+2x+2}\\,dx$; 3p: $=\\int_0^1 x^{n-1}\\,dx=\\frac{1}{n}$"
+  },
+  "III.2c": {
+   "solution_ro": "1. Din b) și $I_{n+1}\\leq I_n\\leq I_{n-1}$ (partea c a pasului anterior): $5I_{n+1}\\leq\\frac{1}{n}\\leq 5I_{n-1}$. 2. Deplasând indicele: $\\frac{1}{5(n+1)}\\leq I_n\\leq\\frac{1}{5(n-1)}$. 3. Înmulțind cu $n$: $\\frac{n}{5(n+1)}\\leq nI_n\\leq\\frac{n}{5(n-1)}$. Ambele margini tind la $\\frac{1}{5}$, deci $\\lim_{n\\to+\\infty}nI_n=\\frac{1}{5}$.",
+   "trap_ro": "Folosirea unei margini prea largi pentru $\\frac{1}{x^2+2x+2}$, astfel încât criteriul cleștelui nu dă $\\frac{1}{5}$.",
+   "barem_ro": "1p: $I_{n+1}-I_n\\leq 0$, deci $I_{n+1}\\leq I_n$; 2p: $5I_{n+1}\\leq I_{n+1}+2I_n+2I_{n-1}\\leq 5I_{n-1}$, deci $5I_{n+1}\\leq\\frac{1}{n}\\leq 5I_{n-1}$; 2p: $\\frac{n}{5(n+1)}\\leq nI_n\\leq\\frac{n}{5(n-1)}$, deci $\\lim_{n\\to+\\infty}nI_n=\\frac{1}{5}$"
+  }
+ }
+}

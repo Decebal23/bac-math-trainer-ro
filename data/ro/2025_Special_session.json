@@ -1,0 +1,95 @@
+{
+ "paper": "2025 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Rația este $q=\\frac{b_3}{b_2}=5$. Atunci $b_1=\\frac{b_2}{q}=\\frac{20}{5}=4$.",
+   "trap_ro": "Împărțirea lui $b_3$ la $q$ în loc de $b_2$, sau calcularea lui $q$ ca $b_2/b_3$.",
+   "barem_ro": "3p: $q=\\frac{b_3}{b_2}=5$; 2p: $b_1=\\frac{b_2}{q}=4$"
+  },
+  "I.2": {
+   "solution_ro": "$f(a)=g(a)$ înseamnă $4a+3=a-3$, deci $3a=-6$ și $a=-2$.",
+   "trap_ro": "Greșeală de semn la trecerea lui $a$ și a constantelor de o parte și de alta a egalității.",
+   "barem_ro": "3p: $f(a)=4a+3$, $g(a)=a-3$, $4a+3=a-3$; 2p: $a=-2$"
+  },
+  "I.3": {
+   "solution_ro": "$9^x\\cdot3^3=3^{2x+3}$, deci $3^{2x+3}=3^{x+2}$ și $2x+3=x+2$, de unde $x=-1$.",
+   "trap_ro": "Scrierea lui $9^x=3^x$ în loc de $3^{2x}$.",
+   "barem_ro": "3p: $3^{2x+3}=3^{x+2}$, de unde $2x+3=x+2$; 2p: $x=-1$"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere de două cifre. $\\sqrt{n}$ trebuie să fie un număr natural par: $\\sqrt{n}\\in\\{4,6,8\\}$ dă $n\\in\\{16,36,64\\}$ (deoarece $10^2=100$ are trei cifre). Deci $3$ cazuri favorabile și $p=\\frac{3}{90}=\\frac{1}{30}$.",
+   "trap_ro": "Includerea lui $n=4$ sau $n=100$ sau numărarea rădăcinilor impare, de exemplu $\\sqrt{n}=5$ dă $n=25$ (care nu este par).",
+   "barem_ro": "2p: 90 cazuri posibile; 3p: 3 cazuri favorabile ($n=16,36,64$), $p=\\frac{3}{90}=\\frac{1}{30}$"
+  },
+  "I.5": {
+   "solution_ro": "$m_{OB}=\\frac{2-0}{6-0}=\\frac{1}{3}$ și $m_{AC}=\\frac{a-3}{4-1}=\\frac{a-3}{3}$. Dreptele paralele au pante egale: $a-3=1$, deci $a=4$.",
+   "trap_ro": "Folosirea lui $m_{OB}=3$ (inversarea pantei) sau diferențe greșite în $m_{AC}$.",
+   "barem_ro": "2p: $m_{OB}=\\frac{1}{3}$; 3p: $m_{AC}=\\frac{a-3}{3}$, $m_{OB}=m_{AC}$, de unde $a=4$"
+  },
+  "I.6": {
+   "solution_ro": "$\\cos B=\\frac{AB}{BC}=\\frac{1}{\\sqrt{2}}$, deci $B=\\frac{\\pi}{4}$ și triunghiul este dreptunghic isoscel: $AB=AC$. Aria este $\\frac{AB\\cdot AC}{2}=\\frac{AB^2}{2}=32$, deci $AB=AC=8$.",
+   "trap_ro": "Presupunerea că triunghiul este isoscel fără a deduce $B=\\frac{\\pi}{4}$ din raportul $\\frac{AB}{BC}$.",
+   "barem_ro": "3p: $\\frac{AB}{BC}=\\frac{1}{\\sqrt{2}}$, de unde $B=\\frac{\\pi}{4}$, deci $AB=AC$; 2p: $\\frac{AB\\cdot AC}{2}=32$, de unde $AC=8$"
+  },
+  "II.1a": {
+   "solution_ro": "$M(0)=\\begin{pmatrix} 0 & 0 & -3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$ are primele două coloane nule, deci $\\det M(0)=0$.",
+   "trap_ro": "Calcularea lui $M(0)$ cu un element greșit, cum ar fi $M(0)_{33}$ sau elementul $-3$.",
+   "barem_ro": "2p: $\\det M(0)=\\begin{vmatrix} 0 & 0 & -3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 1 \\end{vmatrix}$; 3p: $=0+0+0-0-0-0=0$"
+  },
+  "II.1b": {
+   "solution_ro": "Blocul $2\\times2$ din stânga sus al lui $M(x)M(y)$ este $\\begin{pmatrix} xy & 0 \\\\ 0 & xy \\end{pmatrix}$. Elementele coloanei a treia sunt $-3x-3y-3=-3(x+y+1)$ și $x+y+1$, iar elementul $(3,3)$ este $xy+x+y+1$. Scăzând $xyI_3$ rămâne $\\begin{pmatrix} 0 & 0 & -3(x+y+1) \\\\ 0 & 0 & x+y+1 \\\\ 0 & 0 & x+y+1 \\end{pmatrix}=(x+y+1)M(0)$.",
+   "trap_ro": "Eroare de calcul la elementul de pe prima linie și coloana a treia, $-6x+3x-3y-3=-3(x+y+1)$.",
+   "barem_ro": "3p: $M(x)\\cdot M(y)-xyI_3=\\begin{pmatrix} xy & 0 & -3x-3y-3 \\\\ 0 & xy & x+y+1 \\\\ 0 & 0 & xy+x+y+1 \\end{pmatrix}-\\begin{pmatrix} xy & 0 & 0 \\\\ 0 & xy & 0 \\\\ 0 & 0 & xy \\end{pmatrix}$; 2p: $=(x+y+1)M(0)$"
+  },
+  "II.1c": {
+   "solution_ro": "Prin b), $M(1)M(x)=xI_3+(x+2)M(0)$ și $M(2)M\\left(\\frac{x}{2}\\right)=xI_3+\\left(\\frac{x}{2}+3\\right)M(0)$. Diferența este $\\left(\\frac{x}{2}-1\\right)M(0)$, deci $\\left(\\frac{x}{2}-1\\right)M(0)=2M(0)$, iar deoarece $M(0)\\neq0$, $\\frac{x}{2}-1=2$, adică $x=6$.",
+   "trap_ro": "Folosirea produsului greșit $M(2)\\cdot M(x)$ în loc de $M(2)\\cdot M\\left(\\frac{x}{2}\\right)$ sau uitarea faptului că $M(0)\\neq0$ înainte de simplificare.",
+   "barem_ro": "3p: $M(1)\\cdot M(x)-M(2)\\cdot M\\left(\\frac{x}{2}\\right)=xI_3+(x+2)M(0)-xI_3-\\left(\\frac{x}{2}+3\\right)M(0)=\\left(\\frac{x}{2}-1\\right)M(0)$; 2p: $\\left(\\frac{x}{2}-1\\right)M(0)=2M(0)$, de unde $x=6$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*3=5(1-1)(3-1)+1=0+1=1$.",
+   "trap_ro": "Calcularea greșită a lui $(1-1)$ ca fiind egal cu $1$.",
+   "barem_ro": "3p: $1*3=5(1-1)(3-1)+1$; 2p: $=0+1=1$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*\\frac{6}{5}=5(x-1)\\left(\\frac{6}{5}-1\\right)+1=x-1+1=x$ și $\\frac{6}{5}*x=5\\left(\\frac{6}{5}-1\\right)(x-1)+1=x$ pentru orice număr real $x$, deci $e=\\frac{6}{5}$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a unei părți ($x*e=x$) și neverificarea celeilalte, sau calcularea greșită a lui $\\frac{6}{5}-1=\\frac{1}{5}$.",
+   "barem_ro": "2p: $x*\\frac{6}{5}=5(x-1)\\left(\\frac{6}{5}-1\\right)+1=x$; 3p: $\\frac{6}{5}*x=x$, pentru orice $x$, deci $e=\\frac{6}{5}$"
+  },
+  "II.2c": {
+   "solution_ro": "Condiția de simetric este $\\frac{m}{25}*n=e=\\frac{6}{5}$, adică $5\\left(\\frac{m}{25}-1\\right)(n-1)+1=\\frac{6}{5}$, care se simplifică la $(m-25)(n-1)=1$. Pentru numere naturale: $n-1=1$ dă $n=2$, $m=26$; $n-1=-1$ dă $n=0$, $m=24$. Deci $(m,n)\\in\\{(24,0),(26,2)\\}$.",
+   "trap_ro": "Uitarea cazului $n-1=-1$ (adică $n=0$), care este număr natural în acest context.",
+   "barem_ro": "3p: $\\frac{m}{25}*n=\\frac{6}{5}$, de unde $5\\left(\\frac{m}{25}-1\\right)(n-1)+1=\\frac{6}{5}$; 2p: $(m-25)(n-1)=1$, de unde $(24,0)$ și $(26,2)$"
+  },
+  "III.1a": {
+   "solution_ro": "Prin regula câtului: $f'(x)=\\frac{\\left(2+\\frac{1}{x}\\right)x-\\left(2x-2+\\ln x\\right)}{x^2}=\\frac{2x+1-2x+2-\\ln x}{x^2}=\\frac{3-\\ln x}{x^2}$.",
+   "trap_ro": "Greșeală de semn la scăderea lui $2x-2+\\ln x$ din $2x+1$.",
+   "barem_ro": "3p: $f'(x)=\\frac{\\left(2+\\frac{1}{x}\\right)\\cdot x-\\left(2x-2+\\ln x\\right)}{x^2}$; 2p: $=\\frac{3-\\ln x}{x^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\frac{f(x)}{\\ln x}=\\frac{2x-2+\\ln x}{x\\ln x}$ este de tip $\\frac{0}{0}$ în $x=1$. Prin l'Hôpital, limita este egală cu $\\lim_{x\\to1}\\frac{2+\\frac{1}{x}}{\\ln x+1}=\\frac{3}{1}=3$.",
+   "trap_ro": "Uitarea scrierii lui $\\frac{f(x)}{\\ln x}$ ca fracție de tipul $\\frac{0}{0}$ înainte de aplicarea lui l'Hôpital, sau derivarea greșită a lui $x\\ln x$.",
+   "barem_ro": "3p: $\\lim_{x\\to1}\\frac{2x-2+\\ln x}{x\\ln x}=\\lim_{x\\to1}\\frac{\\left(2x-2+\\ln x\\right)'}{\\left(x\\ln x\\right)'}$; 2p: $=\\lim_{x\\to1}\\frac{2+\\frac{1}{x}}{\\ln x+1}=3$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=0$ dacă și numai dacă $x=e^3$. $f$ crește pe $(0,e^3]$ și descrește pe $[e^3,+\\infty)$. Deoarece $\\lim_{x\\to0}f(x)=-\\infty$ și $f(e^3)=2+\\frac{1}{e^3}\\in(2,3)$, imaginea lui $f$ este $(-\\infty,2+\\frac{1}{e^3}]$. Cel mai mare număr întreg din această imagine este $m=2$.",
+   "trap_ro": "Răspunsul $3$ pentru că $f(e^3)$ este apropiat de $3$, sau folosirea lui $f(e^3)$ fără a verifica faptul că este sub $3$.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=e^3$, monotonia lui $f$; 3p: $\\lim_{x\\to0}f(x)=-\\infty$, $f(e^3)=2+\\frac{1}{e^3}\\in(2,3)$, deci $m=2$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)e^x=x+4$, deci $\\int_0^2(x+4)\\,dx=\\left.\\left(\\frac{x^2}{2}+4x\\right)\\right|_0^2=2+8=10$.",
+   "trap_ro": "Uitarea simplificării prealabile a lui $f(x)e^x$ la $x+4$.",
+   "barem_ro": "3p: $\\int_0^2(x+4)\\,dx=\\left.\\left(\\frac{x^2}{2}+4x\\right)\\right|_0^2$; 2p: $=2+8=10$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)=(x+4)e^{-x}$. Integrăm prin părți cu $(-e^{-x})'=e^{-x}$: $\\int_0^1(x+4)e^{-x}\\,dx=\\left.-(x+4)e^{-x}\\right|_0^1+\\int_0^1e^{-x}\\,dx=\\left(-\\frac{5}{e}+4\\right)+\\left(1-\\frac{1}{e}\\right)=5-\\frac{6}{e}$.",
+   "trap_ro": "Greșeală de semn la termenul de integrare prin părți $\\int_0^1 e^{-x}\\,dx$, care este $1-\\frac{1}{e}$.",
+   "barem_ro": "3p: $\\int_0^1(x+4)\\left(-e^{-x}\\right)'\\,dx=\\left.(x+4)\\left(-e^{-x}\\right)\\right|_0^1-\\int_0^1\\left(-e^{-x}\\right)\\,dx$; 2p: $=-\\frac{5}{e}+4-\\frac{1}{e}+1=5-\\frac{6}{e}$"
+  },
+  "III.2c": {
+   "solution_ro": "$\\frac{1}{f(x)}=\\frac{e^x}{x+4}$, deci $I_{n+1}+4I_n=\\int_0^1\\frac{(x^{n+1}+4x^n)e^x}{x+4}\\,dx=\\int_0^1x^ne^x\\,dx$. Pe $[0,1]$, $e^x\\le e$ și $x^n\\ge0$, deci $\\int_0^1x^ne^x\\,dx\\le e\\int_0^1x^n\\,dx=\\frac{e}{n+1}$.",
+   "trap_ro": "Uitarea faptului că $x^n\\ge0$ pe $[0,1]$ este necesar pentru a păstra sensul inegalității la majorarea lui $e^x$.",
+   "barem_ro": "2p: $I_{n+1}+4I_n=\\int_0^1\\frac{(x^{n+1}+4x^n)e^x}{x+4}\\,dx=\\int_0^1x^ne^x\\,dx$; 3p: $e^x\\le e$ pe $[0,1]$, deci $I_{n+1}+4I_n\\le e\\cdot\\frac{x^{n+1}}{n+1}\\Big|_0^1=\\frac{e}{n+1}$"
+  }
+ }
+}

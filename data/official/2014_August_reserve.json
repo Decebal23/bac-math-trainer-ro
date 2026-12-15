@@ -1,0 +1,223 @@
+{
+ "paper": "2014 August reserve",
+ "no_barem": false,
+ "notes": "Varianta 3 (reserve session), Filiera teoretica profil real. Barem pages 1-2 read. Barem for I.4 counts 45 odd two-digit numbers out of 90 total, giving probability 1/2.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numărul complex $z=1+i$. Calculați $z^2$.",
+   "kind": "answer",
+   "answer": "z^2=2i",
+   "accepted": [
+    "2i"
+   ],
+   "solution": "$z^2=(1+i)^2=1+2i+i^2=1+2i-1=2i$.",
+   "barem": "2p: $(1+i)^2=1+2i+i^2$; 3p: $z^2=2i$",
+   "trap": "Forgetting $i^2=-1$ and keeping $1+2i+i^2$ as the answer."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Arătați că parabola asociată funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-4x+6$ nu intersectează axa $Ox$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The discriminant is $\\Delta=(-4)^2-4\\cdot 1\\cdot 6=16-24=-8<0$. So $f(x)=0$ has no real roots, and the parabola does not meet $Ox$.",
+   "barem": "3p: $\\Delta=16-24=-8$; 2p: $\\Delta<0$, deci parabola nu intersectează axa $Ox$",
+   "trap": "Miscalculating $\\Delta$ as $16-20$ or $16+24$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x-3)=\\log_2(x+1)$.",
+   "kind": "answer",
+   "answer": "x=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "The domain needs $2x-3>0$ and $x+1>0$. Equal logarithms with base 2 give $2x-3=x+1$, so $x=4$. Check: $\\log_2 5=\\log_2 5$.",
+   "barem": "2p: $2x-3=x+1$; 3p: $x=4$, care verifică ecuația",
+   "trap": "Not checking the domain, or solving $2x-3=x+1$ incorrectly."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie impar.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}",
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
+   "solution": "There are $90$ two-digit natural numbers ($10$ to $99$). Of these, $45$ are odd, since they alternate with the even ones. So $p=\\frac{45}{90}=\\frac{1}{2}$.",
+   "barem": "2p: sunt 45 de numere impare de două cifre; 1p: sunt 90 de numere de două cifre; 2p: $p=\\frac{45}{90}=\\frac{1}{2}$",
+   "trap": "Counting the number $0$ or miscounting the total as $100$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În triunghiul $ABC$ punctele $M$, $N$ și $P$ sunt mijloacele laturilor $AB$, $BC$ și, respectiv, $AC$. Arătați că $\\overrightarrow{AM}+\\overrightarrow{BN}+\\overrightarrow{CP}=\\vec{0}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $M$ is the midpoint of $AB$, $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AB}$. Similarly $\\overrightarrow{BN}=\\frac{1}{2}\\overrightarrow{BC}$ and $\\overrightarrow{CP}=\\frac{1}{2}\\overrightarrow{CA}$. Hence the sum is $\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA})=\\vec{0}$.",
+   "barem": "2p: $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AB}$, $\\overrightarrow{BN}=\\frac{1}{2}\\overrightarrow{BC}$, $\\overrightarrow{CP}=\\frac{1}{2}\\overrightarrow{CA}$; 3p: $\\frac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA})=\\vec{0}$",
+   "trap": "Using $\\overrightarrow{CP}=\\frac{1}{2}\\overrightarrow{AC}$ instead of $\\frac{1}{2}\\overrightarrow{CA}$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Știind că $\\operatorname{tg}a=\\sqrt{3}$ și $a\\in\\mathbb{R}$, arătați că $\\frac{\\sin a-\\cos a}{\\cos a+\\sin a}=2-\\sqrt{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $\\operatorname{tg}a$ is defined, $\\cos a\\neq 0$. Divide numerator and denominator by $\\cos a$: $\\frac{\\operatorname{tg}a-1}{1+\\operatorname{tg}a}=\\frac{\\sqrt{3}-1}{1+\\sqrt{3}}$. Multiply by $\\frac{\\sqrt{3}-1}{\\sqrt{3}-1}$ to get $\\frac{(\\sqrt{3}-1)^2}{2}=\\frac{4-2\\sqrt{3}}{2}=2-\\sqrt{3}$.",
+   "barem": "3p: $\\frac{\\operatorname{tg}a-1}{1+\\operatorname{tg}a}$; 2p: $\\frac{\\sqrt{3}-1}{1+\\sqrt{3}}=2-\\sqrt{3}$",
+   "trap": "Dividing by $\\cos a$ without checking $\\cos a\\neq 0$, or failing to rationalise $\\frac{\\sqrt{3}-1}{\\sqrt{3}+1}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & a & 2 \\\\ 1 & 2 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det(A(1))=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Set $a=1$: $A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 2 \\\\ 1 & 2 & 1 \\end{pmatrix}$. Expanding, $\\det A(1)=1+2+2-1-4-1=-1$.",
+   "barem": "2p: determinantul lui $A(1)$ scris; 3p: $\\det(A(1))=1+2+2-1-4-1=-1$",
+   "trap": "Sign errors in the 3x3 determinant expansion."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & a & 2 \\\\ 1 & 2 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați numerele reale $m$ știind că $\\det(A(m))=0$.",
+   "kind": "answer",
+   "answer": "m\\in\\{0,2\\}",
+   "accepted": [
+    "0,2"
+   ],
+   "solution": "$\\det A(m)=m^2-2m$, computed by expansion. Setting it to zero gives $m(m-2)=0$, so $m\\in\\{0,2\\}$.",
+   "barem": "3p: $\\det(A(m))=m^2-2m$; 2p: $m^2-2m=0\\Leftrightarrow m_1=0$ și $m_2=2$",
+   "trap": "Recovering only one root of $m^2-2m=0$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & a & 2 \\\\ 1 & 2 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați numerele reale $a$ astfel încât $A(a)\\cdot A(a)-A(a^2)=\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 5 & -5 \\\\ 1 & -5 & 5 \\end{pmatrix}$.",
+   "kind": "answer",
+   "answer": "a=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "Compute $A(a)\\cdot A(a)=\\begin{pmatrix} 3 & a+3 & a+3 \\\\ a+3 & a^2+5 & 4a+1 \\\\ a+3 & 4a+1 & a^2+5 \\end{pmatrix}$ and $A(a^2)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & a^2 & 2 \\\\ 1 & 2 & a^2 \\end{pmatrix}$. The difference has entry $(1,2)$ equal to $a+2$ and entry $(2,2)$ equal to $5$. Matching the target matrix gives $a+2=1$, so $a=-1$. Check: $4a-1=-5$.",
+   "barem": "3p: $A(a)\\cdot A(a)$ și $A(a^2)$ calculate; 2p: diferența egală cu matricea dată $\\Leftrightarrow a=-1$",
+   "trap": "Arithmetic errors in $A(a)\\cdot A(a)$, especially in the $(2,3)$ entry $4a+1$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=3x+3y-xy-6$.",
+   "statement": "Calculați $1*3$.",
+   "kind": "answer",
+   "answer": "3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "$1*3=3\\cdot 1+3\\cdot 3-1\\cdot 3-6=3+9-3-6=3$.",
+   "barem": "3p: $1*3=3\\cdot 1+3\\cdot 3-1\\cdot 3-6$; 2p: $1*3=3$",
+   "trap": "Sign error when computing $-xy$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=3x+3y-xy-6$.",
+   "statement": "Arătați că $x*y=3-(x-3)(y-3)$ pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$3-(x-3)(y-3)=3-(xy-3x-3y+9)=3x+3y-xy-6=x*y$.",
+   "barem": "2p: $x*y=3-xy+3x+3y-9$; 3p: $=3-(x-3)(y-3)$ pentru orice $x,y$ reale",
+   "trap": "Dropping the constant $-9$ when expanding $(x-3)(y-3)$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=3x+3y-xy-6$.",
+   "statement": "Determinați numerele reale $x$ pentru care $\\underbrace{x*x*\\ldots*x}_{x\\text{ de }2014\\text{ ori}}=x$.",
+   "kind": "answer",
+   "answer": "x\\in\\{2,3\\}",
+   "accepted": [
+    "2,3"
+   ],
+   "solution": "By part b), the $2014$-fold composition is $3-(x-3)^{2014}$. Setting it equal to $x$ and writing $t=x-3$: $3-t^{2014}=t+3$, so $t+t^{2014}=0$, i.e. $t(1+t^{2013})=0$. Hence $t=0$ or $t^{2013}=-1$, which gives $t=-1$. So $x\\in\\{2,3\\}$.",
+   "barem": "3p: $3-(x-3)^{2014}=x$; 2p: $x_1=3$ și $x_2=2$",
+   "trap": "Missing the root $x=2$ (that is, $t=-1$) when solving $t+t^{2014}=0$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x-2}{x^2-4x+5}$.",
+   "statement": "Arătați că $f'(x)=\\frac{(1-x)(x-3)}{\\left(x^2-4x+5\\right)^2}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Quotient rule: $f'(x)=\\frac{(x^2-4x+5)-(x-2)(2x-4)}{(x^2-4x+5)^2}$. The numerator is $-x^2+4x-3=(1-x)(x-3)$.",
+   "barem": "2p: $f'(x)=\\frac{(x-2)'(x^2-4x+5)-(x-2)(x^2-4x+5)'}{(x^2-4x+5)^2}$; 3p: $f'(x)=\\frac{-x^2+4x-3}{(x^2-4x+5)^2}=\\frac{(1-x)(x-3)}{(x^2-4x+5)^2}$",
+   "trap": "Sign error when expanding $-(x-2)(2x-4)$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x-2}{x^2-4x+5}$.",
+   "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0",
+    "0"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-2}{x^2-4x+5}=0$ because the degree of the denominator is larger. So the horizontal asymptote toward $+\\infty$ is $y=0$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-2}{x^2-4x+5}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$",
+   "trap": "Treating the asymptote as oblique, or stating it without computing the limit."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x-2}{x^2-4x+5}$.",
+   "statement": "Determinați intervalele de monotonie ale funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ descrescătoare pe } (-\\infty,1] \\text{ și } [3,+\\infty),\\ f \\text{ crescătoare pe } [1,3]",
+   "accepted": [],
+   "solution": "From $f'(x)=\\frac{(1-x)(x-3)}{(x^2-4x+5)^2}$ with the denominator positive, $f'(x)=0$ iff $x=1$ or $x=3$. $f'\\leq 0$ on $(-\\infty,1]$ and $[3,+\\infty)$, so $f$ is decreasing there. $f'\\geq 0$ on $[1,3]$, so $f$ is increasing there.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x_1=1$ și $x_2=3$; 1p: $f'\\leq 0$ pe $(-\\infty,1]$, $f$ descrescătoare; 1p: $f'\\geq 0$ pe $[1,3]$, $f$ crescătoare; 1p: $f'\\leq 0$ pe $[3,+\\infty)$, $f$ descrescătoare",
+   "trap": "Giving the wrong monotonicity direction on one of the intervals."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_1^e x\\ln^n x\\,dx$.",
+   "statement": "Arătați că $I_1=\\frac{e^2+1}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=\\ln x$ and $dv=x\\,dx$: $I_1=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx=\\frac{e^2}{2}-\\left.\\frac{x^2}{4}\\right|_1^e=\\frac{e^2}{2}-\\frac{e^2-1}{4}=\\frac{e^2+1}{4}$.",
+   "barem": "3p: $I_1=\\left.\\frac{x^2}{2}\\ln x\\right|_1^e-\\int_1^e\\frac{x}{2}\\,dx$; 2p: $I_1=\\frac{e^2}{2}-\\frac{e^2}{4}+\\frac{1}{4}=\\frac{e^2+1}{4}$",
+   "trap": "Dropping the $\\frac{1}{4}$ from the lower limit $x=1$."
+  },
+  "III.2b": {
+   "category": "Sequences and their limits",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_1^e x\\ln^n x\\,dx$.",
+   "statement": "Arătați că $I_{n+1}\\leq I_n$ pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$I_{n+1}-I_n=\\int_1^e x(\\ln x-1)\\ln^n x\\,dx$. On $[1,e]$, $\\ln x\\geq 0$ and $\\ln x-1\\leq 0$, so the integrand is $\\leq 0$. Hence $I_{n+1}-I_n\\leq 0$.",
+   "barem": "2p: $I_{n+1}-I_n=\\int_1^e x(\\ln x-1)\\ln^n x\\,dx$; 3p: pentru $x\\in[1,e]$, $\\ln x\\geq 0$ și $\\ln x-1\\leq 0$, deci $I_{n+1}\\leq I_n$",
+   "trap": "Not justifying the sign of $\\ln x-1$ on the whole interval $[1,e]$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_1^e x\\ln^n x\\,dx$.",
+   "statement": "Demonstrați că $2I_{n+1}+(n+1)I_n=e^2$ pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate $I_{n+1}$ by parts with $u=\\ln^{n+1}x$ and $dv=x\\,dx$: $I_{n+1}=\\left.\\frac{x^2}{2}\\ln^{n+1}x\\right|_1^e-\\frac{n+1}{2}\\int_1^e x\\ln^n x\\,dx=\\frac{e^2}{2}-\\frac{n+1}{2}I_n$. Multiplying by $2$ gives $2I_{n+1}+(n+1)I_n=e^2$.",
+   "barem": "3p: $I_{n+1}=\\left.\\frac{x^2}{2}\\ln^{n+1}x\\right|_1^e-\\frac{n+1}{2}I_n$; 2p: $I_{n+1}=\\frac{e^2}{2}-\\frac{n+1}{2}I_n$, deci $2I_{n+1}+(n+1)I_n=e^2$",
+   "trap": "Forgetting the factor $\\frac{n+1}{2}$ from the derivative of $\\ln^{n+1}x$."
+  }
+ }
+}

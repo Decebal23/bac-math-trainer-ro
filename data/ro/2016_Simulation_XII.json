@@ -1,0 +1,95 @@
+{
+ "paper": "2016 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "Dezvoltăm ambii membri: $(a+b)(i+1)=(a+b)+(a+b)i$ și $(a-b+1)(i-1)=-(a-b+1)+(a-b+1)i$. Ducând totul într-o parte se obține $(2a+1)+(2b-1)i=0$. Deoarece $a,b$ sunt reale, $2a+1=0$ și $2b-1=0$, deci $a=-\\frac{1}{2}$, $b=\\frac{1}{2}$.",
+   "trap_ro": "Eroare de semn la trecerea lui $(a-b+1)$ în membrul stâng, ceea ce duce la partea reală greșită $2a+1$.",
+   "barem_ro": "3p: $(2a+1)+(2b-1)i=0$; 2p: $a=-\\frac{1}{2}$, $b=\\frac{1}{2}$"
+  },
+  "I.2": {
+   "solution_ro": "Minimul lui $f$ este $f\\left(\\frac{m}{2}\\right)=1-\\frac{m^2}{4}$, deoarece coeficientul dominant este pozitiv. Punând $1-\\frac{m^2}{4}=-3$ se obține $m^2=16$, deci $m=\\pm 4$.",
+   "trap_ro": "Folosirea lui $\\frac{\\Delta}{4}$ cu semn greșit pentru minim, ceea ce dă $m^2=-8$ și nicio soluție.",
+   "barem_ro": "2p: $\\Delta=m^2-4$ și minimul $-\\frac{\\Delta}{4}$; 3p: $\\frac{m^2-4}{4}=-3 \\Leftrightarrow m^2=16 \\Leftrightarrow m=-4$ sau $m=4$"
+  },
+  "I.3": {
+   "solution_ro": "Notăm $t=\\log_3 x$. Deoarece $\\log_x 3=\\frac{1}{\\log_3 x}$ (pentru $x\\neq 1$, $x>0$), ecuația devine $t=\\frac{1}{t}$, deci $t^2=1$ și $t=\\pm 1$. Atunci $x=3$ sau $x=\\frac{1}{3}$, iar ambele verifică ecuația.",
+   "trap_ro": "Uitarea condițiilor $x\\neq 1$ și $x>0$ pentru bază sau pierderea rădăcinii negative $\\log_3 x=-1$.",
+   "barem_ro": "3p: $\\log_3 x=\\frac{1}{\\log_3 x} \\Rightarrow (\\log_3 x+1)(\\log_3 x-1)=0$; 2p: $x=\\frac{1}{3}$ sau $x=3$"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere naturale de două cifre. Cifrele pătrate perfecte sunt $0,1,4,9$: cifra zecilor are 3 alegeri (1, 4, 9), iar cifra unităților are 4 alegeri (0, 1, 4, 9), deci $3\\cdot 4=12$ cazuri favorabile. Prin urmare $p=\\frac{12}{90}=\\frac{2}{15}$.",
+   "trap_ro": "Considerarea lui 0 drept cifră a zecilor nepermisă (numărul nu ar mai fi de două cifre) sau uitarea faptului că 0 este cifră pătrat perfect pentru cifra unităților.",
+   "barem_ro": "1p: sunt $90$ de cazuri posibile; 2p: $3\\cdot 4=12$ cazuri favorabile; 2p: $p=\\frac{12}{90}=\\frac{2}{15}$"
+  },
+  "I.5": {
+   "solution_ro": "$AB+BC=AC$ înseamnă că $B$ se află pe segmentul $AC$, deci $A$, $B$, $C$ sunt coliniare și $m_{AB}=m_{BC}$. Aici $m_{BC}=\\frac{1+3}{1-0}=4$ și $m_{AB}=\\frac{-3-a}{0+1}=-3-a$. Deci $-3-a=4$, de unde $a=-7$.",
+   "trap_ro": "Folosirea greșită a formulei distanței; condiția exprimă doar coliniaritatea, cu $B$ între $A$ și $C$.",
+   "barem_ro": "2p: $A$, $B$, $C$ sunt coliniare, deci $m_{AB}=m_{BC}$; 3p: $\\frac{-3-a}{1}=\\frac{1+3}{1}\\Leftrightarrow a=-7$"
+  },
+  "I.6": {
+   "solution_ro": "Dezvoltăm: $\\sin^2\\frac{\\pi}{7}+\\cos^2 a-2\\sin\\frac{\\pi}{7}\\cos a+\\cos^2\\frac{\\pi}{7}+\\sin^2 a-2\\cos\\frac{\\pi}{7}\\sin a=2$. Folosind $\\sin^2+\\cos^2=1$ se obține $2-2\\sin\\left(\\frac{\\pi}{7}+a\\right)=2$, deci $\\sin\\left(\\frac{\\pi}{7}+a\\right)=0$. Cu $a\\in(0,\\pi)$, $\\frac{\\pi}{7}+a\\in\\left(\\frac{\\pi}{7},\\frac{8\\pi}{7}\\right)$, deci $\\frac{\\pi}{7}+a=\\pi$ și $a=\\frac{6\\pi}{7}$.",
+   "trap_ro": "Uitarea faptului că $\\frac{\\pi}{7}+a\\in\\left(\\frac{\\pi}{7},\\frac{8\\pi}{7}\\right)$, deci doar $\\pi$ este valabil, nu $0$ sau $2\\pi$.",
+   "barem_ro": "3p: dezvoltarea până la $2-2\\sin\\left(\\frac{\\pi}{7}+a\\right)=2$; 2p: $\\sin\\left(\\frac{\\pi}{7}+a\\right)=0$ cu $a\\in(0,\\pi)$, deci $a=\\frac{6\\pi}{7}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}$ are două linii egale (liniile 2 și 3 sunt egale), deci $\\det A(1)=0$.",
+   "trap_ro": "Calculul determinantului unei alte matrice, de exemplu luând $m=0$ sau plasând greșit elementele lui $A(1)$.",
+   "barem_ro": "3p: $A(1)$ cu linia $(1,1,1)$ repetată, deci determinantul are două linii egale; 2p: $\\det A(1)=0$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculăm $\\det A(m)=(m+1)(m-1)^2$ (de exemplu adunând coloana a treia la coloana a doua și apoi dezvoltând). Deoarece $A(m)$ este inversabilă dacă și numai dacă $\\det A(m)\\neq 0$, trebuie $m\\neq -1$ și $m\\neq 1$.",
+   "trap_ro": "Tratarea greșită a rădăcinii duble $m=1$ și raportarea doar a condiției $m\\neq -1$.",
+   "barem_ro": "2p: $\\det A(m)=(m+1)(m-1)^2$; 3p: $\\det A(m)\\neq 0 \\Leftrightarrow m\\in\\mathbb{R}\\setminus\\{-1,1\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 2 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 1 & 0 & 1 \\end{pmatrix}$ are $\\det A(0)=1\\neq 0$, iar $A(0)^{-1}=\\begin{pmatrix} 0 & -1 & 1 \\\\ 1 & 2 & -2 \\\\ 0 & 1 & 0 \\end{pmatrix}$. Atunci $X=\\begin{pmatrix} 2 & 1 & 0 \\\\ -1 & 3 & 2 \\end{pmatrix}A(0)^{-1}=\\begin{pmatrix} 1 & 0 & 0 \\\\ 3 & 9 & -7 \\end{pmatrix}$.",
+   "trap_ro": "Înmulțirea pe partea greșită ($A(0)^{-1}\\cdot$ în loc de $\\cdot A(0)^{-1}$), care nu este definită pentru matricea $X$ de tip $2\\times 3$.",
+   "barem_ro": "3p: $\\det A(0)=1\\neq 0$ și $A(0)^{-1}=\\begin{pmatrix} 0 & -1 & 1 \\\\ 1 & 2 & -2 \\\\ 0 & 1 & 0 \\end{pmatrix}$; 2p: $X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 3 & 9 & -7 \\end{pmatrix}$"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm: $(x-4)(y-4)+4=xy-4x-4y+16+4=xy-4x-4y+20=x*y$.",
+   "trap_ro": "Omiterea constantei $+16$ la completarea produsului $(x-4)(y-4)$.",
+   "barem_ro": "2p: $x*y=xy-4x-4y+16+4$; 3p: $=x(y-4)-4(y-4)+4=(x-4)(y-4)+4$"
+  },
+  "II.2b": {
+   "solution_ro": "Deoarece $x*4=4*y=4$ pentru orice $x,y$ (din $x*4=(x-4)\\cdot 0+4=4$), elementul $4$ este absorbant. Produsul conține factorul $(1*2*3*4)$, care este egal cu $4$, deci întregul produs este egal cu $4$.",
+   "trap_ro": "Încercarea de a calcula produsul termen cu termen, în loc de a observa elementul absorbant $4$.",
+   "barem_ro": "2p: $x*4=4$ pentru orice $x$ real; 3p: $1*2*3*\\ldots*2016=\\left((1*2*3)*4\\right)*(5*\\ldots*2016)=4$"
+  },
+  "II.2c": {
+   "solution_ro": "Conform punctului a), $a*b*c=(a-4)(b-4)(c-4)+4$, deci $(a-4)(b-4)(c-4)=62=2\\cdot 31$. Cu $a<b<c$ numere naturale, numerele întregi $a-4,b-4,c-4$ sunt distincte și cel puțin egale cu $-4$. Descompunerile produsului $62$ sunt $\\{-2,-1,31\\}$ și $\\{1,2,31\\}$, care dau $(a,b,c)=(2,3,35)$ și $(5,6,35)$.",
+   "trap_ro": "Ratarea soluției cu factori negativi $\\{-2,-1,31\\}$ sau uitarea faptului că $a-4$ poate fi negativ.",
+   "barem_ro": "1p: $(a-4)(b-4)(c-4)=62$; 2p: $a=2,\\ b=3,\\ c=35$; 2p: $a=5,\\ b=6,\\ c=35$"
+  },
+  "III.1a": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{1}{x(x+1)}=0$, deci asimptota orizontală spre $+\\infty$ este $y=0$.",
+   "trap_ro": "Confundarea asimptotei orizontale cu una verticală, situată în $x=-1$ sau $x=0$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=0$; 2p: asimptota $y=0$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=-\\frac{2x+1}{x^2(x+1)^2}$. Tangenta paralelă cu axa absciselor înseamnă $f'(x)=0$, deci $2x+1=0$, $x=-\\frac{1}{2}$. Apoi $f\\left(-\\frac{1}{2}\\right)=\\frac{1}{-\\frac{1}{2}\\cdot\\frac{1}{2}}=-4$.",
+   "trap_ro": "Indicarea doar a coordonatei $x$ sau calculul lui $f\\left(-\\frac{1}{2}\\right)$ cu semn greșit.",
+   "barem_ro": "3p: $f'(x)=-\\frac{2x+1}{x^2(x+1)^2}=0$; 2p: $x=-\\frac{1}{2}$ și $y=-4$"
+  },
+  "III.1c": {
+   "solution_ro": "$f(k)=\\frac{1}{k}-\\frac{1}{k+1}$, deci suma se reduce telescopic: $f(1)+\\ldots+f(n)=1-\\frac{1}{n+1}$. Apoi $\\lim_{n\\to\\infty}\\left(1-\\frac{1}{n+1}\\right)^n=e^{-1}=\\frac{1}{e}$.",
+   "trap_ro": "Reducerea greșită a sumei telescopice, de exemplu obținând $1-\\frac{1}{n}$, ceea ce schimbă limita.",
+   "barem_ro": "3p: $\\lim_{n\\to+\\infty}\\left(1-\\frac{1}{n+1}\\right)^n$ după reducerea telescopică; 2p: $\\frac{1}{e}$"
+  },
+  "III.2a": {
+   "solution_ro": "$\\frac{1}{\\ln x}\\cdot f(x)=\\frac{1}{\\ln x}\\cdot\\frac{\\ln x}{x}=\\frac{1}{x}$ pe $[2,4]$ (unde $\\ln x\\neq 0$). Deci integrala este $\\int_2^4\\frac{dx}{x}=\\ln 4-\\ln 2=\\ln 2$.",
+   "trap_ro": "Uitarea faptului că $\\ln x\\neq 0$ pe $[2,4]$, astfel încât simplificarea este valabilă, sau aplicarea greșită a relației $\\ln 4=2\\ln 2$.",
+   "barem_ro": "3p: $\\int_2^4\\frac{1}{x}\\,dx=\\ln x\\Big|_2^4$; 2p: $\\ln 2$"
+  },
+  "III.2b": {
+   "solution_ro": "$\\int_1^e\\frac{f(x)}{x}dx=\\int_1^e\\frac{\\ln x}{x^2}dx$. Integrăm prin părți cu $u=\\ln x$, $dv=\\frac{dx}{x^2}$, $v=-\\frac{1}{x}$: $\\left[-\\frac{\\ln x}{x}\\right]_1^e+\\int_1^e\\frac{dx}{x^2}=-\\frac{1}{e}+\\left[-\\frac{1}{x}\\right]_1^e=-\\frac{1}{e}+\\left(1-\\frac{1}{e}\\right)=1-\\frac{2}{e}$.",
+   "trap_ro": "Semn greșit în primitiva lui $\\frac{1}{x^2}$ sau uitarea termenului $-\\frac{1}{e}$ din $\\left[-\\frac{\\ln x}{x}\\right]_1^e$.",
+   "barem_ro": "3p: integrarea prin părți $\\left[-\\frac{\\ln x}{x}\\right]_1^e+\\int_1^e\\frac{1}{x^2}dx$; 2p: $-\\frac{1}{e}+1-\\frac{1}{e}=1-\\frac{2}{e}$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\in[1,e]$, $0\\leq\\ln x\\leq 1$, deci $0\\leq\\frac{\\ln x}{x^{n+1}}\\leq\\frac{1}{x^{n+1}}$ pentru orice număr natural $n$. Integrând, $0\\leq\\int_1^e\\frac{f(x)}{x^n}dx\\leq\\int_1^e\\frac{dx}{x^{n+1}}=\\frac{1}{n}\\left(1-\\frac{1}{e^n}\\right)$. Deoarece $\\frac{1}{n}\\left(1-\\frac{1}{e^n}\\right)\\to 0$, teorema cleștelui dă limita $0$.",
+   "trap_ro": "Folosirea majorării $\\ln x\\leq x$ sau uitarea faptului că $\\ln x\\geq 0$ pe $[1,e]$ este necesar pentru minorare.",
+   "barem_ro": "2p: $0\\leq\\frac{\\ln x}{x^{n+1}}\\leq\\frac{1}{x^{n+1}}$ pe $[1,e]$; 3p: $\\int_1^e\\frac{dx}{x^{n+1}}=\\frac{1}{n}\\left(1-\\frac{1}{e^n}\\right)\\to 0$, deci limita este $0$"
+  }
+ }
+}

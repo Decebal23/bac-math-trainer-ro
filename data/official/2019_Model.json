@@ -1,0 +1,228 @@
+{
+ "paper": "2019 Model",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați elementele mulțimii $M=\\left\\{x\\in\\mathbb{Z}\\ \\middle|\\ \\frac{3}{x+1}\\in\\mathbb{N}\\right\\}$.",
+   "kind": "answer",
+   "answer": "M=\\{0,2\\}",
+   "accepted": [
+    "0,2",
+    "{0,2}"
+   ],
+   "solution": "Since $\\frac{3}{x+1}\\in\\mathbb{N}$, $x+1$ must be a divisor of 3 with a positive quotient: $x+1\\in\\{1,3\\}$. Thus $x\\in\\{0,2\\}$. Check: $\\frac{3}{1}=3$ and $\\frac{3}{3}=1$, both natural numbers.",
+   "barem": "3p: $x+1=1$ sau $x+1=3$; 2p: elementele mulțimii $M$ sunt $0$ și $2$",
+   "trap": "Forgetting to check that $\\frac{3}{x+1}$ must be natural (negative divisors like $x=-2$ or $x=-4$ give negative values)."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-mx-1=0$, unde $m$ este număr real. Determinați numărul real $m$, știind că $\\frac{x_1^2-1}{x_1}+\\frac{x_2^2-1}{x_2}=2$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Vieta: $x_1+x_2=m$, $x_1x_2=-1$. From the equation, $x_i^2-1=mx_i$, so $\\frac{x_i^2-1}{x_i}=m$. The sum is $m+m=2m$. Setting $2m=2$ gives $m=1$.",
+   "barem": "2p: $x_1^2-1=mx_1$, $x_2^2-1=mx_2$; 3p: $\\frac{mx_1}{x_1}+\\frac{mx_2}{x_2}=2$, deci $m=1$",
+   "trap": "Trying to compute $x_1,x_2$ explicitly with radicals instead of using $x_i^2-1=mx_i$."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{2-x}-x=0$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Write $\\sqrt{2-x}=x$, which requires $x\\ge 0$ and $2-x=x^2$, i.e. $x^2+x-2=0$. Roots are $x=-2$ and $x=1$. Only $x=1$ satisfies $x\\ge 0$ (check: $\\sqrt{1}=1$); $x=-2$ is rejected.",
+   "barem": "3p: $2-x=x^2$, $x^2+x-2=0$; 2p: $x=-2$ nu convine, $x=1$ convine",
+   "trap": "Keeping $x=-2$ without checking the sign condition $\\sqrt{2-x}\\ge 0$ equals $x$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea $A=\\left\\{\\log_2 n\\ \\middle|\\ n\\in\\mathbb{N}^*,\\ n\\le 20\\right\\}$, acesta să fie număr natural.",
+   "kind": "answer",
+   "answer": "\\frac{1}{4}",
+   "accepted": [
+    "1/4"
+   ],
+   "solution": "The set $A$ has 20 elements (one for each $n\\in\\{1,\\dots,20\\}$), so there are 20 possible cases. $\\log_2 n\\in\\mathbb{N}$ for $n\\in\\{1,2,4,8,16\\}$, giving 5 favorable cases. Hence $p=\\frac{5}{20}=\\frac{1}{4}$.",
+   "barem": "1p: $A$ are 20 de elemente, deci 20 de cazuri posibile; 2p: $n\\in\\{1,2,4,8,16\\}$, deci 5 cazuri favorabile; 2p: $p=\\frac{5}{20}=\\frac{1}{4}$",
+   "trap": "Counting $\\log_2 n$ values as distinct incorrectly, or missing $n=1$ (which gives $\\log_2 1=0$)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $M(0,2)$ și $P(1,1)$. Determinați ecuația mediatoarei segmentului $MP$.",
+   "kind": "answer",
+   "answer": "y=x+1",
+   "accepted": [
+    "y=x+1"
+   ],
+   "solution": "Slope of $MP$ is $m_{MP}=\\frac{1-2}{1-0}=-1$, so the perpendicular bisector has slope $1$. The midpoint is $Q\\left(\\frac{1}{2},\\frac{3}{2}\\right)$. Equation: $y-\\frac{3}{2}=x-\\frac{1}{2}$, i.e. $y=x+1$.",
+   "barem": "2p: $m_{MP}=-1$, deci panta mediatoarei este $m=1$; 3p: $Q\\left(\\frac{1}{2},\\frac{3}{2}\\right)$ și ecuația $y=x+1$",
+   "trap": "Using the slope of $MP$ instead of its negative reciprocal, or using the wrong midpoint."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$ cu $AB=5\\sqrt{2}$, $m(\\angle A)=45^\\circ$ și $m(\\angle C)=30^\\circ$. Determinați lungimea laturii $BC$.",
+   "kind": "answer",
+   "answer": "BC=10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "By the law of sines, $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$. So $BC=\\frac{AB\\sin A}{\\sin C}=\\frac{5\\sqrt{2}\\cdot\\frac{\\sqrt{2}}{2}}{\\frac{1}{2}}=\\frac{5\\cdot 1}{\\frac{1}{2}}=10$.",
+   "barem": "3p: $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$ with the values substituted; 2p: $BC=10$",
+   "trap": "Mixing up which side is opposite which angle in the law of sines."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(m)=\\begin{pmatrix} 1 & 2 & 4 \\\\ -1 & m & -1 \\\\ m & 1 & 3 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+2y+4z=5 \\\\ -x+my-z=-2 \\\\ mx+y+3z=4 \\end{cases}$, unde $m$ este număr real.",
+   "statement": "Arătați că $\\det\\left(M(0)\\right)=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=0$, $M(0)=\\begin{pmatrix} 1 & 2 & 4 \\\\ -1 & 0 & -1 \\\\ 0 & 1 & 3 \\end{pmatrix}$. Expand by the rule of Sarrus: $1\\cdot0\\cdot3+2\\cdot(-1)\\cdot0+4\\cdot(-1)\\cdot1-4\\cdot0\\cdot0-1\\cdot(-1)\\cdot1-2\\cdot(-1)\\cdot3=0+0-4-0+1+6=3$.",
+   "barem": "2p: $M(0)=\\begin{pmatrix} 1 & 2 & 4 \\\\ -1 & 0 & -1 \\\\ 0 & 1 & 3 \\end{pmatrix}$ and the determinant written out; 3p: $=0+(-4)+0-0-(-6)-(-1)=3$",
+   "trap": "Sign errors in the Sarrus expansion, especially with the negative entries in the second row."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $M(m)=\\begin{pmatrix} 1 & 2 & 4 \\\\ -1 & m & -1 \\\\ m & 1 & 3 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+2y+4z=5 \\\\ -x+my-z=-2 \\\\ mx+y+3z=4 \\end{cases}$, unde $m$ este număr real.",
+   "statement": "Determinați valorile reale ale lui $m$ pentru care sistemul are soluție unică.",
+   "kind": "answer",
+   "answer": "m\\in\\mathbb{R}\\setminus\\left\\{-\\frac{3}{4},1\\right\\}",
+   "accepted": [
+    "R\\{-3/4,1}",
+    "(-inf,-3/4)U(-3/4,1)U(1,inf)",
+    "R-{-3/4,1}"
+   ],
+   "solution": "The system has a unique solution iff $\\det M(m)\\neq 0$. Expanding, $\\det M(m)=-4m^2+m+3$. Its roots are $m=1$ and $m=-\\frac{3}{4}$. Hence the unique solution occurs for $m\\in\\mathbb{R}\\setminus\\left\\{-\\frac{3}{4},1\\right\\}$.",
+   "barem": "2p: $\\det M(m)=-4m^2+m+3$; 3p: $\\det M(m)=0\\Leftrightarrow m=-\\frac{3}{4}$ sau $m=1$, deci $m\\in\\mathbb{R}\\setminus\\left\\{-\\frac{3}{4},1\\right\\}$",
+   "trap": "Forgetting to exclude $m=-\\frac{3}{4}$ or stating $m=1$ as the only exclusion."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $M(m)=\\begin{pmatrix} 1 & 2 & 4 \\\\ -1 & m & -1 \\\\ m & 1 & 3 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+2y+4z=5 \\\\ -x+my-z=-2 \\\\ mx+y+3z=4 \\end{cases}$, unde $m$ este număr real.",
+   "statement": "Pentru $m=1$, determinați soluțiile $(x_0,y_0,z_0)$ ale sistemului pentru care $4y_0^2=\\left(x_0+z_0\\right)^2$.",
+   "kind": "answer",
+   "answer": "(x_0,y_0,z_0)\\in\\left\\{(5,2,-1),\\ \\left(-\\frac{1}{3},-\\frac{2}{3},\\frac{5}{3}\\right)\\right\\}",
+   "accepted": [
+    "(5,2,-1),(-1/3,-2/3,5/3)"
+   ],
+   "solution": "For $m=1$ the system is compatible indeterminate with general solution $(3-2\\alpha,1-\\alpha,\\alpha)$. Substituting into $4y_0^2=(x_0+z_0)^2$ gives $4(1-\\alpha)^2=(3-\\alpha)^2$, so $\\alpha=-1$ or $\\alpha=\\frac{5}{3}$. The solutions are $(5,2,-1)$ and $\\left(-\\frac{1}{3},-\\frac{2}{3},\\frac{5}{3}\\right)$.",
+   "barem": "3p: soluțiile sistemului sunt $(3-2\\alpha,1-\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{C}$; 2p: $4(1-\\alpha)^2=(3-\\alpha)^2$, $\\alpha=-1$ sau $\\alpha=\\frac{5}{3}$, deci soluțiile $(5,2,-1)$ sau $\\left(-\\frac{1}{3},-\\frac{2}{3},\\frac{5}{3}\\right)$",
+   "trap": "Dropping one of the two solutions, or forgetting to parametrize the general solution first."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă, cu element neutru, $x*y=\\frac{1}{3}xy-\\frac{1}{2}\\left(x+y\\right)+\\frac{9}{4}$.",
+   "statement": "Demonstrați că $x*y=\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)+\\frac{3}{2}$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand the right side: $\\frac{1}{3}\\left(xy-\\frac{3}{2}x-\\frac{3}{2}y+\\frac{9}{4}\\right)+\\frac{3}{2}=\\frac{1}{3}xy-\\frac{1}{2}x-\\frac{1}{2}y+\\frac{3}{4}+\\frac{3}{2}=\\frac{1}{3}xy-\\frac{1}{2}(x+y)+\\frac{9}{4}$, which equals $x*y$.",
+   "barem": "2p: $x*y=\\frac{1}{3}xy-\\frac{1}{2}x-\\frac{1}{2}y+\\frac{3}{4}+\\frac{6}{4}$; 3p: the factored form $\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)+\\frac{3}{2}$ for all real $x,y$",
+   "trap": "Arithmetic errors when expanding $\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)$, especially the constant $\\frac{9}{4}\\cdot\\frac{1}{3}=\\frac{3}{4}$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă, cu element neutru, $x*y=\\frac{1}{3}xy-\\frac{1}{2}\\left(x+y\\right)+\\frac{9}{4}$.",
+   "statement": "Determinați numerele reale $x$ pentru care $x*x*x=x$.",
+   "kind": "answer",
+   "answer": "x\\in\\left\\{-\\frac{3}{2},\\frac{3}{2},\\frac{9}{2}\\right\\}",
+   "accepted": [
+    "-3/2,3/2,9/2"
+   ],
+   "solution": "Using part a), $x*x=\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)^2+\\frac{3}{2}$ and $x*x*x=\\frac{1}{9}\\left(x-\\frac{3}{2}\\right)^3+\\frac{3}{2}$. Setting this equal to $x$ and letting $t=x-\\frac{3}{2}$ gives $\\frac{1}{9}t^3+\\frac{3}{2}=t+\\frac{3}{2}$, i.e. $t(t^2-9)=0$. So $t\\in\\{0,\\pm3\\}$, giving $x\\in\\left\\{\\frac{3}{2},-\\frac{3}{2},\\frac{9}{2}\\right\\}$.",
+   "barem": "2p: $x*x=\\frac{1}{3}\\left(x-\\frac{3}{2}\\right)^2+\\frac{3}{2}$, $x*x*x=\\frac{1}{9}\\left(x-\\frac{3}{2}\\right)^3+\\frac{3}{2}$; 3p: $x=-\\frac{3}{2}$ sau $x=\\frac{3}{2}$ sau $x=\\frac{9}{2}$",
+   "trap": "Losing one of the three roots, usually $x=\\frac{3}{2}$, when solving the cubic."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă, cu element neutru, $x*y=\\frac{1}{3}xy-\\frac{1}{2}\\left(x+y\\right)+\\frac{9}{4}$.",
+   "statement": "Demonstrați că nu există niciun număr natural $n$ al cărui simetric în raport cu legea de compoziție „$*$” să fie număr natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The neutral element is $e=\\frac{9}{2}$ (since $x*\\frac{9}{2}=x$). If $n'$ is the symmetric of $n$, then $n*n'=\\frac{9}{2}$, which gives $4nn'-6n-6n'=27$. The left side $4nn'-6n-6n'$ is even, while $27$ is odd, so no natural $n'$ exists.",
+   "barem": "2p: $e=\\frac{9}{2}$; 3p: $n*n'=n'*n=\\frac{9}{2}\\Leftrightarrow 4nn'-6n-6n'=27$, and the left side is even, so no natural symmetric exists",
+   "trap": "Forgetting to show that the symmetric must be natural, or not justifying parity of $4nn'-6n-6n'$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\ln\\left(x^2+x+1\\right)$.",
+   "statement": "Arătați că $f'(x)=\\frac{x(x-1)}{x^2+x+1}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=1-\\frac{2x+1}{x^2+x+1}=\\frac{x^2+x+1-2x-1}{x^2+x+1}=\\frac{x^2-x}{x^2+x+1}=\\frac{x(x-1)}{x^2+x+1}$, for all real $x$ since $x^2+x+1>0$.",
+   "barem": "3p: $f'(x)=1-\\frac{2x+1}{x^2+x+1}$; 2p: $=\\frac{x^2-x}{x^2+x+1}=\\frac{x(x-1)}{x^2+x+1}$, $x\\in\\mathbb{R}$",
+   "trap": "Sign error in $-\\frac{2x+1}{x^2+x+1}$ when combining with 1."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\ln\\left(x^2+x+1\\right)$.",
+   "statement": "Determinați abscisele punctelor situate pe graficul funcției $f$ în care tangenta la graficul funcției $f$ este paralelă cu dreapta de ecuație $y=-\\frac{1}{7}x+2$.",
+   "kind": "answer",
+   "answer": "x\\in\\left\\{\\frac{1}{4},\\frac{1}{2}\\right\\}",
+   "accepted": [
+    "1/4,1/2"
+   ],
+   "solution": "Parallel tangent means $f'(a)=-\\frac{1}{7}$. So $\\frac{a(a-1)}{a^2+a+1}=-\\frac{1}{7}$, which gives $7a^2-7a=-a^2-a-1$, i.e. $8a^2-6a+1=0$. Roots: $a=\\frac{1}{4}$ and $a=\\frac{1}{2}$.",
+   "barem": "2p: $f'(a)=-\\frac{1}{7}$, $\\frac{a(a-1)}{a^2+a+1}=-\\frac{1}{7}$; 3p: $8a^2-6a+1=0$, $a=\\frac{1}{4}$ sau $a=\\frac{1}{2}$",
+   "trap": "Equating the slope with $\\frac{1}{7}$ instead of $-\\frac{1}{7}$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-\\ln\\left(x^2+x+1\\right)$.",
+   "statement": "Demonstrați că pentru fiecare număr natural nenul $n$, ecuația $f(x)+n=0$ are soluție unică.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f$ is continuous, $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $f(0)=0$, $f(1)=1-\\ln 3\\in(-1,0)$. On $(0,1)$ $f$ is strictly decreasing and on $(1,\\infty)$ strictly increasing, with $f\\ge f(1)>-1\\ge -n$ on $[0,\\infty)$, so $f(x)+n=0$ has no solution in $[0,\\infty)$. On $(-\\infty,0)$ $f$ is strictly increasing from $-\\infty$ to $0$, so exactly one solution exists there.",
+   "barem": "3p: $f$ continuous, $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $f(0)=0$, $f(1)=1-\\ln 3\\in(-1,0)$ and monotonicity on $(0,1)$ and $(1,\\infty)$, no solutions in $[0,\\infty)$; 1p: strictly increasing on $(-\\infty,0)$; 1p: unique solution in $(-\\infty,0)$",
+   "trap": "Checking only the monotonicity on $(-\\infty,0)$ and forgetting to show there is no solution in $[0,\\infty)$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{e^x}$.",
+   "statement": "Arătați că $\\int_0^2 e^x f(x)\\,dx=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$e^x f(x)=e^x\\cdot\\frac{x}{e^x}=x$, so $\\int_0^2 e^x f(x)\\,dx=\\int_0^2 x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^2=2-0=2$.",
+   "barem": "3p: $\\int_0^2 e^x\\cdot\\frac{x}{e^x}\\,dx=\\int_0^2 x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^2$; 2p: $=2-0=2$",
+   "trap": "Not simplifying $e^x\\cdot\\frac{x}{e^x}$ before integrating."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{e^x}$.",
+   "statement": "Demonstrați că suprafața plană delimitată de graficul funcției $f$, axa $Ox$ și dreptele de ecuații $x=-1$ și $x=1$ are aria egală cu $2-\\frac{2}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The sign of $f$ changes at $x=0$: $f\\le 0$ on $[-1,0]$ and $f\\ge 0$ on $[0,1]$. So $\\mathcal{A}=\\int_{-1}^{0}(-xe^{-x})\\,dx+\\int_0^1 xe^{-x}\\,dx$. A primitive of $xe^{-x}$ is $-(x+1)e^{-x}$. So the first integral equals $\\left[(x+1)e^{-x}\\right]_{-1}^{0}=1$ and the second equals $\\left[-(x+1)e^{-x}\\right]_0^1=1-\\frac{2}{e}$. Total: $\\mathcal{A}=2-\\frac{2}{e}$.",
+   "barem": "3p: $\\mathcal{A}=\\int_{-1}^{0}(-xe^{-x})\\,dx+\\int_0^1 xe^{-x}\\,dx$ with primitive $-(x+1)e^{-x}$ evaluated at the bounds; 2p: $=1-\\frac{2}{e}+1=2-\\frac{2}{e}$",
+   "trap": "Forgetting the absolute value on $[-1,0]$ where $f\\le 0$, which gives a wrong sign on that part."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{e^x}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$, se consideră $I_n=\\int_0^1 x^n f(x)\\,dx$. Demonstrați că $\\lim_{n\\to+\\infty}(n+2)I_n=\\frac{1}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $(n+2)I_n=\\int_0^1 (x^{n+2})'e^{-x}\\,dx=\\left.x^{n+2}e^{-x}\\right|_0^1+\\int_0^1 x^{n+2}e^{-x}\\,dx=\\frac{1}{e}+\\int_0^1 x^{n+2}e^{-x}\\,dx$. Since $0\\le e^{-x}\\le 1$ on $[0,1]$, $0\\le\\int_0^1 x^{n+2}e^{-x}\\,dx\\le\\int_0^1 x^{n+2}\\,dx=\\frac{1}{n+3}\\to 0$. Hence $\\lim_{n\\to+\\infty}(n+2)I_n=\\frac{1}{e}$.",
+   "barem": "2p: $(n+2)I_n=\\frac{1}{e}+\\int_0^1 x^{n+2}e^{-x}\\,dx$; 1p: $0\\le\\int_0^1 x^{n+2}e^{-x}\\,dx\\le\\int_0^1 x^{n+2}\\,dx$; 2p: $\\lim_{n\\to+\\infty}\\int_0^1 x^{n+2}\\,dx=0$, so $\\lim_{n\\to+\\infty}(n+2)I_n=\\frac{1}{e}$",
+   "trap": "Integrating by parts with the wrong primitive of $e^{-x}$, or bounding $e^{-x}$ incorrectly."
+  }
+ }
+}

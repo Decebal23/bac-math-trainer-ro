@@ -1,0 +1,239 @@
+{
+ "paper": "2016 Simulation XII",
+ "no_barem": false,
+ "notes": "Subject I.2 barem result m=-4 or m=4 (verified: minimum 1-m^2/4=-3). Subject I.4 uses 90 two-digit numbers; favorable 12, p=2/15 as in barem. No inconsistencies found.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Determinați numerele reale $a$ și $b$, știind că $(a+b)(i+1)=(a-b+1)(i-1)$, unde $i^2=-1$.",
+   "kind": "answer",
+   "answer": "a=-\\frac{1}{2},\\ b=\\frac{1}{2}",
+   "accepted": [
+    "-1/2,1/2",
+    "-0.5,0.5"
+   ],
+   "solution": "Expand both sides: $(a+b)(i+1)=(a+b)+(a+b)i$ and $(a-b+1)(i-1)=-(a-b+1)+(a-b+1)i$. Moving everything to one side gives $(2a+1)+(2b-1)i=0$. Since $a,b$ are real, $2a+1=0$ and $2b-1=0$, giving $a=-\\frac{1}{2}$, $b=\\frac{1}{2}$.",
+   "barem": "3p: $(2a+1)+(2b-1)i=0$; 2p: $a=-\\frac{1}{2}$, $b=\\frac{1}{2}$",
+   "trap": "Sign error when moving $(a-b+1)$ to the left side, which changes the real part to $2a+1$ incorrectly."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați numerele reale $m$, pentru care funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-mx+1$ are valoarea minimă egală cu $-3$.",
+   "kind": "answer",
+   "answer": "m=-4,\\ m=4",
+   "accepted": [
+    "-4,4"
+   ],
+   "solution": "The minimum of $f$ is $f\\left(\\frac{m}{2}\\right)=1-\\frac{m^2}{4}$ because the leading coefficient is positive. Setting $1-\\frac{m^2}{4}=-3$ gives $m^2=16$, so $m=\\pm 4$.",
+   "barem": "2p: $\\Delta=m^2-4$ and minimum $-\\frac{\\Delta}{4}$; 3p: $\\frac{m^2-4}{4}=-3 \\Leftrightarrow m^2=16 \\Leftrightarrow m=-4$ or $m=4$",
+   "trap": "Using $\\frac{\\Delta}{4}$ with the wrong sign for the minimum, which gives $m^2=-8$ and no solution."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3 x=\\log_x 3$.",
+   "kind": "answer",
+   "answer": "x=\\frac{1}{3},\\ x=3",
+   "accepted": [
+    "1/3,3"
+   ],
+   "solution": "Let $t=\\log_3 x$. Since $\\log_x 3=\\frac{1}{\\log_3 x}$ (for $x\\neq 1$, $x>0$), the equation becomes $t=\\frac{1}{t}$, so $t^2=1$ and $t=\\pm 1$. Then $x=3$ or $x=\\frac{1}{3}$, and both satisfy the equation.",
+   "barem": "3p: $\\log_3 x=\\frac{1}{\\log_3 x} \\Rightarrow (\\log_3 x+1)(\\log_3 x-1)=0$; 2p: $x=\\frac{1}{3}$ or $x=3$",
+   "trap": "Forgetting the condition $x\\neq 1$ and $x>0$ for the base, or losing the negative root $\\log_3 x=-1$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă ambele cifre pătrate perfecte.",
+   "kind": "answer",
+   "answer": "p=\\frac{2}{15}",
+   "accepted": [
+    "2/15"
+   ],
+   "solution": "There are $90$ two-digit natural numbers. The perfect square digits are $0,1,4,9$: the tens digit has 3 choices (1, 4, 9) and the units digit has 4 choices (0, 1, 4, 9), giving $3\\cdot 4=12$ favorable cases. So $p=\\frac{12}{90}=\\frac{2}{15}$.",
+   "barem": "1p: there are $90$ possible cases; 2p: $3\\cdot 4=12$ favorable cases; 2p: $p=\\frac{12}{90}=\\frac{2}{15}$",
+   "trap": "Counting 0 as a non-admissible tens digit (it is not a two-digit number) or forgetting that 0 is a perfect square digit for the units place."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,a)$, $B(0,-3)$ și $C(1,1)$, unde $a$ este număr real. Determinați numărul real $a$, știind că $AB+BC=AC$.",
+   "kind": "answer",
+   "answer": "a=-7",
+   "accepted": [
+    "-7"
+   ],
+   "solution": "$AB+BC=AC$ means $B$ lies on segment $AC$, so $A$, $B$, $C$ are collinear and $m_{AB}=m_{BC}$. Here $m_{BC}=\\frac{1+3}{1-0}=4$ and $m_{AB}=\\frac{-3-a}{0+1}=-3-a$. So $-3-a=4$, giving $a=-7$.",
+   "barem": "2p: $A$, $B$, $C$ collinear so $m_{AB}=m_{BC}$; 3p: $\\frac{-3-a}{1}=\\frac{1+3}{1}\\Leftrightarrow a=-7$",
+   "trap": "Using the distance formula incorrectly; the condition only expresses collinearity with $B$ between $A$ and $C$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați $a\\in(0,\\pi)$, știind că $\\left(\\sin\\frac{\\pi}{7}-\\cos a\\right)^2+\\left(\\cos\\frac{\\pi}{7}-\\sin a\\right)^2=2$.",
+   "kind": "answer",
+   "answer": "a=\\frac{6\\pi}{7}",
+   "accepted": [
+    "6pi/7"
+   ],
+   "solution": "Expand: $\\sin^2\\frac{\\pi}{7}+\\cos^2 a-2\\sin\\frac{\\pi}{7}\\cos a+\\cos^2\\frac{\\pi}{7}+\\sin^2 a-2\\cos\\frac{\\pi}{7}\\sin a=2$. Using $\\sin^2+\\cos^2=1$ gives $2-2\\sin\\left(\\frac{\\pi}{7}+a\\right)=2$, so $\\sin\\left(\\frac{\\pi}{7}+a\\right)=0$. With $a\\in(0,\\pi)$, $\\frac{\\pi}{7}+a\\in\\left(\\frac{\\pi}{7},\\frac{8\\pi}{7}\\right)$, so $\\frac{\\pi}{7}+a=\\pi$ and $a=\\frac{6\\pi}{7}$.",
+   "barem": "3p: expansion to $2-2\\sin\\left(\\frac{\\pi}{7}+a\\right)=2$; 2p: $\\sin\\left(\\frac{\\pi}{7}+a\\right)=0$ with $a\\in(0,\\pi)$, so $a=\\frac{6\\pi}{7}$",
+   "trap": "Forgetting that $\\frac{\\pi}{7}+a\\in\\left(\\frac{\\pi}{7},\\frac{8\\pi}{7}\\right)$, so only $\\pi$ is valid and not $0$ or $2\\pi$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(m)=\\begin{pmatrix} 2 & 1 & m \\\\ m & m & 1 \\\\ 1 & m & 1 \\end{pmatrix}$, unde $m$ este număr real.",
+   "statement": "Calculați $\\det\\left(A(1)\\right)$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$A(1)=\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}$ has two equal rows (rows 2 and 3 are equal), so $\\det A(1)=0$.",
+   "barem": "3p: $A(1)$ with rows $(1,1,1)$ repeated, so the determinant has two equal rows; 2p: $\\det A(1)=0$",
+   "trap": "Computing the determinant of the wrong matrix, e.g. taking $m=0$ or misplacing the entries of $A(1)$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(m)=\\begin{pmatrix} 2 & 1 & m \\\\ m & m & 1 \\\\ 1 & m & 1 \\end{pmatrix}$, unde $m$ este număr real.",
+   "statement": "Determinați valorile reale ale lui $m$, pentru care matricea $A(m)$ este inversabilă.",
+   "kind": "answer",
+   "answer": "m\\in\\mathbb{R}\\setminus\\{-1,1\\}",
+   "accepted": [
+    "(-inf,-1)U(-1,1)U(1,inf)",
+    "R-{-1,1}",
+    "R\\{-1,1}"
+   ],
+   "solution": "Compute $\\det A(m)=(m+1)(m-1)^2$ (e.g. by adding column 3 to column 2 and then expanding). Since $A(m)$ is invertible iff $\\det A(m)\\neq 0$, we need $m\\neq -1$ and $m\\neq 1$.",
+   "barem": "2p: $\\det A(m)=(m+1)(m-1)^2$; 3p: $\\det A(m)\\neq 0 \\Leftrightarrow m\\in\\mathbb{R}\\setminus\\{-1,1\\}$",
+   "trap": "Mishandling the double root $m=1$ and reporting only $m\\neq -1$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(m)=\\begin{pmatrix} 2 & 1 & m \\\\ m & m & 1 \\\\ 1 & m & 1 \\end{pmatrix}$, unde $m$ este număr real.",
+   "statement": "Rezolvați ecuația matriceală $X\\cdot A(0)=\\begin{pmatrix} 2 & 1 & 0 \\\\ -1 & 3 & 2 \\end{pmatrix}$, unde $X\\in\\mathcal{M}_{2,3}(\\mathbb{R})$.",
+   "kind": "answer",
+   "answer": "X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 3 & 9 & -7 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 2 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 1 & 0 & 1 \\end{pmatrix}$ has $\\det A(0)=1\\neq 0$, and $A(0)^{-1}=\\begin{pmatrix} 0 & -1 & 1 \\\\ 1 & 2 & -2 \\\\ 0 & 1 & 0 \\end{pmatrix}$. Then $X=\\begin{pmatrix} 2 & 1 & 0 \\\\ -1 & 3 & 2 \\end{pmatrix}A(0)^{-1}=\\begin{pmatrix} 1 & 0 & 0 \\\\ 3 & 9 & -7 \\end{pmatrix}$.",
+   "barem": "3p: $\\det A(0)=1\\neq 0$ and $A(0)^{-1}=\\begin{pmatrix} 0 & -1 & 1 \\\\ 1 & 2 & -2 \\\\ 0 & 1 & 0 \\end{pmatrix}$; 2p: $X=\\begin{pmatrix} 1 & 0 & 0 \\\\ 3 & 9 & -7 \\end{pmatrix}$",
+   "trap": "Multiplying on the wrong side ($A(0)^{-1}\\cdot$ instead of $\\cdot A(0)^{-1}$), which is not defined for a $2\\times 3$ matrix $X$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=xy-4x-4y+20$.",
+   "statement": "Arătați că $x*y=(x-4)(y-4)+4$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $(x-4)(y-4)+4=xy-4x-4y+16+4=xy-4x-4y+20=x*y$.",
+   "barem": "2p: $x*y=xy-4x-4y+16+4$; 3p: $=x(y-4)-4(y-4)+4=(x-4)(y-4)+4$",
+   "trap": "Dropping the constant $+16$ when completing the product $(x-4)(y-4)$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=xy-4x-4y+20$.",
+   "statement": "Calculați $1*2*3*\\ldots*2016$.",
+   "kind": "answer",
+   "answer": "4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "Since $x*4=4*y=4$ for all $x,y$ (from $x*4=(x-4)\\cdot 0+4=4$), the element $4$ is absorbing. The product contains the factor $(1*2*3*4)$, which equals $4$, and therefore the whole product equals $4$.",
+   "barem": "2p: $x*4=4$ for all real $x$; 3p: $1*2*3*\\ldots*2016=\\left((1*2*3)*4\\right)*(5*\\ldots*2016)=4$",
+   "trap": "Trying to compute the product term by term instead of spotting the absorbing element $4$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=xy-4x-4y+20$.",
+   "statement": "Determinați numerele naturale $a$, $b$ și $c$, știind că $a<b<c$ și $a*b*c=66$.",
+   "kind": "answer",
+   "answer": "(a,b,c)=(2,3,35)\\ \\text{sau}\\ (a,b,c)=(5,6,35)",
+   "accepted": [
+    "(2,3,35),(5,6,35)",
+    "(5,6,35),(2,3,35)"
+   ],
+   "solution": "By part a), $a*b*c=(a-4)(b-4)(c-4)+4$, so $(a-4)(b-4)(c-4)=62=2\\cdot 31$. With $a<b<c$ natural, the integers $a-4,b-4,c-4$ are distinct and at least $-4$. The factorizations with product $62$ are $\\{-2,-1,31\\}$ and $\\{1,2,31\\}$, giving $(a,b,c)=(2,3,35)$ and $(5,6,35)$.",
+   "barem": "1p: $(a-4)(b-4)(c-4)=62$; 2p: $a=2,\\ b=3,\\ c=35$; 2p: $a=5,\\ b=6,\\ c=35$",
+   "trap": "Missing the solution with negative factors $\\{-2,-1,31\\}$, or forgetting that $a-4$ can be negative."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1,0\\}\\to\\mathbb{R}$, $f(x)=\\frac{1}{x(x+1)}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{1}{x(x+1)}=0$, so the horizontal asymptote towards $+\\infty$ is $y=0$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=0$; 2p: asymptote $y=0$",
+   "trap": "Confusing the horizontal asymptote with a vertical one at $x=-1$ or $x=0$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1,0\\}\\to\\mathbb{R}$, $f(x)=\\frac{1}{x(x+1)}$.",
+   "statement": "Determinați coordonatele punctului situat pe graficul funcției $f$, în care tangenta la graficul funcției $f$ este paralelă cu axa absciselor.",
+   "kind": "answer",
+   "answer": "\\left(-\\frac{1}{2},-4\\right)",
+   "accepted": [
+    "(-1/2,-4)"
+   ],
+   "solution": "$f'(x)=-\\frac{2x+1}{x^2(x+1)^2}$. Tangent parallel to the $x$-axis means $f'(x)=0$, so $2x+1=0$, $x=-\\frac{1}{2}$. Then $f\\left(-\\frac{1}{2}\\right)=\\frac{1}{-\\frac{1}{2}\\cdot\\frac{1}{2}}=-4$.",
+   "barem": "3p: $f'(x)=-\\frac{2x+1}{x^2(x+1)^2}=0$; 2p: $x=-\\frac{1}{2}$ and $y=-4$",
+   "trap": "Giving only the $x$-coordinate, or computing $f\\left(-\\frac{1}{2}\\right)$ with the wrong sign."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1,0\\}\\to\\mathbb{R}$, $f(x)=\\frac{1}{x(x+1)}$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}\\left(f(1)+f(2)+\\ldots+f(n)\\right)^n$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{e}",
+   "accepted": [
+    "1/e",
+    "e^-1"
+   ],
+   "solution": "$f(k)=\\frac{1}{k}-\\frac{1}{k+1}$, so the sum telescopes: $f(1)+\\ldots+f(n)=1-\\frac{1}{n+1}$. Then $\\lim_{n\\to\\infty}\\left(1-\\frac{1}{n+1}\\right)^n=e^{-1}=\\frac{1}{e}$.",
+   "barem": "3p: $\\lim_{n\\to+\\infty}\\left(1-\\frac{1}{n+1}\\right)^n$ after telescoping; 2p: $\\frac{1}{e}$",
+   "trap": "Telescoping the sum incorrectly, e.g. giving $1-\\frac{1}{n}$, which changes the limit."
+  },
+  "III.2a": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\ln x}{x}$.",
+   "statement": "Calculați $\\int_2^4\\frac{1}{\\ln x}f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\ln 2",
+   "accepted": [
+    "ln(2)",
+    "ln2"
+   ],
+   "solution": "$\\frac{1}{\\ln x}\\cdot f(x)=\\frac{1}{\\ln x}\\cdot\\frac{\\ln x}{x}=\\frac{1}{x}$ on $[2,4]$ (where $\\ln x\\neq 0$). So the integral is $\\int_2^4\\frac{dx}{x}=\\ln 4-\\ln 2=\\ln 2$.",
+   "barem": "3p: $\\int_2^4\\frac{1}{x}\\,dx=\\ln x\\Big|_2^4$; 2p: $\\ln 2$",
+   "trap": "Forgetting that $\\ln x\\neq 0$ on $[2,4]$ so the cancellation is valid, or misapplying $\\ln 4=2\\ln 2$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\ln x}{x}$.",
+   "statement": "Arătați că $\\int_1^e\\frac{f(x)}{x}\\,dx=1-\\frac{2}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\int_1^e\\frac{f(x)}{x}dx=\\int_1^e\\frac{\\ln x}{x^2}dx$. Integrate by parts with $u=\\ln x$, $dv=\\frac{dx}{x^2}$, $v=-\\frac{1}{x}$: $\\left[-\\frac{\\ln x}{x}\\right]_1^e+\\int_1^e\\frac{dx}{x^2}=-\\frac{1}{e}+\\left[-\\frac{1}{x}\\right]_1^e=-\\frac{1}{e}+\\left(1-\\frac{1}{e}\\right)=1-\\frac{2}{e}$.",
+   "barem": "3p: integration by parts $\\left[-\\frac{\\ln x}{x}\\right]_1^e+\\int_1^e\\frac{1}{x^2}dx$; 2p: $-\\frac{1}{e}+1-\\frac{1}{e}=1-\\frac{2}{e}$",
+   "trap": "Wrong sign in the primitive of $\\frac{1}{x^2}$ or forgetting the term $-\\frac{1}{e}$ from $\\left[-\\frac{\\ln x}{x}\\right]_1^e$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\ln x}{x}$.",
+   "statement": "Demonstrați că $\\lim_{n\\to+\\infty}\\int_1^e\\frac{f(x)}{x^n}\\,dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[1,e]$, $0\\leq\\ln x\\leq 1$, so $0\\leq\\frac{\\ln x}{x^{n+1}}\\leq\\frac{1}{x^{n+1}}$ for every natural $n$. Integrating, $0\\leq\\int_1^e\\frac{f(x)}{x^n}dx\\leq\\int_1^e\\frac{dx}{x^{n+1}}=\\frac{1}{n}\\left(1-\\frac{1}{e^n}\\right)$. Since $\\frac{1}{n}\\left(1-\\frac{1}{e^n}\\right)\\to 0$, the squeeze theorem gives the limit $0$.",
+   "barem": "2p: $0\\leq\\frac{\\ln x}{x^{n+1}}\\leq\\frac{1}{x^{n+1}}$ on $[1,e]$; 3p: $\\int_1^e\\frac{dx}{x^{n+1}}=\\frac{1}{n}\\left(1-\\frac{1}{e^n}\\right)\\to 0$, so the limit is $0$",
+   "trap": "Using the bound $\\ln x\\leq x$ or forgetting that $\\ln x\\geq 0$ on $[1,e]$ is needed for the lower bound."
+  }
+ }
+}

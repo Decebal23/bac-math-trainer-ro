@@ -1,0 +1,95 @@
+{
+ "paper": "2015 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Rația progresiei este $r=a_2-a_1=3$, deci $a_3=a_2+r=5+3=8$.",
+   "trap_ro": "Folosirea lui a_3=a_1+r în loc de a_2+r, ceea ce dă 5.",
+   "barem_ro": "3p: r=5-2=3; 2p: a_3=5+3=8"
+  },
+  "I.2": {
+   "solution_ro": "$A(3,5)\\in G_f$ înseamnă $f(3)=5$, deci $a-3=5$ și $a=8$.",
+   "trap_ro": "Substituirea punctului cu coordonatele inversate, adică f(5)=3.",
+   "barem_ro": "3p: f(3)=5 dacă și numai dacă a-3=5; 2p: a=8"
+  },
+  "I.3": {
+   "solution_ro": "Scriind $8=2^3$: $2^{3(4-x)}=2^{2x+2}$, deci $12-3x=2x+2$, de unde $5x=10$ și $x=2$.",
+   "trap_ro": "Necunoașterea scrierii lui 8 ca 2^3 înainte de compararea exponenților.",
+   "barem_ro": "3p: 2^{3(4-x)}=2^{2x+2} dacă și numai dacă 12-3x=2x+2; 2p: x=2"
+  },
+  "I.4": {
+   "solution_ro": "Există 90 de numere naturale de două cifre. Cele cu produsul cifrelor egal cu 0 sunt $10,20,\\ldots,90$: 9 numere. Deci $p=\\frac{9}{90}=\\frac{1}{10}$.",
+   "trap_ro": "Uitarea că 10,20,...,90 au toate o cifră zero, și numărarea greșită a acestora (9 sau 10).",
+   "barem_ro": "1p: 90 de cazuri posibile; 2p: 9 cazuri favorabile (10,20,...,90); 2p: p=1/10"
+  },
+  "I.5": {
+   "solution_ro": "Folosind $y-y_M=m(x-x_M)$ cu $m=2$ și $M(1,1)$: $y-1=2(x-1)$, deci $y=2x-1$.",
+   "trap_ro": "Greșeală de semn la dezvoltarea lui 2(x-1), care dă y=2x+1.",
+   "barem_ro": "2p: y-y_M=2(x-x_M); 3p: y=2x-1"
+  },
+  "I.6": {
+   "solution_ro": "$13^2=5^2+12^2$, deci, prin reciproca teoremei lui Pitagora, triunghiul este dreptunghic în $A$. Atunci $\\sin C=\\frac{AB}{BC}=\\frac{5}{13}$.",
+   "trap_ro": "Folosirea sinusului unui alt unghi sau nejustificarea unghiului drept.",
+   "barem_ro": "2p: 13^2=5^2+12^2, unghi drept în A; 3p: sin C=AB/BC=5/13"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 0 & 0 & 2 \\\\ 0 & 1 & 0 \\\\ -1 & 0 & 3 \\end{pmatrix}$. Dezvoltând după primul rând, $\\det=2\\cdot\\begin{vmatrix} 0 & 1 \\\\ -1 & 0\\end{vmatrix}=2\\cdot 1=2$.",
+   "trap_ro": "Greșeală de semn la cofactorul elementului 2 din poziția (1,3).",
+   "barem_ro": "2p: A(1) și dezvoltarea determinantului; 3p: det A(1)=0+0+0-(-2)-0-0=2"
+  },
+  "II.1b": {
+   "solution_ro": "Înmulțind matricele element cu element: elementul (1,1) este $(1-x)(1-y)-2xy=1-(xy+x+y)$, elementul (1,3) este $(1-x)2y+2x(1+2y)=2(xy+x+y)$, elementul (3,1) este $-x(1-y)-y(1+2x)=-(xy+x+y)$, elementul (3,3) este $-2xy+(1+2x)(1+2y)=1+2(xy+x+y)$, iar elementul (2,2) este 1. Acestea corespund lui $A(xy+x+y)$.",
+   "trap_ro": "Eroare la elementul (1,3) sau (3,3) al produsului, de obicei din termenii 2y.",
+   "barem_ro": "3p: produsul A(x)A(y) calculat element cu element; 2p: egal cu A(xy+x+y)"
+  },
+  "II.1c": {
+   "solution_ro": "Din II.1b, $A(x)A(x)A(x)=A\\left((x+1)^3-1\\right)$, deci $(x+1)^3-1=7$, adică $(x+1)^3=8$, ceea ce dă $x=1$ ca unică soluție reală.",
+   "trap_ro": "Folosirea greșită a lui A(x)A(x)=A(x^2+2x) pentru produsul de trei matrice.",
+   "barem_ro": "3p: A(x)A(x)A(x)=A((x+1)^3-1); 2p: (x+1)^3-1=7 dă x=1"
+  },
+  "II.2a": {
+   "solution_ro": "$f(0)=0^3+2\\cdot0^2+0+m=m$.",
+   "trap_ro": "Confundarea termenului liber cu coeficientul lui X.",
+   "barem_ro": "3p: f(0)=0^3+2*0^2+0+m; 2p: =m"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $m=1$, relațiile lui Viète dau $x_1+x_2+x_3=-2$, $x_1x_2+x_1x_3+x_2x_3=1$ și $x_1x_2x_3=-1$. Atunci $x_1^3+x_2^3+x_3^3=S^3-3SP_2+3P_3$, care este egal cu $-5=5x_1x_2x_3$.",
+   "trap_ro": "Greșeli de semn la relațiile lui Viète, mai ales pentru produsul x_1x_2x_3 = -m.",
+   "barem_ro": "3p: relațiile lui Viète pentru m=1; 2p: suma cuburilor calculată ca -5 = 5x_1x_2x_3"
+  },
+  "II.2c": {
+   "solution_ro": "Dacă $x_1\\in\\mathbb{Z}$ este rădăcină, atunci $f(x_1)=0$ dă $m=-x_1(x_1+1)^2$. Deoarece $m$ este prim, $(x_1+1)^2$ trebuie să dividă un număr prim, deci $(x_1+1)^2=1$, adică $x_1=0$ (ceea ce dă $m=0$, care nu este prim) sau $x_1=-2$ (ceea ce dă $m=2$).",
+   "trap_ro": "Uitarea că x_1=0 dă m=0, care nu este prim, sau omiterea rădăcinii x_1=-2.",
+   "barem_ro": "2p: rădăcina întreagă dă m=-x_1(x_1+1)^2; 3p: m prim dă x_1=-2 (x_1=0 respins), deci m=2"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=1-\\frac{2x}{2\\sqrt{x^2+1}}=1-\\frac{x}{\\sqrt{x^2+1}}$, conform regulii de derivare a funcției compuse.",
+   "trap_ro": "Uitarea factorului 2 din derivata lui x^2+1.",
+   "barem_ro": "3p: regula lanțului pentru termenul cu radical; 2p: f'(x)=1-x/sqrt(x^2+1)"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x^2-(x^2+1)}{x+\\sqrt{x^2+1}}=\\lim_{x\\to+\\infty}\\frac{-1}{x+\\sqrt{x^2+1}}=0$. Deci $y=0$ este asimptota orizontală.",
+   "trap_ro": "Eliminarea semnului la raționalizare, care schimbă semnul limitei, dar nu valoarea 0.",
+   "barem_ro": "3p: limita calculată prin conjugată = 0; 2p: asimptota y=0"
+  },
+  "III.1c": {
+   "solution_ro": "$f''(x)=-\\frac{1}{(x^2+1)\\sqrt{x^2+1}}<0$ pentru orice $x$ real, deci $f'$ este strict descrescătoare pe $\\mathbb{R}$.",
+   "trap_ro": "Derivarea lui f' cu o greșeală de semn la regula câtului.",
+   "barem_ro": "3p: f''(x)=-1/((x^2+1)sqrt(x^2+1)); 2p: f''<0 pe R, deci f' este descrescătoare"
+  },
+  "III.2a": {
+   "solution_ro": "$\\int_1^e\\frac{1}{x}\\,dx=\\left.\\ln x\\right|_1^e=\\ln e-\\ln 1=1$.",
+   "trap_ro": "Folosirea primitivei lui 1/x ca fiind x^{-2} sau evaluarea în capătul greșit.",
+   "barem_ro": "3p: primitiva ln x evaluată; 2p: ln e - ln 1 = 1"
+  },
+  "III.2b": {
+   "solution_ro": "Pe $[1,e]$, $\\ln x\\ge 0$, deci $\\mathcal{A}=\\int_1^e\\ln x\\,dx=\\left.x\\ln x-x\\right|_1^e=(e-e)-(0-1)=1$.",
+   "trap_ro": "Uitarea valorii absolute sau a termenului -x la integrarea prin părți.",
+   "barem_ro": "3p: A=int_1^e |ln x| dx = [x ln x]_1^e - int_1^e dx; 2p: = e-e+1=1"
+  },
+  "III.2c": {
+   "solution_ro": "$\\int_1^e\\frac{(\\ln x)^n}{x}\\,dx=\\left.\\frac{(\\ln x)^{n+1}}{n+1}\\right|_1^e=\\frac{1}{n+1}$. Egalând $\\frac{1}{n+1}=\\frac{1}{2015}$ rezultă $n=2014$.",
+   "trap_ro": "Folosirea exponentului n în loc de n+1 în primitivă.",
+   "barem_ro": "3p: integrala este egală cu 1/(n+1); 2p: 1/(n+1)=1/2015 dă n=2014"
+  }
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "paper": "2018 Model",
+ "no_barem": false,
+ "notes": "Subject (1 page) and barem (2 pages) read in full. Paper is labelled Model (no variant number). Item III.1b asks for the oblique asymptote as $y=-x+\\frac{\\pi}{2}$, as in the barem.",
+ "items": {
+  "I.1": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Arătați că numărul $n=\\log_3(\\sqrt{7}-2)+\\log_3(\\sqrt{7}+2)$ este natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Use $\\log_3 a+\\log_3 b=\\log_3(ab)$: $n=\\log_3\\left((\\sqrt{7}-2)(\\sqrt{7}+2)\\right)=\\log_3(7-4)=\\log_3 3=1\\in\\mathbb{N}$.",
+   "barem": "3p: $n=\\log_3(7-4)$; 2p: $\\log_3 3=1\\in\\mathbb{N}$",
+   "trap": "Expanding the product incorrectly, for example as $(\\sqrt{7}+2)^2$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați coordonatele punctului de intersecție a graficelor funcțiilor $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x-1$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x^2+6x+3$.",
+   "kind": "answer",
+   "answer": "(-2,-5)",
+   "accepted": [
+    "(-2,-5)",
+    "-2,-5"
+   ],
+   "solution": "At an intersection point $f(x)=g(x)$: $2x-1=x^2+6x+3$, i.e. $x^2+4x+4=0=(x+2)^2$. So $x=-2$ (double root), and $y=f(-2)=-5$.",
+   "barem": "2p: $x^2+4x+4=0$; 3p: $x=-2$ and $y=f(-2)=-5$",
+   "trap": "Treating the double root as two distinct intersection points."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $(x+2)^3=(2-x)^3$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0",
+    "x=0"
+   ],
+   "solution": "Since $t\\mapsto t^3$ is injective on $\\mathbb{R}$, $(x+2)^3=(2-x)^3$ gives $x+2=2-x$, so $2x=0$ and $x=0$.",
+   "barem": "3p: $x+2=2-x$; 2p: $x=0$",
+   "trap": "Expanding both cubes unnecessarily and making an arithmetic error."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați câte numere naturale de două cifre distincte se pot forma cu elemente ale mulțimii $\\{0,2,4,6,8\\}$.",
+   "kind": "answer",
+   "answer": "16",
+   "accepted": [
+    "16"
+   ],
+   "solution": "The tens digit cannot be 0, so it has 4 choices (2, 4, 6, 8). The units digit then has 4 choices (any of the remaining digits, including 0). So $4\\cdot 4=16$ numbers.",
+   "barem": "2p: 4 choices for the tens digit; 3p: $4\\cdot 4=16$",
+   "trap": "Allowing 0 as the tens digit, which gives 20 instead of 16."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Punctele $M$, $N$ și $P$ verifică relația $2\\overrightarrow{MN}+3\\overrightarrow{NP}=\\vec{0}$. Calculați lungimea segmentului $MP$, știind că $MN=3$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "From the relation, $\\overrightarrow{NP}=-\\frac{2}{3}\\overrightarrow{MN}$. Then $\\overrightarrow{MP}=\\overrightarrow{MN}+\\overrightarrow{NP}=\\frac{1}{3}\\overrightarrow{MN}$, so $MP=\\frac{1}{3}MN=1$.",
+   "barem": "2p: $NP=2$; 3p: $MP=MN-NP=1$",
+   "trap": "Using $MP=MN+NP$ as a sum of lengths instead of vectors, which gives $5$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin x+\\sin(\\pi-x)+\\sin(\\pi+x)+\\sin(2\\pi-x)=0$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Use $\\sin(\\pi-x)=\\sin x$, $\\sin(\\pi+x)=-\\sin x$ and $\\sin(2\\pi-x)=-\\sin x$. The sum becomes $\\sin x+\\sin x-\\sin x-\\sin x=0$.",
+   "barem": "3p: $\\sin(\\pi-x)=\\sin x$, $\\sin(\\pi+x)=-\\sin x$, $\\sin(2\\pi-x)=-\\sin x$; 2p: sum equals $0$",
+   "trap": "Using $\\sin(\\pi+x)=\\sin x$ with the wrong sign."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x,y)=\\begin{pmatrix}x&y&1\\\\1&x&y\\\\x&1&y\\end{pmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Arătați că $\\det\\left(A(2,3)\\right)=12$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(2,3)=\\begin{pmatrix}2&3&1\\\\1&2&3\\\\2&1&3\\end{pmatrix}$. Expanding, $\\det=2(6-3)-3(3-6)+1(1-4)=6+9-3=12$.",
+   "barem": "2p: $A(2,3)$ and the determinant written; 3p: $12+1+18-4-6-9=12$",
+   "trap": "Sign error in the expansion term $-3(3-6)$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x,y)=\\begin{pmatrix}x&y&1\\\\1&x&y\\\\x&1&y\\end{pmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Demonstrați că $\\det\\left(A\\left(n^2,n\\right)\\right)\\ge 0$, pentru orice număr natural $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $x=n^2$, $y=n$. Using row and column operations the determinant factors as $(n^2+n+1)(n-1)^2(n+1)$. Each factor is nonnegative for $n\\in\\mathbb{N}$, so the determinant is $\\ge 0$.",
+   "barem": "3p: determinant reduced to $(n^2+n+1)\\cdot\\ldots$ with elementary operations; 2p: $(n^2+n+1)(n-1)^2(n+1)\\ge 0$",
+   "trap": "Losing the factor $(n-1)^2$, which is what makes the sign nonnegative."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x,y)=\\begin{pmatrix}x&y&1\\\\1&x&y\\\\x&1&y\\end{pmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Determinați numărul real $x$ pentru care inversa matricei $B=A(x,0)\\cdot A(x,0)$ este matricea $A(x,0)$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0",
+    "x=0"
+   ],
+   "solution": "The inverse of $B$ equals $A(x,0)$ exactly when $B\\cdot A(x,0)=A(x,0)\\cdot B=I_3$. Computing the products gives polynomial entries in $x$ which equal $I_3$ only for $x=0$.",
+   "barem": "3p: $B\\cdot A(x,0)=A(x,0)\\cdot B$ computed; 2p: $B\\cdot A(x,0)=I_3$, so $x=0$",
+   "trap": "Checking only one of the two products $B\\cdot A(x,0)$ and $A(x,0)\\cdot B$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=nX^n+X^2-nX-1$, unde $n$ este număr natural, $n\\ge 3$.",
+   "statement": "Arătați că $f(1)=0$, pentru orice număr natural $n$, $n\\ge 3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(1)=n\\cdot 1^n+1^2-n\\cdot 1-1=n+1-n-1=0$.",
+   "barem": "3p: $f(1)=n+1-n-1$; 2p: $=0$",
+   "trap": "Sign error on the term $-nX$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=nX^n+X^2-nX-1$, unde $n$ este număr natural, $n\\ge 3$.",
+   "statement": "Arătați că, dacă $n$ este număr natural impar, $n\\ge 3$, atunci polinomul $f$ este divizibil cu $X^2-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $n$ odd, $f(-1)=n(-1)^n+(-1)^2-n(-1)-1=-n+1+n-1=0$. Also $f(1)=0$ from part a). Since $X^2-1=(X-1)(X+1)$ and both $X-1$ and $X+1$ divide $f$, and they are coprime, $X^2-1$ divides $f$.",
+   "barem": "2p: $f(-1)=0$ for $n$ odd; 3p: $f(1)=0$, so $f$ is divisible by $X-1$ and $X+1$, hence by $X^2-1$",
+   "trap": "Checking only $f(-1)=0$ and forgetting the root $x=1$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=nX^n+X^2-nX-1$, unde $n$ este număr natural, $n\\ge 3$.",
+   "statement": "Arătați că, pentru orice număr natural $n$, $n\\ge 5$, polinomul $f$ nu are rădăcini în mulțimea $\\mathbb{Q}\\setminus\\mathbb{Z}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the rational root theorem, a rational root has the form $\\alpha=\\pm\\frac{1}{d}$ with $d\\in\\mathbb{Z}$, $|d|\\ge 2$ (since $\\alpha\\notin\\mathbb{Z}$). Take $\\alpha=\\frac{1}{d}$, since the sign can be absorbed into $d$. Then $f(1/d)=0$, and multiplying by $d^n$ gives $n=d^{n-2}(d^2+nd-1)$. The integer $d^2+nd-1$ is nonzero, so $|d|^{n-2}\\le n$. But $|d|^{n-2}\\ge 2^{n-2}>n$ for $n\\ge 5$, a contradiction.",
+   "barem": "1p: $\\alpha=\\frac{1}{d}$ with $d\\in\\mathbb{Z}\\setminus\\{\\pm 1\\}$; 2p: $d^{n-2}(d^2+nd-1)=n$, so $|d|^{n-2}\\le n$; 2p: $2^{n-2}>n$ for $n\\ge 5$, contradiction",
+   "trap": "Forgetting to check $n\\ge 5$ in the inequality $2^{n-2}>n$, which fails for $n=3,4$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}x-x$.",
+   "statement": "Arătați că $f'(x)=-\\frac{x^2}{x^2+1}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{1}{x^2+1}-1=\\frac{1-x^2-1}{x^2+1}=-\\frac{x^2}{x^2+1}$.",
+   "barem": "2p: $\\frac{1}{x^2+1}-1$; 3p: $\\frac{1-x^2-1}{x^2+1}=-\\frac{x^2}{x^2+1}$",
+   "trap": "Dropping the $-1$ from the derivative of $-x$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}x-x$.",
+   "statement": "Determinați ecuația asimptotei oblice spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=-x+\\frac{\\pi}{2}",
+   "accepted": [
+    "y=-x+pi/2",
+    "y=pi/2-x"
+   ],
+   "solution": "First $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(\\frac{\\operatorname{arctg}x}{x}-1\\right)=-1$. Then $n=\\lim_{x\\to+\\infty}(f(x)+x)=\\lim_{x\\to+\\infty}\\operatorname{arctg}x=\\frac{\\pi}{2}$. So the oblique asymptote is $y=-x+\\frac{\\pi}{2}$.",
+   "barem": "2p: $m=-1$; 3p: $n=\\frac{\\pi}{2}$ and $y=-x+\\frac{\\pi}{2}$",
+   "trap": "Using $\\operatorname{arctg}x\\to\\frac{\\pi}{2}$ but forgetting the $+x$ when computing $n$."
+  },
+  "III.1c": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}x-x$.",
+   "statement": "Demonstrați că $f(x)+g(x)=\\frac{\\pi}{2}$, pentru orice număr real $x$, unde $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=\\operatorname{arcctg}x+x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Here $f(x)+g(x)=\\left(\\operatorname{arctg}x-x\\right)+\\left(\\operatorname{arcctg}x+x\\right)=\\operatorname{arctg}x+\\operatorname{arcctg}x$. Its derivative is $\\frac{1}{x^2+1}-\\frac{1}{x^2+1}=0$, so the function is constant on $\\mathbb{R}$. At $x=0$ the value is $\\operatorname{arctg}0+\\operatorname{arcctg}0=0+\\frac{\\pi}{2}=\\frac{\\pi}{2}$.",
+   "barem": "3p: $\\left(f(x)+g(x)\\right)'=\\frac{1}{x^2+1}-\\frac{1}{x^2+1}=0$; 2p: $f(0)+g(0)=\\frac{\\pi}{2}$",
+   "trap": "Forgetting that $\\operatorname{arcctg}$ replaces $\\operatorname{arctg}$ in $g$, so the cancellation does not occur."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^{-x^2}$.",
+   "statement": "Arătați că $\\int_0^1 f(\\sqrt{x})\\,dx=\\frac{e-1}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(\\sqrt{x})=e^{-x}$, so $\\int_0^1 e^{-x}\\,dx=\\left[-e^{-x}\\right]_0^1=-\\frac{1}{e}+1=\\frac{e-1}{e}$.",
+   "barem": "3p: $\\int_0^1 e^{-x}\\,dx=-e^{-x}\\Big|_0^1$; 2p: $\\frac{e-1}{e}$",
+   "trap": "Forgetting that $f(\\sqrt{x})=e^{-x}$, not $e^{-\\sqrt{x}}$."
+  },
+  "III.2b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^{-x^2}$.",
+   "statement": "Arătați că orice primitivă a funcției $f$ este concavă pe $(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $F$ be a primitive of $f$. Then $F'=f$ and $F''=f'=-2xe^{-x^2}$. For $x>0$, $F''(x)<0$, so $F$ is concave on $(0,+\\infty)$.",
+   "barem": "2p: $F'=f$; 3p: $F''(x)=-2xe^{-x^2}<0$ on $(0,+\\infty)$, so $F$ is concave",
+   "trap": "Not computing $f'$ correctly, which is $-2xe^{-x^2}$."
+  },
+  "III.2c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^{-x^2}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_{\\frac{1}{n}}^{1}f(x)\\,dx$. Demonstrați că șirul $(I_n)_{n\\ge 1}$ este convergent.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Monotone: $I_{n+1}-I_n=\\int_{\\frac{1}{n+1}}^{\\frac{1}{n}}f(x)\\,dx\\ge 0$ since $f\\ge 0$ and $\\frac{1}{n+1}<\\frac{1}{n}$. So $(I_n)$ is increasing. Bounded: $0\\le I_n=\\int_{\\frac{1}{n}}^{1}e^{-x^2}\\,dx\\le\\int_{\\frac{1}{n}}^{1}1\\,dx=1-\\frac{1}{n}<1$. A monotone bounded sequence is convergent.",
+   "barem": "1p: $I_{n+1}-I_n\\ge 0$, so increasing; 3p: $0\\le I_n\\le 1-\\frac{1}{n}<1$; 1p: monotone bounded implies convergent",
+   "trap": "Proving boundedness with an inequality that ignores the lower limit $\\frac{1}{n}$."
+  }
+ }
+}

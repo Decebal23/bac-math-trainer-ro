@@ -1,0 +1,222 @@
+{
+ "paper": "2025 Special session",
+ "no_barem": false,
+ "notes": "Paper is Varianta 3 of the 2025 special session. Barem and subject match. Item II.2c asks for natural pairs (m,n) and the barem gives (24,0) and (26,2); n=0 is natural in this paper's convention.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați termenul $b_1$ al progresiei geometrice $(b_n)_{n\\ge1}$, în care $b_2=20$ și $b_3=100$.",
+   "kind": "answer",
+   "answer": "b_1=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "The ratio is $q=\\frac{b_3}{b_2}=5$. Then $b_1=\\frac{b_2}{q}=\\frac{20}{5}=4$.",
+   "barem": "3p: $q=\\frac{b_3}{b_2}=5$; 2p: $b_1=\\frac{b_2}{q}=4$",
+   "trap": "Dividing $b_3$ by $q$ instead of $b_2$, or computing $q$ as $b_2/b_3$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=4x+3$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x-3$. Determinați numărul real $a$ pentru care $f(a)=g(a)$.",
+   "kind": "answer",
+   "answer": "a=-2",
+   "accepted": [
+    "-2"
+   ],
+   "solution": "$f(a)=g(a)$ means $4a+3=a-3$, so $3a=-6$ and $a=-2$.",
+   "barem": "3p: $f(a)=4a+3$, $g(a)=a-3$, $4a+3=a-3$; 2p: $a=-2$",
+   "trap": "Sign slip when moving $a$ and the constants across the equation."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $9^x\\cdot3^3=3^{x+2}$.",
+   "kind": "answer",
+   "answer": "x=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$9^x\\cdot3^3=3^{2x+3}$, so $3^{2x+3}=3^{x+2}$ and $2x+3=x+2$, giving $x=-1$.",
+   "barem": "3p: $3^{2x+3}=3^{x+2}$, de unde $2x+3=x+2$; 2p: $x=-1$",
+   "trap": "Writing $9^x=3^x$ instead of $3^{2x}$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, $\\sqrt{n}$ să fie număr natural par.",
+   "kind": "answer",
+   "answer": "p=\\frac{1}{30}",
+   "accepted": [
+    "1/30"
+   ],
+   "solution": "There are $90$ two-digit numbers. $\\sqrt{n}$ must be an even natural number: $\\sqrt{n}\\in\\{4,6,8\\}$ gives $n\\in\\{16,36,64\\}$ (since $10^2=100$ is three digits). So $3$ favourable cases and $p=\\frac{3}{90}=\\frac{1}{30}$.",
+   "barem": "2p: 90 cazuri posibile; 3p: 3 cazuri favorabile ($n=16,36,64$), $p=\\frac{3}{90}=\\frac{1}{30}$",
+   "trap": "Including $n=4$ or $n=100$ or counting odd roots, e.g. $\\sqrt{n}=5$ giving $n=25$ (not even)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,3)$, $B(6,2)$ și $C(4,a)$, unde $a$ este număr real. Determinați numărul real $a$ pentru care dreptele $AC$ și $OB$ sunt paralele.",
+   "kind": "answer",
+   "answer": "a=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$m_{OB}=\\frac{2-0}{6-0}=\\frac{1}{3}$ and $m_{AC}=\\frac{a-3}{4-1}=\\frac{a-3}{3}$. Parallel lines have equal slopes: $a-3=1$, so $a=4$.",
+   "barem": "2p: $m_{OB}=\\frac{1}{3}$; 3p: $m_{AC}=\\frac{a-3}{3}$, $m_{OB}=m_{AC}$, de unde $a=4$",
+   "trap": "Using $m_{OB}=3$ (inverting the slope) or wrong differences in $m_{AC}$."
+  },
+  "I.6": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu aria egală cu $32$ și $BC=AB\\sqrt{2}$. Arătați că $AC=8$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\cos B=\\frac{AB}{BC}=\\frac{1}{\\sqrt{2}}$, so $B=\\frac{\\pi}{4}$ and the triangle is isosceles right: $AB=AC$. The area is $\\frac{AB\\cdot AC}{2}=\\frac{AB^2}{2}=32$, so $AB=AC=8$.",
+   "barem": "3p: $\\frac{AB}{BC}=\\frac{1}{\\sqrt{2}}$, de unde $B=\\frac{\\pi}{4}$, deci $AB=AC$; 2p: $\\frac{AB\\cdot AC}{2}=32$, de unde $AC=8$",
+   "trap": "Assuming the triangle is isosceles without deriving $B=\\frac{\\pi}{4}$ from the ratio $\\frac{AB}{BC}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $M(x)=\\begin{pmatrix} 2x & 3x & -3 \\\\ -x & -2x & 1 \\\\ 0 & 0 & x+1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(M(0)\\right)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$M(0)=\\begin{pmatrix} 0 & 0 & -3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$ has its first two columns equal to zero, so $\\det M(0)=0$.",
+   "barem": "2p: $\\det M(0)=\\begin{vmatrix} 0 & 0 & -3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 1 \\end{vmatrix}$; 3p: $=0+0+0-0-0-0=0$",
+   "trap": "Computing $M(0)$ with a wrong entry, such as $M(0)_{33}$ or the entry $-3$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $M(x)=\\begin{pmatrix} 2x & 3x & -3 \\\\ -x & -2x & 1 \\\\ 0 & 0 & x+1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $M(x)\\cdot M(y)-xy\\,I_3=(x+y+1)M(0)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The top-left $2\\times2$ block of $M(x)M(y)$ is $\\begin{pmatrix} xy & 0 \\\\ 0 & xy \\end{pmatrix}$. The third column entries are $-3x-3y-3=-3(x+y+1)$ and $x+y+1$, and the $(3,3)$ entry is $xy+x+y+1$. Subtracting $xyI_3$ leaves $\\begin{pmatrix} 0 & 0 & -3(x+y+1) \\\\ 0 & 0 & x+y+1 \\\\ 0 & 0 & x+y+1 \\end{pmatrix}=(x+y+1)M(0)$.",
+   "barem": "3p: $M(x)\\cdot M(y)-xyI_3=\\begin{pmatrix} xy & 0 & -3x-3y-3 \\\\ 0 & xy & x+y+1 \\\\ 0 & 0 & xy+x+y+1 \\end{pmatrix}-\\begin{pmatrix} xy & 0 & 0 \\\\ 0 & xy & 0 \\\\ 0 & 0 & xy \\end{pmatrix}$; 2p: $=(x+y+1)M(0)$",
+   "trap": "Arithmetic error in the first-row third column entry $-6x+3x-3y-3=-3(x+y+1)$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $M(x)=\\begin{pmatrix} 2x & 3x & -3 \\\\ -x & -2x & 1 \\\\ 0 & 0 & x+1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul real $x$ pentru care $M(1)\\cdot M(x)-M(2)\\cdot M\\left(\\frac{x}{2}\\right)=2M(0)$.",
+   "kind": "answer",
+   "answer": "x=6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "By b), $M(1)M(x)=xI_3+(x+2)M(0)$ and $M(2)M\\left(\\frac{x}{2}\\right)=xI_3+\\left(\\frac{x}{2}+3\\right)M(0)$. The difference is $\\left(\\frac{x}{2}-1\\right)M(0)$, so $\\left(\\frac{x}{2}-1\\right)M(0)=2M(0)$, and since $M(0)\\neq0$, $\\frac{x}{2}-1=2$, giving $x=6$.",
+   "barem": "3p: $M(1)\\cdot M(x)-M(2)\\cdot M\\left(\\frac{x}{2}\\right)=xI_3+(x+2)M(0)-xI_3-\\left(\\frac{x}{2}+3\\right)M(0)=\\left(\\frac{x}{2}-1\\right)M(0)$; 2p: $\\left(\\frac{x}{2}-1\\right)M(0)=2M(0)$, de unde $x=6$",
+   "trap": "Using the wrong product $M(2)\\cdot M(x)$ instead of $M(2)\\cdot M\\left(\\frac{x}{2}\\right)$, or forgetting that $M(0)\\neq0$ before cancelling."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=5(x-1)(y-1)+1$.",
+   "statement": "Arătați că $1*3=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1*3=5(1-1)(3-1)+1=0+1=1$.",
+   "barem": "3p: $1*3=5(1-1)(3-1)+1$; 2p: $=0+1=1$",
+   "trap": "Evaluating $(1-1)$ incorrectly as $1$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=5(x-1)(y-1)+1$.",
+   "statement": "Arătați că $e=\\frac{6}{5}$ este elementul neutru al legii de compoziție „*”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*\\frac{6}{5}=5(x-1)\\left(\\frac{6}{5}-1\\right)+1=x-1+1=x$ and $\\frac{6}{5}*x=5\\left(\\frac{6}{5}-1\\right)(x-1)+1=x$ for all real $x$, so $e=\\frac{6}{5}$ is the neutral element.",
+   "barem": "2p: $x*\\frac{6}{5}=5(x-1)\\left(\\frac{6}{5}-1\\right)+1=x$; 3p: $\\frac{6}{5}*x=x$, pentru orice $x$, deci $e=\\frac{6}{5}$",
+   "trap": "Checking only one side ($x*e=x$) and not the other, or miscalculating $\\frac{6}{5}-1=\\frac{1}{5}$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=5(x-1)(y-1)+1$.",
+   "statement": "Determinați perechile $(m,n)$ de numere naturale pentru care $\\frac{m}{25}$ este simetricul elementului $n$ în raport cu legea de compoziție „*”.",
+   "kind": "answer",
+   "answer": "(m,n)=(24,0),\\ (26,2)",
+   "accepted": [
+    "(24,0),(26,2)",
+    "(26,2),(24,0)"
+   ],
+   "solution": "The symmetric condition is $\\frac{m}{25}*n=e=\\frac{6}{5}$, i.e. $5\\left(\\frac{m}{25}-1\\right)(n-1)+1=\\frac{6}{5}$, which simplifies to $(m-25)(n-1)=1$. For natural numbers: $n-1=1$ gives $n=2$, $m=26$; $n-1=-1$ gives $n=0$, $m=24$. So $(m,n)\\in\\{(24,0),(26,2)\\}$.",
+   "barem": "3p: $\\frac{m}{25}*n=\\frac{6}{5}$, de unde $5\\left(\\frac{m}{25}-1\\right)(n-1)+1=\\frac{6}{5}$; 2p: $(m-25)(n-1)=1$, de unde $(24,0)$ și $(26,2)$",
+   "trap": "Forgetting the case $n-1=-1$ (i.e. $n=0$), which is natural here."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x-2+\\ln x}{x}$.",
+   "statement": "Arătați că $f'(x)=\\frac{3-\\ln x}{x^2}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Quotient rule: $f'(x)=\\frac{\\left(2+\\frac{1}{x}\\right)x-\\left(2x-2+\\ln x\\right)}{x^2}=\\frac{2x+1-2x+2-\\ln x}{x^2}=\\frac{3-\\ln x}{x^2}$.",
+   "barem": "3p: $f'(x)=\\frac{\\left(2+\\frac{1}{x}\\right)\\cdot x-\\left(2x-2+\\ln x\\right)}{x^2}$; 2p: $=\\frac{3-\\ln x}{x^2}$",
+   "trap": "Sign error when subtracting $2x-2+\\ln x$ from $2x+1$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x-2+\\ln x}{x}$.",
+   "statement": "Arătați că $\\lim_{x\\to1}\\frac{f(x)}{\\ln x}=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{f(x)}{\\ln x}=\\frac{2x-2+\\ln x}{x\\ln x}$ is of type $\\frac{0}{0}$ at $x=1$. By l'Hôpital, the limit equals $\\lim_{x\\to1}\\frac{2+\\frac{1}{x}}{\\ln x+1}=\\frac{3}{1}=3$.",
+   "barem": "3p: $\\lim_{x\\to1}\\frac{2x-2+\\ln x}{x\\ln x}=\\lim_{x\\to1}\\frac{\\left(2x-2+\\ln x\\right)'}{\\left(x\\ln x\\right)'}$; 2p: $=\\lim_{x\\to1}\\frac{2+\\frac{1}{x}}{\\ln x+1}=3$",
+   "trap": "Forgetting to rewrite $\\frac{f(x)}{\\ln x}$ as a fraction of the form $\\frac{0}{0}$ before applying l'Hôpital, or differentiating $x\\ln x$ incorrectly."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x-2+\\ln x}{x}$.",
+   "statement": "Determinați cel mai mare număr întreg $m$ pentru care ecuația $f(x)=m$ are cel puțin o soluție.",
+   "kind": "answer",
+   "answer": "m=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$f'(x)=0$ iff $x=e^3$. $f$ increases on $(0,e^3]$ and decreases on $[e^3,+\\infty)$. Since $\\lim_{x\\to0}f(x)=-\\infty$ and $f(e^3)=2+\\frac{1}{e^3}\\in(2,3)$, the range of $f$ is $(-\\infty,2+\\frac{1}{e^3}]$. The largest integer in this range is $m=2$.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=e^3$, monotonia lui $f$; 3p: $\\lim_{x\\to0}f(x)=-\\infty$, $f(e^3)=2+\\frac{1}{e^3}\\in(2,3)$, deci $m=2$",
+   "trap": "Answering $3$ because $f(e^3)$ is close to $3$, or using $f(e^3)$ without checking that it is below $3$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+4}{e^x}$.",
+   "statement": "Arătați că $\\int_0^2f(x)e^x\\,dx=10$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)e^x=x+4$, so $\\int_0^2(x+4)\\,dx=\\left.\\left(\\frac{x^2}{2}+4x\\right)\\right|_0^2=2+8=10$.",
+   "barem": "3p: $\\int_0^2(x+4)\\,dx=\\left.\\left(\\frac{x^2}{2}+4x\\right)\\right|_0^2$; 2p: $=2+8=10$",
+   "trap": "Forgetting to simplify $f(x)e^x$ to $x+4$ first."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+4}{e^x}$.",
+   "statement": "Arătați că $\\int_0^1f(x)\\,dx=5-\\frac{6}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)=(x+4)e^{-x}$. Integrating by parts with $(-e^{-x})'=e^{-x}$: $\\int_0^1(x+4)e^{-x}\\,dx=\\left.-(x+4)e^{-x}\\right|_0^1+\\int_0^1e^{-x}\\,dx=\\left(-\\frac{5}{e}+4\\right)+\\left(1-\\frac{1}{e}\\right)=5-\\frac{6}{e}$.",
+   "barem": "3p: $\\int_0^1(x+4)\\left(-e^{-x}\\right)'\\,dx=\\left.(x+4)\\left(-e^{-x}\\right)\\right|_0^1-\\int_0^1\\left(-e^{-x}\\right)\\,dx$; 2p: $=-\\frac{5}{e}+4-\\frac{1}{e}+1=5-\\frac{6}{e}$",
+   "trap": "Sign error in the integration by parts term $\\int_0^1 e^{-x}\\,dx$, which is $1-\\frac{1}{e}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+4}{e^x}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1\\frac{x^n}{f(x)}\\,dx$. Arătați că $I_{n+1}+4I_n\\le\\frac{e}{n+1}$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{1}{f(x)}=\\frac{e^x}{x+4}$, so $I_{n+1}+4I_n=\\int_0^1\\frac{(x^{n+1}+4x^n)e^x}{x+4}\\,dx=\\int_0^1x^ne^x\\,dx$. On $[0,1]$, $e^x\\le e$, and $x^n\\ge0$, so $\\int_0^1x^ne^x\\,dx\\le e\\int_0^1x^n\\,dx=\\frac{e}{n+1}$.",
+   "barem": "2p: $I_{n+1}+4I_n=\\int_0^1\\frac{(x^{n+1}+4x^n)e^x}{x+4}\\,dx=\\int_0^1x^ne^x\\,dx$; 3p: $e^x\\le e$ pe $[0,1]$, deci $I_{n+1}+4I_n\\le e\\cdot\\frac{x^{n+1}}{n+1}\\Big|_0^1=\\frac{e}{n+1}$",
+   "trap": "Forgetting that $x^n\\ge0$ on $[0,1]$ is needed to keep the inequality direction when bounding $e^x$."
+  }
+ }
+}

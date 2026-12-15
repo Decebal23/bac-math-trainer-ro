@@ -1,0 +1,95 @@
+{
+ "paper": "2026 June reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "Desfacem: $3i(2+i)=6i+3i^2=6i-3$. Desfacem: $2(2-3i)=4-6i$. Adunăm: $6i-3+4-6i=1$. Deci identitatea este adevărată.",
+   "trap_ro": "Uitarea faptului că $3i^2=-3$, deci termenul în $i^2$ nu este simplu 3.",
+   "barem_ro": "3p: desfacerea parantezelor și $-3+4=1$ după folosirea lui $i^2=-1$; 2p: suma finală $=1$ cu $6i-6i$ reduși"
+  },
+  "I.2": {
+   "solution_ro": "$f(a-1)=2a-7$ și $f(a+1)=2a-3$. Atunci $a+(2a-7)+(2a-3)=0$, deci $5a-10=0$, de unde $a=2$.",
+   "trap_ro": "Calcularea lui $f(a+1)$ ca $2a+1-5$ și obținerea lui $2a-4$ în loc de $2a-3$.",
+   "barem_ro": "2p: $f(a-1)=2a-7$ și $f(a+1)=2a-3$; 3p: $a+2a-7+2a-3=0$ și $a=2$"
+  },
+  "I.3": {
+   "solution_ro": "Folosim $\\frac{1}{2}\\log_2(6x-8)=\\log_2\\sqrt{6x-8}$, sau înmulțim cu 2: $\\log_2(6x-8)=\\log_2 x^2$. Atunci $6x-8=x^2$, deci $x^2-6x+8=0$ și $x\\in\\{2,4\\}$. Ambele verifică $x>0$ și $6x-8>0$.",
+   "trap_ro": "Pierderea factorului $\\frac{1}{2}$ sau necverificarea domeniului $x>0$, $6x-8>0$ (rădăcinile îl verifică deja).",
+   "barem_ro": "2p: $\\log_2(6x-8)=\\log_2 x^2$ și $x^2-6x+8=0$; 3p: $x=2$ sau $x=4$, ambele valide"
+  },
+  "I.4": {
+   "solution_ro": "$A$ are $20$ de elemente (multipli de 3 de la 3 la 60). Multiplii de 15 din $A$ sunt $15,30,45,60$, adică 4 cazuri favorabile. Deci $p=\\frac{4}{20}=\\frac{1}{5}$.",
+   "trap_ro": "Numărarea multiplilor de 5 din $A$ în loc de multiplilor de 15 (care sunt divizibili atât cu 3, cât și cu 5).",
+   "barem_ro": "2p: $|A|=20$ și 20 de cazuri posibile; 3p: 4 cazuri favorabile și $p=\\frac{4}{20}=\\frac{1}{5}$"
+  },
+  "I.5": {
+   "solution_ro": "Relația dă $\\overrightarrow{OA}=\\frac{1}{2}(\\overrightarrow{OB}+\\overrightarrow{OC})$, deci $A$ este mijlocul segmentului $BC$. Atunci $\\frac{a+1}{2}=2$ și $\\frac{0+b}{2}=2$, deci $a=3$ și $b=4$.",
+   "trap_ro": "Folosirea sumei vectoriale fără a observa condiția de mijloc sau confundarea coordonatelor punctelor $B$ și $C$.",
+   "barem_ro": "2p: $A$ este mijlocul lui $BC$; 3p: $\\frac{a+1}{2}=2$, $\\frac{0+b}{2}=2$, deci $a=3$, $b=4$"
+  },
+  "I.6": {
+   "solution_ro": "În triunghiul dreptunghic, $\\tan B=\\frac{AC}{AB}$, deci $\\sqrt{3}=\\frac{6}{AB}$ și $AB=\\frac{6}{\\sqrt{3}}=2\\sqrt{3}$. Aria este $\\frac{AB\\cdot AC}{2}=\\frac{2\\sqrt{3}\\cdot 6}{2}=6\\sqrt{3}$.",
+   "trap_ro": "Folosirea lui $\\tan B=AB/AC$ în loc de $AC/AB$, ceea ce dă o lungime greșită a laturii.",
+   "barem_ro": "3p: $\\tan B=\\frac{AC}{AB}$ dă $AB=2\\sqrt{3}$; 2p: $\\mathcal{A}=\\frac{AB\\cdot AC}{2}=6\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(3)=\\begin{pmatrix} 5 & 2 & 1 \\\\ 0 & -1 & -3 \\\\ 0 & 2 & 6 \\end{pmatrix}$. Dezvoltând după prima coloană: $\\det A(3)=5\\left((-1)\\cdot 6-(-3)\\cdot 2\\right)=5(-6+6)=0$.",
+   "trap_ro": "Eroare de semn la termenul minorului $(-3)\\cdot 2$.",
+   "barem_ro": "2p: $A(3)$ scrisă și determinantul pus corect; 3p: $-30+0+0-0+30-0=0$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculăm produsul element cu element: primul rând $\\left((2a-1)^2,\\ 4a-2,\\ 2a-1\\right)$, al doilea rând $(0,\\ 1-2a,\\ a-2a^2)$, al treilea rând $(0,\\ -2+4a,\\ -2a+4a^2)$. Scoatem factorul $(2a-1)$ din fiecare element: rezultatul este egal cu $(2a-1)$ înmulțit cu $A(a)$, deoarece $a-2a^2=-a(2a-1)$ și $-2a+4a^2=2a(2a-1)$.",
+   "trap_ro": "Erori de calcul la elementul $(2,3)$ sau $(3,3)$ la dezvoltarea lui $a-2a^2$ și $4a^2-2a$.",
+   "barem_ro": "3p: produsul $A(a)\\cdot A(a)$ calculat element cu element; 2p: scoaterea factorului $(2a-1)$ și recunoașterea lui $(2a-1)A(a)$"
+  },
+  "II.1c": {
+   "solution_ro": "$A(n)\\cdot B(n)=A(n)\\cdot A(n)+nA(n)=(2n-1)A(n)+nA(n)=(3n-1)A(n)$. Condiția devine $(3n-1)A(n)=2n^2A(n)$. Deoarece $A(n)\\neq 0$ (elementul $(1,2)$ este $2$), $2n^2-3n+1=0$, deci $n=1$ sau $n=\\frac{1}{2}$. Doar $n=1$ este număr natural.",
+   "trap_ro": "Uitarea eliminării rădăcinii nenaturale $n=\\frac{1}{2}$ sau neutilizarea lui $A(n)\\neq 0$ pentru a simplifica $A(n)$.",
+   "barem_ro": "3p: $A(n)\\cdot B(n)=(3n-1)A(n)$; 2p: $(3n-1)A(n)=2n^2A(n)$ dă $n=1$ ca soluție naturală"
+  },
+  "II.2a": {
+   "solution_ro": "Cu $a=4$, $b=0$: $f=X^4-X^3+4X^2-6$. Atunci $f(-1)=(-1)^4-(-1)^3+4(-1)^2-6=1+1+4-6=0$.",
+   "trap_ro": "Eroare de semn la calculul lui $-(-1)^3$, care este egal cu $+1$.",
+   "barem_ro": "3p: $f=X^4-X^3+4X^2-6$ și substituția $X=-1$; 2p: $1+1+4-6=0$"
+  },
+  "II.2b": {
+   "solution_ro": "Cu $a=b=1$: $f=X^4-X^3+X^2+X-6=(X^2-X+1)X^2+X-6$. Deoarece $\\deg(X-6)<2$, câtul este $X^2$, iar restul este $X-6$.",
+   "trap_ro": "Scrierea câtului ca $X^2-X+1$ sau greșeala de semn la termenul $-X^3$ la gruparea termenilor.",
+   "barem_ro": "3p: $f=(X^2-X+1)X^2+X-6$; 2p: câtul $X^2$ și restul $X-6$"
+  },
+  "II.2c": {
+   "solution_ro": "Fie rădăcinile opuse $x_1$ și $-x_1$, cu $x_1\\neq 0$ (deoarece $f(0)=-6$). Atunci $f(x_1)+f(-x_1)=2(x_1^4+ax_1^2-6)=0$ și $f(x_1)-f(-x_1)=2(-x_1^3+bx_1)=0$, deci $x_1^2=b$. Înlocuind, obținem $b(a+b)=6$. Cu $a,b$ numere naturale: $b=1,a=5$ sau $b=2,a=1$ (ceilalți divizori dau $a$ negativ).",
+   "trap_ro": "Omiterea unei perechi sau uitarea că $x_1\\neq 0$ este necesar pentru a împărți la $x_1$.",
+   "barem_ro": "2p: $f(x_1)=f(-x_1)=0$ dă cele două ecuații; 3p: $b(a+b)=6$ și perechile naturale $(1,2)$ și $(5,1)$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=2\\cdot\\frac{4x}{2\\sqrt{2x^2+1}}-3\\cdot\\frac{4x}{2x^2+1}=\\frac{4x}{\\sqrt{2x^2+1}}-\\frac{12x}{2x^2+1}$. Aducem la numitorul comun $2x^2+1$, folosind $\\frac{4x}{\\sqrt{2x^2+1}}=\\frac{4x\\sqrt{2x^2+1}}{2x^2+1}$: numărătorul este $4x\\sqrt{2x^2+1}-12x=4x(\\sqrt{2x^2+1}-3)$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din regula lanțului la derivata lui $\\sqrt{2x^2+1}$.",
+   "barem_ro": "3p: derivata ambilor termeni ($\\frac{4x}{\\sqrt{2x^2+1}}-\\frac{3\\cdot 4x}{2x^2+1}$); 2p: numitor comun și scoaterea factorului $4x$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=2\\sqrt{1}-3\\ln 1=2$ și $f'(0)=\\frac{0\\cdot(\\sqrt{1}-3)}{1}=0$. Tangenta este $y-f(0)=f'(0)(x-0)$, adică $y=2$.",
+   "trap_ro": "Folosirea lui $f'(0)\\neq 0$ dintr-o derivată greșită sau scrierea tangentei ca $x=0$.",
+   "barem_ro": "2p: $f(0)=2$ și $f'(0)=0$; 3p: ecuația tangentei $y-f(0)=f'(0)(x-0)$, adică $y=2$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=0$ dă $x\\in\\{-2,0,2\\}$. Semnul lui $f'$ este: negativ pe $(-\\infty,-2)$, pozitiv pe $(-2,0)$, negativ pe $(0,2)$, pozitiv pe $(2,+\\infty)$. Deci $f$ descrește, crește, descrește, crește. Minimele locale sunt $f(\\pm 2)=6-6\\ln 3<2$, maximul local este $f(0)=2$. Când $x\\to\\pm\\infty$, $f\\to+\\infty$. Pentru $m>2$, $f(x)=m$ are exact o soluție pe $(-\\infty,-2)$ și una pe $(2,+\\infty)$, și nicio soluție pe $[-2,2]$, unde $f\\le 2$.",
+   "trap_ro": "Concluzia doar din tabelul de semne fără verificarea limitelor la $\\pm\\infty$ sau nerealizarea că maximul $f(0)=2$ exclude soluțiile de pe $[-2,2]$ pentru $m>2$.",
+   "barem_ro": "3p: tabelul de semne ale lui $f'$ și monotonia pe intervale; 2p: limitele la $\\pm\\infty$ și $f(0)=2$, concluzia că există exact două soluții"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-\\frac{1}{x+2}=4x^3$, deci integrala este $\\int_1^2 4x^3\\,dx=\\left.x^4\\right|_1^2=16-1=15$.",
+   "trap_ro": "Uitarea faptului că integrandul se simplifică exact la $4x^3$ înainte de integrare.",
+   "barem_ro": "3p: integrandul redus la $4x^3$; 2p: $\\left.x^4\\right|_1^2=16-1=15$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-4x^3=\\frac{1}{x+2}$, deci integrandul este $4(x+2)\\ln x=(4x+8)\\ln x=(2x^2+8x)'\\ln x$. Integrăm prin părți: $\\left.(2x^2+8x)\\ln x\\right|_1^e-\\int_1^e(2x+8)\\,dx=2e^2+8e-\\left.(x^2+8x)\\right|_1^e=2e^2+8e-(e^2+8e-9)=e^2+9$.",
+   "trap_ro": "Utilizarea incorectă a egalității $f(x)-4x^3=\\frac{1}{x+2}$ sau uitarea termenului $-9$ din $x^2+8x$ în $x=1$.",
+   "barem_ro": "3p: integrandul rescris ca $(4x+8)\\ln x$ și integrarea prin părți; 2p: calculul până la $2e^2+8e-e^2-8e+9=e^2+9$"
+  },
+  "III.2c": {
+   "solution_ro": "$g(x)=4e^{3x}+\\frac{1}{e^x+2}-4e^{3x}=\\frac{1}{e^x+2}>0$ pe $[0,1]$, deci aria este $\\mathcal{A}=\\int_0^1\\frac{1}{e^x+2}\\,dx$. Substituind $t=e^x$ sau folosind $\\frac{1}{e^x+2}=\\frac{1}{2}\\left(1-\\frac{e^x}{e^x+2}\\right)$ obținem $\\mathcal{A}=\\frac{1}{2}\\left.\\left(x-\\ln(e^x+2)\\right)\\right|_0^1=\\frac{1}{2}\\left(1-\\ln\\frac{e+2}{3}\\right)=\\frac{1}{2}\\ln\\frac{3e}{e+2}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din primitivă sau a constantei $\\ln 3$ (în loc de $\\ln 2$) la evaluarea în $x=0$.",
+   "barem_ro": "3p: $g(x)=\\frac{1}{e^x+2}$ și aria ca $\\int_0^1|g(x)|\\,dx$ cu primitiva; 2p: evaluarea până la $\\frac{1}{2}\\left(1-\\ln\\frac{e+2}{3}\\right)=\\frac{1}{2}\\ln\\frac{3e}{e+2}$"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2019 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "$3z_1-z_2=3(3-i)-(8-3i)=9-3i-8+3i=1$.",
+   "trap_ro": "Eroare de semn la scăderea lui $z_2$, mai ales la părțile imaginare.",
+   "barem_ro": "2p: $3z_1-z_2=3\\left(3-i\\right)-\\left(8-3i\\right)$; 3p: $=9-3i-8+3i=1$"
+  },
+  "I.2": {
+   "solution_ro": "$f(a)+f(a+1)=(a-5)+(a+1-5)=2a-9$. Deci $2a-9=35$, de unde $a=22$.",
+   "trap_ro": "Uitarea substituției lui $a+1$ în $f$ ca $a+1-5$ în loc de $a-4$, cu o greșeală de semn.",
+   "barem_ro": "2p: $a-5+(a+1)-5=35$; 3p: $2a-9=35\\Rightarrow a=22$"
+  },
+  "I.3": {
+   "solution_ro": "$4^{x+1}=4\\cdot4^x$, deci ecuația devine $2\\cdot4^x-4\\cdot4^x+32=0$, adică $-2\\cdot4^x=-32$. Deci $4^x=16$ și $x=2$.",
+   "trap_ro": "Scrierea lui $4^{x+1}$ ca $4^x+4$ în loc de $4\\cdot4^x$.",
+   "barem_ro": "3p: $4^x\\left(2-4\\right)+32=0\\Leftrightarrow 4^x=16$; 2p: $x=2$"
+  },
+  "I.4": {
+   "solution_ro": "Cifrele naturale de o cifră sunt $0,1,\\ldots,9$: $10$ cazuri posibile. $n(n+1)\\geq 42$ are loc pentru $n\\in\\{6,7,8,9\\}$ ($5\\cdot6=30$ nu verifică, $6\\cdot7=42$ verifică), dând $4$ cazuri favorabile. Deci $p=\\frac{4}{10}=\\frac{2}{5}$.",
+   "trap_ro": "Excluderea lui $0$ din mulțimea numerelor naturale de o cifră, ceea ce schimbă numitorul în $9$.",
+   "barem_ro": "2p: $10$ cazuri posibile; 2p: numerele $6,7,8,9$ sunt favorabile, deci $4$ cazuri; 1p: $p=\\frac{4}{10}=\\frac{2}{5}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AC}=\\overrightarrow{CB}$ înseamnă că $C$ este mijlocul lui $AB$. Deci $C=\\left(\\frac{8+0}{2},\\frac{4+6}{2}\\right)=(4,5)$, de unde $m=4$.",
+   "trap_ro": "Calcularea mijlocului cu coordonate greșite sau impunerea condiției $\\overrightarrow{AC}=\\overrightarrow{BC}$ în loc de $\\overrightarrow{AC}=\\overrightarrow{CB}$.",
+   "barem_ro": "2p: $\\overrightarrow{AC}=\\overrightarrow{CB}$, deci $C$ este mijlocul segmentului $AB$; 3p: $m=4$"
+  },
+  "I.6": {
+   "solution_ro": "Unghiul drept este în $A$ (deoarece $BC$ este ipotenuza). Aria $=\\frac{AB\\cdot AC}{2}=24$, deci $AC=8$. Conform teoremei lui Pitagora, $BC=\\sqrt{6^2+8^2}=10$.",
+   "trap_ro": "Uitarea aplicării teoremei lui Pitagora după aflarea lui $AC$ și luarea lui $BC=AC$ sau $BC=AB+AC$.",
+   "barem_ro": "3p: $\\mathcal{A}_{ABC}=\\frac{AB\\cdot AC}{2}\\Rightarrow 24=\\frac{6\\cdot AC}{2}\\Rightarrow AC=8$; 2p: $BC=10$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 1 & \\ln 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ este triunghiulară superior, deci $\\det A(1)=2\\cdot1\\cdot1=2$.",
+   "trap_ro": "Copierea greșită a lui $\\ln(a+1)$ pentru $a=1$ ca $\\ln 1$ (care este egal cu $0$) sau credința că determinantul depinde de $\\ln 2$.",
+   "barem_ro": "2p: $\\det\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 1 & \\ln 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ scris explicit; 3p: $=2+0+0-0-0-0=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Produsul $A(a)A(b)$ are elementul din stânga sus $(a+1)(b+1)$, elementul din mijloc $1$, elementul din dreapta jos $1$ și elementul din dreapta sus $\\ln(a+1)+\\ln(b+1)=\\ln\\left((a+1)(b+1)\\right)$. Deoarece $(a+1)(b+1)=ab+a+b+1$, aceasta este egal cu $A(ab+a+b)$.",
+   "trap_ro": "Uitarea faptului că termenii $\\ln$ se adună, obținând $\\ln(a+1)\\cdot\\ln(b+1)$ în loc de $\\ln\\left((a+1)(b+1)\\right)$.",
+   "barem_ro": "3p: $A(a)A(b)=\\begin{pmatrix} (a+1)(b+1) & 0 & 0 \\\\ 0 & 1 & \\ln\\left((a+1)(b+1)\\right) \\\\ 0 & 0 & 1 \\end{pmatrix}$; 2p: $=\\begin{pmatrix} ab+a+b+1 & 0 & 0 \\\\ 0 & 1 & \\ln(ab+a+b+1) \\\\ 0 & 0 & 1 \\end{pmatrix}=A(ab+a+b)$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform părții b), $A(a)A(a)A(a)=A\\left((a+1)^3-1\\right)$. Deci $(a+1)^3-1=7$, adică $(a+1)^3=8$, de unde $a+1=2$ și $a=1$, care respectă $a>0$.",
+   "trap_ro": "Folosirea lui $A(a)A(a)=A(a^2+2a)$ și apoi înmulțirea incorectă cu $A(a)$ în loc să se aplice regula $A(x)A(y)=A((x+1)(y+1)-1)$ pas cu pas.",
+   "barem_ro": "2p: $A(a)A(a)A(a)=A\\left((a+1)^3-1\\right)$; 3p: $(a+1)^3-1=7\\Leftrightarrow(a+1)^3=8$, deci $a=1$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(-2)=(-8)+4m-(-2m)+2=(-8)+4m+2m+2=6m-6$. Impunând $6m-6=0$, rezultă $m=1$.",
+   "trap_ro": "Eroare de semn în $-mX$ pentru $X=-2$, ceea ce dă $-2m$ în loc de $+2m$.",
+   "barem_ro": "3p: $f(-2)=6m-6$; 2p: $6m-6=0\\Rightarrow m=1$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $m=1$, $f=X^3+X^2-X+2=(X+2)(X^2-X+1)$. Trinomul $X^2-X+1$ are discriminantul $-3$, cu rădăcinile $\\frac{1\\pm i\\sqrt{3}}{2}$. Deci rădăcinile sunt $-2$, $\\frac{1-i\\sqrt{3}}{2}$ și $\\frac{1+i\\sqrt{3}}{2}$.",
+   "trap_ro": "Căutarea doar a rădăcinilor reale și omiterea celor două rădăcini complex conjugate.",
+   "barem_ro": "2p: $f=X^3+X^2-X+2=(X+2)(X^2-X+1)$; 3p: $x_1=-2$, $x_2=\\frac{1-i\\sqrt{3}}{2}$, $x_3=\\frac{1+i\\sqrt{3}}{2}$"
+  },
+  "II.2c": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1+x_2+x_3=-m$ și $x_1x_2x_3=-2$. Scriind fracțiile peste $x_1x_2x_3$ se obține $a=\\frac{\\sum(x_i^3+mx_i^2)}{x_1x_2x_3}$. Deoarece fiecare $x_i$ este rădăcină, $x_i^3+mx_i^2=mx_i-2$, deci numărătorul este $m(x_1+x_2+x_3)-6=-m^2-6$. Astfel $a=\\frac{-m^2-6}{-2}=\\frac{m^2+6}{2}\\geq 3$ pentru orice $m$ real.",
+   "trap_ro": "Încercarea de a aplica relațiile lui Viète direct fracțiilor simetrice, fără a folosi mai întâi $x_i^3+mx_i^2=mx_i-2$, ceea ce complică inutil calculul.",
+   "barem_ro": "2p: $x_1+x_2+x_3=-m$, $x_1x_2x_3=-2$ și $a=\\frac{x_1^3+mx_1^2+x_2^3+mx_2^2+x_3^3+mx_3^2}{x_1x_2x_3}$; 3p: $a=\\frac{m^2+6}{2}\\geq 3$, deci $a\\in[3,+\\infty)$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=e^x(x^2+4x+1)+e^x(2x+4)=e^x(x^2+6x+5)=e^x(x+5)(x+1)$, pentru orice $x$ real.",
+   "trap_ro": "Uitarea termenului $e^x(2x+4)$ din regula produsului sau factorizarea greșită a lui $x^2+6x+5$.",
+   "barem_ro": "3p: $f'(x)=e^x\\left(x^2+4x+1\\right)+e^x\\left(2x+4\\right)$; 2p: $=e^x\\left(x^2+6x+5\\right)=e^x(x+5)(x+1)$"
+  },
+  "III.1b": {
+   "solution_ro": "O tangentă paralelă cu $Ox$ cere $f'(x_0)=0$. Deoarece $e^{x_0}>0$, $(x_0+5)(x_0+1)=0$, de unde $x_0=-5$ sau $x_0=-1$.",
+   "trap_ro": "Uitarea faptului că $e^{x_0}$ nu este niciodată zero sau omiterea uneia dintre cele două rădăcini.",
+   "barem_ro": "2p: tangenta este paralelă cu $Ox\\Leftrightarrow f'(x_0)=0$; 3p: $e^{x_0}(x_0+5)(x_0+1)=0\\Leftrightarrow x_0=-5$ sau $x_0=-1$"
+  },
+  "III.1c": {
+   "solution_ro": "Din partea a), $f$ crește pe $(-\\infty,-5)$, descrește pe $(-5,-1)$ și crește pe $(-1,+\\infty)$. Valori: $f(-5)=\\frac{6}{e^5}$ (maxim local), $f(-1)=-\\frac{2}{e}$ (minim local), $\\lim_{x\\to-\\infty}f(x)=0$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Trei soluții există exact când $a\\in\\left(0,\\frac{6}{e^5}\\right)$.",
+   "trap_ro": "Includerea capetelor $a=\\frac{6}{e^5}$ sau $a=0$, unde există doar două soluții, sau folosirea lui $f(-1)$ ca limită inferioară a intervalului $(0,\\ldots)$.",
+   "barem_ro": "2p: $\\lim_{x\\to-\\infty}f(x)=0$, $f(-5)=\\frac{6}{e^5}$, $f(-1)=-\\frac{2}{e}$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: $a\\in\\left(0,\\frac{6}{e^5}\\right)$"
+  },
+  "III.2a": {
+   "solution_ro": "Fie $F$ o primitivă oarecare a lui $f$. Atunci $F'(x)=f(x)=\\frac{1}{\\ln x}$ pe $(1,+\\infty)$. Deoarece $\\ln x>0$ pentru $x>1$, $F'(x)>0$ pe $(1,+\\infty)$, deci $F$ este strict crescătoare acolo.",
+   "trap_ro": "Afirmarea monotoniei pornind de la $f$ în loc de semnul derivatei $F'=f$ sau uitarea că $\\ln x>0$ doar pentru $x>1$.",
+   "barem_ro": "2p: $F'(x)=f(x)=\\frac{1}{\\ln x}$, $x\\in(1,+\\infty)$; 3p: $F'(x)>0$ pentru orice $x\\in(1,+\\infty)$, deci $F$ este strict crescătoare pe $(1,+\\infty)$"
+  },
+  "III.2b": {
+   "solution_ro": "$\\frac{1}{x}f(x)=\\frac{1}{x\\ln x}$, a cărei primitivă este $\\ln(\\ln x)$. Deci $\\int_e^{e^2}\\frac{dx}{x\\ln x}=\\ln(\\ln e^2)-\\ln(\\ln e)=\\ln 2-\\ln 1=\\ln 2$.",
+   "trap_ro": "Evaluarea lui $\\ln(\\ln x)$ în limite greșite sau scrierea lui $\\ln(\\ln e^2)=\\ln 2$ incorect ca $2$.",
+   "barem_ro": "3p: $\\int_e^{e^2}\\frac{1}{x\\ln x}\\,dx=\\left.\\ln(\\ln x)\\right|_e^{e^2}$; 2p: $=\\ln 2-\\ln 1=\\ln 2$"
+  },
+  "III.2c": {
+   "solution_ro": "$g(x)=\\ln x>0$ pentru $x>e$, deci aria este $\\mathcal{A}=\\int_e^a\\ln x\\,dx=\\left.(x\\ln x-x)\\right|_e^a=a\\ln a-a$. Impunând $a\\ln a-a=2a$ rezultă $\\ln a=3$, deci $a=e^3$.",
+   "trap_ro": "Folosirea lui $\\ln a=2$ în loc de $\\ln a=3$ după împărțirea la $a$, sau ignorarea limitelor $x=e$ în primitivă.",
+   "barem_ro": "3p: $\\mathcal{A}=\\int_e^a\\ln x\\,dx=\\left.x\\ln x-x\\right|_e^a=a\\ln a-a$; 2p: $a\\ln a-a=2a$, iar deoarece $a>e$, $a=e^3$"
+  }
+ }
+}

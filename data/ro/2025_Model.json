@@ -1,0 +1,95 @@
+{
+ "paper": "2025 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "$i\\cdot z_1+z_2=4i+i^2+2-4i=-1+2=1$, folosind $i^2=-1$.",
+   "trap_ro": "Scrierea lui $i^2=1$ in loc de $i^2=-1$.",
+   "barem_ro": "3p: $i\\cdot z_1+z_2=4i+i^2+2-4i$; 2p: $=-1+2=1$"
+  },
+  "I.2": {
+   "solution_ro": "$A(a,5)$ apartine graficului daca si numai daca $f(a)=5$, adica $a^2-3a+5=5$, deci $a^2-3a=0$, de unde $a=0$ sau $a=3$.",
+   "trap_ro": "Eliminarea uneia dintre cele doua radacini $a=0$ sau $a=3$.",
+   "barem_ro": "3p: $f(a)=5$, de unde $a^2-3a=0$; 2p: $a=0$ sau $a=3$"
+  },
+  "I.3": {
+   "solution_ro": "Deoarece $\\frac{1}{\\log_x 6}=\\log_6 x$, ecuația devine $\\log_6(7x-5)=\\log_6(x^2+x)$, deci $x^2-6x+5=0$, de unde $x=1$ sau $x=5$. Valoarea $x=1$ se respinge (baza $x$ trebuie să fie $x\\neq 1$); $x=5$ verifică toate condițiile.",
+   "trap_ro": "Păstrarea lui $x=1$ fără verificarea domeniului lui $\\log_x$ (care cere $x\\neq 1$).",
+   "barem_ro": "3p: $\\log_6(7x-5)=\\log_6(x^2+x)$, de unde $x^2-6x+5=0$; 2p: $x=1$ nu convine, $x=5$ convine"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere naturale de două cifre, deci $90$ de cazuri egal posibile. Multiplii impari ai lui $9$ dintre acestea sunt $27,45,63,81,99$: $5$ cazuri favorabile. Astfel $p=\\frac{5}{90}=\\frac{1}{18}$.",
+   "trap_ro": "Includerea multiplilor pari ai lui $9$ (18, 36, 54, 72, 90) printre cazurile favorabile.",
+   "barem_ro": "2p: 90 cazuri posibile; 3p: 5 cazuri favorabile (27, 45, 63, 81, 99), $p=\\frac{5}{90}=\\frac{1}{18}$"
+  },
+  "I.5": {
+   "solution_ro": "$m_{OB}=\\frac{4-0}{2-0}=2$ și $m_{AC}=\\frac{a-0}{5-2}=\\frac{a}{3}$. Dreptele paralele au pante egale, deci $\\frac{a}{3}=2$, de unde $a=6$.",
+   "trap_ro": "Calcularea pantei dreptei $AC$ ca $\\frac{3}{a}$ sau $\\frac{a}{5}$ (diferențe greșite ale coordonatelor).",
+   "barem_ro": "2p: $m_{OB}=2$; 3p: $m_{AC}=\\frac{a}{3}$, $m_{OB}=m_{AC}$, de unde $a=6$"
+  },
+  "I.6": {
+   "solution_ro": "$\\sin B=\\sqrt{1-\\cos^2 B}=\\sqrt{1-\\frac{16}{25}}=\\frac{3}{5}$ (deoarece $\\sin B>0$). Aria este $\\mathcal{A}=\\frac{1}{2}AB\\cdot BC\\cdot\\sin B=\\frac{1}{2}\\cdot 6\\cdot 10\\cdot\\frac{3}{5}=18$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din formula ariei sau luarea lui $\\sin B$ egal cu $\\frac{4}{5}$.",
+   "barem_ro": "3p: $\\sin B=\\frac{3}{5}$; 2p: $\\mathcal{A}=\\frac{AB\\cdot BC\\cdot\\sin B}{2}=\\frac{1}{2}\\cdot 6\\cdot 10\\cdot\\frac{3}{5}=18$"
+  },
+  "II.1a": {
+   "solution_ro": "Dezvoltând determinantul (Sarrus), singurul produs nenul este $a_{13}a_{21}a_{32}=1\\cdot(-1)\\cdot(-1)=1$, deci $\\det A=1$.",
+   "trap_ro": "Eroare de semn la termenul $(-1)(-1)\\cdot 1$, care este pozitiv.",
+   "barem_ro": "3p: $\\det A=0\\cdot0\\cdot0+(-1)(-1)\\cdot1+0-0-0-0$; 2p: $\\det A=1$"
+  },
+  "II.1b": {
+   "solution_ro": "$B(x)\\cdot A=\\begin{pmatrix} -x & 0 & 1 \\\\ -1 & -x & 0 \\\\ 0 & -1 & -x \\end{pmatrix}$, deci $A-B(x)\\cdot A=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x & 0 \\\\ 0 & 0 & x \\end{pmatrix}=xI_3$.",
+   "trap_ro": "Erori linie-coloană la calculul lui $B(x)\\cdot A$, în special la elementele care conțin $-x$.",
+   "barem_ro": "3p: $B(x)\\cdot A=\\begin{pmatrix} -x & 0 & 1 \\\\ -1 & -x & 0 \\\\ 0 & -1 & -x \\end{pmatrix}$ și $A-B(x)\\cdot A=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x & 0 \\\\ 0 & 0 & x \\end{pmatrix}$; 2p: $=xI_3$"
+  },
+  "II.1c": {
+   "solution_ro": "Deoarece $\\det A=1$, $A$ este inversabilă, cu $A^{-1}=\\begin{pmatrix} 0 & -1 & 0 \\\\ 0 & 0 & -1 \\\\ 1 & 0 & 0 \\end{pmatrix}$. Atunci $C(x)=A^{-1}B(x)=\\begin{pmatrix} 0 & -1 & -x \\\\ x & 0 & -1 \\\\ 1 & x & 0 \\end{pmatrix}$, deci $C(x)-C(y)=\\begin{pmatrix} 0 & 0 & y-x \\\\ x-y & 0 & 0 \\\\ 0 & x-y & 0 \\end{pmatrix}=(y-x)A$.",
+   "trap_ro": "Folosirea lui $C(x)=B(x)A^{-1}$ în loc de $A^{-1}B(x)$ (ordine greșită a înmulțirii).",
+   "barem_ro": "3p: $A^{-1}=\\begin{pmatrix} 0 & -1 & 0 \\\\ 0 & 0 & -1 \\\\ 1 & 0 & 0 \\end{pmatrix}$, $C(x)=A^{-1}B(x)=\\begin{pmatrix} 0 & -1 & -x \\\\ x & 0 & -1 \\\\ 1 & x & 0 \\end{pmatrix}$; 2p: $C(x)-C(y)=(y-x)A$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*3=1^2\\cdot 3+1\\cdot 3^2+1+3=3+9+4=16$.",
+   "trap_ro": "Evaluarea lui $xy^2$ ca $x^2y^2$ sau a lui $x^2y$ ca $xy$.",
+   "barem_ro": "3p: $1^2\\cdot 3+1\\cdot 3^2+1+3$; 2p: $=3+9+4=16$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*\\frac{2}{x}=2x+\\frac{4}{x}+x+\\frac{2}{x}=\\frac{3x^2+6}{x}$. Ecuația $\\frac{3x^2+6}{x}=9x$ dă $3x^2+6=9x^2$, deci $x^2=1$ și $x=\\pm 1$, ambele valide deoarece $x\\neq 0$.",
+   "trap_ro": "Eliminarea rădăcinii negative $x=-1$.",
+   "barem_ro": "3p: $x*\\frac{2}{x}=\\frac{3x^2+6}{x}$; 2p: $\\frac{3x^2+6}{x}=9x$, de unde $x=-1$ sau $x=1$"
+  },
+  "II.2c": {
+   "solution_ro": "$m*n=(m+n)(mn+1)$. Pentru numere întregi, $(m+n)(mn+1)=1$ impune $m+n=mn+1=1$ sau $m+n=mn+1=-1$. Primul caz dă $mn=0$, $m+n=1$, deci $(m,n)=(0,1)$. Al doilea dă $mn=-2$, $m+n=-1$, deci $\\{m,n\\}=\\{-2,1\\}$ și, cu $m\\le n$, $(m,n)=(-2,1)$.",
+   "trap_ro": "Uitarea cazului în care ambii factori sunt egali cu $-1$.",
+   "barem_ro": "2p: $m*n=(m+n)(mn+1)$; 3p: $(m+n)(mn+1)=1$, de unde $(m,n)=(0,1)$ și $(-2,1)$"
+  },
+  "III.1a": {
+   "solution_ro": "Prin regula câtului, $f'(x)=\\frac{\\frac{1}{x}\\cdot x^3-3x^2\\ln x}{x^6}=\\frac{x^2-3x^2\\ln x}{x^6}=\\frac{1-3\\ln x}{x^4}$.",
+   "trap_ro": "Uitarea termenului $-3x^2$ obținut prin derivarea lui $x^3$ de la numitor.",
+   "barem_ro": "3p: $f'(x)=\\frac{\\frac{1}{x}\\cdot x^3-3x^2\\ln x}{x^6}$; 2p: $=\\frac{x^2-3x^2\\ln x}{x^6}=\\frac{1-3\\ln x}{x^4}$"
+  },
+  "III.1b": {
+   "solution_ro": "Prin l'Hôpital, $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x^3}=\\lim_{x\\to+\\infty}\\frac{\\frac{1}{x}}{3x^2}=0$, deci dreapta $y=0$ este asimptota orizontală spre $+\\infty$.",
+   "trap_ro": "Scrierea doar a valorii limitei, fără a indica ecuația asimptotei, $y=0$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x^3}=\\lim_{x\\to+\\infty}\\frac{1/x}{3x^2}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=0$ dacă și numai dacă $x=\\sqrt[3]{e}$. $f$ este crescătoare pe $(0,\\sqrt[3]{e}]$ și descrescătoare pe $[\\sqrt[3]{e},+\\infty)$. Deoarece $\\lim_{x\\to0}f(x)=-\\infty$, $f$ este continuă, iar maximul său este $f(\\sqrt[3]{e})=\\frac{1}{3e}$, imaginea este $\\left(-\\infty,\\frac{1}{3e}\\right]$ (ramura descrescătoare tinde la $0$ și acoperă $(0,\\frac{1}{3e}]$).",
+   "trap_ro": "Scrierea intervalului deschis $\\left(-\\infty,\\frac{1}{3e}\\right)$ și excluderea valorii maxime $\\frac{1}{3e}$.",
+   "barem_ro": "2p: monotonia lui $f$ ($f'(x)=0 \\Rightarrow x=\\sqrt[3]{e}$); 3p: $\\lim_{x\\to0}f(x)=-\\infty$, $f(\\sqrt[3]{e})=\\frac{1}{3e}$, mulțimea $\\left(-\\infty,\\frac{1}{3e}\\right]$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-e^x=x^2-1$, deci $\\int_1^4(x^2-1)\\,dx=\\left[\\frac{x^3}{3}-x\\right]_1^4=\\frac{64}{3}-4-\\left(\\frac{1}{3}-1\\right)=18$.",
+   "trap_ro": "Greșeală de semn la scăderea valorii din limita inferioară $x=1$.",
+   "barem_ro": "3p: $\\int_1^4(x^2-1)\\,dx=\\left(\\frac{x^3}{3}-x\\right)\\Big|_1^4$; 2p: $=\\frac{64}{3}-4-\\left(\\frac{1}{3}-1\\right)=18$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-x^2=e^x-1$, deci integrandul este $\\frac{(e^x-1)'}{e^x-1}$ și $\\int_1^2\\frac{e^x}{e^x-1}\\,dx=\\ln(e^x-1)\\Big|_1^2=\\ln(e^2-1)-\\ln(e-1)=\\ln\\frac{(e-1)(e+1)}{e-1}=\\ln(e+1)$.",
+   "trap_ro": "Nesimplificarea lui $f(x)-x^2$ la $e^x-1$ sau tratarea greșită a diferenței de logaritmi.",
+   "barem_ro": "3p: $\\int_1^2\\frac{(e^x-1)'}{e^x-1}\\,dx=\\ln(e^x-1)\\Big|_1^2$; 2p: $=\\ln(e^2-1)-\\ln(e-1)=\\ln(e+1)$"
+  },
+  "III.2c": {
+   "solution_ro": "$f(x)+1=e^x+x^2\\ge e^x$ pe $[0,1]$, deci $\\frac{x}{f(x)+1}\\le\\frac{x}{e^x}=xe^{-x}$ (deoarece $x\\ge0$). Prin urmare $\\int_0^1\\frac{x}{f(x)+1}\\,dx\\le\\int_0^1 xe^{-x}\\,dx=\\left[-e^{-x}(x+1)\\right]_0^1=1-\\frac{2}{e}$.",
+   "trap_ro": "Compararea numitorilor în sens greșit sau nefolosirea lui $x\\ge0$ la majorarea $\\frac{x}{e^x+x^2}\\le xe^{-x}$.",
+   "barem_ro": "3p: $\\int_0^1\\frac{x}{e^x+x^2}\\,dx\\le\\int_0^1 xe^{-x}\\,dx$; 2p: $\\int_0^1 xe^{-x}\\,dx=\\left.-e^{-x}(x+1)\\right|_0^1=1-\\frac{2}{e}$"
+  }
+ }
+}

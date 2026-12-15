@@ -1,0 +1,220 @@
+{
+ "paper": "2024 June",
+ "no_barem": false,
+ "notes": "Paper is Varianta 10 of the 2024 national exam (2024_S1 / Subiect 10 and Barem 10). No unreadable parts.",
+ "items": {
+  "I.1": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Arătați că $2\\lg100+\\lg2+\\lg5=5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$2\\lg100=2\\cdot2=4$, and $\\lg2+\\lg5=\\lg10=1$. So the sum is $4+1=5$.",
+   "barem": "3p: $2\\lg100+\\lg2+\\lg5=2\\cdot2+\\lg10$; 2p: $=4+1=5$",
+   "trap": "Writing $\\lg100=100$ or $\\lg100=1$ instead of $2$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-6$. Determinați numărul real $a$ pentru care $f(a)+f(3a)=0$.",
+   "kind": "answer",
+   "answer": "a=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "$f(a)=a-6$ and $f(3a)=3a-6$. So $a-6+3a-6=0$, i.e. $4a=12$, giving $a=3$.",
+   "barem": "3p: $f(a)=a-6$ and $f(3a)=3a-6$, so $a-6+3a-6=0$; 2p: $a=3$",
+   "trap": "Computing $f(3a)$ as $3(a-6)$ instead of $3a-6$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $5^{3x}\\cdot5^2=5^x$.",
+   "kind": "answer",
+   "answer": "x=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "The left side is $5^{3x+2}$. Since the exponential is injective, $3x+2=x$, so $2x=-2$ and $x=-1$.",
+   "barem": "3p: $5^{3x+2}=5^x$, so $3x+2=x$; 2p: $x=-1$",
+   "trap": "Adding the exponents incorrectly, for example as $3x\\cdot2$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte submulțimi cu două elemente, ambele numere pare, are mulțimea $A=\\{1,2,4,6,8,9\\}$.",
+   "kind": "answer",
+   "answer": "6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "The even elements of $A$ are $2,4,6,8$, four of them. The two-element subsets with both elements even are $\\binom{4}{2}=6$.",
+   "barem": "2p: $A$ has $4$ even numbers; 3p: $C_4^2=\\frac{4!}{2!\\cdot2!}=6$ subsets",
+   "trap": "Counting $5$ even numbers by including $9$, or counting ordered pairs."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,1)$ și $B(3,0)$. Determinați coordonatele punctului $C$ pentru care $\\overrightarrow{AC}=\\overrightarrow{OB}$.",
+   "kind": "answer",
+   "answer": "C(6,1)",
+   "accepted": [
+    "(6,1)",
+    "6,1"
+   ],
+   "solution": "$\\overrightarrow{OB}=3\\vec{i}$. Writing $C(x_C,y_C)$, $\\overrightarrow{AC}=(x_C-3)\\vec{i}+(y_C-1)\\vec{j}$. Equating coefficients gives $x_C-3=3$ and $y_C-1=0$, so $C(6,1)$.",
+   "barem": "3p: $\\overrightarrow{AC}=(x_C-3)\\vec{i}+(y_C-1)\\vec{j}$ and $\\overrightarrow{OB}=3\\vec{i}$; 2p: $x_C=6$ and $y_C=1$",
+   "trap": "Using $\\overrightarrow{AC}=\\overrightarrow{CA}$ or taking $\\overrightarrow{OB}$ as $(3,0)$ with a sign error."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu aria egală cu $18$ și $B=\\frac{\\pi}{4}$. Arătați că $AB=6$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $\\hat{B}=\\frac{\\pi}{4}$ and the angle at $A$ is right, $\\hat{C}=\\frac{\\pi}{4}$ too, so $AB=AC$. The area is $\\frac{AB\\cdot AC}{2}=\\frac{AB^2}{2}=18$. Hence $AB^2=36$ and $AB=6$.",
+   "barem": "2p: $AB=AC$ from $\\hat{B}=\\hat{C}=\\frac{\\pi}{4}$; 3p: $\\frac{AB\\cdot AB}{2}=18$, so $AB^2=36$ and $AB=6$",
+   "trap": "Forgetting that the triangle is isosceles, so $AC$ must equal $AB$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(x)=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x+2 & x \\\\ 0 & 2x & x+2 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det(M(1))=7$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$M(1)=\\begin{pmatrix}1&0&0\\\\0&3&1\\\\0&2&3\\end{pmatrix}$, so $\\det M(1)=1\\cdot(3\\cdot3-1\\cdot2)=9-2=7$.",
+   "barem": "2p: $\\det(M(1))=\\begin{vmatrix}1&0&0\\\\0&3&1\\\\0&2&3\\end{vmatrix}$; 3p: $=9+0+0-0-0-2=7$",
+   "trap": "Forgetting the entry $2$ from the $2x$ term in the $(3,2)$ position when computing $M(1)$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(x)=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x+2 & x \\\\ 0 & 2x & x+2 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul real $x$ pentru care $M(x)\\cdot M(2)=M(x-1)$.",
+   "kind": "answer",
+   "answer": "x=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$M(2)=\\begin{pmatrix}2&0&0\\\\0&4&2\\\\0&4&4\\end{pmatrix}$ and $M(x)M(2)=\\begin{pmatrix}2x&0&0\\\\0&8x+8&6x+4\\\\0&12x+8&8x+8\\end{pmatrix}$. Comparing with $M(x-1)=\\begin{pmatrix}x-1&0&0\\\\0&x+1&x-1\\\\0&2x-2&x+1\\end{pmatrix}$ gives $2x=x-1$, so $x=-1$. For $x=-1$ all remaining entries also match.",
+   "barem": "3p: $M(x)\\cdot M(2)=\\begin{pmatrix}2x&0&0\\\\0&8x+8&6x+4\\\\0&12x+8&8x+8\\end{pmatrix}$; 2p: comparing entries gives $x=-1$",
+   "trap": "Comparing only some entries and not checking that $x=-1$ satisfies all of them."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(x)=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x+2 & x \\\\ 0 & 2x & x+2 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele naturale $n$ pentru care $2\\det\\left(M(n)\\right)\\leq\\det\\left(M(2n)\\right)$.",
+   "kind": "answer",
+   "answer": "n\\in\\{0,1\\}",
+   "accepted": [
+    "0,1"
+   ],
+   "solution": "$\\det M(x)=x\\left[(x+2)^2-2x^2\\right]=x\\left(-x^2+4x+4\\right)$. So $\\det M(n)=n(-n^2+4n+4)$ and $\\det M(2n)=2n(-4n^2+8n+4)$. The inequality $2n(-n^2+4n+4)\\leq2n(-4n^2+8n+4)$ becomes $2n^2(3n-4)\\leq0$. For natural $n$, this holds only for $n=0$ and $n=1$.",
+   "barem": "2p: $\\det M(n)=n(-n^2+4n+4)$ and $\\det M(2n)=2n(-4n^2+8n+4)$; 3p: $n^2(3n-4)\\leq0$, so $n=0$ and $n=1$",
+   "trap": "Dropping the factor $n$ from the determinant, or missing $n=0$ when the inequality is checked."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-2X^2-aX+2a$, unde $a$ este număr real.",
+   "statement": "Arătați că $f(2)=0$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(2)=2^3-2\\cdot2^2-2a+2a=8-8-2a+2a=0$, and the parameter $a$ cancels.",
+   "barem": "3p: $f(2)=2^3-2\\cdot2^2-a\\cdot2+2a$; 2p: $=8-8-2a+2a=0$ for every real $a$",
+   "trap": "Sign error on the term $-aX$ at $X=2$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-2X^2-aX+2a$, unde $a$ este număr real.",
+   "statement": "Pentru $a=1$, arătați că polinomul $f$ este divizibil cu polinomul $g=X+1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=1$, $f=X^3-2X^2-X+2$. Then $f(-1)=(-1)^3-2(-1)^2-(-1)+2=-1-2+1+2=0$, so by the remainder theorem $g=X+1$ divides $f$.",
+   "barem": "3p: $f(-1)=(-1)^3-2(-1)^2-(-1)+2$; 2p: $=-1-2+1+2=0$, so $f$ is divisible by $g=X+1$",
+   "trap": "Sign error on the term $-(-1)$ when evaluating $f(-1)$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-2X^2-aX+2a$, unde $a$ este număr real.",
+   "statement": "Determinați $a\\in\\left(0,+\\infty\\right)$ pentru care $\\left|x_1\\right|+\\left|x_2\\right|+\\left|x_3\\right|=8$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "a=9",
+   "accepted": [
+    "9"
+   ],
+   "solution": "Since $f(2)=0$, factor $f=(X-2)(X^2-a)$. The roots are $x_1=2$ and $x_{2,3}=\\pm\\sqrt{a}$. Then $|x_1|+|x_2|+|x_3|=2+2\\sqrt{a}=8$, so $\\sqrt{a}=3$ and $a=9$.",
+   "barem": "3p: $f=(X-2)(X^2-a)$, so $x_1=2$ and $|x_2|=|x_3|=\\sqrt{a}$; 2p: $2+2\\sqrt{a}=8$, so $a=9$",
+   "trap": "Forgetting that $|x_2|+|x_3|=2\\sqrt{a}$, using $\\sqrt{a}$ once instead of twice."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(2x-4\\right)+x^2-2x+4$.",
+   "statement": "Arătați că $f'(x)=2\\left(x-1\\right)\\left(e^x+1\\right)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=e^x(2x-4)+2e^x+2x-2=e^x(2x-2)+2(x-1)=2(x-1)(e^x+1)$.",
+   "barem": "3p: $f'(x)=e^x(2x-4)+2e^x+2x-2$; 2p: $=e^x(2x-2)+2(x-1)=2(x-1)(e^x+1)$",
+   "trap": "Forgetting the term $2e^x$ from differentiating $e^x(2x-4)$."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(2x-4\\right)+x^2-2x+4$.",
+   "statement": "Arătați că $\\lim_{x\\to0}\\frac{f(x)}{1-e^x}=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $f(0)=0$, the limit has the form $\\frac{0}{0}$. By l'Hospital's rule it equals $\\lim_{x\\to0}\\frac{f'(x)}{-e^x}=\\lim_{x\\to0}\\frac{2(x-1)(e^x+1)}{-e^x}=\\frac{2(-1)(2)}{-1}=4$.",
+   "barem": "3p: $\\lim_{x\\to0}\\frac{f(x)}{1-e^x}=\\lim_{x\\to0}\\frac{f'(x)}{-e^x}$ (since $f(x)\\to0$); 2p: $=\\lim_{x\\to0}\\frac{2(x-1)(e^x+1)}{-e^x}=4$",
+   "trap": "Not verifying that $f(0)=0$ before applying l'Hospital, or using the wrong sign for the derivative of $1-e^x$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(2x-4\\right)+x^2-2x+4$.",
+   "statement": "Arătați că ecuația $f(x)=0$ are exact două soluții.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From $f'(x)=2(x-1)(e^x+1)$, $f$ is strictly decreasing on $(-\\infty,1)$ and strictly increasing on $(1,+\\infty)$. Since $\\lim_{x\\to\\pm\\infty}f(x)=+\\infty$ and $f(1)=3-2e<0$, the graph crosses the axis once on each monotonic piece. So $f(x)=0$ has exactly two solutions; one of them is $x=0$, since $f(0)=0$.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=1$, $f$ decreasing on $(-\\infty,1)$ and increasing on $(1,+\\infty)$; 3p: $\\lim_{x\\to-\\infty}f(x)=\\lim_{x\\to+\\infty}f(x)=+\\infty$ and $f(1)=3-2e<0$, so $f(x)=0$ has exactly two solutions",
+   "trap": "Missing one of the two roots because the limit at $-\\infty$ was not checked."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{4x}{3x^2+1}$.",
+   "statement": "Arătați că $\\int_3^4 f(x)\\left(3x^2+1\\right)dx=14$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)(3x^2+1)=4x$, so $\\int_3^4 4x\\,dx=\\left.2x^2\\right|_3^4=32-18=14$.",
+   "barem": "3p: $\\int_3^4 4x\\,dx=\\left.2x^2\\right|_3^4$; 2p: $=32-18=14$",
+   "trap": "Using $\\int 4x\\,dx=4x^2$ instead of $2x^2$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{4x}{3x^2+1}$.",
+   "statement": "Arătați că $\\int_0^1 f(x)\\,dx=\\frac{4}{3}\\ln2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $f(x)=\\frac{2}{3}\\cdot\\frac{(3x^2+1)'}{3x^2+1}$. Then $\\int_0^1 f(x)\\,dx=\\left.\\frac{2}{3}\\ln(3x^2+1)\\right|_0^1=\\frac{2}{3}\\ln4-\\frac{2}{3}\\ln1=\\frac{4}{3}\\ln2$.",
+   "barem": "3p: $\\int_0^1\\frac{4x}{3x^2+1}\\,dx=\\left.\\frac{2}{3}\\ln(3x^2+1)\\right|_0^1$; 2p: $=\\frac{2}{3}\\ln4-\\frac{2}{3}\\ln1=\\frac{4}{3}\\ln2$",
+   "trap": "Forgetting the factor $\\frac{2}{3}$ in the primitive, or missing that $\\ln4=2\\ln2$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{4x}{3x^2+1}$.",
+   "statement": "Arătați că aria suprafeței plane delimitate de graficul funcției $g:(0,+\\infty)\\to\\mathbb{R}$, $g(x)=\\frac{4\\ln x}{f(x)}$, axa $Ox$ și dreptele de ecuații $x=1$ și $x=e$ este egală cu $\\frac{3e^2+5}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$g(x)=\\frac{(3x^2+1)\\ln x}{x}=\\left(3x+\\frac{1}{x}\\right)\\ln x\\geq0$ on $[1,e]$, so the area is $\\int_1^e\\left(3x+\\frac{1}{x}\\right)\\ln x\\,dx=\\int_1^e\\left(\\frac{3x^2}{2}\\right)'\\ln x\\,dx+\\left.\\frac{\\ln^2x}{2}\\right|_1^e$. Integrating by parts gives $\\left.3\\left(\\frac{x^2\\ln x}{2}-\\frac{x^2}{4}\\right)\\right|_1^e+\\frac{1}{2}=\\frac{3e^2}{4}+\\frac{3}{4}+\\frac{1}{2}=\\frac{3e^2+5}{4}$.",
+   "barem": "3p: $g(x)=\\left(3x+\\frac{1}{x}\\right)\\ln x$, and $\\mathcal{A}=\\int_1^e\\left(3x+\\frac{1}{x}\\right)\\ln x\\,dx$ split by parts; 2p: $=3\\left(\\frac{x^2\\ln x}{2}-\\frac{x^2}{4}\\right)\\Big|_1^e+\\frac{1}{2}=\\frac{3e^2+5}{4}$",
+   "trap": "Dropping the term $\\frac{1}{x}$ when simplifying $g(x)$, or a sign error in the integration by parts."
+  }
+ }
+}

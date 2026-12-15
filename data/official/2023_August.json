@@ -1,0 +1,229 @@
+{
+ "paper": "2023 August",
+ "no_barem": false,
+ "notes": "Paper header says Varianta 7 (session S2, August). The subject statement of I.5 uses the vector equation OA = BC with O the origin; the barem confirms A(3,1) and C(7,5).",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați termenul $a_6$ al progresiei aritmetice $(a_n)_{n\\ge 1}$, cu $a_1=3$ și $a_5=23$.",
+   "kind": "answer",
+   "answer": "a_6=28",
+   "accepted": [
+    "28"
+   ],
+   "solution": "$a_5=a_1+4r$ gives $23=3+4r$, so $r=5$. Then $a_6=a_5+r=28$.",
+   "barem": "3p: $4r=a_5-a_1=20$, deci $r=5$; 2p: $a_6=a_5+r=28$",
+   "trap": "Using $a_6=a_1+6r$ with the wrong common difference, or computing $r$ as $\\frac{a_5-a_1}{5}$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-6x+8$. Determinați numărul real $m$, știind că punctul $A(m,-1)$ aparține graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "m=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "$f(m)=-1$ gives $m^2-6m+8=-1$, i.e. $m^2-6m+9=0=(m-3)^2$, so $m=3$.",
+   "barem": "3p: $f(m)=-1$, de unde $m^2-6m+9=0$; 2p: $m=3$",
+   "trap": "Dropping the $+8$ or solving $(m-3)^2=0$ and reporting two roots."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^{2x-1}=9\\cdot 3^{x+1}$.",
+   "kind": "answer",
+   "answer": "x=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$9\\cdot 3^{x+1}=3^{x+3}$, so $2x-1=x+3$ and $x=4$.",
+   "barem": "3p: $3^{2x-1}=3^{x+3}$, de unde $2x-1=x+3$; 2p: $x=4$",
+   "trap": "Writing $9\\cdot 3^{x+1}$ as $3^{x+2}$ instead of $3^{x+3}$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5\\}$. Determinați numărul submulțimilor nevide ale mulțimii $A$, care au cel mult două elemente.",
+   "kind": "answer",
+   "answer": "15",
+   "accepted": [
+    "15"
+   ],
+   "solution": "Nonempty subsets with one element: $C_5^1=5$; with two elements: $C_5^2=10$. Total $15$.",
+   "barem": "3p: $C_5^1+C_5^2$; 2p: $5+10=15$",
+   "trap": "Including the empty set, which gives 16 instead of 15."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,1)$ și $B(4,4)$. Determinați coordonatele punctului $C$, știind că $\\overrightarrow{OA}=\\overrightarrow{BC}$.",
+   "kind": "answer",
+   "answer": "C(7,5)",
+   "accepted": [
+    "(7,5)",
+    "7,5"
+   ],
+   "solution": "$\\overrightarrow{OA}=3\\vec{i}+\\vec{j}$ and $\\overrightarrow{BC}=(x_C-4)\\vec{i}+(y_C-4)\\vec{j}$. So $x_C-4=3$ and $y_C-4=1$, giving $C(7,5)$.",
+   "barem": "2p: $\\overrightarrow{BC}=(x_C-4)\\vec{i}+(y_C-4)\\vec{j}$; 3p: $x_C=7$ și $y_C=5$",
+   "trap": "Computing $\\overrightarrow{OA}$ incorrectly as $\\overrightarrow{AO}$, which gives the wrong sign."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AB=6$ și înălțimea $AD=3$. Arătați că raza cercului circumscris triunghiului $ABC$ este egală cu $2\\sqrt{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In right triangle ADB: $BD=\\sqrt{AB^2-AD^2}=3\\sqrt{3}$, so $\\cos B=\\frac{BD}{AB}=\\frac{\\sqrt{3}}{2}$. Then $BC=\\frac{AB}{\\cos B}=4\\sqrt{3}$. The circumcircle of a right triangle has diameter BC, so $R=\\frac{BC}{2}=2\\sqrt{3}$.",
+   "barem": "2p: triangle ADB right at D, $BD=3\\sqrt{3}$; 3p: $BC=4\\sqrt{3}$, so the circumradius $R=2\\sqrt{3}$",
+   "trap": "Using AB as the hypotenuse for the circumradius instead of BC."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & x & x \\\\ 1 & x & 1 \\\\ -1 & -x & -1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ -1 & -1 & -1 \\end{pmatrix}$ has proportional rows (rows 1 and 2 are equal, row 3 is minus row 1), so $\\det A(1)=0$. Sarrus also gives $-1-1-1+1+1+1=0$.",
+   "barem": "2p: Sarrus expansion of $\\det A(1)$; 3p: $-1-1-1+1+1+1=0$",
+   "trap": "Sign errors in Sarrus; spotting the equal rows is a quicker check."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & x & x \\\\ 1 & x & 1 \\\\ -1 & -x & -1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(x)\\cdot A(y)-A(xy)=(x+y-2)A(0)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(x)\\cdot A(y)=\\begin{pmatrix} xy & xy & xy \\\\ x+y-1 & xy & x+y-1 \\\\ -(x+y-1) & -xy & -(x+y-1) \\end{pmatrix}$. Subtracting $A(xy)$ gives $\\begin{pmatrix} 0 & 0 & 0 \\\\ x+y-2 & 0 & x+y-2 \\\\ -(x+y-2) & 0 & -(x+y-2) \\end{pmatrix}=(x+y-2)A(0)$, since $A(0)=\\begin{pmatrix} 0 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ -1 & 0 & -1 \\end{pmatrix}$.",
+   "barem": "3p: $A(x)\\cdot A(y)-A(xy)$ computed entrywise, with second row $(x+y-2,\\,0,\\,x+y-2)$; 2p: equals $(x+y-2)A(0)$",
+   "trap": "Errors in the product $A(x)\\cdot A(y)$, especially the $(2,2)$ and $(1,1)$ entries."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & x & x \\\\ 1 & x & 1 \\\\ -1 & -x & -1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$ și $y$ pentru care $A(-1)\\cdot A(3)\\cdot A(x)=A(y)$.",
+   "kind": "answer",
+   "answer": "x=5,\\ y=-15",
+   "accepted": [
+    "5,-15"
+   ],
+   "solution": "By part b, $A(-1)A(3)=A(-3)+(-1+3-2)A(0)=A(-3)$. Then $A(-3)A(x)=A(-3x)+(x-5)A(0)$. The equation $A(-3x)+(x-5)A(0)=A(y)$ forces $x=5$ and $y=-15$.",
+   "barem": "2p: $A(-1)\\cdot A(3)\\cdot A(x)=A(-3)A(x)=A(-3x)+(x-5)A(0)$; 3p: $A(-3x)+(x-5)A(0)=A(y)$, de unde $x=5$ și $y=-15$",
+   "trap": "Forgetting to apply part b a second time to $A(-3)A(x)$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+2X^3-8X^2+3mX+m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=2$, arătați că $f(1)=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=2$: $f=X^4+2X^3-8X^2+6X+2$, so $f(1)=1+2-8+6+2=3$.",
+   "barem": "3p: $f=X^4+2X^3-8X^2+6X+2$, $f(1)=1^4+2\\cdot 1^3-8\\cdot 1^2+6\\cdot 1+2$; 2p: $=3$",
+   "trap": "Using $3mX$ with $m=2$ as $3X$ instead of $6X$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+2X^3-8X^2+3mX+m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=0$, determinați rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "x_1=x_2=0,\\ x_3=-4,\\ x_4=2",
+   "accepted": [
+    "0,0,-4,2",
+    "0,-4,2",
+    "-4,0,2",
+    "-4,0,0,2",
+    "0,0,2,-4",
+    "0,2,-4"
+   ],
+   "solution": "For $m=0$: $f=X^4+2X^3-8X^2=X^2(X^2+2X-8)=X^2(X+4)(X-2)$. Roots: $0$ (double), $-4$, $2$.",
+   "barem": "2p: $f=X^2\\left(X^2+2X-8\\right)$; 3p: $x_1=x_2=0$, $x_3=-4$, $x_4=2$",
+   "trap": "Missing the double root $0$ by writing only three distinct roots."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4+2X^3-8X^2+3mX+m$, unde $m$ este număr real.",
+   "statement": "Determinați numărul rațional $m$ pentru care polinomul $f$ are rădăcina $x_1=1+\\sqrt{3}$.",
+   "kind": "answer",
+   "answer": "m=-4",
+   "accepted": [
+    "-4"
+   ],
+   "solution": "Since $f$ has rational coefficients, $1-\\sqrt{3}$ is also a root. So $f=(X^2-2X-2)(X^2+pX+q)$. Comparing coefficients: $p-2=2$, $q-2p-2=-8$, so $p=4$, $q=2$. The coefficient of $X$ gives $-2q-2p=3m$, i.e. $-12=3m$, so $m=-4$ (consistent with the constant term $-2q=m=-4$).",
+   "barem": "2p: $x_2=1-\\sqrt{3}$ is also a root, sums and products by Vieta; 3p: $x_3+x_4=-4$, $x_3x_4=2$, and $m=-4$ (which is rational)",
+   "trap": "Forgetting that rational coefficients force the conjugate root $1-\\sqrt{3}$ to be a root too."
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{3e^x}{x^2+x+1}$.",
+   "statement": "Arătați că $f'(x)=\\frac{3e^x\\left(x^2-x\\right)}{\\left(x^2+x+1\\right)^2}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Quotient rule: $f'(x)=\\frac{3e^x(x^2+x+1)-3e^x(2x+1)}{(x^2+x+1)^2}=\\frac{3e^x(x^2-x)}{(x^2+x+1)^2}$.",
+   "barem": "3p: $\\frac{3e^x(x^2+x+1)-3e^x(2x+1)}{(x^2+x+1)^2}$; 2p: $\\frac{3e^x(x^2-x)}{(x^2+x+1)^2}$",
+   "trap": "Dropping the $e^x$ factor when differentiating the numerator."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{3e^x}{x^2+x+1}$.",
+   "statement": "Arătați că $\\lim_{x\\to+\\infty}\\frac{f(2x)}{f(x)}=+\\infty$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{f(2x)}{f(x)}=\\frac{3e^{2x}}{4x^2+2x+1}\\cdot\\frac{x^2+x+1}{3e^x}=e^x\\cdot\\frac{x^2+x+1}{4x^2+2x+1}$. The second factor tends to $\\frac14$ and $e^x\\to+\\infty$, so the limit is $+\\infty$.",
+   "barem": "2p: $\\frac{f(2x)}{f(x)}=\\frac{3e^{2x}}{4x^2+2x+1}\\cdot\\frac{x^2+x+1}{3e^x}$; 3p: $\\lim e^x\\cdot\\frac{1+\\frac{1}{x}+\\frac{1}{x^2}}{4+\\frac{2}{x}+\\frac{1}{x^2}}=+\\infty$",
+   "trap": "Treating $e^x\\cdot\\frac{x^2+x+1}{4x^2+2x+1}$ as bounded because the rational factor looks simple."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{3e^x}{x^2+x+1}$.",
+   "statement": "Demonstrați că ecuația $f(x)=m$ are exact trei soluții, pentru orice $m\\in(e,3)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=0$ gives $x=0$ or $x=1$. $f$ is strictly increasing on $(-\\infty,0)$, strictly decreasing on $(0,1)$ and strictly increasing on $(1,+\\infty)$. With $\\lim_{x\\to-\\infty}f(x)=0$, $f(0)=3$, $f(1)=e$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$, for $m\\in(e,3)$ there is exactly one solution on each of the three intervals.",
+   "barem": "2p: sign of $f'$ and the monotonicity intervals; 3p: limits $0$, $f(0)=3$, $f(1)=e$, $+\\infty$, so $f(x)=m$ has three solutions for $m\\in(e,3)$",
+   "trap": "Writing the wrong monotonicity on $(-\\infty,0)$ or forgetting the limit at $-\\infty$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=6x+\\ln(x+1)$.",
+   "statement": "Arătați că $\\int_1^2\\left(f(x)-\\ln(x+1)\\right)dx=9$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The integrand is $6x$, so $\\int_1^2 6x\\,dx=\\left.3x^2\\right|_1^2=12-3=9$.",
+   "barem": "3p: $\\int_1^2 6x\\,dx=\\left.3x^2\\right|_1^2$; 2p: $12-3=9$",
+   "trap": "Forgetting to cancel $\\ln(x+1)$ before integrating."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=6x+\\ln(x+1)$.",
+   "statement": "Arătați că $\\int_0^{e-1}\\frac{f(x)-6x}{x+1}dx=\\frac{1}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-6x=\\ln(x+1)$, and $\\frac{\\ln(x+1)}{x+1}=\\left(\\frac{\\ln^2(x+1)}{2}\\right)'$. So the integral is $\\left.\\frac{\\ln^2(x+1)}{2}\\right|_0^{e-1}=\\frac{\\ln^2 e}{2}-\\frac{\\ln^2 1}{2}=\\frac{1}{2}$.",
+   "barem": "3p: $\\int_0^{e-1}\\ln(x+1)\\left(\\ln(x+1)\\right)'dx=\\left.\\frac{\\ln^2(x+1)}{2}\\right|_0^{e-1}$; 2p: $\\frac{1}{2}$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ when integrating $\\ln(x+1)\\cdot\\frac{1}{x+1}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=6x+\\ln(x+1)$.",
+   "statement": "Determinați numărul real $a$, știind că aria suprafeței plane delimitată de graficul funcției $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=f(x^2)$, axa $Ox$ și dreptele de ecuații $x=0$ și $x=1$ este egală cu $a\\pi+\\ln 2$.",
+   "kind": "answer",
+   "answer": "a=\\frac{1}{2}",
+   "accepted": [
+    "1/2"
+   ],
+   "solution": "$g(x)=6x^2+\\ln(x^2+1)\\ge 0$ on $[0,1]$, so the area is $\\int_0^1 g(x)dx=2+\\int_0^1\\ln(x^2+1)dx$. Integrating by parts, $\\int_0^1\\ln(x^2+1)dx=\\ln 2-\\int_0^1\\frac{2x^2}{x^2+1}dx=\\ln 2-2+\\frac{\\pi}{2}$. So the area is $\\frac{\\pi}{2}+\\ln 2$, giving $a=\\frac{1}{2}$.",
+   "barem": "3p: $\\mathcal{A}=\\int_0^1 g(x)dx=2x^3\\big|_0^1+\\int_0^1 x'\\ln(x^2+1)dx=2+\\ln 2-\\int_0^1\\frac{2x^2}{x^2+1}dx$; 2p: $2+\\ln 2-2+\\frac{\\pi}{2}=a\\pi+\\ln 2$, so $a=\\frac{1}{2}$",
+   "trap": "Losing the $\\ln 2$ term or dividing $\\int_0^1\\frac{2x^2}{x^2+1}dx$ incorrectly (it is $2-\\frac{\\pi}{2}$)."
+  }
+ }
+}

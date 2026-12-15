@@ -1,0 +1,95 @@
+{
+ "paper": "2015 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "$z-1=i$, deci $(z-1)^2=i^2=-1$.",
+   "trap_ro": "Calculul lui $(z-1)^2$ prin dezvoltare greșită în loc de a observa $z-1=i$.",
+   "barem_ro": "2p: $(z-1)^2=i^2$; 3p: $=-1$"
+  },
+  "I.2": {
+   "solution_ro": "Relațiile lui Viète dau $x_1+x_2=5$ și $x_1x_2=3$. Atunci $3\\cdot 5-4\\cdot 3=15-12=3$.",
+   "trap_ro": "Greșeli de semn în relațiile lui Viète.",
+   "barem_ro": "2p: $x_1+x_2=5$ și $x_1x_2=3$; 3p: $3(x_1+x_2)-4x_1x_2=3\\cdot 5-4\\cdot 3=3$"
+  },
+  "I.3": {
+   "solution_ro": "Substituim $t=2^x>0$. Ecuația devine $t^2-3t+2=0$, cu $t=1$ sau $t=2$. Atunci $2^x=1$ dă $x=0$, iar $2^x=2$ dă $x=1$.",
+   "trap_ro": "Uitarea uneia dintre cele două valori ale lui $t$.",
+   "barem_ro": "3p: $(2^x-1)(2^x-2)=0$ și $2^x=1$ sau $2^x=2$; 2p: $x=0$ sau $x=1$"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere naturale de două cifre (de la $10$ la $99$). Multiplii lui $13$ din acest interval sunt $13,26,39,52,65,78,91$, adică $7$. Deci $p=\\frac{7}{90}$.",
+   "trap_ro": "Numărarea greșită a multiplilor lui $13$ (de exemplu includerea lui $104$ sau omiterea lui $91$).",
+   "barem_ro": "2p: $7$ cazuri favorabile; 1p: $90$ cazuri posibile; 2p: $p=\\frac{7}{90}$"
+  },
+  "I.5": {
+   "solution_ro": "Paralela are aceeași pantă $m=3$ ca $d$. Trece prin $A(1,0)$: $y-0=3(x-1)$, deci $y=3x-3$.",
+   "trap_ro": "Alegerea unei pante greșite, sau confuzia cu perpendiculara.",
+   "barem_ro": "3p: panta paralelei este $m=3$; 2p: ecuația $y=3x-3$"
+  },
+  "I.6": {
+   "solution_ro": "Teorema sinusurilor: $\\frac{AB}{\\sin C}=2R$. Cum $\\sin C=\\frac{1}{2}$, avem $2R=\\frac{12}{1/2}=24$, deci $R=12$.",
+   "trap_ro": "Uitarea factorului $2$ din formula $2R$.",
+   "barem_ro": "2p: $\\sin C=\\frac{1}{2}$; 3p: $\\frac{AB}{\\sin C}=2R \\Rightarrow R=12$"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim linia a treia cu $L_3-2L_1=(0,\\ a,\\ a+1)$, care coincide cu linia a doua. Un determinant cu două linii egale este $0$. (Echivalent, din $L_3-L_1$ și alte scăderi se ajunge la o linie $(2,2,2)$ proporțională cu prima.)",
+   "trap_ro": "Calculul incomplet al determinantului fără a observa dependența liniară a liniilor.",
+   "barem_ro": "2p: transformările elementare; 3p: matricea cu linia $(2,2,2)$ și $\\det=0$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculând elementele, ecuația matriceală se reduce la $2n^2-n-6=0$, cu rădăcinile $n=-\\frac{3}{2}$ și $n=2$. Doar $n=2$ este număr natural.",
+   "trap_ro": "Includerea rădăcinii negative $-\\frac{3}{2}$ (nu este natural) sau erori în calculul lui $A(n^2)$.",
+   "barem_ro": "3p: $2A(n^2)-A(n)=A(6)$ scris pe elemente; 2p: $2n^2-n-6=0$, $n=-\\frac{3}{2}\\notin\\mathbb{N}$, $n=2\\in\\mathbb{N}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $X=\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}$, relația dă sistemul omogen $x+y+z=0$, $2015y+2016z=0$, $2x+2017y+2018z=0$. Determinantul sistemului este $\\det A(2015)=0$ (vezi punctul a), deci sistemul are o infinitate de soluții, adică o infinitate de matrice $X$.",
+   "trap_ro": "Afirmația că sistemul are soluție unică fără a calcula determinantul sistemului.",
+   "barem_ro": "2p: sistemul omogen; 3p: determinantul sistemului este $0$, deci există o infinitate de soluții"
+  },
+  "II.2a": {
+   "solution_ro": "Pentru $m=2$, $f=X^3+2X-3$, deci $f(1)=1+2-3=0$.",
+   "trap_ro": "Eroare de semn la înlocuirea lui $X=1$.",
+   "barem_ro": "2p: $f=X^3+2X-3$; 3p: $f(1)=1+2-3=0$"
+  },
+  "II.2b": {
+   "solution_ro": "Polinomul $f$ este divizibil cu $X+1$ dacă și numai dacă $f(-1)=0$. Avem $f(-1)=-1-m-3=0$, deci $m=-4$.",
+   "trap_ro": "Eroare de semn la calculul lui $f(-1)$.",
+   "barem_ro": "2p: $f(-1)=0$; 3p: $-1-m-3=0$, deci $m=-4$"
+  },
+  "II.2c": {
+   "solution_ro": "Relațiile lui Viète dau $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2(x_1x_2+x_1x_3+x_2x_3)=0-2m=-2m<0$. Deci $f$ are cel puțin o rădăcină nereală, iar $f\\in\\mathbb{R}[X]$ implică faptul că celelalte două rădăcini sunt conjugate complexe, deci au module egale.",
+   "trap_ro": "Omiterea argumentului că polinomul are coeficienți reali, deci rădăcinile nereale vin în pereche conjugată.",
+   "barem_ro": "2p: $x_1^2+x_2^2+x_3^2=-2m<0$, deci $f$ are cel puțin o rădăcină în $\\mathbb{C}\\setminus\\mathbb{R}$; 3p: rădăcinile nereale sunt conjugate, deci au module egale"
+  },
+  "III.1a": {
+   "solution_ro": "Regula câtului: numărătorul este $1\\cdot(e^x-x)-(x+1)(e^x-1)=e^x-x-xe^x+x-e^x+1=1-xe^x$. Numitorul este $(e^x-x)^2$. Deci $f'(x)=\\frac{1-xe^x}{(e^x-x)^2}$.",
+   "trap_ro": "Erori de semn la developarea produsului $(x+1)(e^x-1)$.",
+   "barem_ro": "2p: aplicarea regulii câtului; 3p: $f'(x)=\\frac{1-xe^x}{(e^x-x)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=\\frac{1}{1}=1$ și $f'(0)=\\frac{1-0}{(1-0)^2}=1$. Tangenta este $y-f(0)=f'(0)(x-0)$, deci $y=x+1$.",
+   "trap_ro": "Calculul lui $f'(0)$ cu o formulă greșită a derivatei.",
+   "barem_ro": "2p: $f(0)=1$, $f'(0)=1$; 3p: $y-f(0)=f'(0)(x-0)$, adică $y=x+1$"
+  },
+  "III.1c": {
+   "solution_ro": "$f(-x)=\\frac{-x+1}{e^{-x}+x}$. Împărțind numărătorul și numitorul la $x$ obținem $\\frac{-1+\\frac{1}{x}}{\\frac{e^{-x}}{x}+1}$, care tinde la $\\frac{-1}{1}=-1$ pentru $x\\to+\\infty$.",
+   "trap_ro": "Înlocuirea directă a lui $f(-x)$ fără a simplifica expresia sau eroarea de semn la $-x$.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}\\frac{-x+1}{e^{-x}+x}$; 3p: $=\\lim_{x\\to+\\infty}\\frac{-1}{1-e^{-x}}=-1$"
+  },
+  "III.2a": {
+   "solution_ro": "$f^2(x)=\\frac{1}{x^2+4}$, iar $\\int_0^2\\frac{dx}{x^2+4}=\\frac{1}{2}\\operatorname{arctg}\\frac{x}{2}\\Big|_0^2=\\frac{1}{2}(\\operatorname{arctg}1-\\operatorname{arctg}0)=\\frac{\\pi}{8}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din primitiva arctangentei.",
+   "barem_ro": "3p: $\\frac{1}{2}\\operatorname{arctg}\\frac{x}{2}\\Big|_0^2$; 2p: $\\frac{1}{2}(\\operatorname{arctg}1-\\operatorname{arctg}0)=\\frac{\\pi}{8}$"
+  },
+  "III.2b": {
+   "solution_ro": "Dacă $F$ este o primitivă a lui $f$, atunci $F'(x)=f(x)=\\frac{1}{\\sqrt{x^2+4}}>0$ pentru orice $x$ real. Deci $F$ este strict crescătoare pe $\\mathbb{R}$.",
+   "trap_ro": "Lipsa justificării pozitivității lui $\\sqrt{x^2+4}$ sau confuzia dintre primitivă și funcție.",
+   "barem_ro": "2p: $F'(x)=f(x)$; 3p: $F'(x)=\\frac{1}{\\sqrt{x^2+4}}>0$, deci $F$ crescătoare pe $\\mathbb{R}$"
+  },
+  "III.2c": {
+   "solution_ro": "Integrăm prin părți: $I_n=\\left.x^{n-1}\\sqrt{x^2+4}\\right|_0^1-(n-1)\\int_0^1 x^{n-2}\\sqrt{x^2+4}\\,dx=\\sqrt{5}-(n-1)\\int_0^1\\frac{x^{n-2}(x^2+4)}{\\sqrt{x^2+4}}dx$. Scriind $x^2+4=(x^2+4)$ și separând, obținem $I_n=\\sqrt{5}-(n-1)I_n-4(n-1)I_{n-2}$, deci $nI_n=\\sqrt{5}-4(n-1)I_{n-2}$.",
+   "trap_ro": "Greșeală la evaluarea termenului de bord $\\sqrt{5}$ sau la separarea $x^2+4$ în numărător.",
+   "barem_ro": "3p: integrare prin părți și scrierea $I_n=\\sqrt{5}-(n-1)I_n-4(n-1)I_{n-2}$; 2p: $nI_n=\\sqrt{5}-4(n-1)I_{n-2}$"
+  }
+ }
+}

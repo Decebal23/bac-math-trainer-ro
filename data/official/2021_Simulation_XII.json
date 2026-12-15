@@ -1,0 +1,220 @@
+{
+ "paper": "2021 Simulation XII",
+ "no_barem": false,
+ "notes": "The barem for II.2c gives x=4 and discards the root x=2 because x must lie in M=(2,+inf).",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Se consideră progresia geometrică $(b_n)_{n\\ge 1}$ cu $b_2=2$ și $b_4=4$. Determinați $b_6$.",
+   "kind": "answer",
+   "answer": "b_6=8",
+   "accepted": [
+    "8"
+   ],
+   "solution": "In a geometric progression $b_4^2=b_2\\cdot b_6$, so $4^2=2b_6$. Hence $b_6=\\frac{16}{2}=8$.",
+   "barem": "3p: $b_4^2=b_2\\cdot b_6\\Rightarrow 4^2=2b_6$; 2p: $b_6=8$",
+   "trap": "Using $b_6=b_4\\cdot q^2$ with a wrong ratio, or writing $b_4=b_2\\cdot b_6$ instead of $b_4^2=b_2 b_6$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care vârful parabolei asociate funcției $f$ este situat pe dreapta $y=3x$.",
+   "kind": "answer",
+   "answer": "m=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "The vertex of $f$ is $V(x_V,y_V)$ with $x_V=1$ and $y_V=f(1)=1-2+m=m-1$. The vertex lies on $y=3x$ iff $y_V=3x_V$, i.e. $m-1=3$, so $m=4$.",
+   "barem": "2p: $x_V=1$, $y_V=m-1$; 3p: $y_V=3x_V\\Leftrightarrow m-1=3$, so $m=4$",
+   "trap": "Using $y_V=f(x_V)$ with a sign error, e.g. $y_V=-(m-1)$, or confusing the vertex with the axis."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $4^x-2^{x+1}-3=0$.",
+   "kind": "answer",
+   "answer": "x=\\log_2 3",
+   "accepted": [
+    "log_2(3)",
+    "log2(3)",
+    "log(3)/log(2)",
+    "ln(3)/ln(2)"
+   ],
+   "solution": "Write $4^x=(2^x)^2$ and $2^{x+1}=2\\cdot 2^x$, giving $(2^x)^2-2\\cdot 2^x-3=0$, i.e. $(2^x+1)(2^x-3)=0$. Since $2^x>0$, $2^x+1\\neq 0$, so $2^x=3$, giving $x=\\log_2 3$.",
+   "barem": "3p: $(2^x+1)(2^x-3)=0$; 2p: $2^x>0$ gives $x=\\log_2 3$",
+   "trap": "Forgetting that $2^x=-1$ has no real solution, or writing $4^x=2^{2x}$ incorrectly."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul de numere naturale de trei cifre care au exact două cifre egale.",
+   "kind": "answer",
+   "answer": "243",
+   "accepted": [
+    "243"
+   ],
+   "solution": "Such numbers have the form $\\overline{aab}$, $\\overline{aba}$ or $\\overline{baa}$ with $a\\neq b$. Each form gives $9\\cdot 9=81$ numbers (since $a\\in\\{1,\\dots,9\\}$, $b\\in\\{0,\\dots,9\\}\\setminus\\{a\\}$), so the total is $3\\cdot 81=243$.",
+   "barem": "2p: the forms $\\overline{aab}$, $\\overline{aba}$, $\\overline{baa}$ with $a\\neq b$; 3p: $9\\cdot 9=81$ for each form, total $81\\cdot 3=243$",
+   "trap": "Counting the leading digit as 0, or counting $\\overline{aaa}$ patterns and forgetting one of the three placements."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Segmentele $AB$ și $A'B'$ au același mijloc. Demonstrați că $\\overrightarrow{AB'}+\\overrightarrow{BA'}=\\vec{0}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $M$ be the common midpoint, so $\\overrightarrow{AM}=\\overrightarrow{MB}$ and $\\overrightarrow{A'M}=\\overrightarrow{MB'}$. Then $\\overrightarrow{AB'}+\\overrightarrow{BA'}=\\overrightarrow{AM}+\\overrightarrow{MB'}+\\overrightarrow{BM}+\\overrightarrow{MA'}=(\\overrightarrow{AM}+\\overrightarrow{BM})+(\\overrightarrow{MB'}+\\overrightarrow{MA'})$. Since $\\overrightarrow{BM}=-\\overrightarrow{AM}$ and $\\overrightarrow{MA'}=-\\overrightarrow{MB'}$, the sum is $\\vec{0}$.",
+   "barem": "2p: $\\overrightarrow{AM}=\\overrightarrow{MB}$ and $\\overrightarrow{A'M}=\\overrightarrow{MB'}$; 3p: $\\overrightarrow{AB'}+\\overrightarrow{BA'}=\\overrightarrow{AM}+\\overrightarrow{MB'}+\\overrightarrow{BM}+\\overrightarrow{MA'}=\\vec{0}+\\vec{0}=\\vec{0}$",
+   "trap": "Writing the vector relation with the wrong endpoints or forgetting that the common midpoint gives opposite vectors."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Demonstrați că, în orice triunghi $ABC$, are loc relația $AB+AC+BC=2R\\left(\\sin A+\\sin B+\\sin C\\right)$, unde $R$ este raza cercului circumscris triunghiului.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the extended law of sines, $\\frac{BC}{\\sin A}=\\frac{AC}{\\sin B}=\\frac{AB}{\\sin C}=2R$. So $BC=2R\\sin A$, $AC=2R\\sin B$, $AB=2R\\sin C$. Adding these three equalities gives $AB+AC+BC=2R(\\sin A+\\sin B+\\sin C)$.",
+   "barem": "2p: $2R=\\frac{BC}{\\sin A}=\\frac{AC}{\\sin B}=\\frac{AB}{\\sin C}$; 3p: $BC=2R\\sin A$, $AC=2R\\sin B$, $AB=2R\\sin C$, summing gives the relation",
+   "trap": "Using the law of sines with the wrong side-angle pairs or omitting the factor $2R$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases} ax+(a+1)y+(a+2)z=a \\\\ bx+(b+1)y+(b+2)z=b \\\\ y+z=1 \\end{cases}$ și matricea $X(a,b)=\\begin{pmatrix} a & a+1 & a+2 \\\\ b & b+1 & b+2 \\\\ 0 & 1 & 1 \\end{pmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Arătați că $\\det\\left(X(0,1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Substitute $a=0$, $b=1$ to get $X(0,1)=\\begin{pmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 0 & 1 & 1 \\end{pmatrix}$. Expanding gives $0+2+0-0-0-1=1$.",
+   "barem": "2p: correct matrix $X(0,1)$ and determinant set up; 3p: $0+2+0-0-0-1=1$",
+   "trap": "Sign mistakes in the $3\\times 3$ expansion, especially in the terms with the zero entries."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases} ax+(a+1)y+(a+2)z=a \\\\ bx+(b+1)y+(b+2)z=b \\\\ y+z=1 \\end{cases}$ și matricea $X(a,b)=\\begin{pmatrix} a & a+1 & a+2 \\\\ b & b+1 & b+2 \\\\ 0 & 1 & 1 \\end{pmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Demonstrați că, pentru orice numere reale distincte $a$ și $b$, sistemul de ecuații are soluție unică.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $\\det X(a,b)=b-a$ (column operations or expansion). For $a\\neq b$ this is nonzero, so the coefficient matrix is invertible and by Cramer's rule the system has a unique solution.",
+   "barem": "3p: $\\det X(a,b)=b-a$; 2p: $a\\neq b$ gives $\\det X(a,b)\\neq 0$, so the system has a unique solution",
+   "trap": "Stating the determinant without computing it, or concluding uniqueness without using $\\det\\neq 0$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases} ax+(a+1)y+(a+2)z=a \\\\ bx+(b+1)y+(b+2)z=b \\\\ y+z=1 \\end{cases}$ și matricea $X(a,b)=\\begin{pmatrix} a & a+1 & a+2 \\\\ b & b+1 & b+2 \\\\ 0 & 1 & 1 \\end{pmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Demonstrați că, dacă $(x_0,y_0,z_0)$ este soluție a sistemului de ecuații, atunci $y_0^2-z_0^2-2ax_0=3$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a\\neq b$ the unique solution is $(0,2,-1)$, so $y_0^2-z_0^2-2ax_0=4-1-0=3$. For $a=b$ the system has solutions $(\\alpha,\\,2+a\\alpha,\\,-1-a\\alpha)$ with $\\alpha\\in\\mathbb{R}$. Then $y_0^2-z_0^2-2ax_0=(2+a\\alpha)^2-(1+a\\alpha)^2-2a\\alpha=4+4a\\alpha+a^2\\alpha^2-1-2a\\alpha-a^2\\alpha^2-2a\\alpha=3$.",
+   "barem": "2p: for $a\\neq b$ the solution $(0,2,-1)$ and $y_0^2-z_0^2-2ax_0=3$; 3p: for $a=b$ the solutions $(\\alpha,2+a\\alpha,-1-a\\alpha)$ and the expression equals $3$",
+   "trap": "Checking only the unique-solution case and forgetting the one-parameter family when $a=b$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=(2,+\\infty)$ se definește legea de compoziție asociativă $x*y=(x-1)^{\\log_3(y-1)}+1$.",
+   "statement": "Arătați că $5*10=17$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$5*10=(5-1)^{\\log_3(10-1)}+1=4^{\\log_3 9}+1=4^2+1=17$, since $\\log_3 9=2$.",
+   "barem": "3p: $5*10=(5-1)^{\\log_3(10-1)}+1=4^{\\log_3 9}+1$; 2p: $=4^2+1=17$",
+   "trap": "Evaluating $\\log_3 9$ incorrectly as $3$ or $\\frac{9}{3}$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=(2,+\\infty)$ se definește legea de compoziție asociativă $x*y=(x-1)^{\\log_3(y-1)}+1$.",
+   "statement": "Determinați elementul neutru al legii de compoziție „*”.",
+   "kind": "answer",
+   "answer": "e=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "Let $e\\in M$ be neutral: $x*e=x$ for all $x\\in M$. Then $(x-1)^{\\log_3(e-1)}+1=x$, i.e. $(x-1)^{\\log_3(e-1)}=x-1$ for all $x$, so $\\log_3(e-1)=1$, giving $e=4$. Check: $x*4=(x-1)^{\\log_3 3}+1=x$.",
+   "barem": "3p: $x*e=x\\Leftrightarrow (x-1)^{\\log_3(e-1)}=x-1$, so $\\log_3(e-1)=1$ and $e=4\\in M$; 2p: check $4*x=x$ for all $x\\in M$",
+   "trap": "Forgetting to verify that $e$ is neutral on both sides, or not checking that $e=4$ lies in $M$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=(2,+\\infty)$ se definește legea de compoziție asociativă $x*y=(x-1)^{\\log_3(y-1)}+1$.",
+   "statement": "Determinați $x\\in M$ pentru care $x*x*x=x*x$.",
+   "kind": "answer",
+   "answer": "x=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$x*x=(x-1)^{\\log_3(x-1)}+1$ and $x*x*x=(x-1)^{\\log_3^2(x-1)}+1$. The equation gives $(x-1)^{\\log_3(x-1)}=(x-1)^{\\log_3^2(x-1)}$, so $\\log_3(x-1)=\\log_3^2(x-1)$, i.e. $\\log_3(x-1)=0$ or $\\log_3(x-1)=1$. Since $x>2$, $x-1>1$ so $\\log_3(x-1)>0$, which excludes $0$; hence $x-1=3$ and $x=4$.",
+   "barem": "2p: $x*x=(x-1)^{\\log_3(x-1)}+1$ and $x*x*x=(x-1)^{\\log_3^2(x-1)}+1$; 3p: $\\log_3(x-1)=\\log_3^2(x-1)$, so $\\log_3(x-1)=0$ or $1$, and since $x>2$, $x=4$",
+   "trap": "Keeping the root $\\log_3(x-1)=0$, i.e. $x=2$, which is not in $M$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{e^{2x}+x^4+2}$.",
+   "statement": "Arătați că $f'(x)=\\frac{e^{2x}+2x^3}{\\sqrt{e^{2x}+x^4+2}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Differentiate with the chain rule: $f'(x)=\\frac{(e^{2x}+x^4+2)'}{2\\sqrt{e^{2x}+x^4+2}}=\\frac{2e^{2x}+4x^3}{2\\sqrt{e^{2x}+x^4+2}}$. Dividing numerator and denominator by 2 gives $\\frac{e^{2x}+2x^3}{\\sqrt{e^{2x}+x^4+2}}$.",
+   "barem": "3p: $f'(x)=\\frac{2e^{2x}+4x^3}{2\\sqrt{e^{2x}+x^4+2}}$; 2p: simplification to $\\frac{e^{2x}+2x^3}{\\sqrt{e^{2x}+x^4+2}}$",
+   "trap": "Forgetting the factor 2 from the chain rule on $e^{2x}$ or $x^4$, or dropping the $\\frac{1}{2}$ from the square root."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{e^{2x}+x^4+2}$.",
+   "statement": "Demonstrați că tangenta la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$, este paralelă cu dreapta de ecuație $x-\\sqrt{3}y=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The slope of the tangent at $x=0$ is $f'(0)=\\frac{e^0+0}{\\sqrt{e^0+0+2}}=\\frac{1}{\\sqrt{3}}$. The line $x-\\sqrt{3}y=0$ has slope $\\frac{1}{\\sqrt{3}}$, so the two lines are parallel.",
+   "barem": "2p: slope of the tangent $f'(0)=\\frac{1}{\\sqrt{3}}$; 3p: the line $x-\\sqrt{3}y=0$ has slope $\\frac{1}{\\sqrt{3}}$, so the tangent is parallel to it",
+   "trap": "Computing $\\sqrt{e^0+0+2}$ incorrectly, or reading the slope of $x-\\sqrt{3}y=0$ as $\\sqrt{3}$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{e^{2x}+x^4+2}$.",
+   "statement": "Demonstrați că funcția $f$ are un unic punct de extrem.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $g(x)=e^{2x}+2x^3$, so $f'(x)$ has the sign of $g(x)$. Since $g'(x)=2e^{2x}+6x^2>0$, $g$ is strictly increasing and continuous with $\\lim_{x\\to-\\infty}g(x)=-\\infty$ and $\\lim_{x\\to+\\infty}g(x)=+\\infty$, so there is a unique $c$ with $g(c)=0$. Then $f'<0$ on $(-\\infty,c)$ and $f'>0$ on $(c,+\\infty)$, so $f$ has exactly one extremum point, a minimum at $c$.",
+   "barem": "2p: $g(x)=e^{2x}+2x^3$ with $g'(x)=2e^{2x}+6x^2>0$, so $g$ is strictly increasing and has a unique zero $c$; 3p: sign of $f'$ on $(-\\infty,c)$ and $(c,+\\infty)$, so $f$ has a unique extremum point",
+   "trap": "Not justifying the existence of the zero $c$ via limits, or assuming $g$ has a zero without showing uniqueness."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{1}{2}\\left(\\frac{1}{x^2+1}-\\frac{1}{x^2+3}\\right)$.",
+   "statement": "Arătați că $\\int_0^1\\left(2f(x)+\\frac{1}{x^2+3}\\right)dx=\\frac{\\pi}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $2f(x)=\\frac{1}{x^2+1}-\\frac{1}{x^2+3}$, we get $2f(x)+\\frac{1}{x^2+3}=\\frac{1}{x^2+1}$. So the integral equals $\\int_0^1\\frac{dx}{x^2+1}=\\arctan x\\Big|_0^1=\\arctan 1-\\arctan 0=\\frac{\\pi}{4}$.",
+   "barem": "3p: $\\int_0^1\\frac{1}{x^2+1}\\,dx=\\arctan x\\Big|_0^1$; 2p: $=\\arctan 1-\\arctan 0=\\frac{\\pi}{4}$",
+   "trap": "Forgetting to combine $2f(x)$ with $\\frac{1}{x^2+3}$, which cancels the second term."
+  },
+  "III.2b": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{1}{2}\\left(\\frac{1}{x^2+1}-\\frac{1}{x^2+3}\\right)$.",
+   "statement": "Demonstrați că orice primitivă $F$ a funcției $f$ este strict crescătoare.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For any primitive $F$, $F'(x)=f(x)=\\frac{1}{2}\\cdot\\frac{(x^2+3)-(x^2+1)}{(x^2+1)(x^2+3)}=\\frac{1}{(x^2+1)(x^2+3)}>0$ for all real $x$. So $F'>0$ on $\\mathbb{R}$, and $F$ is strictly increasing.",
+   "barem": "3p: $F'(x)=f(x)=\\frac{1}{2}\\cdot\\frac{2}{(x^2+1)(x^2+3)}=\\frac{1}{(x^2+1)(x^2+3)}$; 2p: $>0$ for all $x$, so $F$ is strictly increasing",
+   "trap": "Making an arithmetic error in combining the fractions, e.g. getting $x^2+1-(x^2+3)$ in the numerator."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{1}{2}\\left(\\frac{1}{x^2+1}-\\frac{1}{x^2+3}\\right)$.",
+   "statement": "Arătați că, pentru orice numere reale $a$ și $b$, cu $a<b$, $\\int_a^b f(x)F^2(x)\\,dx>0$, pentru orice primitivă $F$ a funcției $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $f(x)F^2(x)=\\frac{1}{3}\\left(F^3(x)\\right)'$, we have $\\int_a^b f(x)F^2(x)\\,dx=\\frac{1}{3}\\left(F^3(b)-F^3(a)\\right)$. As $F$ is strictly increasing (from part b) and $a<b$, $F(a)<F(b)$, so $F^3(a)<F^3(b)$ and the integral is positive.",
+   "barem": "3p: $\\int_a^b f(x)F^2(x)\\,dx=\\int_a^b F^2(x)F'(x)\\,dx=\\frac{1}{3}F^3(x)\\Big|_a^b=\\frac{1}{3}\\left(F^3(b)-F^3(a)\\right)$; 2p: $F$ strictly increasing gives $F(a)<F(b)$, so the integral is $>0$",
+   "trap": "Using $f(x)F^2(x)=\\frac{1}{3}(F^3)'$ without noting $F'=f$, or forgetting that $F^3$ is strictly increasing because cube is increasing."
+  }
+ }
+}

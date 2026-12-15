@@ -1,0 +1,224 @@
+{
+ "paper": "2025 August",
+ "no_barem": false,
+ "notes": "Subject and barem headers show Varianta 9 (file 2025 var_09 / bar_09).",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că $3\\left(4-5i\\right)+5i\\left(3+2i\\right)=2$, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $3(4-5i)=12-15i$ and $5i(3+2i)=15i+10i^2$. Sum: $12-15i+15i+10i^2=12+10i^2$. Using $i^2=-1$: $12-10=2$.",
+   "barem": "3p: $12-15i+15i+10i^2$; 2p: $12-10=2$",
+   "trap": "Forgetting that $10i^2=-10$, which leaves $12+10i^2$ unsimplified."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+4$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=2x+a$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(g\\circ f)(1)=1$.",
+   "kind": "answer",
+   "answer": "a=-9",
+   "accepted": [
+    "-9"
+   ],
+   "solution": "$f(1)=5$, so $(g\\circ f)(1)=g(5)=10+a$. Setting $10+a=1$ gives $a=-9$.",
+   "barem": "3p: $f(1)=5$, $(g\\circ f)(1)=g(5)=10+a$; 2p: $10+a=1$, de unde $a=-9$",
+   "trap": "Computing $(g\\circ f)(1)$ as $g(1)\\circ f(1)$ or evaluating $g(f(x))$ incorrectly as $2x+4+a$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2\\left(6x-x^2\\right)=\\log_2\\left(4+x\\right)$.",
+   "kind": "answer",
+   "answer": "S=\\{1,4\\}",
+   "accepted": [
+    "1,4",
+    "4,1"
+   ],
+   "solution": "Equal logarithms give $6x-x^2=4+x$, so $x^2-5x+4=0$ and $x\\in\\{1,4\\}$. Both values satisfy the domain conditions $6x-x^2>0$ and $4+x>0$.",
+   "barem": "2p: $6x-x^2=4+x$, de unde $x^2-5x+4=0$; 3p: $x=1$ sau $x=4$, care convin",
+   "trap": "Not checking the domain conditions, or losing one root of $x^2-5x+4=0$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Se consideră mulțimea $A=\\{3,4,5,7,9\\}$. Determinați câte numere naturale impare, de două cifre distincte, se pot forma cu cifre din mulțimea $A$.",
+   "kind": "answer",
+   "answer": "16",
+   "accepted": [
+    "16"
+   ],
+   "solution": "The units digit must be odd, so it is one of $3,5,7,9$: 4 choices. The tens digit must be different from the units digit and taken from $A$, leaving 4 choices. Total: $4\\cdot 4=16$ numbers.",
+   "barem": "2p: cifra unităților se poate alege în 4 moduri; 3p: cifra zecilor în 4 moduri, deci $4\\cdot 4=16$ numere",
+   "trap": "Counting the tens digit as 5 choices, forgetting that digits must be distinct."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,2)$ și $B(6,4)$. Determinați coordonatele punctului $C$ pentru care $2\\overrightarrow{AC}=\\overrightarrow{OB}$.",
+   "kind": "answer",
+   "answer": "C(3,4)",
+   "accepted": [
+    "(3,4)",
+    "3,4"
+   ],
+   "solution": "$\\overrightarrow{OB}=6\\vec{i}+4\\vec{j}$ and $\\overrightarrow{AC}=x_C\\vec{i}+(y_C-2)\\vec{j}$. Equating coefficients in $2x_C\\vec{i}+2(y_C-2)\\vec{j}=6\\vec{i}+4\\vec{j}$ gives $x_C=3$ and $y_C=4$. So $C(3,4)$.",
+   "barem": "2p: $2x_C\\vec{i}+2(y_C-2)\\vec{j}=6\\vec{i}+4\\vec{j}$; 3p: $x_C=3$ și $y_C=4$",
+   "trap": "Forgetting the factor $2$ in $2\\overrightarrow{AC}$, which gives $C(6,\\cdot)$ instead of $C(3,\\cdot)$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AB=4$ și raza cercului circumscris egală cu $4$. Arătați că aria triunghiului $ABC$ este egală cu $8\\sqrt{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In a right triangle the hypotenuse is a diameter of the circumcircle, so $BC=2R=8$. Then $AC=\\sqrt{BC^2-AB^2}=\\sqrt{64-16}=4\\sqrt{3}$. The area is $\\frac{AB\\cdot AC}{2}=\\frac{4\\cdot 4\\sqrt{3}}{2}=8\\sqrt{3}$.",
+   "barem": "3p: $BC=8$, deci $AC=4\\sqrt{3}$; 2p: $\\mathcal{A}_{ABC}=\\frac{4\\cdot 4\\sqrt{3}}{2}=8\\sqrt{3}$",
+   "trap": "Using $BC=R=4$ instead of the diameter $2R=8$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 2a \\\\ a & 1 & 0 \\\\ 1 & 1 & -a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+2az=a+1 \\\\ ax+y=0 \\\\ x+y-az=-1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(2)\\right)=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(2)=\\begin{pmatrix} 2 & 1 & 4 \\\\ 2 & 1 & 0 \\\\ 1 & 1 & -2 \\end{pmatrix}$. By Sarrus: $\\det=2\\cdot1\\cdot(-2)+1\\cdot0\\cdot1+4\\cdot2\\cdot1-4\\cdot1\\cdot1-2\\cdot0\\cdot1-1\\cdot2\\cdot(-2)=-4+0+8-4-0+4=4$.",
+   "barem": "2p: $\\det\\left(A(2)\\right)$ scris explicit; 3p: $=-4+8+0-4-0+4=4$",
+   "trap": "Sign error on the term $-a_{12}a_{21}a_{33}$, which should be $+4$ here."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 2a \\\\ a & 1 & 0 \\\\ 1 & 1 & -a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+2az=a+1 \\\\ ax+y=0 \\\\ x+y-az=-1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=1$, arătați că sistemul de ecuații are o infinitate de soluții.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=1$ the system is $x+y+2z=2$, $x+y=0$, $x+y-z=-1$. The determinant of $A(1)$ is $0$, since its first two columns are equal. The minor $\\begin{vmatrix} 1 & 0 \\\\ 1 & -1 \\end{vmatrix}=-1\\neq 0$ is nonzero, so the rank is $2$ while the system has $3$ unknowns. The system is compatible (rank of the coefficient matrix equals the rank of the extended matrix), and it has infinitely many solutions depending on one parameter.",
+   "barem": "2p: $\\det A(1)=0$ and $\\begin{vmatrix} 1 & 1 & 2 \\\\ 1 & 1 & 0 \\\\ 1 & 1 & -1 \\end{vmatrix}=0$; 3p: minor $\\begin{vmatrix} 1 & 0 \\\\ 1 & -1 \\end{vmatrix}\\neq 0$ and the extended minor $\\begin{vmatrix} 1 & 2 & 2 \\\\ 1 & 0 & 0 \\\\ 1 & -1 & -1 \\end{vmatrix}=0$, deci sistemul are o infinitate de soluții",
+   "trap": "Concluding from $\\det=0$ alone, without checking that the extended determinant is also zero."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 2a \\\\ a & 1 & 0 \\\\ 1 & 1 & -a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+2az=a+1 \\\\ ax+y=0 \\\\ x+y-az=-1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care sistemul de ecuații are soluția unică $(x_0,y_0,z_0)$ și $x_0=a$.",
+   "kind": "answer",
+   "answer": "a=-\\frac{1}{2}",
+   "accepted": [
+    "-1/2"
+   ],
+   "solution": "$\\det A(a)=2a^2-2a$, which is nonzero iff $a\\notin\\{0,1\\}$; this is the condition for a unique solution. Solving the system for such $a$ and imposing $x_0=a$ leads to $x_0=-\\frac{1}{2}$, so $a=-\\frac{1}{2}$. Check: for $a=-\\frac{1}{2}$ the system gives $z_0=-\\frac{1}{2}$, $y_0=\\frac{x_0}{2}$ and $x_0=-\\frac{1}{2}=a$, which is consistent.",
+   "barem": "2p: $\\det A(a)=2a^2-2a$, deci $a\\in\\mathbb{R}\\setminus\\{0,1\\}$; 3p: $x_0=-\\frac{1}{2}$, deci $a=-\\frac{1}{2}$, care convine",
+   "trap": "Forgetting to exclude $a=0$ and $a=1$ before imposing $x_0=a$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4-3X^3+X^2-2X+m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=3$, arătați că $f(1)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $m=3$, $f(1)=1^4-3\\cdot 1^3+1^2-2\\cdot 1+3=1-3+1-2+3=0$.",
+   "barem": "3p: $f(1)=1^4-3\\cdot 1^3+1^2-2\\cdot 1+3$; 2p: $=1-3+1-2+3=0$",
+   "trap": "Sign error when substituting $X=1$ into $-3X^3$ or $-2X$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4-3X^3+X^2-2X+m$, unde $m$ este număr real.",
+   "statement": "Determinați numerele reale $m$ pentru care $\\left(x_1x_2x_3x_4\\right)^2-x_1-x_2-x_3-x_4=1$, unde $x_1$, $x_2$, $x_3$ și $x_4$ sunt rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "m\\in\\{-2,2\\}",
+   "accepted": [
+    "-2,2"
+   ],
+   "solution": "By Vieta's formulas, $x_1x_2x_3x_4=m$ and $x_1+x_2+x_3+x_4=3$. The condition becomes $m^2-3=1$, so $m^2=4$ and $m\\in\\{-2,2\\}$.",
+   "barem": "3p: $x_1x_2x_3x_4=m$, $x_1+x_2+x_3+x_4=3$, deci $m^2-3=1$; 2p: $m^2-4=0$, de unde $m=-2$ sau $m=2$",
+   "trap": "Using the wrong sign for the sum of roots, which should be $+3$ from the coefficient $-3$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^4-3X^3+X^2-2X+m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=0$, determinați numerele reale $a$ pentru care restul împărțirii polinomului $f$ la polinomul $X-a$ este egal cu $a$.",
+   "kind": "answer",
+   "answer": "a\\in\\{0,3\\}",
+   "accepted": [
+    "0,3",
+    "3,0"
+   ],
+   "solution": "By the remainder theorem, the remainder is $f(a)$. With $m=0$, $f(a)=a^4-3a^3+a^2-2a$. Setting $f(a)=a$ gives $a^4-3a^3+a^2-3a=0$, i.e. $a(a-3)(a^2+1)=0$. Since $a^2+1>0$, the solutions are $a=0$ and $a=3$.",
+   "barem": "3p: $f(a)=a$, de unde $a^4-3a^3+a^2-3a=0$; 2p: $a(a-3)(a^2+1)=0$, deci $a=0$ sau $a=3$",
+   "trap": "Dropping $a=0$ because it looks trivial, or forgetting that the remainder equals $f(a)$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2+6}{\\sqrt{x^2+1}}$.",
+   "statement": "Arătați că $f'(x)=\\frac{x\\left(x^2-4\\right)}{\\left(x^2+1\\right)\\sqrt{x^2+1}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Quotient rule: $f'(x)=\\frac{2x\\sqrt{x^2+1}-(x^2+6)\\cdot\\frac{2x}{2\\sqrt{x^2+1}}}{x^2+1}$. Multiplying numerator and denominator by $\\sqrt{x^2+1}$ gives numerator $2x(x^2+1)-x(x^2+6)=x^3-4x$ over $(x^2+1)\\sqrt{x^2+1}$. So $f'(x)=\\frac{x(x^2-4)}{(x^2+1)\\sqrt{x^2+1}}$.",
+   "barem": "3p: $f'(x)=\\frac{2x\\sqrt{x^2+1}-\\left(x^2+6\\right)\\cdot\\frac{2x}{2\\sqrt{x^2+1}}}{x^2+1}$; 2p: $=\\frac{2x^3+2x-x^3-6x}{\\left(x^2+1\\right)\\sqrt{x^2+1}}=\\frac{x\\left(x^2-4\\right)}{\\left(x^2+1\\right)\\sqrt{x^2+1}}$",
+   "trap": "Forgetting the factor $\\frac{1}{2\\sqrt{x^2+1}}$ when differentiating the square root."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2+6}{\\sqrt{x^2+1}}$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=6",
+   "accepted": [
+    "y=6"
+   ],
+   "solution": "$f(0)=\\frac{6}{1}=6$ and $f'(0)=0$ by part a). The tangent line is $y-f(0)=f'(0)(x-0)$, i.e. $y=6$.",
+   "barem": "2p: $f(0)=6$, $f'(0)=0$; 3p: $y-f(0)=f'(0)(x-0)$, adică $y=6$",
+   "trap": "Writing the tangent as $y=f'(0)x+f(0)$ with a wrong value of $f'(0)$, or confusing $f(0)$ with $f'(0)$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2+6}{\\sqrt{x^2+1}}$.",
+   "statement": "Arătați că $f(7x)-f(x)\\le 2\\sqrt{2}$, pentru orice $x\\in[0,1]$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From $f'(x)=\\frac{x(x^2-4)}{(x^2+1)\\sqrt{x^2+1}}$, $f$ is decreasing on $[0,2]$ and increasing on $[2,+\\infty)$. For $x\\in[0,1]$ we have $7x\\in[0,7]$, so $f(7x)\\le\\max\\{f(0),f(7)\\}=\\max\\{6,\\frac{11}{\\sqrt{2}}\\}=\\frac{11}{\\sqrt{2}}$, since $\\frac{11}{\\sqrt{2}}>6$. Also $f(x)\\ge f(1)=\\frac{7}{\\sqrt{2}}$ on $[0,1]$. Hence $f(7x)-f(x)\\le\\frac{11}{\\sqrt{2}}-\\frac{7}{\\sqrt{2}}=\\frac{4}{\\sqrt{2}}=2\\sqrt{2}$.",
+   "barem": "2p: $f$ descrescătoare pe $[0,2]$ și crescătoare pe $[2,+\\infty)$; 3p: $f(7x)\\le\\frac{11}{\\sqrt{2}}$, $f(x)\\ge\\frac{7}{\\sqrt{2}}$, deci $f(7x)-f(x)\\le 2\\sqrt{2}$",
+   "trap": "Using $f(0)=6$ as the maximum without comparing it to $f(7)=\\frac{11}{\\sqrt{2}}$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x^2-1+e^{2x}$.",
+   "statement": "Arătați că $\\int_0^3\\left(f(x)-e^{2x}\\right)dx=24$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-e^{2x}=3x^2-1$, so $\\int_0^3(3x^2-1)\\,dx=\\left.\\left(x^3-x\\right)\\right|_0^3=24-0=24$.",
+   "barem": "3p: $\\int_0^3(3x^2-1)\\,dx=\\left.\\left(x^3-x\\right)\\right|_0^3$; 2p: $=24-0=24$",
+   "trap": "Forgetting the $-1$ term when integrating $3x^2-1$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x^2-1+e^{2x}$.",
+   "statement": "Arătați că $\\int_0^1 4x\\left(f(x)-3x^2+1\\right)dx=e^2+1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-3x^2+1=e^{2x}$, so the integral is $\\int_0^1 4x\\,e^{2x}\\,dx=\\int_0^1 2x\\left(e^{2x}\\right)'dx$. Integrating by parts: $\\left.2xe^{2x}\\right|_0^1-\\int_0^1 2e^{2x}\\,dx=2e^2-\\left.e^{2x}\\right|_0^1=2e^2-(e^2-1)=e^2+1$.",
+   "barem": "3p: $\\int_0^1 2x\\left(e^{2x}\\right)'dx=\\left.2xe^{2x}\\right|_0^1-\\left.e^{2x}\\right|_0^1$; 2p: $=2e^2-e^2+1=e^2+1$",
+   "trap": "Forgetting the factor $2$ in the integration by parts term $\\int_0^1 2e^{2x}\\,dx$."
+  },
+  "III.2c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x^2-1+e^{2x}$.",
+   "statement": "Demonstrați că $\\lim_{x\\to 0}\\frac{1}{x^2}\\int_0^x\\frac{f(t)}{t+1}\\,dt=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The limit has form $\\frac{0}{0}$. By L'Hôpital's rule, with numerator derivative $\\frac{f(x)}{x+1}$ and denominator derivative $2x$: $\\lim_{x\\to 0}\\frac{f(x)}{2x(x+1)}$. This is again $\\frac{0}{0}$ because $f(0)=0$. Applying L'Hôpital again: $\\lim_{x\\to 0}\\frac{f'(x)}{4x+2}$, where $f'(x)=6x+2e^{2x}$. So the limit is $\\frac{6\\cdot 0+2}{2}=1$.",
+   "barem": "3p: $\\lim_{x\\to 0}\\frac{f(x)}{2x(x+1)}$ (l'Hôpital); 2p: $\\lim_{x\\to 0}\\frac{f'(x)}{4x+2}=\\lim_{x\\to 0}\\frac{6x+2e^{2x}}{4x+2}=1$",
+   "trap": "Applying L'Hôpital without checking the $\\frac{0}{0}$ form, or differentiating the denominator $x^2$ incorrectly as $x$."
+  }
+ }
+}

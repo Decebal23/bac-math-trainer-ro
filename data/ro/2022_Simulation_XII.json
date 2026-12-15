@@ -1,0 +1,95 @@
+{
+ "paper": "2022 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "$z_1+i=1-i$ și $z_2-1=1+i$. Apoi $(1-i)(1+i)=1-i^2=2$.",
+   "trap_ro": "Greșeală de semn la calculul lui $-i\\cdot i$ în $(1-i)(1+i)$.",
+   "barem_ro": "2p: $(1-2i+i)(2+i-1)=(1-i)(1+i)$; 3p: $=1-i^2=2$"
+  },
+  "I.2": {
+   "solution_ro": "$f(x)>0$ pentru orice număr real $x$ cere ca parabola să nu aibă rădăcini reale și să fie orientată în sus: $\\Delta=16-4m<0$, deci $m>4$.",
+   "trap_ro": "Folosirea lui $\\Delta\\le 0$ în loc de inegalitatea strictă, care include greșit pe $m=4$.",
+   "barem_ro": "3p: $\\Delta<0$ și $\\Delta=16-4m$; 2p: $16-4m<0$, $m\\in(4,+\\infty)$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul: $x>2$. Apoi $1+\\log_2(x-2)=\\log_2 x$, deci $\\log_2\\frac{x}{x-2}=1$, de unde $\\frac{x}{x-2}=2$ și $x=4$, care verifică $x>2$.",
+   "trap_ro": "Uitarea domeniului $x>2$ dat de $\\sqrt{x-2}$ sau plasarea greșită a factorului 2 din $2\\log_2\\sqrt{x-2}$.",
+   "barem_ro": "3p: $1+\\log_2(x-2)=\\log_2 x$, deci $\\log_2\\frac{x}{x-2}=1$, de unde $\\frac{x}{x-2}=2$; 2p: $x=4$, care convine"
+  },
+  "I.4": {
+   "solution_ro": "Mulțimea $A$ are 90 de elemente. Un număr $n$ are exact doi multipli în $A$ dacă și numai dacă $2n\\le 99<3n$, adică $34\\le n\\le 49$: 16 numere. Deci $p=\\frac{16}{90}=\\frac{8}{45}$.",
+   "trap_ro": "Folosirea doar a condiției $2n\\le 99$ sau numărarea greșită a valorilor de la capete (intervalul este de la 34 la 49, inclusiv).",
+   "barem_ro": "2p: 90 de cazuri posibile; 3p: $2n\\le 99<3n$, 16 cazuri favorabile (34,...,49), $p=\\frac{16}{90}=\\frac{8}{45}$"
+  },
+  "I.5": {
+   "solution_ro": "În paralelogramul ABMN diagonalele sunt AM și BN, deci au același mijloc. Mijlocul lui AM este $P(0,1)$. Atunci $N=2P-B=(0-3,\\,2-1)=(-3,1)$.",
+   "trap_ro": "Presupunerea că AB și MN sunt diagonalele, în loc de AM și BN.",
+   "barem_ro": "2p: $P(0,1)$ mijlocul lui $AM$; 3p: segmentele $AM$ și $BN$ au același mijloc, deci $N(-3,1)$"
+  },
+  "I.6": {
+   "solution_ro": "$A+B=\\pi-C$, deci $\\sin(A+B)=\\sin C$, iar condiția devine $\\sin C+\\cos C=1$. Ridicând la pătrat: $1+2\\sin C\\cos C=1$, deci $\\sin 2C=0$. Deoarece $C\\in(0,\\pi)$, rezultă $C=\\frac{\\pi}{2}$, iar triunghiul este dreptunghic în C.",
+   "trap_ro": "Ridicarea la pătrat a lui $\\sin C+\\cos C=1$ și uitarea folosirii lui $C\\in(0,\\pi)$ la rezolvarea lui $\\sin 2C=0$.",
+   "barem_ro": "2p: $\\sin C+\\cos C=1$; 3p: $\\sin 2C=0$, $C=\\frac{\\pi}{2}$, deci triunghiul este dreptunghic"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $a=1$: $A(1)=\\begin{pmatrix} 1 & 3 & 1 \\\\ 2 & 1 & -1 \\\\ 1 & 3 & 1 \\end{pmatrix}$ are două linii egale (liniile 1 și 3), deci $\\det A(1)=0$.",
+   "trap_ro": "Erori de calcul în regula lui Sarrus; observarea că liniile 1 și 3 sunt egale oferă o verificare rapidă.",
+   "barem_ro": "3p: dezvoltarea Sarrus a lui $\\det A(1)$; 2p: $1+6-3-1+3-6=0$"
+  },
+  "II.1b": {
+   "solution_ro": "$B(a)=\\begin{pmatrix} 0 & 0 & a \\\\ 0 & 0 & 0 \\\\ a & 0 & 0 \\end{pmatrix}$. Apoi $B(a)^2=\\begin{pmatrix} a^2 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & a^2 \\end{pmatrix}$ și $B(a)^3=a^3\\begin{pmatrix} 0 & 0 & 1 \\\\ 0 & 0 & 0 \\\\ 1 & 0 & 0 \\end{pmatrix}=a^3B(1)$.",
+   "trap_ro": "Uitarea factorului $a^3$ la înmulțirea celei de-a treia copii a lui $B(a)$.",
+   "barem_ro": "2p: $B(a)\\cdot B(a)$ este o matrice de tip diagonal cu intrările $a^2$; 3p: $B(a)^3=a^3B(1)$"
+  },
+  "II.1c": {
+   "solution_ro": "$\\det A(a)=-a^2+3a-2$. Anularea dă $a=1$ (sistem incompatibil) sau $a=2$ (infinitate de soluții). Pentru $a=2$ soluțiile sunt $(x_0,y_0,z_0)=(\\alpha-1,-\\alpha+1,\\alpha)$, iar $x_0y_0+y_0z_0+z_0x_0=-(\\alpha-1)^2\\le 0$.",
+   "trap_ro": "Uitarea excluderii lui $a=1$ (sistem incompatibil), astfel încât cazul cu infinitate de soluții este doar $a=2$.",
+   "barem_ro": "2p: $\\det A(a)=0$ dă $a=1$ (incompatibil) sau $a=2$ (infinit de soluții); 3p: soluția $(\\alpha-1,-\\alpha+1,\\alpha)$ și $x_0y_0+y_0z_0+z_0x_0=-(\\alpha-1)^2\\le 0$"
+  },
+  "II.2a": {
+   "solution_ro": "$(-1)*2=\\frac{-1+2}{4\\cdot|-1\\cdot 2|+1}=\\frac{1}{4\\cdot 2+1}=\\frac{1}{9}$.",
+   "trap_ro": "Calcularea lui $|-1\\cdot 2|$ ca $-2$ sau uitarea modulului.",
+   "barem_ro": "3p: $\\frac{-1+2}{4\\cdot|-1\\cdot 2|+1}$; 2p: $\\frac{1}{4\\cdot 2+1}=\\frac{1}{9}$"
+  },
+  "II.2b": {
+   "solution_ro": "$z*0=\\frac{z+0}{4|z\\cdot 0|+1}=z$ și $0*z=\\frac{0+z}{4|0\\cdot z|+1}=z$ pentru orice număr complex $z$, deci $e=0$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a unei singure părți a identității elementului neutru.",
+   "barem_ro": "2p: $z*0=z$ pentru orice număr complex $z$; 3p: $0*z=z$ pentru orice număr complex $z$, deci $e=0$ este elementul neutru"
+  },
+  "II.2c": {
+   "solution_ro": "$z*z=\\frac{2z}{4|z|^2+1}$, deci $|z*z|=\\frac{2|z|}{4|z|^2+1}=|z|$. Pentru $z\\neq 0$ rezultă $4|z|^2+1=2$, deci $|z|=\\frac{1}{2}$. Orice trei numere complexe distincte de modul $\\frac{1}{2}$, de exemplu $\\frac12$, $-\\frac12$, $\\frac{i}{2}$, convin.",
+   "trap_ro": "Uitarea că este necesar $z\\neq 0$ înainte de împărțirea la $|z|$.",
+   "barem_ro": "2p: $z*z=\\frac{2z}{4|z|^2+1}$ și $\\left|\\frac{2z}{4|z|^2+1}\\right|=|z|$; 3p: $|z|=\\frac12$ și un exemplu explicit, de exemplu $\\frac12,-\\frac12,\\frac{i}{2}$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula câtului: $f'(x)=\\frac{\\frac{4x^3}{2\\sqrt{x^4+16}}\\cdot x-\\sqrt{x^4+16}}{x^2}=\\frac{2x^4-x^4-16}{x^2\\sqrt{x^4+16}}=\\frac{x^4-16}{x^2\\sqrt{x^4+16}}$, iar $x^4-16=(x^2-4)(x^2+4)$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din derivata radicalului sau neefectuarea factorizării lui $x^4-16$.",
+   "barem_ro": "3p: regula câtului cu $\\frac{4x^3}{2\\sqrt{x^4+16}}$; 2p: $\\frac{x^4-16}{x^2\\sqrt{x^4+16}}=\\frac{(x^2-4)(x^2+4)}{x^2\\sqrt{x^4+16}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\frac{\\sqrt{x^4+16}}{x^2}=1$. De asemenea $\\lim_{x\\to+\\infty}(f(x)-x)=\\lim_{x\\to+\\infty}\\frac{\\sqrt{x^4+16}-x^2}{x}=\\lim\\frac{16}{x(\\sqrt{x^4+16}+x^2)}=0$. Deci asimptota oblică este $y=x$.",
+   "trap_ro": "Calcularea lui $\\lim (f(x)-x)$ cu o raționalizare greșită, de exemplu eliminarea termenului $x^2$.",
+   "barem_ro": "2p: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$; 3p: $n=\\lim_{x\\to+\\infty}(f(x)-x)=0$, deci $y=x$"
+  },
+  "III.1c": {
+   "solution_ro": "Pentru $x>0$, $f(4/x)=f(x)$, deci $g(x)=f(x)+f(4/x)=2f(x)$. $f'(x)<0$ pe $(0,2)$ și $f'(x)>0$ pe $(2,+\\infty)$, deci g descrește pe $(0,2)$ și crește pe $(2,+\\infty)$, cu $g(2)=4\\sqrt{2}$, iar $g\\to+\\infty$ la ambele capete. Ecuația $g(x)=m$ are exact două soluții dacă și numai dacă $m\\in(4\\sqrt{2},+\\infty)$.",
+   "trap_ro": "Folosirea lui $g(x)=f(x)+f(4/x)$ fără simplificare, ceea ce ascunde argumentul de monotonie.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=2$, semnul lui $f'$ pe $(0,2)$ și $(2,+\\infty)$; 3p: $g(x)=2f(x)$, $g(2)=4\\sqrt{2}$, limitele în $0$ și $+\\infty$ sunt $+\\infty$, deci $m\\in(4\\sqrt{2},+\\infty)$"
+  },
+  "III.2a": {
+   "solution_ro": "$e^xf(x)=x^2+1$, deci $\\int_0^3(x^2+1)dx=\\left.\\left(\\frac{x^3}{3}+x\\right)\\right|_0^3=9+3=12$.",
+   "trap_ro": "Uitarea simplificării lui $e^xf(x)$ înainte de integrare.",
+   "barem_ro": "3p: $\\int_0^3(x^2+1)dx=\\left.\\left(\\frac{x^3}{3}+x\\right)\\right|_0^3$; 2p: $\\frac{27}{3}+3=12$"
+  },
+  "III.2b": {
+   "solution_ro": "$g(x)=\\frac{e^x}{x^2+1}$, iar $G'=g$, deci $G''=g'=\\frac{e^x(x-1)^2}{(x^2+1)^2}\\ge 0$ pentru orice număr real $x$. Prin urmare G este convexă.",
+   "trap_ro": "Erori de calcul în $g'(x)$, în special în factorul $(x-1)^2$ din regula câtului.",
+   "barem_ro": "2p: $G''(x)=g'(x)$; 3p: $g'(x)=\\frac{e^x(x-1)^2}{(x^2+1)^2}\\ge 0$, deci G este convexă"
+  },
+  "III.2c": {
+   "solution_ro": "$\\sqrt{e^xf(x)}=\\sqrt{x^2+1}$, deci integrala este $\\int_0^1\\frac{x^3}{\\sqrt{x^2+1}}dx$. Substituția $t=x^2+1$, $x\\,dx=\\frac{dt}{2}$: $\\frac{1}{2}\\int_1^2\\left(\\sqrt{t}-\\frac{1}{\\sqrt{t}}\\right)dt=\\frac{1}{2}\\left.\\left(\\frac{2}{3}t\\sqrt{t}-2\\sqrt{t}\\right)\\right|_1^2=\\frac{2-\\sqrt{2}}{3}$, deci $a=2$.",
+   "trap_ro": "Pierderea termenului $-\\frac{1}{\\sqrt{x^2+1}}$ la descompunerea lui $\\frac{x^3}{\\sqrt{x^2+1}}$.",
+   "barem_ro": "3p: $\\frac{1}{2}\\int_0^1(x^2+1)'\\cdot\\left(\\sqrt{x^2+1}-\\frac{1}{\\sqrt{x^2+1}}\\right)dx$ și primitiva sa; 2p: valoarea $\\frac{2-\\sqrt{2}}{3}$, deci $a=2$"
+  }
+ }
+}

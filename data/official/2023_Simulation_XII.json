@@ -1,0 +1,227 @@
+{
+ "paper": "2023 Simulation XII",
+ "no_barem": false,
+ "notes": "Barem II.1 c) writes the solutions as (alpha, 2-alpha, -2) with alpha in C; this is a typo for alpha in Z, since the problem asks for integer roots. Barem I.4 counts 0 as a natural number (A has 100 elements, 0 to 99); this is followed as given.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numerele complexe $z_1=1+2i$ și $z_2=1-i$. Arătați că $z_1^2+4z_2=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $z_1^2=(1+2i)^2=1+4i+4i^2=1+4i-4=-3+4i$. Then $4z_2=4-4i$. Adding, $z_1^2+4z_2=(-3+4i)+(4-4i)=1$.",
+   "barem": "3p: $z_1^2=1+4i+4i^2+4-4i$, i.e. $(1+2i)^2+4(1-i)$ expanded; 2p: $=5+4\\cdot(-1)=1$",
+   "trap": "Forgetting that $i^2=-1$ when expanding $(1+2i)^2$, giving $5$ instead of $-3$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x+1$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=x^2+x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care graficele funcțiilor $f$ și $g$ au exact un punct comun.",
+   "kind": "answer",
+   "answer": "m=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Common points satisfy $f(x)=g(x)$, i.e. $x^2-2x+m-1=0$. Exactly one common point means the discriminant is zero: $\\Delta=4-4(m-1)=8-4m=0$, so $m=2$.",
+   "barem": "2p: $f(x)=g(x)\\Rightarrow x^2-2x+m-1=0$; 3p: $\\Delta=0$ gives $8-4m=0$, so $m=2$",
+   "trap": "Writing the equation as $x^2+x+m=3x+1$ and getting the coefficient of $x$ wrong."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\lg\\left(x^2+9\\right)=2\\lg\\left(x\\sqrt{10}\\right)$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Domain: $x\\sqrt{10}>0$, so $x>0$. Rewrite $2\\lg(x\\sqrt{10})=\\lg(10x^2)$, so $x^2+9=10x^2$, i.e. $x^2=1$. The roots are $x=\\pm1$, and only $x=1$ satisfies $x>0$.",
+   "barem": "3p: $x^2+9=10x^2$, so $x^2-1=0$; 2p: $x=-1$ rejected, $x=1$ accepted",
+   "trap": "Forgetting the domain condition $x>0$ and keeping $x=-1$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Se consideră mulțimea $A$, a numerelor naturale de cel mult două cifre. Determinați probabilitatea ca, alegând un număr din mulțimea $A$, acesta să fie divizibil cu $9$.",
+   "kind": "answer",
+   "answer": "\\frac{3}{25}",
+   "accepted": [
+    "3/25"
+   ],
+   "solution": "$A=\\{0,1,\\dots,99\\}$ has $100$ elements. The multiples of $9$ in $A$ are $9\\cdot0,9\\cdot1,\\dots,9\\cdot11$, which are $12$ numbers. So $p=\\frac{12}{100}=\\frac{3}{25}$.",
+   "barem": "2p: $|A|=100$ possible cases; 3p: $9\\cdot0,\\dots,9\\cdot11$ gives $12$ favourable cases and $p=\\frac{12}{100}=\\frac{3}{25}$",
+   "trap": "Leaving out $0$ from $A$, which gives $11$ multiples and $\\frac{11}{99}$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În triunghiul $ABC$, punctul $M$ este mijlocul laturii $AC$, iar punctele $D$ și $E$ aparțin segmentului $AB$, astfel încât $AD=BE$. Arătați că $\\overrightarrow{MD}+\\overrightarrow{ME}=\\overrightarrow{CB}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $\\overrightarrow{MD}=\\overrightarrow{MA}+\\overrightarrow{AD}$ and $\\overrightarrow{ME}=\\overrightarrow{MC}+\\overrightarrow{CB}+\\overrightarrow{BE}$. Adding and using $\\overrightarrow{MA}+\\overrightarrow{MC}=\\overrightarrow{0}$ (since $M$ is the midpoint of $AC$) and $\\overrightarrow{AD}+\\overrightarrow{BE}=\\overrightarrow{0}$ (since $AD=BE$ with $D,E$ on $AB$ in opposite directions), we get $\\overrightarrow{MD}+\\overrightarrow{ME}=\\overrightarrow{CB}$.",
+   "barem": "2p: $\\overrightarrow{MD}=\\overrightarrow{MA}+\\overrightarrow{AD}$ and $\\overrightarrow{ME}=\\overrightarrow{MC}+\\overrightarrow{CB}+\\overrightarrow{BE}$; 3p: sum $=\\overrightarrow{0}+\\overrightarrow{0}+\\overrightarrow{CB}=\\overrightarrow{CB}$",
+   "trap": "Treating $\\overrightarrow{AD}$ and $\\overrightarrow{BE}$ as equal rather than opposite, which breaks the cancellation."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați $x\\in\\left[0,\\pi\\right]$ pentru care $\\sin 2x=1+\\cos 2x$.",
+   "kind": "answer",
+   "answer": "S=\\left\\{\\frac{\\pi}{4},\\frac{\\pi}{2}\\right\\}",
+   "accepted": [
+    "pi/4,pi/2",
+    "pi/2,pi/4"
+   ],
+   "solution": "Use $\\sin2x=2\\sin x\\cos x$ and $1+\\cos2x=2\\cos^2x$: $2\\sin x\\cos x=2\\cos^2x$, so $2\\cos x(\\sin x-\\cos x)=0$. Thus $\\cos x=0$, giving $x=\\frac{\\pi}{2}$ on $[0,\\pi]$, or $\\sin x=\\cos x$, giving $x=\\frac{\\pi}{4}$ on $[0,\\pi]$.",
+   "barem": "2p: $2\\sin x\\cos x=2\\cos^2x\\Leftrightarrow2\\cos x(\\sin x-\\cos x)=0$; 3p: $x=\\frac{\\pi}{2}$ or $x=\\frac{\\pi}{4}$",
+   "trap": "Dividing by $\\cos x$ and losing the solution $x=\\frac{\\pi}{2}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 2 \\\\ 1 & a & -1 \\\\ 2 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+2z=-2 \\\\ x+ay-z=4 \\\\ 2x+2y+z=2 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det(A(0))=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $a=0$: $A(0)=\\begin{pmatrix}0&1&2\\\\1&0&-1\\\\2&2&1\\end{pmatrix}$. Expand along the first row: $\\det A(0)=0-1\\cdot(1\\cdot1-(-1)\\cdot2)+2\\cdot(1\\cdot2-0\\cdot2)=-3+4=1$.",
+   "barem": "3p: expansion $0\\cdot0\\cdot1+1\\cdot(-1)\\cdot2+1\\cdot2\\cdot2-2\\cdot0\\cdot2-1\\cdot1\\cdot1-(-1)\\cdot2\\cdot0$; 2p: $=0-2+4-0-1-0=1$",
+   "trap": "Sign mistakes on the term $-1\\cdot(1\\cdot1-(-1)\\cdot2)$ when expanding the first row."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 2 \\\\ 1 & a & -1 \\\\ 2 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+2z=-2 \\\\ x+ay-z=4 \\\\ 2x+2y+z=2 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați mulțimea numerelor reale $a$ pentru care sistemul de ecuații are soluție unică.",
+   "kind": "answer",
+   "answer": "a\\in\\mathbb{R}\\setminus\\{1\\}",
+   "accepted": [
+    "R-{1}",
+    "(-inf,1)U(1,inf)",
+    "R\\{1}"
+   ],
+   "solution": "The system has a unique solution exactly when $\\det A(a)\\neq0$. Expanding, $\\det A(a)=a(a+2)-3+2(2-2a)=a^2-2a+1=(a-1)^2$. This is zero only for $a=1$, so the unique-solution set is $\\mathbb{R}\\setminus\\{1\\}$.",
+   "barem": "3p: $\\det(A(a))=(a-1)^2$; 2p: $\\det(A(a))=0\\Leftrightarrow a=1$, so the system has a unique solution for $a\\in\\mathbb{R}\\setminus\\{1\\}$",
+   "trap": "Expanding $\\det A(a)$ incorrectly; a sign error gives a different square or a non-square."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 2 \\\\ 1 & a & -1 \\\\ 2 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+2z=-2 \\\\ x+ay-z=4 \\\\ 2x+2y+z=2 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=1$, determinați soluțiile $(x_0,y_0,z_0)$ ale sistemului pentru care $x_0$, $y_0$ și $z_0$ sunt numere întregi și $x_0>y_0>z_0$.",
+   "kind": "answer",
+   "answer": "(x_0,y_0,z_0)\\in\\{(2,0,-2),(3,-1,-2)\\}",
+   "accepted": [
+    "(2,0,-2),(3,-1,-2)"
+   ],
+   "solution": "For $a=1$ subtracting the second equation from the first gives $3z=-6$, so $z=-2$. Then $x+y=2$, and the general solution is $(\\alpha,2-\\alpha,-2)$. The condition $\\alpha>2-\\alpha>-2$ with $\\alpha$ integer gives $\\alpha\\in\\{2,3\\}$.",
+   "barem": "2p: solutions $(\\alpha,2-\\alpha,-2)$; 3p: $\\alpha>2-\\alpha>-2$ gives $\\alpha=2$ or $\\alpha=3$, so the solutions are $(2,0,-2)$ and $(3,-1,-2)$",
+   "trap": "Using $x_0>y_0>z_0$ with the wrong inequalities, or missing that $z_0=-2$ is forced."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=\\left[-1,1\\right]$ se definește legea de compoziție $x*y=\\frac{xy}{1+\\sqrt{\\left(1-x^2\\right)\\left(1-y^2\\right)}}$.",
+   "statement": "Arătați că $1*\\frac{1}{2}=\\frac{1}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $1-1^2=0$, the square root is $0$. So $1*\\frac{1}{2}=\\frac{1\\cdot\\frac{1}{2}}{1+\\sqrt{0\\cdot\\left(1-\\frac{1}{4}\\right)}}=\\frac{\\frac{1}{2}}{1}=\\frac{1}{2}$.",
+   "barem": "3p: $1*\\frac{1}{2}=\\frac{\\frac{1}{2}}{1+\\sqrt{(1-1^2)(1-(\\frac{1}{2})^2)}}$; 2p: $=\\frac{\\frac{1}{2}}{1+\\sqrt{0}}=\\frac{1}{2}$",
+   "trap": "Forgetting that $1-1^2=0$ makes the radicand zero, so the denominator is $1$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=\\left[-1,1\\right]$ se definește legea de compoziție $x*y=\\frac{xy}{1+\\sqrt{\\left(1-x^2\\right)\\left(1-y^2\\right)}}$.",
+   "statement": "Arătați că $x*\\left(-x\\right)\\geq-x^2$, pentru orice $x\\in M$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We have $x*(-x)=\\frac{-x^2}{1+|1-x^2|}=\\frac{-x^2}{2-x^2}$, since $1-x^2\\geq0$ on $M$. Then $x*(-x)+x^2=\\frac{-x^2+x^2(2-x^2)}{2-x^2}=\\frac{x^2(1-x^2)}{2-x^2}\\geq0$, because $2-x^2>0$ and $1-x^2\\geq0$ on $M$. Hence $x*(-x)\\geq-x^2$.",
+   "barem": "3p: $x*(-x)=\\frac{-x^2}{2-x^2}$; 2p: $x*(-x)+x^2=\\frac{x^2(1-x^2)}{2-x^2}\\geq0$, so $x*(-x)\\geq-x^2$",
+   "trap": "Simplifying $\\sqrt{(1-x^2)^2}$ as $1-x^2$ without noting that $1-x^2\\geq0$ on $M$ (or writing $|1-x^2|$ incorrectly)."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=\\left[-1,1\\right]$ se definește legea de compoziție $x*y=\\frac{xy}{1+\\sqrt{\\left(1-x^2\\right)\\left(1-y^2\\right)}}$.",
+   "statement": "Determinați perechile $(a,b)$ de numere din mulțimea $M$ pentru care $a*b=1$.",
+   "kind": "answer",
+   "answer": "(a,b)\\in\\{(-1,-1),(1,1)\\}",
+   "accepted": [
+    "(-1,-1),(1,1)",
+    "(1,1),(-1,-1)"
+   ],
+   "solution": "If $a*b=1$, then the denominator gives $\\sqrt{(1-a^2)(1-b^2)}=ab-1$, so $ab-1\\geq0$. Since $a,b\\in[-1,1]$, $ab\\leq1$, so $ab=1$. Then $a=b=\\pm1$, and both $(1,1)$ and $(-1,-1)$ satisfy $a*b=1$.",
+   "barem": "3p: $a*b=1\\Rightarrow\\sqrt{(1-a^2)(1-b^2)}=ab-1$, so $ab\\geq1$; 2p: $ab=1$ with $a,b\\in M$ gives the pairs $(-1,-1)$ and $(1,1)$",
+   "trap": "Missing the pair $(-1,-1)$ because of the sign of $ab$."
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-1-\\ln\\left(e^x+x^2\\right)$.",
+   "statement": "Arătați că $f'(x)=\\frac{x(x-2)}{e^x+x^2}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Differentiate: $f'(x)=1-\\frac{e^x+2x}{e^x+x^2}=\\frac{e^x+x^2-e^x-2x}{e^x+x^2}=\\frac{x^2-2x}{e^x+x^2}=\\frac{x(x-2)}{e^x+x^2}$.",
+   "barem": "3p: $f'(x)=1-\\frac{1}{e^x+x^2}\\cdot(e^x+2x)$; 2p: $=\\frac{x^2-2x}{e^x+x^2}=\\frac{x(x-2)}{e^x+x^2}$",
+   "trap": "Forgetting the factor $2x$ from the derivative of $x^2$ inside the logarithm."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-1-\\ln\\left(e^x+x^2\\right)$.",
+   "statement": "Determinați numerele reale $a$ pentru care tangenta la graficul funcției $f$ în punctul de coordonate $\\left(a,f(a)\\right)$ este paralelă cu axa $Ox$.",
+   "kind": "answer",
+   "answer": "a\\in\\{0,2\\}",
+   "accepted": [
+    "0,2"
+   ],
+   "solution": "The tangent at $(a,f(a))$ is parallel to $Ox$ when $f'(a)=0$, i.e. $\\frac{a(a-2)}{e^a+a^2}=0$. Since the denominator is positive, $a(a-2)=0$, so $a=0$ or $a=2$.",
+   "barem": "3p: tangent parallel to $Ox$ iff $f'(a)=0$; 2p: $\\frac{a(a-2)}{e^a+a^2}=0\\Leftrightarrow a=0$ or $a=2$",
+   "trap": "Writing the tangent condition as $f(a)=0$ instead of $f'(a)=0$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-1-\\ln\\left(e^x+x^2\\right)$.",
+   "statement": "Determinați imaginea funcției $f$.",
+   "kind": "answer",
+   "answer": "\\left(-\\infty,-1\\right]",
+   "accepted": [
+    "(-inf,-1]"
+   ],
+   "solution": "The sign of $f'$ gives: $f$ is increasing on $(-\\infty,0]$, decreasing on $[0,2]$, and increasing on $[2,+\\infty)$. Also $f(0)=-1$, $\\lim_{x\\to-\\infty}f(x)=-\\infty$ and $\\lim_{x\\to+\\infty}f(x)=-1$. The local maximum is $f(0)=-1$, and $f$ takes all values up to $-1$, so the image is $(-\\infty,-1]$.",
+   "barem": "2p: monotonicity intervals from the sign of $f'$; 3p: $f(0)=-1$, $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $\\lim_{x\\to+\\infty}f(x)=-1$, so the image is $(-\\infty,-1]$",
+   "trap": "Stopping at the local minimum $f(2)$ and missing the limits at infinity."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\left(-3,+\\infty\\right)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+1}{\\sqrt{x+3}}$.",
+   "statement": "Arătați că $\\int_0^3 f(x)\\sqrt{x+3}\\,dx=12$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $f(x)\\sqrt{x+3}=x^2+1$, the integral is $\\int_0^3(x^2+1)\\,dx=\\left.\\left(\\frac{x^3}{3}+x\\right)\\right|_0^3=9+3=12$.",
+   "barem": "3p: $\\int_0^3(x^2+1)\\,dx=\\left.\\left(\\frac{x^3}{3}+x\\right)\\right|_0^3$; 2p: $=9+3=12$",
+   "trap": "Forgetting to simplify $f(x)\\sqrt{x+3}$ first, or making an arithmetic error at $x=3$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\left(-3,+\\infty\\right)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+1}{\\sqrt{x+3}}$.",
+   "statement": "Arătați că $\\int_{-2}^{1}\\frac{f(x)}{x^2+1}\\,dx=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We have $\\frac{f(x)}{x^2+1}=\\frac{1}{\\sqrt{x+3}}=\\frac{(x+3)'}{\\sqrt{x+3}}$. So the integral is $\\left.2\\sqrt{x+3}\\right|_{-2}^{1}=2\\cdot2-2\\cdot1=2$.",
+   "barem": "3p: $\\int_{-2}^{1}\\frac{(x+3)'}{\\sqrt{x+3}}\\,dx=\\left.2\\sqrt{x+3}\\right|_{-2}^{1}$; 2p: $=4-2=2$",
+   "trap": "Using $\\sqrt{x+3}$ as the primitive instead of $2\\sqrt{x+3}$ (missing the factor $2$)."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\left(-3,+\\infty\\right)\\to\\mathbb{R}$, $f(x)=\\frac{x^2+1}{\\sqrt{x+3}}$.",
+   "statement": "Demonstrați că $\\int_0^1\\frac{1}{f(x)}\\,dx\\leq\\frac{\\pi}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,1]$, $\\sqrt{x+3}\\leq2$, so $\\frac{1}{f(x)}=\\frac{\\sqrt{x+3}}{x^2+1}\\leq\\frac{2}{x^2+1}$. Integrating, $\\int_0^1\\frac{1}{f(x)}\\,dx\\leq2\\int_0^1\\frac{1}{x^2+1}\\,dx=\\left.2\\operatorname{arctg}x\\right|_0^1=\\frac{\\pi}{2}$.",
+   "barem": "3p: $\\frac{1}{f(x)}=\\frac{\\sqrt{x+3}}{x^2+1}\\leq\\frac{2}{x^2+1}$ on $[0,1]$, so $\\int_0^1\\frac{1}{f(x)}\\,dx\\leq2\\int_0^1\\frac{1}{x^2+1}\\,dx$; 2p: $=2\\operatorname{arctg}x\\Big|_0^1=\\frac{\\pi}{2}$",
+   "trap": "Using $\\sqrt{x+3}\\leq2$ without checking it holds on $[0,1]$, or forgetting the factor $2$ before the integral."
+  }
+ }
+}

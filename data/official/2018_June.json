@@ -1,0 +1,229 @@
+{
+ "paper": "2018 June",
+ "no_barem": false,
+ "notes": "Subject and barem read in full (Varianta 2, subject code S1). Barem for I.3 rejects x=-1 because lg x is undefined for x<0.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Determinați numărul complex $z$, știind că $2\\bar{z}-z=1-3i$, unde $\\bar{z}$ este conjugatul lui $z$.",
+   "kind": "answer",
+   "answer": "z=1+i",
+   "accepted": [
+    "1+i",
+    "z=1+i"
+   ],
+   "solution": "Let $z=a+bi$, so $\\bar{z}=a-bi$. Then $2\\bar{z}-z=2a-2bi-a-bi=a-3bi$. Matching $a-3bi=1-3i$ gives $a=1$ and $b=1$, so $z=1+i$.",
+   "barem": "3p: $2\\bar{z}-z=a-3bi$; 2p: $a=1$, $b=1$, $z=1+i$",
+   "trap": "Treating $\\bar{z}$ as $z$, or getting the sign of the imaginary part wrong."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-mx+1$, unde $m$ este număr real. Determinați numerele reale $m$, știind că vârful parabolei asociate funcției $f$ se află pe axa $Ox$.",
+   "kind": "answer",
+   "answer": "m\\in\\{-2,2\\}",
+   "accepted": [
+    "-2,2",
+    "2,-2"
+   ],
+   "solution": "The vertex lies on $Ox$ exactly when its ordinate is 0, i.e. $y_V=-\\frac{\\Delta}{4}=0$, so $\\Delta=0$. Here $\\Delta=m^2-4$, so $m^2=4$, giving $m=\\pm 2$.",
+   "barem": "3p: $y_V=0 \\Leftrightarrow \\Delta=0$ and $\\Delta=m^2-4$; 2p: $m=-2$ or $m=2$",
+   "trap": "Using $x_V=0$ instead of $y_V=0$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\frac{\\lg x}{\\lg(x+2)}=\\frac{1}{2}$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2",
+    "x=2"
+   ],
+   "solution": "The domain requires $x>0$ and $x+2>0$ with $\\lg(x+2)\\neq 0$, so $x>0$ and $x\\neq -1$. Cross-multiplying gives $2\\lg x=\\lg(x+2)$, i.e. $x^2=x+2$, so $x^2-x-2=0$, giving $x=-1$ or $x=2$. Only $x=2$ lies in the domain.",
+   "barem": "3p: $\\lg x^2=\\lg(x+2)$ giving $x^2-x-2=0$; 2p: $x=-1$ rejected, $x=2$ accepted",
+   "trap": "Keeping $x=-1$ without checking that $\\lg x$ is defined only for $x>0$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele distincte și impare.",
+   "kind": "answer",
+   "answer": "\\frac{2}{9}",
+   "accepted": [
+    "2/9"
+   ],
+   "solution": "There are $90$ two-digit numbers, all equally likely. The favourable numbers have two distinct odd digits: the tens digit has 5 choices and the units digit has 4 choices, giving $20$. So $p=\\frac{20}{90}=\\frac{2}{9}$.",
+   "barem": "1p: 90 possible cases; 2p: 20 favourable cases; 2p: $p=\\frac{2}{9}$",
+   "trap": "Counting 0 as a possible tens or units digit, or forgetting that the digits must be distinct."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctul $A(-5,2)$ și dreapta $d$ de ecuație $y=x+1$. Determinați ecuația dreptei care trece prin punctul $A$ și este perpendiculară pe dreapta $d$.",
+   "kind": "answer",
+   "answer": "y=-x-3",
+   "accepted": [
+    "y=-x-3",
+    "x+y+3=0"
+   ],
+   "solution": "The slope of $d$ is $m_d=1$, so a line perpendicular to $d$ has slope $-1$. Through $A(-5,2)$: $y-2=-(x+5)$, which gives $y=-x-3$.",
+   "barem": "3p: perpendicular slope $m=-1$; 2p: $y=-x-3$",
+   "trap": "Using the same slope $1$ instead of the negative reciprocal."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin\\left(\\frac{\\pi}{4}+x\\right)-\\cos\\left(\\frac{\\pi}{4}-x\\right)=0$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $\\sin\\frac{\\pi}{4}\\cos x+\\cos\\frac{\\pi}{4}\\sin x-\\left(\\cos\\frac{\\pi}{4}\\cos x+\\sin\\frac{\\pi}{4}\\sin x\\right)$. Since $\\sin\\frac{\\pi}{4}=\\cos\\frac{\\pi}{4}=\\frac{\\sqrt{2}}{2}$, the expression becomes $\\frac{\\sqrt{2}}{2}(\\cos x+\\sin x-\\cos x-\\sin x)=0$.",
+   "barem": "2p: expansion of both sine and cosine of sums/differences; 3p: $\\frac{\\sqrt{2}}{2}(\\cos x+\\sin x-\\cos x-\\sin x)=0$",
+   "trap": "Using $\\cos\\left(\\frac{\\pi}{4}-x\\right)=\\cos\\frac{\\pi}{4}\\cos x-\\sin\\frac{\\pi}{4}\\sin x$ with the wrong sign on the $\\sin x$ term."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(m)=\\begin{pmatrix}2m&1&1\\\\1&2m&1\\\\1&1&2m\\end{pmatrix}$ și sistemul de ecuații $\\begin{cases}2mx+y+z=-1\\\\x+2my+z=0\\\\x+y+2mz=1\\end{cases}$, unde $m$ este număr real.",
+   "statement": "Arătați că $\\det(M(0))=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=0$, $M(0)=\\begin{pmatrix}0&1&1\\\\1&0&1\\\\1&1&0\\end{pmatrix}$. Expanding: $0(0-1)-1(0-1)+1(1-0)=0+1+1=2$.",
+   "barem": "2p: $M(0)$ and the determinant written; 3p: $0+1+1-0-0-0=2$",
+   "trap": "Sign error in the cofactor expansion of the second term."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $M(m)=\\begin{pmatrix}2m&1&1\\\\1&2m&1\\\\1&1&2m\\end{pmatrix}$ și sistemul de ecuații $\\begin{cases}2mx+y+z=-1\\\\x+2my+z=0\\\\x+y+2mz=1\\end{cases}$, unde $m$ este număr real.",
+   "statement": "Determinați numerele reale $m$, știind că $\\det(M(m))=0$.",
+   "kind": "answer",
+   "answer": "m\\in\\{-1,\\frac{1}{2}\\}",
+   "accepted": [
+    "-1,1/2",
+    "1/2,-1"
+   ],
+   "solution": "It is a known factorisation: $\\det(M(m))=2(m+1)(2m-1)^2$. Setting it to zero gives $m=-1$ or $m=\\frac{1}{2}$.",
+   "barem": "3p: $\\det(M(m))=2(m+1)(2m-1)^2$; 2p: $m=-1$ or $m=\\frac{1}{2}$",
+   "trap": "Dropping the double root $m=\\frac{1}{2}$ or writing $(2m-1)^2$ as $(m-1)^2$."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $M(m)=\\begin{pmatrix}2m&1&1\\\\1&2m&1\\\\1&1&2m\\end{pmatrix}$ și sistemul de ecuații $\\begin{cases}2mx+y+z=-1\\\\x+2my+z=0\\\\x+y+2mz=1\\end{cases}$, unde $m$ este număr real.",
+   "statement": "Pentru $m=-1$, demonstrați că, dacă $(a,b,c)$ este o soluție a sistemului, cel mult unul dintre numerele $a$, $b$ și $c$ este întreg.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=-1$ the system is $-2x+y+z=-1$, $x-2y+z=0$, $x+y-2z=1$. Subtracting the first two equations gives $-3a+3b=-1$, so $a-b=\\frac{1}{3}$. Subtracting the last two gives $b-c=\\frac{1}{3}$, so $a-c=\\frac{2}{3}$. These differences are not integers, so no two of $a,b,c$ can both be integers, since their difference would then be an integer.",
+   "barem": "3p: $a-b=\\frac{1}{3}$, $b-c=\\frac{1}{3}$, $a-c=\\frac{2}{3}$; 2p: non-integer differences imply at most one integer",
+   "trap": "Concluding from one difference only, instead of checking all three pairs."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=4xy+3x+3y+\\frac{3}{2}$.",
+   "statement": "Demonstrați că $x*y=4\\left(x+\\frac{3}{4}\\right)\\left(y+\\frac{3}{4}\\right)-\\frac{3}{4}$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $4\\left(x+\\frac{3}{4}\\right)\\left(y+\\frac{3}{4}\\right)=4xy+3x+3y+\\frac{9}{4}$. Subtracting $\\frac{3}{4}$ gives $4xy+3x+3y+\\frac{6}{4}=4xy+3x+3y+\\frac{3}{2}=x*y$.",
+   "barem": "2p: $\\frac{9}{4}-\\frac{3}{4}$ and rewriting; 3p: $4\\left(x+\\frac{3}{4}\\right)\\left(y+\\frac{3}{4}\\right)-\\frac{3}{4}$",
+   "trap": "Forgetting the constant $\\frac{9}{16}\\cdot 4=\\frac{9}{4}$ when expanding."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=4xy+3x+3y+\\frac{3}{2}$.",
+   "statement": "Determinați numărul real $x$ pentru care $x*x*x=-\\frac{1}{2}$.",
+   "kind": "answer",
+   "answer": "x=-\\frac{1}{2}",
+   "accepted": [
+    "-1/2",
+    "x=-1/2",
+    "-0.5"
+   ],
+   "solution": "By part a), $x*x*x=16\\left(x+\\frac{3}{4}\\right)^3-\\frac{3}{4}$. Setting this to $-\\frac{1}{2}$ gives $\\left(x+\\frac{3}{4}\\right)^3=\\frac{1}{64}$, so $x+\\frac{3}{4}=\\frac{1}{4}$ and $x=-\\frac{1}{2}$.",
+   "barem": "2p: $x*x*x=16\\left(x+\\frac{3}{4}\\right)^3-\\frac{3}{4}$; 3p: $\\left(x+\\frac{3}{4}\\right)^3=\\frac{1}{64}$, so $x=-\\frac{1}{2}$",
+   "trap": "Computing $x*x*x$ as $(x*x)*x$ with a wrong intermediate step, or losing the $-\\frac{3}{4}$ term."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=4xy+3x+3y+\\frac{3}{2}$.",
+   "statement": "Determinați numerele reale $a$, știind că $f(x)*f(y)=f(x+y)$, pentru orice numere reale $x$ și $y$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=ae^x-\\frac{3}{4}$.",
+   "kind": "answer",
+   "answer": "a\\in\\{0,\\frac{1}{4}\\}",
+   "accepted": [
+    "0,1/4",
+    "1/4,0"
+   ],
+   "solution": "Using part a), $f(x)*f(y)=4\\left(ae^x\\right)\\left(ae^y\\right)-\\frac{3}{4}=4a^2e^{x+y}-\\frac{3}{4}$. The right side is $f(x+y)=ae^{x+y}-\\frac{3}{4}$. Comparing coefficients of $e^{x+y}$ gives $4a^2=a$, so $a=0$ or $a=\\frac{1}{4}$.",
+   "barem": "2p: $f(x)*f(y)=4a^2e^{x+y}-\\frac{3}{4}$; 3p: $4a^2=a$, so $a=0$ or $a=\\frac{1}{4}$",
+   "trap": "Forgetting the case $a=0$, which is also a solution."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=8x^2-\\ln x$.",
+   "statement": "Arătați că $f'(x)=\\frac{(4x-1)(4x+1)}{x}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=16x-\\frac{1}{x}=\\frac{16x^2-1}{x}=\\frac{(4x-1)(4x+1)}{x}$ for $x>0$.",
+   "barem": "3p: $f'(x)=16x-\\frac{1}{x}$; 2p: $\\frac{16x^2-1}{x}=\\frac{(4x-1)(4x+1)}{x}$",
+   "trap": "Writing the derivative of $\\ln x$ as $\\ln x$ or as $-\\frac{1}{x}$ in the wrong place."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=8x^2-\\ln x$.",
+   "statement": "Demonstrați că punctul $A\\left(\\frac{2}{3},3\\right)$ aparține tangentei la graficul funcției $f$ în punctul de abscisă $x=1$, situat pe graficul funcției $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(1)=8$ and $f'(1)=15$. The tangent at $x=1$ is $y-8=15(x-1)$, i.e. $y=15x-7$. For $x=\\frac{2}{3}$: $15\\cdot\\frac{2}{3}-7=10-7=3$, so $A$ lies on the tangent.",
+   "barem": "3p: $y=15x-7$; 2p: $15\\cdot\\frac{2}{3}-7=3$, so $A$ belongs to the tangent",
+   "trap": "Using $f(1)$ instead of $f'(1)$ as the slope of the tangent."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=8x^2-\\ln x$.",
+   "statement": "Demonstrați că $f\\left(\\frac{1}{3}\\right)<f\\left(\\frac{1}{\\sqrt{7}}\\right)<f\\left(\\frac{1}{2}\\right)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From part a), $f'(x)>0$ for $x>\\frac{1}{4}$, so $f$ is strictly increasing on $\\left(\\frac{1}{4},+\\infty\\right)$. Since $\\frac{1}{4}<\\frac{1}{3}<\\frac{1}{\\sqrt{7}}<\\frac{1}{2}$, the chain of inequalities follows.",
+   "barem": "2p: $f'(x)>0$ on $\\left(\\frac{1}{4},+\\infty\\right)$, so $f$ is strictly increasing there; 3p: $\\frac{1}{4}<\\frac{1}{3}<\\frac{1}{\\sqrt{7}}<\\frac{1}{2}$",
+   "trap": "Not checking that $\\frac{1}{3}$ and $\\frac{1}{\\sqrt{7}}$ lie to the right of the critical point $\\frac{1}{4}$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-3,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x+3}{x+3}$.",
+   "statement": "Arătați că $\\int_0^1(x+3)f(x)\\,dx=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(x+3)f(x)=2x+3$, so $\\int_0^1(2x+3)\\,dx=\\left[x^2+3x\\right]_0^1=1+3-0=4$.",
+   "barem": "3p: $\\int_0^1(2x+3)\\,dx=\\left(x^2+3x\\right)\\Big|_0^1$; 2p: $1+3-0=4$",
+   "trap": "Forgetting to cancel $x+3$ before integrating."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-3,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x+3}{x+3}$.",
+   "statement": "Arătați că $\\int_0^1 f(x)\\,dx=2-3\\ln\\frac{4}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $f(x)=2-\\frac{3}{x+3}$. Then $\\int_0^1 f(x)\\,dx=\\left[2x-3\\ln(x+3)\\right]_0^1=2-3\\ln 4+3\\ln 3=2-3\\ln\\frac{4}{3}$.",
+   "barem": "3p: $\\int_0^1\\left(2-\\frac{3}{x+3}\\right)dx=2x-3\\ln(x+3)\\Big|_0^1$; 2p: $2-3\\ln\\frac{4}{3}$",
+   "trap": "Writing $\\frac{2x+3}{x+3}=2+\\frac{3}{x+3}$, with the wrong sign on the second term."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-3,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x+3}{x+3}$.",
+   "statement": "Pentru fiecare număr natural $n$, se consideră numărul $I_n=\\int_0^1 e^x(x+3)^n\\left(f(x)\\right)^n\\,dx$. Demonstrați că $I_n+2nI_{n-1}=e\\cdot 5^n-3^n$, pentru orice număr natural $n$, $n\\ge 1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $(x+3)f(x)=2x+3$, the integrand is $e^x(2x+3)^n$. Integrate by parts with $u=(2x+3)^n$, $dv=e^x\\,dx$: $I_n=\\left[e^x(2x+3)^n\\right]_0^1-2n\\int_0^1 e^x(2x+3)^{n-1}\\,dx=e\\cdot 5^n-3^n-2nI_{n-1}$. Hence $I_n+2nI_{n-1}=e\\cdot 5^n-3^n$.",
+   "barem": "3p: integration by parts with boundary term $e\\cdot 5^n-3^n$; 2p: $I_n=e\\cdot 5^n-3^n-2nI_{n-1}$",
+   "trap": "Forgetting that $(x+3)^n\\left(f(x)\\right)^n=(2x+3)^n$ and not simplifying before integrating."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2020 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "$z^2=(2+i)^2=4+4i+i^2=3+4i$ și $-4z=-8-4i$. Deci $z^2-4z+5=3+4i-8-4i+5=0$.",
+   "trap_ro": "Folosirea lui $i^2=1$ în loc de $i^2=-1$ la dezvoltarea lui $(2+i)^2$.",
+   "barem_ro": "3p: $z^2-4z+5=(2+i)^2-4(2+i)+5=4+4i+i^2-8-4i+5$; 2p: $=i^2+1=-1+1=0$"
+  },
+  "I.2": {
+   "solution_ro": "$M(0,2)$ aparține graficului dacă și numai dacă $f(0)=2$. Deoarece $f(0)=a$, obținem $a=2$.",
+   "trap_ro": "Substituirea lui $x=2$ în loc de $x=0$, din cauza faptului că punctul este scris ca $M(0,2)$.",
+   "barem_ro": "3p: $M(0,2)\\in G_f\\Leftrightarrow f(0)=2$; 2p: $a=2$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicând ambii membri la cub se obține $x^3=x^3+2x$, deci $2x=0$ și $x=0$. Verificare: $\\sqrt[3]{0}=0$.",
+   "trap_ro": "Renunțarea la verificare sau simplificarea lui $x^3$ fără a observa că $2x=0$ dă doar $x=0$.",
+   "barem_ro": "3p: $x^3=x^3+2x\\Leftrightarrow 2x=0$; 2p: $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Numerele naturale de cinci cifre distincte formate cu cifrele din $\\{1,2,3,4,5\\}$ sunt permutările acestor cifre: $5!=120$ de cazuri. Cele cu cifra zecilor $2$ și cifra unităților $3$: celelalte trei cifre se pot aranja în $3!=6$ moduri. Deci $p=\\frac{6}{120}=\\frac{1}{20}$.",
+   "trap_ro": "Uitarea faptului că celelalte trei cifre se pot aranja în $3!$ moduri sau folosirea unui total greșit de cazuri.",
+   "barem_ro": "2p: $5!=120$ de cazuri posibile; 2p: cifra zecilor $2$ și cifra unităților $3$, deci $6$ cazuri favorabile; 1p: $p=\\frac{6}{120}=\\frac{1}{20}$"
+  },
+  "I.5": {
+   "solution_ro": "$C$ se află pe mediatoarea lui $AB$ dacă și numai dacă $CA=CB$. Deci $16+(a-1)^2=4+(a-3)^2$, adică $16+a^2-2a+1=4+a^2-6a+9$, ceea ce dă $4a=-4$ și $a=-1$.",
+   "trap_ro": "Folosirea condiției de mijloc în loc de condiția de egală distanță $CA=CB$.",
+   "barem_ro": "3p: $CA=CB\\Leftrightarrow\\sqrt{(4-0)^2+(a-1)^2}=\\sqrt{(4-2)^2+(a-3)^2}$; 2p: $16+a^2-2a+1=4+a^2-6a+9\\Leftrightarrow a=-1$"
+  },
+  "I.6": {
+   "solution_ro": "Termenii consecutivi ai unei progresii aritmetice dau $2B=A+C$. De asemenea, $A+B+C=\\pi$. Înlocuind, $3B=\\pi$, deci $B=\\frac{\\pi}{3}$.",
+   "trap_ro": "Scrierea condiției de progresie ca $A+C=B$ sau $A+B=2C$ în loc de $2B=A+C$.",
+   "barem_ro": "3p: $A+B+C=\\pi$, $2B=A+C$; 2p: $3B=\\pi\\Rightarrow B=\\frac{\\pi}{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ este triunghiulară superior, cu diagonala $1,1,1$, deci $\\det A(1)=1$.",
+   "trap_ro": "Dezvoltarea determinantului după o linie greșită și pierderea lui $1$ din poziția $(3,3)$.",
+   "barem_ro": "3p: $\\det\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ scris explicit; 2p: $=1+0+0-0-0-0=1$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(x)A(y)=\\begin{pmatrix} 1 & 0 & 2+\\ln(xy) \\\\ 0 & xy & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, deoarece elementul $(1,3)$ este $(1+\\ln x)+(1+\\ln y)$, iar elementul $(2,2)$ este $xy$. Această expresie este simetrică în $x$ și $y$, deci $A(x)A(y)=A(y)A(x)$.",
+   "trap_ro": "Scrierea elementului $(1,3)$ ca $\\ln x\\cdot\\ln y$ în loc de $\\ln x+\\ln y$.",
+   "barem_ro": "2p: $A(x)A(y)=\\begin{pmatrix} 1 & 0 & 2+\\ln(xy) \\\\ 0 & xy & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$; 3p: $=\\begin{pmatrix} 1 & 0 & 2+\\ln(yx) \\\\ 0 & yx & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}=A(y)A(x)$, pentru orice $x,y\\in(0,+\\infty)$"
+  },
+  "II.1c": {
+   "solution_ro": "Produsul celor cinci elemente diagonale este $\\frac{1}{3}\\cdot\\frac{1}{2}\\cdot1\\cdot2\\cdot3=1$, deci elementul $(2,2)$ este $1$. Elementul $(1,3)$ este suma celor cinci valori $1+\\ln x_i$, care este egală cu $5+\\ln\\left(\\frac{1}{3}\\cdot\\frac{1}{2}\\cdot1\\cdot2\\cdot3\\right)=5+\\ln 1=5$. Deci $n=5$.",
+   "trap_ro": "Adunarea greșită doar a constantelor $1+\\ln x_i$ sau numărarea greșită a factorilor (sunt $5$ matrice).",
+   "barem_ro": "2p: $A\\left(\\frac{1}{3}\\right)A(3)=\\begin{pmatrix} 1 & 0 & 2 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A\\left(\\frac{1}{2}\\right)A(2)=\\begin{pmatrix} 1 & 0 & 2 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$; 3p: produsul este egal cu $\\begin{pmatrix} 1 & 0 & 5 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, deci $n=5$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*2=1\\cdot2-4(1+2)+10=2-12+10=0$.",
+   "trap_ro": "Eroare de semn în $-4(x+y)$ la substituirea lui $x=1$, $y=2$.",
+   "barem_ro": "3p: $1*2=1\\cdot2-4(1+2)+10$; 2p: $=2-12+10=0$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $a=20$: $x*5=5x-4(x+5)+20=5x-4x-20+20=x$, iar $5*x=5x-4(5+x)+20=x$ la fel, pentru orice număr real $x$. Deoarece legea $*$ este comutativă, $5$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a unei părți a condiției de element neutru sau erori aritmetice în $-4(x+5)+20$.",
+   "barem_ro": "2p: $x*5=5x-4(x+5)+20=x$, pentru orice număr real $x$; 3p: și $5*x=x$, deci $e=5$ este elementul neutru"
+  },
+  "II.2c": {
+   "solution_ro": "$x*y=(x-4)(y-4)+a-16$ pentru orice numere reale $x$ și $y$. Dacă $x,y\\in H$, atunci $x-4\\geq0$ și $y-4\\geq0$, deci $(x-4)(y-4)\\geq0$. Deoarece $a\\geq20$, $a-16\\geq4$, deci $x*y\\geq4$, adică $x*y\\in H$.",
+   "trap_ro": "Uitarea verificării că $x*y$ aparține lui $H$ (nu doar că este număr real) sau eliminarea condiției $a\\geq20$.",
+   "barem_ro": "2p: $x*y=(x-4)(y-4)+a-16$, pentru orice numere reale $x$ și $y$; 3p: $x,y\\in H\\Rightarrow x-4\\geq0$, $y-4\\geq0$, $a\\geq20$, deci $x*y\\geq4$, adică $x*y\\in H$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=6^x\\ln6-3^x\\ln3+2^x\\ln2$, deci $f'(0)=\\ln6-\\ln3+\\ln2=\\ln\\frac{6\\cdot2}{3}=\\ln4$.",
+   "trap_ro": "Uitarea factorului $\\ln 3$ sau $\\ln 2$ din derivata lui $3^x$ sau $2^x$.",
+   "barem_ro": "3p: $f'(x)=6^x\\ln6-3^x\\ln3+2^x\\ln2$, $x\\in\\mathbb{R}$; 2p: $f'(0)=\\ln6-\\ln3+\\ln2=\\ln4$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=1$ și $f'(0)=\\ln4$, deci tangenta este $y=x\\ln4+1$. Înlocuind punctul $A$: $\\ln(16e)=a\\ln4+1$, adică $\\ln16=a\\ln4$, deci $2\\ln4=a\\ln4$ și $a=2$.",
+   "trap_ro": "Folosirea lui $f(0)=0$ în loc de $f(0)=1$ pentru ordonata la origine a tangentei.",
+   "barem_ro": "3p: $y-f(0)=f'(0)(x-0)$, deci $y=x\\ln4+1$; 2p: $\\ln(16e)=a\\ln4+1\\Leftrightarrow1+\\ln16=\\ln\\left(4^a\\right)+1$, deci $a=2$"
+  },
+  "III.1c": {
+   "solution_ro": "Deoarece $f(0)=1$, limita are forma $\\frac{0}{0}$. Conform regulii lui L'Hospital, $\\lim_{x\\to0}\\frac{\\ln f(x)}{x}=\\lim_{x\\to0}\\frac{f'(x)}{f(x)}=\\frac{f'(0)}{f(0)}=\\ln4$.",
+   "trap_ro": "Evaluarea lui $\\ln f(0)$ ca nenul sau neobservarea formei $\\frac{0}{0}$ înainte de aplicarea regulii lui L'Hospital.",
+   "barem_ro": "3p: $\\lim_{x\\to0}\\frac{f'(x)}{f(x)}=\\frac{f'(0)}{f(0)}$; 2p: $=\\frac{\\ln4}{1}=\\ln4$"
+  },
+  "III.2a": {
+   "solution_ro": "$(x^2+3)f(x)=x^2+3-2x-2=x^2-2x+1=(x-1)^2$. Deci $\\int_1^2(x-1)^2\\,dx=\\left.\\frac{(x-1)^3}{3}\\right|_1^2=\\frac{1}{3}-0=\\frac{1}{3}$.",
+   "trap_ro": "Eroare de semn la înmulțirea termenilor $-\\frac{2x}{x^2+3}$ și $-\\frac{2}{x^2+3}$ cu $x^2+3$.",
+   "barem_ro": "3p: $\\int_1^2\\left(x^2-2x+1\\right)dx=\\left.\\frac{(x-1)^3}{3}\\right|_1^2$; 2p: $=\\frac{1}{3}-0=\\frac{1}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "$\\int_0^1 f(x)\\,dx=\\left[x-\\ln(x^2+3)-\\frac{2}{\\sqrt{3}}\\arctan\\frac{x}{\\sqrt{3}}\\right]_0^1=1-\\ln4+\\ln3-\\frac{2}{\\sqrt{3}}\\cdot\\frac{\\pi}{6}=1-\\ln\\frac{4}{3}-\\frac{\\pi\\sqrt{3}}{9}$.",
+   "trap_ro": "Omiterea termenului $\\ln 3$ din $\\ln(x^2+3)$ în $x=0$ sau tratarea greșită a constantei arctangentei $\\frac{2}{\\sqrt{3}}\\cdot\\frac{\\pi}{6}=\\frac{\\pi\\sqrt{3}}{9}$.",
+   "barem_ro": "3p: primitiva $x-\\ln(x^2+3)-\\frac{2}{\\sqrt{3}}\\arctan\\frac{x}{\\sqrt{3}}$ evaluată între $0$ și $1$; 2p: $=1-\\ln4-\\frac{2}{\\sqrt{3}}\\cdot\\frac{\\pi}{6}+\\ln3=1-\\ln\\frac{4}{3}-\\frac{\\pi\\sqrt{3}}{9}$"
+  },
+  "III.2c": {
+   "solution_ro": "$f'(x)=\\frac{2(x-1)(x+3)}{(x^2+3)^2}\\leq0$ pe $[0,1]$, deci $f$ este descrescătoare acolo. Astfel $0=f(1)\\leq f(x)\\leq f(0)=\\frac{1}{3}$ pe $[0,1]$. Apoi $0\\leq I_n\\leq\\int_0^1\\left(\\frac{1}{3}\\right)^n dx=\\left(\\frac{1}{3}\\right)^n$. Deoarece $\\left(\\frac{1}{3}\\right)^n\\to0$, rezultă $\\lim_{n\\to+\\infty}I_n=0$.",
+   "trap_ro": "Marginirea lui $f$ cu valorile greșite ale capetelor, de exemplu folosirea lui $f(0)=1$ în loc de $\\frac{1}{3}$.",
+   "barem_ro": "2p: $f'(x)=\\frac{2(x-1)(x+3)}{(x^2+3)^2}\\leq0$ pe $[0,1]$, deci $0=f(1)\\leq f(x)\\leq f(0)=\\frac{1}{3}$; 3p: $0\\leq I_n\\leq\\left(\\frac{1}{3}\\right)^n\\to0$, deci $\\lim_{n\\to+\\infty}I_n=0$"
+  }
+ }
+}

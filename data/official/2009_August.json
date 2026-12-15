@@ -1,0 +1,224 @@
+{
+ "paper": "2009 August",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Să se arate că numărul $\\left(1+i\\sqrt{3}\\right)^3$ este întreg.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Apply the binomial formula: $(1+i\\sqrt{3})^3=1+3i\\sqrt{3}+3(i\\sqrt{3})^2+(i\\sqrt{3})^3$. Since $(i\\sqrt{3})^2=-3$ and $(i\\sqrt{3})^3=-3i\\sqrt{3}$, the sum is $1+3i\\sqrt{3}-9-3i\\sqrt{3}=-8$. Since $-8\\in\\mathbb{Z}$, the number is an integer.",
+   "barem": "2p: correct application of the cube formula; 3p: result $=-8\\in\\mathbb{Z}$",
+   "trap": "Wrong powers of $i\\sqrt{3}$, e.g. taking $(i\\sqrt{3})^2=3$ instead of $-3$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Să se determine imaginea funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-x+2$.",
+   "kind": "answer",
+   "answer": "\\operatorname{Im} f=\\left[\\frac{7}{4},+\\infty\\right)",
+   "accepted": [
+    "[7/4,inf)"
+   ],
+   "solution": "Write $f(x)=\\left(x-\\frac{1}{2}\\right)^2+\\frac{7}{4}$, or compute $\\Delta=1-8=-7$. The vertex minimum is $\\frac{-\\Delta}{4}=\\frac{7}{4}$ and the parabola opens upward, so the range is $\\left[\\frac{7}{4},+\\infty\\right)$.",
+   "barem": "2p: $\\Delta=1-8=-7$ (or vertex computation); 3p: $\\operatorname{Im} f=\\left[\\frac{7}{4},+\\infty\\right)$",
+   "trap": "Giving the minimum value as $-\\frac{7}{4}$ (sign error in $-\\Delta/4$) or writing an open interval."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Să se rezolve în mulțimea numerelor reale ecuația $\\sqrt{-2x+1}=5$.",
+   "kind": "answer",
+   "answer": "x=-12",
+   "accepted": [
+    "-12"
+   ],
+   "solution": "Square both sides: $-2x+1=25$, so $-2x=24$ and $x=-12$. Check: $-2(-12)+1=25$, so $\\sqrt{25}=5$ holds.",
+   "barem": "3p: $-2x+1=25\\Rightarrow x=-12$; 2p: verification that $-12$ satisfies the equation",
+   "trap": "Arithmetic slip when isolating $x$ (e.g. $x=12$), or omitting the verification step."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Să se determine probabilitatea ca, alegând un număr $\\overline{ab}$ din mulțimea numerelor naturale de două cifre, să avem $a+b=4$.",
+   "kind": "answer",
+   "answer": "\\frac{2}{45}",
+   "accepted": [
+    "2/45"
+   ],
+   "solution": "There are $90$ two-digit numbers, so the sample space has 90 elements. The condition $a+b=4$ with $a\\in\\{1,\\dots,9\\}$, $b\\in\\{0,\\dots,9\\}$ gives $13,22,31,40$: 4 favorable cases. So $p=\\frac{4}{90}=\\frac{2}{45}$.",
+   "barem": "2p: 90 two-digit numbers; 2p: favorable cases $13,22,31,40$; 1p: $p=\\frac{4}{90}=\\frac{2}{45}$",
+   "trap": "Forgetting that $b=0$ is allowed (missing 40) or not simplifying the fraction."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Să se determine ecuația dreptei care trece prin punctul $A(-1,1)$ și este perpendiculară pe dreapta $d:5x-4y+1=0$.",
+   "kind": "answer",
+   "answer": "4x+5y-1=0",
+   "accepted": [
+    "4x+5y-1=0"
+   ],
+   "solution": "Slope of $d$ is $m_d=\\frac{5}{4}$, so the perpendicular has slope $m=-\\frac{4}{5}$. Through $A(-1,1)$: $y-1=-\\frac{4}{5}(x+1)$, which gives $5y-5=-4x-4$, i.e. $4x+5y-1=0$.",
+   "barem": "2p: $m_d=\\frac{5}{4}\\Rightarrow m=-\\frac{4}{5}$; 3p: $y-1=-\\frac{4}{5}(x+1)\\Leftrightarrow 4x+5y-1=0$",
+   "trap": "Using $m=\\frac{4}{5}$ (same slope instead of negative reciprocal) or a sign error in the final line."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Să se calculeze perimetrul triunghiului $ABC$ știind că $AB=6$, $B=\\frac{\\pi}{4}$ și $C=\\frac{\\pi}{6}$.",
+   "kind": "answer",
+   "answer": "P=3\\left(2+3\\sqrt{2}+\\sqrt{6}\\right)",
+   "accepted": [
+    "3(2+3sqrt(2)+sqrt(6))",
+    "6+9sqrt(2)+3sqrt(6)"
+   ],
+   "solution": "$A=\\pi-\\frac{\\pi}{4}-\\frac{\\pi}{6}=\\frac{7\\pi}{12}$, and $\\sin A=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$. By the law of sines, $\\frac{AB}{\\sin C}=12$, so $AC=12\\sin B=6\\sqrt{2}$ and $BC=12\\sin A=3(\\sqrt{2}+\\sqrt{6})$. Then $P=6+6\\sqrt{2}+3\\sqrt{2}+3\\sqrt{6}=3(2+3\\sqrt{2}+\\sqrt{6})$.",
+   "barem": "2p: $A=\\pi-(\\frac{\\pi}{4}+\\frac{\\pi}{6})$, $\\sin A=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$; 2p: $AC=6\\sqrt{2}$ and $BC=3(\\sqrt{2}+\\sqrt{6})$ from the law of sines; 1p: $P=3(2+3\\sqrt{2}+\\sqrt{6})$",
+   "trap": "Using $\\sin A$ incorrectly, e.g. computing $\\sin(\\frac{\\pi}{4}+\\frac{\\pi}{6})$ wrong, or forgetting to add $AB$ to the perimeter."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix} a & a+1 & a+2 \\\\ b & b+1 & b+2 \\\\ 1 & 1 & a \\end{pmatrix}$, cu $a,b\\in\\mathbb{R}$.",
+   "statement": "Să se arate că $\\det(A)=(a-b)(a-1)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Replace row 1 by $R_1-R_2$; each entry becomes $a-b$, so $\\det(A)=(a-b)\\begin{vmatrix}1&1&1\\\\ b&b+1&b+2\\\\ 1&1&a\\end{vmatrix}$. Then $C_2\\leftarrow C_2-C_1$ and $C_3\\leftarrow C_3-C_1$ give $\\begin{vmatrix}1&0&0\\\\ b&1&2\\\\ 1&0&a-1\\end{vmatrix}$. Expanding along the first row, the determinant is $1\\cdot(a-1)-0=a-1$, so $\\det(A)=(a-b)(a-1)$.",
+   "barem": "3p: column operations giving $(a-b)\\begin{vmatrix}1&1&1\\\\ b&b+1&b+2\\\\ 1&1&a\\end{vmatrix}$; 2p: evaluation giving $(a-b)(a-1)$",
+   "trap": "Sign errors in the row/column operations, or dropping the factor $(a-b)$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix} a & a+1 & a+2 \\\\ b & b+1 & b+2 \\\\ 1 & 1 & a \\end{pmatrix}$, cu $a,b\\in\\mathbb{R}$.",
+   "statement": "Să se calculeze $\\det(A-A^t)$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$A-A^t$ is skew-symmetric: $(A-A^t)^t=A^t-A=-(A-A^t)$. Hence $\\det(A-A^t)=\\det\\left((A-A^t)^t\\right)=\\det(-(A-A^t))=-\\det(A-A^t)$ (since the order is 3), so $\\det(A-A^t)=0$.",
+   "barem": "4p: $\\det(A-A^t)=\\det((A-A^t)^t)=\\det(A^t-A)=-\\det(A-A^t)$; 1p: $\\det(A-A^t)=0$",
+   "trap": "Trying to expand the determinant directly instead of noticing the skew-symmetry, then making algebra errors."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix} a & a+1 & a+2 \\\\ b & b+1 & b+2 \\\\ 1 & 1 & a \\end{pmatrix}$, cu $a,b\\in\\mathbb{R}$.",
+   "statement": "Să se arate că $\\operatorname{rang} A\\geq 2$, $\\forall a,b\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Consider the minor formed by rows 2,3 and columns 1,2: $\\begin{vmatrix} b & b+1 \\\\ 1 & 1 \\end{vmatrix}=b-(b+1)=-1\\neq 0$ for all $a,b$. A nonzero minor of order 2 gives $\\operatorname{rang} A\\geq 2$.",
+   "barem": "4p: minor $\\begin{vmatrix} b & b+1 \\\\ 1 & 1 \\end{vmatrix}=-1\\neq 0$; 1p: conclusion $\\operatorname{rang} A\\geq 2$",
+   "trap": "Choosing a minor that depends on $a,b$ and concluding only for some values."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f\\in\\mathbb{R}[X]$, $f=X^3+pX^2+qX+r$, cu $p,q,r\\in(0,\\infty)$ și cu rădăcinile $x_1,x_2,x_3\\in\\mathbb{C}$.",
+   "statement": "Să se demonstreze că $f$ nu are rădăcini în intervalul $[0,\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $\\alpha\\geq 0$, every term of $f(\\alpha)=\\alpha^3+p\\alpha^2+q\\alpha+r$ is nonnegative, and $r>0$. So $f(\\alpha)\\geq r>0$, hence $f(\\alpha)\\neq 0$ for all $\\alpha\\in[0,\\infty)$.",
+   "barem": "4p: $f(\\alpha)=\\alpha^3+p\\alpha^2+q\\alpha+r>0$ for $\\alpha\\in[0,\\infty)$; 1p: conclusion $f(\\alpha)\\neq 0$",
+   "trap": "Forgetting that $r>0$ is needed, so the sum is strictly positive."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f\\in\\mathbb{R}[X]$, $f=X^3+pX^2+qX+r$, cu $p,q,r\\in(0,\\infty)$ și cu rădăcinile $x_1,x_2,x_3\\in\\mathbb{C}$.",
+   "statement": "Să se calculeze $x_1^3+x_2^3+x_3^3$ în funcție de $p$, $q$ și $r$.",
+   "kind": "answer",
+   "answer": "-p^3+3pq-3r",
+   "accepted": [
+    "-p^3+3pq-3r",
+    "3pq-p^3-3r",
+    "-p^3+3*p*q-3*r"
+   ],
+   "solution": "Vieta: $x_1+x_2+x_3=-p$, $x_1x_2+x_1x_3+x_2x_3=q$, $x_1x_2x_3=-r$. Then $\\sum x_i^2=p^2-2q$. Using $x_i^3=-p\\,x_i^2-q\\,x_i-r$ summed over $i$: $\\sum x_i^3=-p(p^2-2q)-q(-p)-3r=-p^3+3pq-3r$.",
+   "barem": "1p: Vieta relations $S_1=-p$, $S_2=q$; 2p: $x_1^2+x_2^2+x_3^2=p^2-2q$; 2p: $x_1^3+x_2^3+x_3^3=-p^3+3pq-3r$",
+   "trap": "Sign errors in Vieta ($x_1x_2x_3=-r$, not $r$) or dropping the $-3r$ term."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f\\in\\mathbb{R}[X]$, $f=X^3+pX^2+qX+r$, cu $p,q,r\\in(0,\\infty)$ și cu rădăcinile $x_1,x_2,x_3\\in\\mathbb{C}$.",
+   "statement": "Să se demonstreze că dacă $a,b,c$ sunt trei numere reale astfel încât $a+b+c<0$, $ab+bc+ca>0$ și $abc<0$, atunci $a,b,c\\in(-\\infty,0)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $g=X^3-(a+b+c)X^2+(ab+bc+ca)X-abc$, whose roots are $a,b,c$. Its coefficients are $p=-(a+b+c)>0$, $q=ab+bc+ca>0$, $r=-abc>0$, so $g$ has the form in part a) with positive $p,q,r$. By a), $g$ has no roots in $[0,\\infty)$, so $a,b,c<0$, i.e. $a,b,c\\in(-\\infty,0)$.",
+   "barem": "2p: $g$ has roots $a,b,c$ and $p=-(a+b+c)>0$, $q=ab+bc+ca>0$, $r=-abc>0$; 2p: from a) the roots are not in $[0,\\infty)$; 1p: conclusion $a,b,c\\in(-\\infty,0)$",
+   "trap": "Not identifying $g$ with the polynomial from part a), or forgetting the sign of $r=-abc$."
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+\\ln(x^2+x+1)$.",
+   "statement": "Să se demonstreze că funcția $f$ este strict crescătoare.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=2+\\frac{2x+1}{x^2+x+1}=\\frac{2x^2+4x+3}{x^2+x+1}$. The numerator is $2(x+1)^2+1>0$ and the denominator is $\\left(x+\\frac{1}{2}\\right)^2+\\frac{3}{4}>0$, so $f'(x)>0$ for all $x\\in\\mathbb{R}$, hence $f$ is strictly increasing.",
+   "barem": "3p: $f'(x)=\\frac{2x^2+4x+3}{x^2+x+1}$; 2p: $f'(x)>0$ for all $x\\in\\mathbb{R}$ and conclusion",
+   "trap": "Arithmetic error in $f'(x)$ (e.g. the numerator $2x^2+4x+3$)."
+  },
+  "III.1b": {
+   "category": "Functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+\\ln(x^2+x+1)$.",
+   "statement": "Să se demonstreze că funcția $f$ este bijectivă.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f$ is strictly increasing, hence injective. $\\lim_{x\\to\\infty}f(x)=+\\infty$ and $\\lim_{x\\to-\\infty}f(x)=-\\infty$, and $f$ is continuous on $\\mathbb{R}$, so by the intermediate value theorem $\\operatorname{Im} f=\\mathbb{R}$. Thus $f$ is bijective.",
+   "barem": "2p: $f$ strictly increasing, hence injective; 3p: $\\lim_{x\\to\\pm\\infty}f(x)=\\pm\\infty$, continuity, so $\\operatorname{Im} f=\\mathbb{R}$",
+   "trap": "Proving only injectivity and forgetting surjectivity, which needs the limits and continuity."
+  },
+  "III.1c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+\\ln(x^2+x+1)$.",
+   "statement": "Să se arate că graficul funcției $f$ nu are asimptotă oblică spre $+\\infty$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=2$ and $n=\\lim_{x\\to\\infty}(f(x)-2x)=\\lim_{x\\to\\infty}\\ln(x^2+x+1)=+\\infty$, which is not finite. So there is no oblique asymptote $y=mx+n$ as $x\\to+\\infty$.",
+   "barem": "2p: $m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=2$; 2p: $n=\\lim_{x\\to\\infty}(f(x)-2x)=+\\infty$; 1p: conclusion",
+   "trap": "Concluding from $m=2$ alone, without checking that $n$ is finite."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\{x\\}(1-\\{x\\})$, unde $\\{x\\}$ este partea fracționară a numărului real $x$.",
+   "statement": "Să se calculeze $\\int_0^1 f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{6}",
+   "accepted": [
+    "1/6"
+   ],
+   "solution": "On $[0,1]$, $\\{x\\}=x$, so $f(x)=x(1-x)$. Then $\\int_0^1 x(1-x)\\,dx=\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1=\\frac{1}{2}-\\frac{1}{3}=\\frac{1}{6}$.",
+   "barem": "3p: $f(x)=x(1-x)$ on $[0,1]$; 2p: $\\int_0^1 x(1-x)\\,dx=\\frac{1}{6}$",
+   "trap": "Using $\\{x\\}$ incorrectly on $[0,1)$ vs. the endpoint, or an arithmetic slip in the antiderivative."
+  },
+  "III.2b": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\{x\\}(1-\\{x\\})$, unde $\\{x\\}$ este partea fracționară a numărului real $x$.",
+   "statement": "Să se demonstreze că funcția $f$ admite primitive pe $\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x+1)=f(x)$, so $f$ is periodic with period 1. On $[0,1]$, $f(x)=x(1-x)$, and $\\lim_{x\\nearrow 1}f(x)=0=f(1)$, so $f$ is continuous on $[0,1]$ and hence on $\\mathbb{R}$ by periodicity. A continuous function on $\\mathbb{R}$ admits primitives.",
+   "barem": "1p: $f(x+1)=f(x)$, $f$ periodic with period 1; 2p: $\\lim_{x\\to 1}f(x)=0=f(1)$, so $f$ is continuous; 2p: $f$ continuous on $\\mathbb{R}$, hence admits primitives",
+   "trap": "Claiming primitives exist because $f$ is bounded, or forgetting to check continuity at the integers."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\{x\\}(1-\\{x\\})$, unde $\\{x\\}$ este partea fracționară a numărului real $x$.",
+   "statement": "Să se arate că valoarea integralei $\\int_a^{a+1}f(x)\\,dx$ nu depinde de numărul real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $g(a)=\\int_a^{a+1}f(x)\\,dx$. Since $f$ is continuous, $g$ is differentiable with $g'(a)=f(a+1)-f(a)=0$ by periodicity. So $g$ is constant on $\\mathbb{R}$.",
+   "barem": "2p: $g(a)=\\int_a^{a+1}f(x)\\,dx$ is differentiable; 2p: $g'(a)=f(a+1)-f(a)=0$; 1p: $g$ is constant",
+   "trap": "Forgetting to justify differentiability of $g$ (needs continuity of $f$)."
+  }
+ }
+}

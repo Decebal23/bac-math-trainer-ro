@@ -1,0 +1,95 @@
+{
+ "paper": "2022 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "Distribuim: $6(\\sqrt{6}-1)=6\\sqrt{6}-6$. Apoi $8-6\\sqrt{6}+6\\sqrt{6}-6$; termenii cu $\\sqrt{6}$ se reduc, rămânând $8-6=2$.",
+   "trap_ro": "Uitarea semnului minus din fața lui $6$ la distribuirea lui $6(\\sqrt{6}-1)$.",
+   "barem_ro": "3p: $8-6\\sqrt{6}+6\\sqrt{6}-6$; 2p: $=8-6=2$"
+  },
+  "I.2": {
+   "solution_ro": "$f(0)=m$ și $(f\\circ f)(0)=f(m)=3m+m=4m$. Condiția $4m=4$ dă $m=1$.",
+   "trap_ro": "Calcularea lui $f(f(0))$ ca $3\\cdot 0+m+m$ sau ca $f(0)+m$ în loc de $3m+m$.",
+   "barem_ro": "3p: $f(0)=m$ și $(f\\circ f)(0)=4m$; 2p: $4m=4$, deci $m=1$"
+  },
+  "I.3": {
+   "solution_ro": "Deoarece $2^{2x}=4^x$, ecuația devine $3\\cdot 4^x+4^x=4$, adică $4\\cdot 4^x=4$, deci $4^x=1$ și $x=0$.",
+   "trap_ro": "Scrierea lui $2^{2x}$ ca $2^{x}$ sau ca $4^{2x}$ în loc de $4^x$.",
+   "barem_ro": "3p: $3\\cdot 4^x+4^x=4$, deci $4\\cdot 4^x=4$; 2p: $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere naturale de două cifre. Divizorii lui $6$ sunt $1,2,3,6$, deci cifra zecilor poate fi $1,2,3,6$, iar cifra unităților este oricare dintre cele $10$ cifre. Rezultă $4\\cdot 10=40$ de numere favorabile, deci $p=\\frac{40}{90}=\\frac{4}{9}$.",
+   "trap_ro": "Uitarea faptului că $6$ este el însuși divizor al lui $6$, ceea ce dă $3\\cdot 10=30$ de numere favorabile.",
+   "barem_ro": "2p: $90$ de numere de două cifre; 3p: cifra zecilor în $\\{1,2,3,6\\}$ dă $4\\cdot 10=40$, deci $p=\\frac{40}{90}=\\frac{4}{9}$"
+  },
+  "I.5": {
+   "solution_ro": "$A(a,a)\\in d$ înseamnă $a=3a-2$, deci $2a=2$ și $a=1$.",
+   "trap_ro": "Folosirea greșită a punctului $A(a,a)$ cu rolurile lui $x$ și $y$ amestecate, de exemplu scrierea $a=3a+2$ din $y=3x-2$ cu o greșeală de semn.",
+   "barem_ro": "3p: $a=3a-2$; 2p: $a=1$"
+  },
+  "I.6": {
+   "solution_ro": "$\\cos A=0$ dă $A=\\frac{\\pi}{2}$, deci triunghiul este dreptunghic în $A$. Fiind isoscel cu vârful în $A$, avem $AC=AB=10$. Aria este $\\mathcal{A}=\\frac{AB\\cdot AC}{2}=\\frac{10\\cdot 10}{2}=50$.",
+   "trap_ro": "Folosirea lui $\\sin A$ sau a unui alt vârf, ceea ce dă o formulă greșită pentru arie.",
+   "barem_ro": "2p: $A=\\frac{\\pi}{2}$ și $AC=AB$; 3p: $\\mathcal{A}=\\frac{10\\cdot 10}{2}=50$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & -1 & 1 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ este triunghiulară superior, deci determinantul ei este produsul elementelor de pe diagonală, $1\\cdot 1\\cdot 1=1$.",
+   "trap_ro": "Complicarea inutilă a calculului atunci când matricea este triunghiulară superior.",
+   "barem_ro": "2p: $A(1)$ și determinantul scris corect; 3p: $1+0+0-0-0-0=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Produsul $A(x)\\cdot A(y)$ are elementele $\\begin{pmatrix} 1 & -(x+y) & y^2+2xy+x^2 \\\\ 0 & 1 & -2(x+y) \\\\ 0 & 0 & 1 \\end{pmatrix}$. Deoarece $y^2+2xy+x^2=(x+y)^2$, aceasta este egală cu $A(x+y)$.",
+   "trap_ro": "Dezvoltarea incorectă a lui $(x+y)^2$, de exemplu ca $x^2+y^2$.",
+   "barem_ro": "3p: $A(x)\\cdot A(y)=\\begin{pmatrix} 1 & -y-x & y^2+2xy+x^2 \\\\ 0 & 1 & -2y-2x \\\\ 0 & 0 & 1 \\end{pmatrix}$; 2p: $=A(x+y)$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului b), membrul stâng este egal cu $A(n+(n+1)+(n+2)+(n+3))=A(4n+6)$. Deci $A(4n+6)=A(2n^2)$ dă $4n+6=2n^2$, adică $n^2-2n-3=0$, cu rădăcinile $n=3$ și $n=-1$. Deoarece $n$ este natural, $n=3$.",
+   "trap_ro": "Păstrarea rădăcinii $n=-1$, care nu este număr natural.",
+   "barem_ro": "3p: $A(n)\\cdot A(n+1)\\cdot A(n+2)\\cdot A(n+3)=A(4n+6)$; 2p: $4n+6=2n^2$, deci $n^2-2n-3=0$ și $n=3$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*0=\\frac{2\\cdot 1}{0+2}+\\frac{2\\cdot 0}{1+2}=1+0=1$.",
+   "trap_ro": "Inversarea rolurilor lui $x$ și $y$ în cele două fracții.",
+   "barem_ro": "3p: $1*0=\\frac{2\\cdot 1}{0+2}+\\frac{2\\cdot 0}{1+2}$; 2p: $=1+0=1$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*0=\\frac{2x}{0+2}+\\frac{2\\cdot 0}{x+2}=x$ pentru orice $x\\in M$. De asemenea, $0*x=\\frac{2\\cdot 0}{x+2}+\\frac{2x}{0+2}=x$. Deci $e=0$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a egalității $x*0=x$ și uitarea celeilalte părți, $0*x=x$.",
+   "barem_ro": "2p: $x*0=\\frac{2x}{0+2}+\\frac{2\\cdot 0}{x+2}=x$ pentru orice $x\\in M$; 3p: $0*x=x$, deci $e=0$ este neutru"
+  },
+  "II.2c": {
+   "solution_ro": "$x*\\frac{4}{x}=\\frac{2x}{\\frac{4}{x}+2}+\\frac{8}{x(x+2)}=\\frac{x^2}{x+2}+\\frac{8}{x(x+2)}=\\frac{x^3+8}{x(x+2)}$. Egalând cu $x$, se obține $x^3+8=x^3+2x^2$, deci $x^2=4$, iar deoarece $x\\ge 0$, $x=2$.",
+   "trap_ro": "Simplificarea incorectă a lui $\\frac{2x}{4/x+2}$ sau uitarea faptului că $x\\ge 0$ exclude rădăcina negativă.",
+   "barem_ro": "3p: $x*\\frac{4}{x}=\\frac{x^3+8}{x(x+2)}$; 2p: $\\frac{x^3+8}{x(x+2)}=x$, deci $x=2$"
+  },
+  "III.1a": {
+   "solution_ro": "Conform regulii câtului, $f'(x)=\\frac{(e^x-x)-x(e^x-1)}{(e^x-x)^2}=\\frac{e^x-xe^x}{(e^x-x)^2}=\\frac{e^x(1-x)}{(e^x-x)^2}$.",
+   "trap_ro": "Uitarea faptului că $(e^x-x)'=e^x-1$, și nu $e^x$.",
+   "barem_ro": "3p: $f'(x)=\\frac{(e^x-x)-x(e^x-1)}{(e^x-x)^2}$; 2p: $=\\frac{e^x-xe^x}{(e^x-x)^2}=\\frac{e^x(1-x)}{(e^x-x)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=\\frac{e^x(1-x)}{(e^x-x)^2}$ și $e^x>0$, deci $f'(x)$ are semnul lui $1-x$. Astfel, $f'(x)=0$ doar pentru $x=1$, $f'>0$ pe $(-\\infty,1)$ și $f'<0$ pe $(1,+\\infty)$. Deci $f$ este strict crescătoare pe $(-\\infty,1]$ și strict descrescătoare pe $[1,+\\infty)$.",
+   "trap_ro": "Scrierea intervalelor cu capetele incluse greșit sau uitarea faptului că $e^x-x>0$ mereu.",
+   "barem_ro": "3p: $f'(x)=0\\Leftrightarrow x=1$ și $f'(x)\\ge 0$ pe $(-\\infty,1]$, deci $f$ este strict crescătoare pe $(-\\infty,1]$; 2p: $f'(x)\\le 0$ pe $[1,+\\infty)$, deci $f$ este strict descrescătoare pe $[1,+\\infty)$"
+  },
+  "III.1c": {
+   "solution_ro": "$\\lim_{x\\to-\\infty}f(x)=1$, $f(1)=2+\\frac{1}{e-1}$ și $\\lim_{x\\to+\\infty}f(x)=2$. Pe $(-\\infty,1]$, $f$ este strict crescătoare și continuă, cu valorile acoperind $\\left(1,2+\\frac{1}{e-1}\\right]$, care conține fiecare $m\\in(1,2]$ exact o dată. Pe $(1,+\\infty)$, $f$ este strict descrescătoare, cu valori în $(2,f(1))$, deci nu atinge $m\\le 2$ acolo. Prin urmare, $f(x)=m$ are soluție unică.",
+   "trap_ro": "Verificarea doar a capetelor, fără a folosi monotonia strictă pe ambele intervale.",
+   "barem_ro": "3p: $\\lim_{x\\to-\\infty}f(x)=1$, $f(1)=2+\\frac{1}{e-1}$, $\\lim_{x\\to+\\infty}f(x)=2$; 2p: monotonia pe $(-\\infty,1)$ și $(1,+\\infty)$ dă o soluție unică pentru $m\\in(1,2]$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-\\sqrt{x^2+9}=3-x$. Deci integrala este $\\int_1^5(3-x)\\,dx=\\left(3x-\\frac{x^2}{2}\\right)\\Big|_1^5=\\left(15-\\frac{25}{2}\\right)-\\left(3-\\frac{1}{2}\\right)=\\frac{5}{2}-\\frac{5}{2}=0$.",
+   "trap_ro": "Eroare de calcul la $\\frac{25}{2}$ sau $\\frac{1}{2}$ la evaluarea primitivei în capetele intervalului.",
+   "barem_ro": "3p: $f(x)-\\sqrt{x^2+9}=3-x$ și $\\int_1^5(3-x)\\,dx=\\left(3x-\\frac{x^2}{2}\\right)\\Big|_1^5$; 2p: $=15-\\frac{25}{2}-3+\\frac{1}{2}=0$"
+  },
+  "III.2b": {
+   "solution_ro": "Deoarece $f(x)+x-3=\\sqrt{x^2+9}$, integrandul este $\\frac{x}{\\sqrt{x^2+9}}=\\frac{1}{2}\\cdot\\frac{(x^2+9)'}{\\sqrt{x^2+9}}$. Integrala este $\\sqrt{x^2+9}\\Big|_0^4=5-3=2$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din derivata lui $\\sqrt{x^2+9}$ la recunoașterea integralei.",
+   "barem_ro": "3p: $\\int_0^4\\frac{x}{\\sqrt{x^2+9}}\\,dx=\\sqrt{x^2+9}\\Big|_0^4$; 2p: $=5-3=2$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $0\\le x\\le 1$, $3-x\\ge 2$ și $\\sqrt{x^2+9}\\ge 0$, deci $f(x)\\ge 2$. Prin urmare $0\\le\\frac{x^n}{f(x)}\\le\\frac{x^n}{2}$, iar integrând obținem $0\\le I_n\\le\\frac{1}{2(n+1)}$. Deoarece $\\frac{1}{2(n+1)}\\to 0$, criteriul cleștelui dă $\\lim_{n\\to+\\infty}I_n=0$.",
+   "trap_ro": "Mărginirea lui $f(x)$ de sus în loc de jos, ceea ce pierde criteriul cleștelui.",
+   "barem_ro": "2p: $0\\le x\\le 1$ dă $f(x)\\ge 2$, deci $0\\le\\frac{x^n}{f(x)}\\le\\frac{x^n}{2}$; 3p: $0\\le I_n\\le\\frac{1}{2(n+1)}$ și $\\lim_{n\\to+\\infty}\\frac{1}{2(n+1)}=0$, deci $\\lim I_n=0$"
+  }
+ }
+}

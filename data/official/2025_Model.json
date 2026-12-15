@@ -1,0 +1,223 @@
+{
+ "paper": "2025 Model",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Se consideră numerele complexe $z_1=4+i$ și $z_2=2-4i$. Arătați că $i\\cdot z_1+z_2=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$i\\cdot z_1+z_2=4i+i^2+2-4i=-1+2=1$, using $i^2=-1$.",
+   "barem": "3p: $i\\cdot z_1+z_2=4i+i^2+2-4i$; 2p: $=-1+2=1$",
+   "trap": "Writing $i^2=1$ instead of $i^2=-1$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-3x+5$. Determinați numerele reale $a$ pentru care punctul $A(a,5)$ aparține graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "S=\\{0,3\\}",
+   "accepted": [
+    "0,3",
+    "3,0"
+   ],
+   "solution": "$A(a,5)$ lies on the graph iff $f(a)=5$, i.e. $a^2-3a+5=5$, so $a^2-3a=0$, giving $a=0$ or $a=3$.",
+   "barem": "3p: $f(a)=5$, de unde $a^2-3a=0$; 2p: $a=0$ sau $a=3$",
+   "trap": "Dropping one of the two roots $a=0$ or $a=3$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_6(7x-5)=\\log_6(x+1)+\\frac{1}{\\log_x 6}$.",
+   "kind": "answer",
+   "answer": "x=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "Since $\\frac{1}{\\log_x 6}=\\log_6 x$, the equation becomes $\\log_6(7x-5)=\\log_6(x^2+x)$, so $x^2-6x+5=0$, giving $x=1$ or $x=5$. The value $x=1$ is rejected (base $x$ must satisfy $x\\neq 1$); $x=5$ satisfies all conditions.",
+   "barem": "3p: $\\log_6(7x-5)=\\log_6(x^2+x)$, de unde $x^2-6x+5=0$; 2p: $x=1$ nu convine, $x=5$ convine",
+   "trap": "Keeping $x=1$ without checking the domain of $\\log_x$ (requires $x\\neq 1$)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie multiplu impar al lui $9$.",
+   "kind": "answer",
+   "answer": "p=\\frac{1}{18}",
+   "accepted": [
+    "1/18"
+   ],
+   "solution": "There are $90$ two-digit numbers, so $90$ equally likely cases. The odd multiples of $9$ among them are $27,45,63,81,99$: $5$ favourable cases. Thus $p=\\frac{5}{90}=\\frac{1}{18}$.",
+   "barem": "2p: 90 cazuri posibile; 3p: 5 cazuri favorabile (27, 45, 63, 81, 99), $p=\\frac{5}{90}=\\frac{1}{18}$",
+   "trap": "Including even multiples of 9 (18, 36, 54, 72, 90) among the favourable cases."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,0)$, $B(2,4)$ și $C(5,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că dreptele $OB$ și $AC$ sunt paralele.",
+   "kind": "answer",
+   "answer": "a=6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "$m_{OB}=\\frac{4-0}{2-0}=2$ and $m_{AC}=\\frac{a-0}{5-2}=\\frac{a}{3}$. Parallel lines have equal slopes, so $\\frac{a}{3}=2$, giving $a=6$.",
+   "barem": "2p: $m_{OB}=2$; 3p: $m_{AC}=\\frac{a}{3}$, $m_{OB}=m_{AC}$, de unde $a=6$",
+   "trap": "Computing the slope of $AC$ as $\\frac{3}{a}$ or $\\frac{a}{5}$ (wrong coordinate differences)."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, cu $AB=6$, $BC=10$ și $\\cos B=\\frac{4}{5}$. Arătați că aria triunghiului $ABC$ este egală cu $18$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\sin B=\\sqrt{1-\\cos^2 B}=\\sqrt{1-\\frac{16}{25}}=\\frac{3}{5}$ (since $\\sin B>0$). The area is $\\mathcal{A}=\\frac{1}{2}AB\\cdot BC\\cdot\\sin B=\\frac{1}{2}\\cdot 6\\cdot 10\\cdot\\frac{3}{5}=18$.",
+   "barem": "3p: $\\sin B=\\frac{3}{5}$; 2p: $\\mathcal{A}=\\frac{AB\\cdot BC\\cdot\\sin B}{2}=\\frac{1}{2}\\cdot 6\\cdot 10\\cdot\\frac{3}{5}=18$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ in the area formula, or taking $\\sin B$ as $\\frac{4}{5}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $A=\\begin{pmatrix} 0 & 0 & 1 \\\\ -1 & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 1 & x & 0 \\\\ 0 & 1 & x \\\\ -x & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det A=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expanding the determinant (Sarrus), the only nonzero product is $a_{13}a_{21}a_{32}=1\\cdot(-1)\\cdot(-1)=1$, so $\\det A=1$.",
+   "barem": "3p: $\\det A=0\\cdot0\\cdot0+(-1)(-1)\\cdot1+0-0-0-0$; 2p: $\\det A=1$",
+   "trap": "Sign error on the term $(-1)(-1)\\cdot 1$, which is positive."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $A=\\begin{pmatrix} 0 & 0 & 1 \\\\ -1 & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 1 & x & 0 \\\\ 0 & 1 & x \\\\ -x & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A-B(x)\\cdot A=xI_3$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$B(x)\\cdot A=\\begin{pmatrix} -x & 0 & 1 \\\\ -1 & -x & 0 \\\\ 0 & -1 & -x \\end{pmatrix}$, hence $A-B(x)\\cdot A=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x & 0 \\\\ 0 & 0 & x \\end{pmatrix}=xI_3$.",
+   "barem": "3p: $B(x)\\cdot A=\\begin{pmatrix} -x & 0 & 1 \\\\ -1 & -x & 0 \\\\ 0 & -1 & -x \\end{pmatrix}$ and $A-B(x)\\cdot A=\\begin{pmatrix} x & 0 & 0 \\\\ 0 & x & 0 \\\\ 0 & 0 & x \\end{pmatrix}$; 2p: $=xI_3$",
+   "trap": "Row-by-column errors in computing $B(x)\\cdot A$, especially the entries containing $-x$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $A=\\begin{pmatrix} 0 & 0 & 1 \\\\ -1 & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 1 & x & 0 \\\\ 0 & 1 & x \\\\ -x & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Pentru fiecare număr real $x$ se consideră matricea $C(x)$ astfel încât $A\\cdot C(x)=B(x)$. Arătați că $C(x)-C(y)=(y-x)A$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $\\det A=1$, $A$ is invertible with $A^{-1}=\\begin{pmatrix} 0 & -1 & 0 \\\\ 0 & 0 & -1 \\\\ 1 & 0 & 0 \\end{pmatrix}$. Then $C(x)=A^{-1}B(x)=\\begin{pmatrix} 0 & -1 & -x \\\\ x & 0 & -1 \\\\ 1 & x & 0 \\end{pmatrix}$, so $C(x)-C(y)=\\begin{pmatrix} 0 & 0 & y-x \\\\ x-y & 0 & 0 \\\\ 0 & x-y & 0 \\end{pmatrix}=(y-x)A$.",
+   "barem": "3p: $A^{-1}=\\begin{pmatrix} 0 & -1 & 0 \\\\ 0 & 0 & -1 \\\\ 1 & 0 & 0 \\end{pmatrix}$, $C(x)=A^{-1}B(x)=\\begin{pmatrix} 0 & -1 & -x \\\\ x & 0 & -1 \\\\ 1 & x & 0 \\end{pmatrix}$; 2p: $C(x)-C(y)=(y-x)A$",
+   "trap": "Using $C(x)=B(x)A^{-1}$ instead of $A^{-1}B(x)$ (wrong multiplication order)."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=x^2y+xy^2+x+y$.",
+   "statement": "Arătați că $1*3=16$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1*3=1^2\\cdot 3+1\\cdot 3^2+1+3=3+9+4=16$.",
+   "barem": "3p: $1^2\\cdot 3+1\\cdot 3^2+1+3$; 2p: $=3+9+4=16$",
+   "trap": "Evaluating $xy^2$ as $x^2y^2$ or $x^2y$ as $xy$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=x^2y+xy^2+x+y$.",
+   "statement": "Determinați numerele reale nenule $x$ pentru care $x*\\frac{2}{x}=9x$.",
+   "kind": "answer",
+   "answer": "x=-1,\\ x=1",
+   "accepted": [
+    "-1,1",
+    "1,-1"
+   ],
+   "solution": "$x*\\frac{2}{x}=2x+\\frac{4}{x}+x+\\frac{2}{x}=\\frac{3x^2+6}{x}$. The equation $\\frac{3x^2+6}{x}=9x$ gives $3x^2+6=9x^2$, so $x^2=1$ and $x=\\pm 1$, both valid since $x\\neq 0$.",
+   "barem": "3p: $x*\\frac{2}{x}=\\frac{3x^2+6}{x}$; 2p: $\\frac{3x^2+6}{x}=9x$, de unde $x=-1$ sau $x=1$",
+   "trap": "Dropping the negative root $x=-1$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=x^2y+xy^2+x+y$.",
+   "statement": "Determinați perechile $(m,n)$ de numere întregi, cu $m\\le n$, pentru care $m*n=1$.",
+   "kind": "answer",
+   "answer": "(m,n)=(0,1),\\ (-2,1)",
+   "accepted": [
+    "(0,1),(-2,1)"
+   ],
+   "solution": "$m*n=(m+n)(mn+1)$. For integers, $(m+n)(mn+1)=1$ forces $m+n=mn+1=1$ or $m+n=mn+1=-1$. The first case gives $mn=0$, $m+n=1$, so $(m,n)=(0,1)$. The second gives $mn=-2$, $m+n=-1$, so $\\{m,n\\}=\\{-2,1\\}$ and with $m\\le n$, $(m,n)=(-2,1)$.",
+   "barem": "2p: $m*n=(m+n)(mn+1)$; 3p: $(m+n)(mn+1)=1$, de unde $(m,n)=(0,1)$ și $(-2,1)$",
+   "trap": "Missing the case where both factors equal $-1$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\ln x}{x^3}$.",
+   "statement": "Arătați că $f'(x)=\\frac{1-3\\ln x}{x^4}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the quotient rule, $f'(x)=\\frac{\\frac{1}{x}\\cdot x^3-3x^2\\ln x}{x^6}=\\frac{x^2-3x^2\\ln x}{x^6}=\\frac{1-3\\ln x}{x^4}$.",
+   "barem": "3p: $f'(x)=\\frac{\\frac{1}{x}\\cdot x^3-3x^2\\ln x}{x^6}$; 2p: $=\\frac{x^2-3x^2\\ln x}{x^6}=\\frac{1-3\\ln x}{x^4}$",
+   "trap": "Forgetting the $-3x^2$ term from differentiating $x^3$ in the denominator."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\ln x}{x^3}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0"
+   ],
+   "solution": "By l'Hôpital, $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x^3}=\\lim_{x\\to+\\infty}\\frac{\\frac{1}{x}}{3x^2}=0$, so the line $y=0$ is the horizontal asymptote towards $+\\infty$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x^3}=\\lim_{x\\to+\\infty}\\frac{1/x}{3x^2}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$",
+   "trap": "Writing only the limit value without stating the equation of the asymptote, $y=0$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{\\ln x}{x^3}$.",
+   "statement": "Determinați mulțimea numerelor reale $m$ pentru care ecuația $f(x)=m$ are cel puțin o soluție.",
+   "kind": "answer",
+   "answer": "m\\in\\left(-\\infty,\\frac{1}{3e}\\right]",
+   "accepted": [
+    "(-inf,1/(3e)]"
+   ],
+   "solution": "$f'(x)=0$ iff $x=\\sqrt[3]{e}$. $f$ is increasing on $(0,\\sqrt[3]{e}]$ and decreasing on $[\\sqrt[3]{e},+\\infty)$. Since $\\lim_{x\\to0}f(x)=-\\infty$, $f$ is continuous, and its maximum is $f(\\sqrt[3]{e})=\\frac{1}{3e}$, the range is $\\left(-\\infty,\\frac{1}{3e}\\right]$ (the decreasing branch tends to $0$ and covers $(0,\\frac{1}{3e}]$).",
+   "barem": "2p: monotonia lui $f$ ($f'(x)=0 \\Rightarrow x=\\sqrt[3]{e}$); 3p: $\\lim_{x\\to0}f(x)=-\\infty$, $f(\\sqrt[3]{e})=\\frac{1}{3e}$, mulțimea $\\left(-\\infty,\\frac{1}{3e}\\right]$",
+   "trap": "Writing the open interval $\\left(-\\infty,\\frac{1}{3e}\\right)$ and excluding the maximum value $\\frac{1}{3e}$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x+x^2-1$.",
+   "statement": "Arătați că $\\int_1^4\\left(f(x)-e^x\\right)dx=18$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-e^x=x^2-1$, so $\\int_1^4(x^2-1)\\,dx=\\left[\\frac{x^3}{3}-x\\right]_1^4=\\frac{64}{3}-4-\\left(\\frac{1}{3}-1\\right)=18$.",
+   "barem": "3p: $\\int_1^4(x^2-1)\\,dx=\\left(\\frac{x^3}{3}-x\\right)\\Big|_1^4$; 2p: $=\\frac{64}{3}-4-\\left(\\frac{1}{3}-1\\right)=18$",
+   "trap": "Sign slip when subtracting the value at the lower limit $x=1$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x+x^2-1$.",
+   "statement": "Arătați că $\\int_1^2\\frac{e^x}{f(x)-x^2}\\,dx=\\ln(e+1)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-x^2=e^x-1$, so the integrand is $\\frac{(e^x-1)'}{e^x-1}$ and $\\int_1^2\\frac{e^x}{e^x-1}\\,dx=\\ln(e^x-1)\\Big|_1^2=\\ln(e^2-1)-\\ln(e-1)=\\ln\\frac{(e-1)(e+1)}{e-1}=\\ln(e+1)$.",
+   "barem": "3p: $\\int_1^2\\frac{(e^x-1)'}{e^x-1}\\,dx=\\ln(e^x-1)\\Big|_1^2$; 2p: $=\\ln(e^2-1)-\\ln(e-1)=\\ln(e+1)$",
+   "trap": "Failing to simplify $f(x)-x^2$ to $e^x-1$, or mishandling the logarithm difference."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x+x^2-1$.",
+   "statement": "Demonstrați că $\\int_0^1\\frac{x}{f(x)+1}\\,dx\\le 1-\\frac{2}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)+1=e^x+x^2\\ge e^x$ on $[0,1]$, so $\\frac{x}{f(x)+1}\\le\\frac{x}{e^x}=xe^{-x}$ (as $x\\ge0$). Hence $\\int_0^1\\frac{x}{f(x)+1}\\,dx\\le\\int_0^1 xe^{-x}\\,dx=\\left[-e^{-x}(x+1)\\right]_0^1=1-\\frac{2}{e}$.",
+   "barem": "3p: $\\int_0^1\\frac{x}{e^x+x^2}\\,dx\\le\\int_0^1 xe^{-x}\\,dx$; 2p: $\\int_0^1 xe^{-x}\\,dx=\\left.-e^{-x}(x+1)\\right|_0^1=1-\\frac{2}{e}$",
+   "trap": "Comparing the denominators in the wrong direction, or not using $x\\ge0$ when bounding $\\frac{x}{e^x+x^2}\\le xe^{-x}$."
+  }
+ }
+}

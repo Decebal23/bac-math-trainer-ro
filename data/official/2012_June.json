@@ -1,0 +1,242 @@
+{
+ "paper": "2012 June",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați modulul numărului complex $(1+i)^2$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$(1+i)^2=1+2i+i^2=2i$. Its modulus is $|2i|=2$.",
+   "barem": "3p: $(1+i)^2=2i$; 2p: $|2i|=2$",
+   "trap": "Computing $|1+i|^2=2$ and stopping there, or confusing modulus with the square"
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați coordonatele punctelor de intersecție a graficelor funcțiilor $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+2x$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=-x-2$.",
+   "kind": "answer",
+   "answer": "(-1,-1),\\ (-2,0)",
+   "accepted": [
+    "(-1,-1),(-2,0)",
+    "(-2,0),(-1,-1)"
+   ],
+   "solution": "$f(x)=g(x)$ gives $x^2+3x+2=0$, so $x_1=-1$ or $x_2=-2$. For $x_1=-1$, $y_1=g(-1)=-1$. For $x_2=-2$, $y_2=g(-2)=0$. The points are $(-1,-1)$ and $(-2,0)$.",
+   "barem": "1p: $f(x)=g(x) \\Rightarrow x^2+3x+2=0$; 2p: $x_1=-1 \\Rightarrow y_1=-1$; 2p: $x_2=-2 \\Rightarrow y_2=0$",
+   "trap": "Pairing each $x$ with the wrong $y$ value, or giving only the $x$-coordinates"
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale inecuația $2^{x+1}\\leq4$.",
+   "kind": "answer",
+   "answer": "(-\\infty,1]",
+   "accepted": [
+    "(-inf,1]",
+    "x<=1"
+   ],
+   "solution": "Write $4=2^2$. Since the base $2>1$, $2^{x+1}\\leq 2^2$ is equivalent to $x+1\\leq2$, so $x\\leq1$. The solution set is $(-\\infty,1]$.",
+   "barem": "1p: $2^{x+1}\\leq 2^2$; 2p: $x+1\\leq2$; 2p: $S=(-\\infty,1]$",
+   "trap": "Leaving out $x=1$ by writing an open interval"
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând la întâmplare una dintre submulțimile cu trei elemente ale mulțimii $A=\\{1,2,3,4,5\\}$, elementele submulțimii alese să fie termeni consecutivi ai unei progresii aritmetice.",
+   "kind": "answer",
+   "answer": "\\frac{2}{5}",
+   "accepted": [
+    "2/5"
+   ],
+   "solution": "There are $C_5^3=10$ three-element subsets. The favourable ones, consecutive terms of an arithmetic progression, are $\\{1,2,3\\}$, $\\{2,3,4\\}$, $\\{3,4,5\\}$ and $\\{1,3,5\\}$, which is $4$ cases. So $p=\\frac{4}{10}=\\frac{2}{5}$.",
+   "barem": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: 4 cazuri favorabile; 1p: 10 cazuri posibile; 1p: $p=\\frac{2}{5}$",
+   "trap": "Missing the progression $\\{1,3,5\\}$ with common difference 2"
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră vectorii $\\vec{u}=\\vec{i}-2\\vec{j}$ și $\\vec{v}=a\\vec{i}-\\vec{j}$. Determinați numărul real $a$ pentru care $\\vec{u}\\cdot\\vec{v}=3$.",
+   "kind": "answer",
+   "answer": "a=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$\\vec{u}\\cdot\\vec{v}=1\\cdot a+(-2)(-1)=a+2$. Setting $a+2=3$ gives $a=1$.",
+   "barem": "4p: $\\vec{u}\\cdot\\vec{v}=3 \\Leftrightarrow a+2=3$; 1p: $a=1$",
+   "trap": "Sign error on the product $(-2)(-1)=+2$"
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați cosinusul unghiului $A$ al triunghiului $ABC$ în care $AB=4$, $AC=5$ și $BC=7$.",
+   "kind": "answer",
+   "answer": "-\\frac{1}{5}",
+   "accepted": [
+    "-1/5"
+   ],
+   "solution": "By the law of cosines, $\\cos A=\\frac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}=\\frac{16+25-49}{40}=\\frac{-8}{40}=-\\frac{1}{5}$.",
+   "barem": "2p: $\\cos A=\\frac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}$; 3p: $\\cos A=-\\frac{1}{5}$",
+   "trap": "Using $BC^2$ with the wrong sign in the numerator"
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră sistemul $\\begin{cases}2x+y+3z=0\\\\x+2y+3z=0\\\\x+y+mz=0\\end{cases}$, unde $m\\in\\mathbb{R}$.",
+   "statement": "Calculați determinantul matricei sistemului.",
+   "kind": "answer",
+   "answer": "3m-6",
+   "accepted": [
+    "3m-6"
+   ],
+   "solution": "The matrix is $\\begin{pmatrix}2&1&3\\\\1&2&3\\\\1&1&m\\end{pmatrix}$. Expanding, $\\det=2(2m-3)-1(m-3)+3(1-2)=4m-6-m+3-3=3m-6$.",
+   "barem": "2p: development of the determinant; 3p: $\\det A=3m-6$",
+   "trap": "Sign errors in the cofactor expansion along the first row"
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră sistemul $\\begin{cases}2x+y+3z=0\\\\x+2y+3z=0\\\\x+y+mz=0\\end{cases}$, unde $m\\in\\mathbb{R}$.",
+   "statement": "Determinați valorile reale ale lui $m$ pentru care sistemul are soluție unică.",
+   "kind": "answer",
+   "answer": "m\\in\\mathbb{R}\\setminus\\{2\\}",
+   "accepted": [
+    "R\\{2}",
+    "(-inf,2)U(2,inf)",
+    "R-{2}"
+   ],
+   "solution": "A homogeneous system has a unique solution iff $\\det A\\neq0$. From part a), $3m-6\\neq0$, so $m\\neq2$.",
+   "barem": "2p: soluție unică $\\Leftrightarrow \\det A\\neq0$; 3p: $m\\in\\mathbb{R}\\setminus\\{2\\}$",
+   "trap": "Giving $m=2$ as the answer instead of the complement"
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră sistemul $\\begin{cases}2x+y+3z=0\\\\x+2y+3z=0\\\\x+y+mz=0\\end{cases}$, unde $m\\in\\mathbb{R}$.",
+   "statement": "În cazul $m=2$, determinați soluția $(x_0,y_0,z_0)$ a sistemului pentru care $x_0>0$ și $x_0^2+y_0^2+z_0^2=3$.",
+   "kind": "answer",
+   "answer": "(x_0,y_0,z_0)=(1,1,-1)",
+   "accepted": [
+    "(1,1,-1)"
+   ],
+   "solution": "For $m=2$ the rank is $2$ since $\\det A=0$ and $\\begin{vmatrix}2&1\\\\1&2\\end{vmatrix}\\neq0$. Set $z=\\alpha$: then $2x+y=-3\\alpha$ and $x+2y=-3\\alpha$, giving $x=y=-\\alpha$. The condition $3\\alpha^2=3$ gives $\\alpha=\\pm1$, and $x_0=-\\alpha>0$ forces $\\alpha=-1$. So the solution is $(1,1,-1)$.",
+   "barem": "1p: rangul matricei sistemului este doi; 2p: $z=\\alpha \\Rightarrow x=-\\alpha$, $y=-\\alpha$; 1p: $\\alpha\\in\\{-1,1\\}$; 1p: soluția $(1,1,-1)$",
+   "trap": "Forgetting the condition $x_0>0$ and keeping both $\\alpha=\\pm1$"
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix}3&-2\\\\3&-2\\end{pmatrix}\\in\\mathcal{M}_2(\\mathbb{R})$ și mulțimea $G=\\left\\{X(p)=I_2+pA\\,|\\,p\\in\\mathbb{R}\\setminus\\{-1\\}\\right\\}$.",
+   "statement": "Arătați că $X(p)\\cdot X(q)\\in G$, pentru orice $X(p),X(q)\\in G$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A^2=A$, so $X(p)X(q)=I_2+(p+q+pq)A=X(p+q+pq)$. Since $p,q\\neq-1$, $(p+1)(q+1)\\neq0$, so $p+q+pq\\neq-1$. Hence $X(p)X(q)\\in G$.",
+   "barem": "3p: $X(p)\\cdot X(q)=X(p+q+pq)$; 2p: $(p+1)(q+1)\\neq0 \\Rightarrow p+q+pq\\neq-1$, deci $X(p+q+pq)\\in G$",
+   "trap": "Forgetting to check that $p+q+pq\\neq-1$"
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix}3&-2\\\\3&-2\\end{pmatrix}\\in\\mathcal{M}_2(\\mathbb{R})$ și mulțimea $G=\\left\\{X(p)=I_2+pA\\,|\\,p\\in\\mathbb{R}\\setminus\\{-1\\}\\right\\}$.",
+   "statement": "Admitem că $(G,\\cdot)$ este grup comutativ având elementul neutru $X(0)$. Determinați inversul elementului $X(p)$ în acest grup.",
+   "kind": "answer",
+   "answer": "X\\left(-\\frac{p}{1+p}\\right)",
+   "accepted": [
+    "X(-p/(1+p))"
+   ],
+   "solution": "We need $q$ with $p+q+pq=0$, i.e. $q(1+p)=-p$, so $q=-\\frac{p}{1+p}$. This $q$ is $\\neq-1$ (since $-p\\neq-1-p$), so $X(q)\\in G$, and $X(p)X(q)=X(0)$. Hence the inverse of $X(p)$ is $X\\left(-\\frac{p}{1+p}\\right)$.",
+   "barem": "3p: $X(p)\\cdot X\\left(-\\frac{p}{1+p}\\right)=X(0)$; 2p: $-\\frac{p}{1+p}\\neq-1$, deci $X\\left(-\\frac{p}{1+p}\\right)\\in G$ este inversul lui $X(p)$",
+   "trap": "Solving $p+q+pq=0$ with a sign error, or not checking that the inverse lies in $G$"
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Se consideră matricea $A=\\begin{pmatrix}3&-2\\\\3&-2\\end{pmatrix}\\in\\mathcal{M}_2(\\mathbb{R})$ și mulțimea $G=\\left\\{X(p)=I_2+pA\\,|\\,p\\in\\mathbb{R}\\setminus\\{-1\\}\\right\\}$.",
+   "statement": "Rezolvați ecuația $(X(p))^3=I_2+7A$, unde $X(p)\\in G$.",
+   "kind": "answer",
+   "answer": "X(1)",
+   "accepted": [
+    "X(1)",
+    "p=1"
+   ],
+   "solution": "$I_2+7A=X(7)$ and $(X(p))^3=X((p+1)^3-1)$, using $X(p)X(q)=X(p+q+pq)$ repeatedly. So $(p+1)^3-1=7$, i.e. $(p+1)^3=8$, which gives $p=1$. The solution is $X(1)$.",
+   "barem": "1p: $(X(p))^3=X(7)$; 3p: $X((p+1)^3-1)=X(7) \\Rightarrow (p+1)^3=8$; 1p: $p=1$, soluția $X(1)$",
+   "trap": "Computing $X(p)^3$ directly and making algebra errors instead of using the composition rule"
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3-12x$.",
+   "statement": "Arătați că funcția este crescătoare pe intervalul $[2,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=3x^2-12=3(x^2-4)$. For $x\\geq2$, $x^2\\geq4$, so $f'(x)\\geq0$, with equality only at $x=2$. Hence $f$ is increasing on $[2,+\\infty)$.",
+   "barem": "3p: $f'(x)=3x^2-12$; 2p: $f'(x)\\geq0$ pentru orice $x\\in[2,+\\infty)$, deci $f$ crescătoare",
+   "trap": "Checking the sign of $f'$ on the wrong interval, e.g. $(-2,2)$"
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3-12x$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{e^x}{f(x)}$.",
+   "kind": "answer",
+   "answer": "+\\infty",
+   "accepted": [
+    "inf",
+    "+inf"
+   ],
+   "solution": "Since $f(x)\\to+\\infty$, the limit has the form $\\frac{\\infty}{\\infty}$. Apply l'Hôpital three times: $\\frac{e^x}{3x^2-12}\\to\\frac{e^x}{6x}\\to\\frac{e^x}{6}\\to+\\infty$.",
+   "barem": "2p: $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: l'Hôpital: $\\lim\\frac{e^x}{3x^2-12}=\\lim\\frac{e^x}{6x}=\\lim\\frac{e^x}{6}=+\\infty$",
+   "trap": "Applying l'Hôpital only once and concluding wrongly, or forgetting to justify that $f(x)\\to+\\infty$"
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^3-12x$.",
+   "statement": "Determinați mulțimea numerelor reale $a$ pentru care ecuația $f(x)=a$ are trei soluții reale distincte.",
+   "kind": "answer",
+   "answer": "a\\in(-16,16)",
+   "accepted": [
+    "(-16,16)"
+   ],
+   "solution": "Let $g(x)=f(x)-a$. The Rolle sequence of $g$ is $-\\infty,\\ 16-a,\\ -16-a,\\ +\\infty$, using $f(-2)=16$ and $f(2)=-16$. Three distinct real roots require a sign change at each step, so $16-a>0$ and $-16-a<0$, i.e. $a\\in(-16,16)$.",
+   "barem": "3p: șirul lui Rolle pentru $g(x)=f(x)-a$ este $-\\infty,\\ 16-a,\\ -16-a,\\ +\\infty$; 2p: $a\\in(-16,16)$",
+   "trap": "Using non-strict inequalities so that $a=\\pm16$ is wrongly included"
+  },
+  "III.2a": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x+3}{x+2}$.",
+   "statement": "Arătați că orice primitivă a lui $f$ este strict crescătoare pe $(-1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $F$ be any primitive of $f$, so $F'(x)=f(x)$. On $(-1,+\\infty)$, $2x+3>0$ and $x+2>0$, so $f(x)>0$. Hence $F'(x)>0$ and $F$ is strictly increasing.",
+   "barem": "2p: $F'(x)=f(x)$; 1p: $f(x)>0$ pentru orice $x\\in(-1,+\\infty)$; 2p: $F$ strict crescătoare",
+   "trap": "Forgetting to justify that $f(x)>0$ on the whole interval"
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x+3}{x+2}$.",
+   "statement": "Calculați $\\int_0^1\\frac{f(x)}{x+1}\\,dx$.",
+   "kind": "answer",
+   "answer": "\\ln 3",
+   "accepted": [
+    "ln(3)",
+    "ln3"
+   ],
+   "solution": "$\\frac{f(x)}{x+1}=\\frac{2x+3}{(x+1)(x+2)}=\\frac{1}{x+1}+\\frac{1}{x+2}$. Integrating: $\\left.\\ln(x+1)\\right|_0^1+\\left.\\ln(x+2)\\right|_0^1=\\ln2+\\ln\\frac{3}{2}=\\ln3$.",
+   "barem": "3p: $\\frac{2x+3}{(x+1)(x+2)}=\\frac{1}{x+1}+\\frac{1}{x+2}$; 2p: $\\left.\\ln(x+1)\\right|_0^1+\\left.\\ln(x+2)\\right|_0^1=\\ln3$",
+   "trap": "Mishandling the partial fraction decomposition, which is $\\frac{1}{x+1}+\\frac{1}{x+2}$"
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x+3}{x+2}$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{\\int_x^{2x}f(t)\\,dt}{x}$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Since $f(t)=2-\\frac{1}{t+2}$, a primitive is $2t-\\ln(t+2)$. So $\\int_x^{2x}f(t)\\,dt=2x-\\ln\\frac{2x+2}{x+2}$. Dividing by $x$ and noting $\\frac{1}{x}\\ln\\frac{2x+2}{x+2}\\to0$, the limit is $2$.",
+   "barem": "3p: $\\int_x^{2x}f(t)\\,dt=\\left.(2t-\\ln(t+2))\\right|_x^{2x}=2x-\\ln\\frac{2x+2}{x+2}$; 2p: limita este $2$",
+   "trap": "Forgetting the $\\ln$ term when evaluating the integral, which changes the limit"
+  }
+ }
+}

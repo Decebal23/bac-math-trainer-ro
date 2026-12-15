@@ -1,0 +1,222 @@
+{
+ "paper": "2016 Special session",
+ "no_barem": false,
+ "notes": "Paper is titled 'Varianta 01' in the header (Subiect_01 / Barem_01). Barem II.2c and III.2b checked and consistent with the statements. No inconsistencies found.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați al patrulea termen al progresiei aritmetice $(a_n)_{n\\geq 1}$, știind că $a_1=1$ și $a_2=4$.",
+   "kind": "answer",
+   "answer": "a_4=10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "The common difference is $r=a_2-a_1=3$. Then $a_4=a_1+3r=1+9=10$.",
+   "barem": "2p: $r=4-1=3$; 3p: $a_4=1+3\\cdot 3=10$",
+   "trap": "Using $a_4=a_1+4r$ (which gives $13$) instead of $a_1+3r$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați numărul real $a$, știind că punctul $A(1,a)$ aparține graficului funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+4$.",
+   "kind": "answer",
+   "answer": "a=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "$A(1,a)$ lies on the graph iff $f(1)=a$. Since $f(1)=1^2+4=5$, we get $a=5$.",
+   "barem": "3p: $f(1)=a\\Rightarrow 1^2+4=a$; 2p: $a=5$",
+   "trap": "Substituting $x=a$ instead of $x=1$ into $f$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $9^{x-2}=3^{2-x}$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Write $9^{x-2}=3^{2(x-2)}$. Then $2(x-2)=2-x$, so $3x=6$ and $x=2$.",
+   "barem": "3p: $3^{2(x-2)}=3^{2-x}\\Leftrightarrow 2x-4=2-x$; 2p: $x=2$",
+   "trap": "Writing $9^{x-2}=3^{x-2}$ instead of $3^{2(x-2)}$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie mai mic sau egal cu $30$.",
+   "kind": "answer",
+   "answer": "\\frac{7}{30}",
+   "accepted": [
+    "7/30"
+   ],
+   "solution": "There are $90$ two-digit natural numbers. The ones $\\leq 30$ are $10,11,\\ldots,30$, which is $21$ numbers. So $p=\\frac{21}{90}=\\frac{7}{30}$.",
+   "barem": "1p: $90$ possible cases; 2p: $21$ favorable cases; 2p: $p=\\frac{21}{90}=\\frac{7}{30}$",
+   "trap": "Counting from $1$ or from $0$ instead of from $10$, which changes the count to $30$ or $21$ incorrectly."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctul $A(0,3)$. Determinați ecuația dreptei care trece prin punctul $A$ și are panta egală cu $1$.",
+   "kind": "answer",
+   "answer": "y=x+3",
+   "accepted": [
+    "y=x+3",
+    "x-y+3=0"
+   ],
+   "solution": "A line through $A(0,3)$ with slope $1$ has equation $y-3=1\\cdot(x-0)$, i.e. $y=x+3$.",
+   "barem": "3p: $y-3=1\\cdot(x-0)$; 2p: $y=x+3$",
+   "trap": "Using slope $-1$ or writing $y=x-3$ (sign error on the intercept)."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, cu $AB=10$, $AC=10$ și $BC=12$. Arătați că $\\sin B=\\frac{4}{5}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The triangle is isosceles with $AB=AC=10$, so the altitude from $A$ meets $BC$ at its midpoint $D$, giving $BD=6$ and $AD=\\sqrt{10^2-6^2}=8$. In the right triangle $ABD$, $\\sin B=\\frac{AD}{AB}=\\frac{8}{10}=\\frac{4}{5}$.",
+   "barem": "2p: $AD=8$, $AD\\perp BC$, $D\\in BC$; 3p: $\\sin B=\\frac{AD}{AB}=\\frac{4}{5}$",
+   "trap": "Computing $\\sin B$ from the wrong right triangle, or using $AD=6$ for the height."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(m)=\\begin{pmatrix} -m & 1 & 1 \\\\ 1 & -m & 1 \\\\ 1 & 1 & -m \\end{pmatrix}$, unde $m$ este număr real, și sistemul de ecuații $\\begin{cases} -mx+y+z=-1 \\\\ x-my+z=-1 \\\\ x+y-mz=m \\end{cases}$.",
+   "statement": "Arătați că $\\det\\left(A(0)\\right)=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Expanding gives $\\det A(0)=0\\cdot 0\\cdot 0+1\\cdot 1\\cdot 1+1\\cdot 1\\cdot 1-0-0-0=2$.",
+   "barem": "2p: $A(0)$ and $\\det A(0)=\\begin{vmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{vmatrix}$; 3p: $0+1+1-0-0-0=2$",
+   "trap": "Sign errors in the six terms of the $3\\times 3$ determinant."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(m)=\\begin{pmatrix} -m & 1 & 1 \\\\ 1 & -m & 1 \\\\ 1 & 1 & -m \\end{pmatrix}$, unde $m$ este număr real, și sistemul de ecuații $\\begin{cases} -mx+y+z=-1 \\\\ x-my+z=-1 \\\\ x+y-mz=m \\end{cases}$.",
+   "statement": "Demonstrați că matricea $A(m)$ este inversabilă, pentru orice număr real $m$, $m\\neq -1$ și $m\\neq 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $\\det A(m)=(2-m)(m+1)^2$. For $m\\neq -1$ and $m\\neq 2$ this is nonzero, so $A(m)$ is invertible.",
+   "barem": "3p: $\\det A(m)=(2-m)(m+1)^2$; 2p: $\\det A(m)\\neq 0$ for $m\\neq -1$, $m\\neq 2$, so $A(m)$ is invertible",
+   "trap": "Getting the determinant factor wrong, e.g. $(m+2)$ instead of $(2-m)$."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(m)=\\begin{pmatrix} -m & 1 & 1 \\\\ 1 & -m & 1 \\\\ 1 & 1 & -m \\end{pmatrix}$, unde $m$ este număr real, și sistemul de ecuații $\\begin{cases} -mx+y+z=-1 \\\\ x-my+z=-1 \\\\ x+y-mz=m \\end{cases}$.",
+   "statement": "Pentru $m=2$, determinați soluția $(x_0,y_0,z_0)$ a sistemului pentru care $x_0+2y_0+3z_0=9$.",
+   "kind": "answer",
+   "answer": "(x_0,y_0,z_0)=(2,2,1)",
+   "accepted": [
+    "(2,2,1)"
+   ],
+   "solution": "For $m=2$ the system is $-2x+y+z=-1$, $x-2y+z=-1$, $x+y-2z=2$, which has the infinite family of solutions $(1+\\alpha,1+\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$. Substituting into $x_0+2y_0+3z_0=9$: $(1+\\alpha)+2(1+\\alpha)+3\\alpha=9$, so $3+6\\alpha=9$ and $\\alpha=1$. The solution is $(2,2,1)$.",
+   "barem": "3p: the family $(1+\\alpha,1+\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$; 2p: $\\alpha=1$, solution $(2,2,1)$",
+   "trap": "Assuming the system has a unique solution and not finding the one-parameter family."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=-2xy+10x+10y-45$.",
+   "statement": "Arătați că $x*y=-2(x-5)(y-5)+5$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expand: $-2(x-5)(y-5)+5=-2(xy-5x-5y+25)+5=-2xy+10x+10y-50+5=-2xy+10x+10y-45=x*y$.",
+   "barem": "2p: $-2xy+10x+10y-50+5$; 3p: $-2(x-5)(y-5)+5$",
+   "trap": "Dropping the constant $25$ inside $(x-5)(y-5)$ when expanding, giving $-45$ incorrectly."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=-2xy+10x+10y-45$.",
+   "statement": "Arătați că $1*2*3*4*5*6*7*8*9*10=5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "From a), $x*5=-2(x-5)\\cdot 0+5=5$ for every real $x$, so $5$ is absorbing. Since $1*2*3*4$ is a value, $(1*2*3*4)*5=5$, and the product $6*7*8*9*10$ is also a value, so the whole product equals $5*(6*7*8*9*10)=5$.",
+   "barem": "2p: $x*5=5*y=5$ for real $x,y$; 3p: $((1*2*3*4)*5)*6*7*8*9*10=5*(6*7*8*9*10)=5$",
+   "trap": "Missing that $x*5=5$ for every $x$, which makes the whole computation trivial."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x*y=-2xy+10x+10y-45$.",
+   "statement": "Determinați numerele naturale $m$ și $n$, pentru care $m*n=27$.",
+   "kind": "answer",
+   "answer": "(m,n)\\in\\{(4,16),(16,4)\\}",
+   "accepted": [
+    "(4,16),(16,4)"
+   ],
+   "solution": "By a), $m*n=27$ means $-2(m-5)(n-5)+5=27$, so $(m-5)(n-5)=-11$. The integer factorizations of $-11$ are $(-1)\\cdot 11$, $11\\cdot(-1)$, $1\\cdot(-11)$, $(-11)\\cdot 1$. With $m,n$ natural, $m-5\\geq -5$ and $n-5\\geq -5$, so only $(m-5,n-5)=(-1,11)$ or $(11,-1)$ work, giving $(m,n)=(4,16)$ or $(16,4)$.",
+   "barem": "2p: $(m-5)(n-5)=-11$; 3p: $m=4,\\ n=16$ or $m=16,\\ n=4$",
+   "trap": "Accepting $(m,n)=(-6,4)$ or similar, which are not natural numbers."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^2-8\\ln x$.",
+   "statement": "Arătați că $f'(x)=\\frac{2(x-2)(x+2)}{x}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=2x-\\frac{8}{x}=\\frac{2x^2-8}{x}=\\frac{2(x^2-4)}{x}=\\frac{2(x-2)(x+2)}{x}$ for $x>0$.",
+   "barem": "2p: $f'(x)=2x-\\frac{8}{x}$; 3p: $=\\frac{2(x-2)(x+2)}{x}$",
+   "trap": "Forgetting the factor $2$ in $\\left(8\\ln x\\right)'=\\frac{8}{x}$, or mishandling $2x^2-8$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^2-8\\ln x$.",
+   "statement": "Determinați intervalele de monotonie a funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ este descrescătoare pe } (0,2], \\text{ crescătoare pe } [2,+\\infty)",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{2(x-2)(x+2)}{x}$ and $x+2>0$, $x>0$, so the sign of $f'$ is the sign of $x-2$. Thus $f'(x)\\leq 0$ on $(0,2]$ and $f'(x)\\geq 0$ on $[2,+\\infty)$. So $f$ is decreasing on $(0,2]$ and increasing on $[2,+\\infty)$.",
+   "barem": "1p: $f'(x)=0\\Leftrightarrow x=2$; 2p: $f'(x)\\leq 0$ on $(0,2]$, so $f$ is decreasing on $(0,2]$; 2p: $f'(x)\\geq 0$ on $[2,+\\infty)$, so $f$ is increasing on $[2,+\\infty)$",
+   "trap": "Using the closed/open endpoints inconsistently, or stating $x=-2$ as a critical point (it is outside the domain)."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^2-8\\ln x$.",
+   "statement": "Demonstrați că ecuația $f(x)=0$ are două soluții reale distincte.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\lim_{x\\to 0^+}f(x)=+\\infty$ and $f$ is decreasing on $(0,2]$ with $f(2)=4-8\\ln 2<0$, so $f$ has exactly one zero in $(0,2)$. On $[2,+\\infty)$, $f$ is increasing with $f(2)<0$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$, so there is exactly one zero in $(2,+\\infty)$. Hence there are two distinct real solutions.",
+   "barem": "2p: $\\lim_{x\\to 0^+}f(x)=+\\infty$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: $f(2)=4-8\\ln 2<0$, so $f$ has one zero on each monotonicity interval",
+   "trap": "Claiming two zeros without checking the sign of $f(2)$, or missing one of the limits at $0^+$ or $+\\infty$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(4,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{x(x-4)}$.",
+   "statement": "Arătați că $\\int_5^{10}(x-4)f(x)\\,dx=\\ln 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(x-4)f(x)=\\frac{1}{x}$ on $[5,10]$, so $\\int_5^{10}(x-4)f(x)dx=\\int_5^{10}\\frac{dx}{x}=\\ln 10-\\ln 5=\\ln 2$.",
+   "barem": "3p: $\\int_5^{10}\\frac{1}{x}\\,dx=\\ln x\\Big|_5^{10}$; 2p: $\\ln 10-\\ln 5=\\ln 2$",
+   "trap": "Using $\\ln 10-\\ln 5=\\ln 5$ or not simplifying $(x-4)f(x)$ first."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(4,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{x(x-4)}$.",
+   "statement": "Determinați volumul corpului obținut prin rotația în jurul axei $Ox$ a graficului funcției $g:[5,6]\\to\\mathbb{R}$, $g(x)=x\\,f(x)$.",
+   "kind": "answer",
+   "answer": "V=\\frac{\\pi}{2}",
+   "accepted": [
+    "pi/2"
+   ],
+   "solution": "$g(x)=x f(x)=\\frac{1}{x-4}$. The volume is $V=\\pi\\int_5^6 g^2(x)\\,dx=\\pi\\int_5^6\\frac{dx}{(x-4)^2}=\\pi\\left[-\\frac{1}{x-4}\\right]_5^6=\\pi\\left(-\\frac{1}{2}+1\\right)=\\frac{\\pi}{2}$.",
+   "barem": "2p: $g(x)=\\frac{1}{x-4}$ and $V=\\pi\\int_5^6 g^2(x)\\,dx=\\pi\\int_5^6\\frac{1}{(x-4)^2}dx$; 3p: $\\pi\\left(-\\frac{1}{x-4}\\right)\\Big|_5^6=\\frac{\\pi}{2}$",
+   "trap": "Forgetting to square $g$ in the volume formula, or the sign in the antiderivative of $\\frac{1}{(x-4)^2}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(4,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{1}{x(x-4)}$.",
+   "statement": "Demonstrați că $\\lim_{n\\to+\\infty}\\left(n^2\\int_n^{n+1}f(x)\\,dx\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $n>4$: $\\frac{1}{x(x-4)}=\\frac{1}{4}\\left(\\frac{1}{x-4}-\\frac{1}{x}\\right)$, so $\\int_n^{n+1}f(x)dx=\\frac{1}{4}\\ln\\frac{(n+1-4)\\cdot n}{(n-4)(n+1)}=\\frac{1}{4}\\ln\\frac{n^2-3n}{n^2-3n-4}$. Let $u_n=\\frac{4}{n^2-3n-4}\\to 0$. Then $n^2\\int_n^{n+1}f=\\frac{n^2}{4}\\ln\\left(1+u_n\\right)$ and $\\frac{n^2}{4}u_n\\to 1$, so the limit (using $\\ln(1+u)\\sim u$) is $1$.",
+   "barem": "2p: $\\int_n^{n+1}f(x)\\,dx=\\frac{1}{4}\\ln\\frac{n^2-3n}{n^2-3n-4}$; 3p: $\\lim_{n\\to+\\infty}n^2\\cdot\\frac{1}{4}\\ln\\frac{n^2-3n}{n^2-3n-4}=\\ln e=1$",
+   "trap": "Dropping the factor $\\frac{1}{4}$ from the partial fraction decomposition, which gives the limit $4$ instead of $1$."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2018 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Deoarece $\\sqrt{2}>1$, $|1-\\sqrt{2}|=\\sqrt{2}-1$. Deoarece $\\sqrt{2}<2$, $|2-\\sqrt{2}|=2-\\sqrt{2}$. Atunci $n=(\\sqrt{2}-1)+(2-\\sqrt{2})=1\\in\\mathbb{N}$.",
+   "trap_ro": "Deschiderea modulului $|1-\\sqrt{2}|$ ca $1-\\sqrt{2}$, ceea ce dă o valoare negativă.",
+   "barem_ro": "2p: ambele module deschise cu semnele corecte; 3p: $n=1\\in\\mathbb{N}$"
+  },
+  "I.2": {
+   "solution_ro": "Inecuația este $11-x\\ge 1-11x$. Adunând $11x$ și scăzând 1 se obține $10x\\ge -10$, deci $x\\ge -1$.",
+   "trap_ro": "Greșeală de semn la trecerea termenului $-11x$ dincolo de inegalitate.",
+   "barem_ro": "3p: $11-x\\ge 1-11x \\Leftrightarrow 10x\\ge -10$; 2p: $x\\in[-1,+\\infty)$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $3^x\\cdot 2^{x+1}=2\\cdot 3^x\\cdot 2^x=2\\cdot 6^x$. Deci $2\\cdot 6^x=72$, de unde $6^x=36=6^2$, prin urmare $x=2$.",
+   "trap_ro": "Scrierea lui $2^{x+1}$ ca $2^x+1$.",
+   "barem_ro": "3p: $(3\\cdot 2)^x\\cdot 2=72 \\Leftrightarrow 6^x=36$; 2p: $x=2$"
+  },
+  "I.4": {
+   "solution_ro": "Cifrele impare sunt $1,3,5,7,9$: cinci la număr. Cifra sutelor are 5 alegeri, cifra zecilor are 4 alegeri rămase, iar cifra unităților are 3. Deci $5\\cdot 4\\cdot 3=60$ de numere.",
+   "trap_ro": "Admiterea lui 0 ca cifră, deoarece este par, sau uitarea faptului că cifrele trebuie să fie distincte.",
+   "barem_ro": "2p: 5 alegeri pentru prima cifră și 4 pentru a doua; 3p: $5\\cdot 4\\cdot 3=60$"
+  },
+  "I.5": {
+   "solution_ro": "$AB=|1-(-3)|=4$ (latura orizontală) și $BC=|5-3|=2$ (latura verticală). Unghiul în $B$ este drept, deci aria este $\\frac{AB\\cdot BC}{2}=\\frac{4\\cdot 2}{2}=4$.",
+   "trap_ro": "Folosirea incorectă a formulei distanței sau uitarea factorului $\\frac{1}{2}$.",
+   "barem_ro": "2p: $AB=4$, $BC=2$ și unghi drept în $B$; 3p: aria $=4$"
+  },
+  "I.6": {
+   "solution_ro": "Unghiul în $A$ este $A=\\pi-\\frac{\\pi}{3}-\\frac{\\pi}{6}=\\frac{\\pi}{2}$. Prin teorema sinusurilor extinsă, $\\frac{BC}{\\sin A}=2R$, deci $2R=\\frac{4}{1}=4$ și $R=2$.",
+   "trap_ro": "Uitarea faptului că $\\sin A=1$ și folosirea laturii sau a unghiului greșit în teorema sinusurilor.",
+   "barem_ro": "2p: $A=\\frac{\\pi}{2}$; 3p: $R=\\frac{BC}{2}=2$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $x=2$, $A(2)=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&e^0\\end{pmatrix}=I_3$, deoarece $e^0=1$. Deci $\\det(A(2))=1$.",
+   "trap_ro": "Evaluarea lui $e^{x-2}$ în $x=2$ ca $e^2$ în loc de $e^0$.",
+   "barem_ro": "3p: $A(2)=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ și determinantul scris; 2p: $\\det=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Înmulțim matricele: elementul $(1,2)$ este $(x-2)+(y-2)$, elementul $(3,3)$ este $e^{x-2}\\cdot e^{y-2}=e^{x+y-4}$, iar celelalte elemente rămân neschimbate. Rezultatul este $\\begin{pmatrix}1&x+y-4&0\\\\0&1&0\\\\0&0&e^{x+y-4}\\end{pmatrix}$. Aceasta este egală cu $A(x+y-2)$, deoarece $(x+y-2)-2=x+y-4$.",
+   "trap_ro": "Scrierea elementului $(1,2)$ ca $x+y-2$ în loc de $x+y-4$.",
+   "barem_ro": "3p: produsul calculat element cu element; 2p: identificarea cu $A(x+y-2)$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului b), $A(x_1)\\cdots A(x_{10})=A(x_1+\\cdots+x_{10}-18)$. Aici $\\sum_{k=1}^{10}k-18=55-18=37$, deci membrul stâng este $A(37)$. Atunci $m^2+m+17=37$, adică $m^2+m-20=0$, de unde $m=4$ sau $m=-5$.",
+   "trap_ro": "Uitarea deplasării $-2$ din fiecare dintre cele 9 aplicări, ceea ce dă constanta greșită.",
+   "barem_ro": "3p: $A(1)\\cdots A(10)=A(1+2+\\ldots+10-2\\cdot 9)$ și $m^2+m+17=37$; 2p: $m=-5$ sau $m=4$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(1)=1-4+5+a=a+2$ și $f(-1)=-1-4-5+a=a-10$. Deci $f(1)-f(-1)=(a+2)-(a-10)=12$.",
+   "trap_ro": "Greșeală de semn în $f(-1)$, mai ales la termenul $-5X$ pentru $X=-1$.",
+   "barem_ro": "2p: $f(1)=a+2$; 3p: $f(-1)=a-10$ și diferența $=12$"
+  },
+  "II.2b": {
+   "solution_ro": "Polinomul $f$ este divizibil cu $X-2$ exact când $f(2)=0$. Aici $f(2)=8-16+10+a=a+2$, deci $a=-2$.",
+   "trap_ro": "Substituirea lui $X=-2$ în loc de $X=2$.",
+   "barem_ro": "2p: $f(2)=0$; 3p: $f(2)=a+2$, deci $a=-2$"
+  },
+  "II.2c": {
+   "solution_ro": "Fie rădăcinile $x_1,x_2,x_3$. Relațiile lui Viète dau $x_1+x_2+x_3=4$ și $x_1x_2+x_1x_3+x_2x_3=5$, deci $x_1^2+x_2^2+x_3^2=16-10=6$. Soluțiile întregi sunt $1,1,2$, deoarece $1+1+4=6$ și $1+1+2=4$. Apoi $-a=x_1x_2x_3=2$, deci $a=-2$.",
+   "trap_ro": "Enumerarea rădăcinilor fără verificarea faptului că satisfac toate cele trei relații ale lui Viète.",
+   "barem_ro": "2p: relațiile lui Viète și suma pătratelor $=6$; 3p: rădăcinile $1,1,2$ și $a=-2$"
+  },
+  "III.1a": {
+   "solution_ro": "Scriem $f(x)=x^{-1/2}\\ln x$. Atunci $f'(x)=-\\frac{1}{2}x^{-3/2}\\ln x+x^{-1/2}\\cdot\\frac{1}{x}=\\frac{-\\ln x}{2x\\sqrt{x}}+\\frac{2}{2x\\sqrt{x}}=\\frac{2-\\ln x}{2x\\sqrt{x}}$.",
+   "trap_ro": "Derivarea greșită a lui $x^{-1/2}$, care este $-\\frac{1}{2}x^{-3/2}$.",
+   "barem_ro": "3p: regula produsului cu derivata corectă a lui $\\frac{1}{\\sqrt{x}}$; 2p: numitor comun $2x\\sqrt{x}$"
+  },
+  "III.1b": {
+   "solution_ro": "O tangentă perpendiculară pe $Oy$ este orizontală, deci $f'(a)=0$. Din punctul a), $\\frac{2-\\ln a}{2a\\sqrt{a}}=0$, deci $\\ln a=2$, adică $a=e^2$.",
+   "trap_ro": "Egalarea lui $f'(a)$ cu 1 sau $-1$ în loc de 0.",
+   "barem_ro": "3p: tangenta perpendiculară pe $Oy$ înseamnă $f'(a)=0$; 2p: $2-\\ln a=0$, deci $a=e^2$"
+  },
+  "III.1c": {
+   "solution_ro": "Din punctul a), $f'(x)>0$ pentru $x\\in(0,e^2)$, deci $f$ este strict crescătoare acolo. Deoarece $0<2<3<e^2$, $f(2)<f(3)$, adică $\\frac{\\ln 2}{\\sqrt{2}}<\\frac{\\ln 3}{\\sqrt{3}}$. Înmulțind cu $\\sqrt{2}\\sqrt{3}$ se obține $\\sqrt{3}\\ln 2<\\sqrt{2}\\ln 3$, adică $\\ln 2^{\\sqrt{3}}<\\ln 3^{\\sqrt{2}}$. Deci $2^{\\sqrt{3}}<3^{\\sqrt{2}}$.",
+   "trap_ro": "Uitarea verificării faptului că $3<e^2$, necesar pentru ca $f$ să fie crescătoare pe intervalul care conține pe 2 și 3.",
+   "barem_ro": "2p: $f'>0$ pe $(0,e^2)$ și $f$ strict crescătoare; 3p: $f(2)<f(3)$ și inegalitatea finală"
+  },
+  "III.2a": {
+   "solution_ro": "$\\int_0^3(4x-x^2)\\,dx=\\left[2x^2-\\frac{x^3}{3}\\right]_0^3=\\left(18-9\\right)-0=9$.",
+   "trap_ro": "Folosirea lui $\\frac{x^2}{2}$ ca primitivă a lui $x^2$ în loc de $\\frac{x^3}{3}$.",
+   "barem_ro": "3p: primitiva $2x^2-\\frac{x^3}{3}$; 2p: $18-9=9$"
+  },
+  "III.2b": {
+   "solution_ro": "Observăm că $f'(x)=4-2x=2(2-x)$, deci $\\frac{2-x}{f(x)}=\\frac{1}{2}\\cdot\\frac{f'(x)}{f(x)}$. Deoarece $f>0$ pe $[1,2]$, $\\int_1^2\\frac{2-x}{f(x)}dx=\\frac{1}{2}\\left[\\ln f(x)\\right]_1^2=\\frac{1}{2}(\\ln 4-\\ln 3)=\\frac{1}{2}\\ln\\frac{4}{3}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din $f'(x)=2(2-x)$.",
+   "barem_ro": "3p: $\\int_1^2\\frac{2-x}{4x-x^2}dx=\\frac{1}{2}\\ln(4x-x^2)\\Big|_1^2$; 2p: $\\frac{1}{2}\\ln\\frac{4}{3}$"
+  },
+  "III.2c": {
+   "solution_ro": "$I_{n+1}-4I_n=\\int_0^4 f^n(x)\\left(f(x)-4\\right)dx$. Deoarece $f(x)-4=-(x-2)^2$, aceasta este egală cu $-\\int_0^4 f^n(x)(x-2)^2\\,dx$. Pe $[0,4]$, $f(x)=x(4-x)\\ge 0$, deci integrandul este nenegativ, iar integrala este $\\ge 0$. Prin urmare $I_{n+1}-4I_n\\le 0$.",
+   "trap_ro": "Eliminarea semnului minus la rescrierea lui $f(x)-4=-(x-2)^2$.",
+   "barem_ro": "3p: $I_{n+1}-4I_n=-\\int_0^4 f^n(x)(x-2)^2dx$; 2p: $f\\ge 0$ pe $[0,4]$, deci $I_{n+1}\\le 4I_n$"
+  }
+ }
+}

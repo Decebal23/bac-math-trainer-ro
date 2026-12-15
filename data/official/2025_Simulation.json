@@ -1,0 +1,228 @@
+{
+ "paper": "2025 Simulation",
+ "no_barem": false,
+ "notes": "Item I.6 barem uses D as the foot of the altitude from A on BC; the statement says the distance from D to AC is 4*sqrt(2). Item III.1c answer is the set of natural n with no solution, barem gives n=0 or n=1 (ln 3 is about 1.0986).",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați termenul $b_1$ al progresiei geometrice $(b_n)_{n\\ge1}$, în care $b_3=40$ și $b_4=80$.",
+   "kind": "answer",
+   "answer": "b_1=10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "The ratio is $q=\\frac{b_4}{b_3}=2$. Then $b_1=\\frac{b_3}{q^2}=\\frac{40}{4}=10$.",
+   "barem": "2p: $q=\\frac{b_4}{b_3}=2$; 3p: $b_1=\\frac{b_3}{q^2}=\\frac{40}{4}=10$",
+   "trap": "Using $b_1=\\frac{b_3}{q}$ instead of $\\frac{b_3}{q^2}$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați mulțimea numerelor reale $m$ pentru care graficul funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x+m$ intersectează axa $Ox$ în două puncte distincte.",
+   "kind": "answer",
+   "answer": "m\\in(-\\infty,1)",
+   "accepted": [
+    "(-inf,1)"
+   ],
+   "solution": "Two distinct real roots require the discriminant to be positive: $\\Delta=4-4m>0$, so $m<1$.",
+   "barem": "3p: $f(x)=0$ are două soluții reale distincte, deci $4-4m>0$; 2p: $m\\in(-\\infty,1)$",
+   "trap": "Using $\\Delta\\ge0$ (includes the double root $m=1$) or forgetting the factor 4 in $4-4m$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^x+2\\cdot3^{x+1}=63$.",
+   "kind": "answer",
+   "answer": "x=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "$3^{x+1}=3\\cdot3^x$, so $3^x+6\\cdot3^x=63$, i.e. $7\\cdot3^x=63$, $3^x=9$, hence $x=2$.",
+   "barem": "3p: $3^x+6\\cdot3^x=63$, deci $3^x=9$; 2p: $x=2$",
+   "trap": "Writing $2\\cdot3^{x+1}=2\\cdot3^x$ instead of $6\\cdot3^x$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, $n^2$ să fie număr natural de trei cifre.",
+   "kind": "answer",
+   "answer": "p=\\frac{11}{45}",
+   "accepted": [
+    "11/45"
+   ],
+   "solution": "There are $90$ two-digit numbers. $n^2$ has three digits iff $10^2\\le n^2\\le 31^2$ (since $32^2=1024$), i.e. $n\\in\\{10,\\dots,31\\}$: $22$ favourable cases. So $p=\\frac{22}{90}=\\frac{11}{45}$.",
+   "barem": "2p: 90 cazuri posibile; 3p: $10^2\\le n^2\\le 31^2$, deci 22 cazuri favorabile, $p=\\frac{22}{90}=\\frac{11}{45}$",
+   "trap": "Counting 21 or 23 values of $n$, for example by mishandling the bound $31^2=961$ or $32^2=1024$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,2)$, $B(7,4)$ și $C$, astfel încât $\\overrightarrow{AB}=2\\overrightarrow{AC}$. Determinați coordonatele punctului $D$ pentru care $\\overrightarrow{OD}=\\overrightarrow{CB}$.",
+   "kind": "answer",
+   "answer": "D(3,1)",
+   "accepted": [
+    "(3,1)",
+    "3,1"
+   ],
+   "solution": "$\\overrightarrow{AB}=(6,2)$, so $\\overrightarrow{CB}=\\overrightarrow{AB}-\\overrightarrow{AC}=\\frac{1}{2}\\overrightarrow{AB}=(3,1)$. Since $\\overrightarrow{OD}=\\overrightarrow{CB}$, $D$ has coordinates $(3,1)$.",
+   "barem": "3p: $\\overrightarrow{CB}=\\frac{1}{2}\\overrightarrow{AB}$ and $\\overrightarrow{AB}=6\\vec{i}+2\\vec{j}$; 2p: $\\overrightarrow{OD}=3\\vec{i}+\\vec{j}$, deci $D(3,1)$",
+   "trap": "Writing $\\overrightarrow{CB}=2\\overrightarrow{AB}$ or confusing the vector $\\overrightarrow{OD}$ with the point $C$."
+  },
+  "I.6": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul ascuțitunghic $ABC$, cu $AB=10$, înălțimea $AD=8$ și distanța de la punctul $D$ la dreapta $AC$ egală cu $4\\sqrt{2}$. Arătați că aria triunghiului $ABC$ este egală cu $56$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "In right triangle $ABD$, $BD=\\sqrt{10^2-8^2}=6$. Let $DC=x$, so $AC=\\sqrt{64+x^2}$. The distance from $D$ to $AC$ is $\\frac{AD\\cdot DC}{AC}=\\frac{8x}{\\sqrt{64+x^2}}=4\\sqrt{2}$, giving $x=8$. Then $BC=6+8=14$ and $\\mathcal{A}_{ABC}=\\frac{BC\\cdot AD}{2}=\\frac{14\\cdot8}{2}=56$.",
+   "barem": "3p: $DC=8$, $BD=6$, $BC=14$; 2p: $\\mathcal{A}_{ABC}=\\frac{BC\\cdot AD}{2}=\\frac{14\\cdot8}{2}=56$",
+   "trap": "Getting $DC$ wrong from the distance condition (squaring errors), or forgetting that $D$ lies between $B$ and $C$ so $BC=BD+DC$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & -a \\\\ 3 & 1 & -2 \\\\ 1 & -3 & a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y-az=1 \\\\ 3x+y-2z=1 \\\\ x-3y+az=-3 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(0)\\right)=-2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 0 & 1 & 0 \\\\ 3 & 1 & -2 \\\\ 1 & -3 & 0 \\end{pmatrix}$. Expanding along the first row: $\\det A(0)=-1\\cdot\\left(3\\cdot0-(-2)\\cdot1\\right)=-2$.",
+   "barem": "2p: $\\det A(0)=\\begin{vmatrix} 0 & 1 & 0 \\\\ 3 & 1 & -2 \\\\ 1 & -3 & 0 \\end{vmatrix}$; 3p: $=0-2+0-0-0-0=-2$",
+   "trap": "Sign error in the cofactor expansion for the entry $1$ in position $(1,2)$."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & -a \\\\ 3 & 1 & -2 \\\\ 1 & -3 & a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y-az=1 \\\\ 3x+y-2z=1 \\\\ x-3y+az=-3 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați mulțimea numerelor reale $a$ pentru care sistemul are soluție unică.",
+   "kind": "answer",
+   "answer": "a\\in\\mathbb{R}\\setminus\\{-2,1\\}",
+   "accepted": [
+    "(-inf,-2)U(-2,1)U(1,inf)",
+    "R-{-2,1}",
+    "R\\{-2,1}"
+   ],
+   "solution": "$\\det A(a)=a^2+a-2=(a-1)(a+2)$. The system (Cramer) has a unique solution iff $\\det A(a)\\neq0$, i.e. $a\\in\\mathbb{R}\\setminus\\{-2,1\\}$.",
+   "barem": "2p: $\\det A(a)=a^2+a-2$; 3p: $\\det A(a)=0\\Leftrightarrow a=-2$ sau $a=1$, deci $a\\in\\mathbb{R}\\setminus\\{-2,1\\}$",
+   "trap": "Including $a=1$ or $a=-2$ in the answer, or making an error in $\\det A(a)$ (check the expansion)."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & -a \\\\ 3 & 1 & -2 \\\\ 1 & -3 & a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y-az=1 \\\\ 3x+y-2z=1 \\\\ x-3y+az=-3 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=1$, determinați soluțiile $(x_1,y_1,z_1)$ și $(x_2,y_2,z_2)$ ale sistemului de ecuații pentru care $y_1=x_2$ și $z_1=y_2$.",
+   "kind": "answer",
+   "answer": "(x_1,y_1,z_1)=(2,3,4),\\ (x_2,y_2,z_2)=(3,4,6)",
+   "accepted": [
+    "(2,3,4),(3,4,6)"
+   ],
+   "solution": "For $a=1$ the general solution is $(\\alpha,\\alpha+1,2\\alpha)$, $\\alpha\\in\\mathbb{C}$. Write $(x_1,y_1,z_1)=(\\alpha_1,\\alpha_1+1,2\\alpha_1)$ and $(x_2,y_2,z_2)=(\\alpha_2,\\alpha_2+1,2\\alpha_2)$. The conditions $y_1=x_2$ and $z_1=y_2$ give $\\alpha_1+1=\\alpha_2$ and $2\\alpha_1=\\alpha_2+1$, so $\\alpha_1=2$, $\\alpha_2=3$. The solutions are $(2,3,4)$ and $(3,4,6)$.",
+   "barem": "2p: soluțiile $(\\alpha,\\alpha+1,2\\alpha)$, $\\alpha\\in\\mathbb{C}$, și $\\alpha_1+1=\\alpha_2$, $2\\alpha_1=\\alpha_2+1$; 3p: $\\alpha_1=2$, $\\alpha_2=3$, soluțiile $(2,3,4)$ și $(3,4,6)$",
+   "trap": "Solving the conditions $y_1=x_2$, $z_1=y_2$ with the wrong parametrization, or swapping the roles of the two solutions."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=(0,+\\infty)$ se definește legea de compoziție $x*y=\\sqrt{xy}+\\frac{1}{\\sqrt{xy}}+\\frac{x+y}{2}-2$.",
+   "statement": "Arătați că $1*4=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1*4=\\sqrt{4}+\\frac{1}{\\sqrt{4}}+\\frac{1+4}{2}-2=2+\\frac{1}{2}+\\frac{5}{2}-2=3$.",
+   "barem": "3p: $1*4=\\sqrt{1\\cdot4}+\\frac{1}{\\sqrt{1\\cdot4}}+\\frac{1+4}{2}-2$; 2p: $=2+\\frac12+\\frac52-2=3$",
+   "trap": "Arithmetic slip in $\\frac{1}{2}+\\frac{5}{2}$ or misreading $\\frac{x+y}{2}$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=(0,+\\infty)$ se definește legea de compoziție $x*y=\\sqrt{xy}+\\frac{1}{\\sqrt{xy}}+\\frac{x+y}{2}-2$.",
+   "statement": "Determinați $x\\in M$ pentru care $x*x=1$.",
+   "kind": "answer",
+   "answer": "x=\\frac{1}{2},\\ x=1",
+   "accepted": [
+    "1/2,1"
+   ],
+   "solution": "$x*x=2x+\\frac{1}{x}-2=\\frac{2x^2-2x+1}{x}$. Setting this equal to $1$: $2x^2-2x+1=x$, so $2x^2-3x+1=0$, giving $x=1$ or $x=\\frac{1}{2}$, both in $M$.",
+   "barem": "2p: $x*x=\\frac{2x^2-2x+1}{x}$; 3p: $\\frac{2x^2-2x+1}{x}=1$, deci $2x^2-3x+1=0$, de unde $x=\\frac{1}{2}$ sau $x=1$",
+   "trap": "Writing $x*x$ incorrectly as $2x-2+\\frac{1}{x}$ with a wrong sign on $-2$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=(0,+\\infty)$ se definește legea de compoziție $x*y=\\sqrt{xy}+\\frac{1}{\\sqrt{xy}}+\\frac{x+y}{2}-2$.",
+   "statement": "Demonstrați că mulțimea $[1,+\\infty)$ este parte stabilă a mulțimii $M$ în raport cu legea de compoziție „*”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x,y\\ge1$: $x*y=\\frac{(\\sqrt{xy}-1)^2}{\\sqrt{xy}}+\\frac{x+y}{2}$. The first term is $\\ge0$ and $\\frac{x+y}{2}\\ge1$, so $x*y\\ge1$. Hence $x*y\\in[1,+\\infty)$, and $[1,+\\infty)$ is a stable part of $M$.",
+   "barem": "3p: $x*y=\\frac{(\\sqrt{xy}-1)^2}{\\sqrt{xy}}+\\frac{x+y}{2}\\ge\\frac{x+y}{2}$, pentru orice $x,y\\in M$; 2p: pentru $x,y\\in[1,+\\infty)$, $\\frac{x+y}{2}\\ge1$, deci $x*y\\in[1,+\\infty)$",
+   "trap": "Only checking $xy\\ge1$ and forgetting to show $x*y\\ge1$ from the sum term."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x-2}{x+2}+\\ln\\frac{x+2}{x}$.",
+   "statement": "Arătați că $f'(x)=\\frac{4(x-1)}{x(x+2)^2}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\left(\\frac{2x-2}{x+2}\\right)'=\\frac{6}{(x+2)^2}$ and $\\left(\\ln(x+2)-\\ln x\\right)'=\\frac{1}{x+2}-\\frac{1}{x}=-\\frac{2}{x(x+2)}$. So $f'(x)=\\frac{6}{(x+2)^2}-\\frac{2}{x(x+2)}=\\frac{6x-2(x+2)}{x(x+2)^2}=\\frac{4(x-1)}{x(x+2)^2}$.",
+   "barem": "3p: $f'(x)=\\frac{2(x+2)-(2x-2)}{(x+2)^2}+\\frac{x}{x+2}\\cdot\\frac{x-(x+2)}{x^2}$; 2p: $=\\frac{6}{(x+2)^2}-\\frac{2}{x(x+2)}=\\frac{4(x-1)}{x(x+2)^2}$",
+   "trap": "Sign error in the derivative of $\\ln\\frac{x+2}{x}$, which is $-\\frac{2}{x(x+2)}$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x-2}{x+2}+\\ln\\frac{x+2}{x}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=2",
+   "accepted": [
+    "y=2"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}\\frac{2x-2}{x+2}=2$ and $\\lim_{x\\to+\\infty}\\ln\\frac{x+2}{x}=\\ln1=0$, so $\\lim_{x\\to+\\infty}f(x)=2$ and the asymptote is $y=2$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=2+0=2$; 2p: dreapta $y=2$ este asimptotă orizontală spre $+\\infty$",
+   "trap": "Forgetting that $\\ln\\frac{x+2}{x}\\to0$ and stating the limit as $\\ln 2$ or $2\\ln$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{2x-2}{x+2}+\\ln\\frac{x+2}{x}$.",
+   "statement": "Determinați numerele naturale $n$ pentru care ecuația $f(x)=n$ **nu** are soluții.",
+   "kind": "answer",
+   "answer": "n\\in\\{0,1\\}",
+   "accepted": [
+    "0,1"
+   ],
+   "solution": "$f'(x)=0$ iff $x=1$. $f$ decreases on $(0,1]$ from $+\\infty$ to $f(1)=\\ln3$, and increases on $[1,+\\infty)$ from $\\ln3$ towards $2$ (not reached). So the range is $[\\ln3,+\\infty)$. Since $1<\\ln3<2$, the equation $f(x)=n$ has no solution exactly for $n=0$ and $n=1$.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=1$, monotonia pe $(0,1]$ și $[1,+\\infty)$; 3p: $\\lim_{x\\to0}f(x)=+\\infty$, $f(1)=\\ln3$, $1<\\ln3<2$, deci $n=0$ sau $n=1$",
+   "trap": "Forgetting that $f$ takes values $\\ge\\ln 3$, or including $n=2$ (the limit $2$ is not attained)."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{2x^2+1}$.",
+   "statement": "Arătați că $\\int_{-1}^{2}\\left(2x^2+1\\right)f(x)\\,dx=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(2x^2+1)f(x)=x^2$, so $\\int_{-1}^{2}x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_{-1}^{2}=\\frac{8}{3}-\\left(-\\frac{1}{3}\\right)=3$.",
+   "barem": "3p: $\\int_{-1}^{2}x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_{-1}^{2}$; 2p: $=\\frac{8}{3}-\\left(-\\frac{1}{3}\\right)=3$",
+   "trap": "Sign error at the lower limit $x=-1$, since $(-1)^3=-1$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{2x^2+1}$.",
+   "statement": "Arătați că $\\int_{0}^{2}\\sqrt{f(x)}\\,dx=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,2]$, $\\sqrt{f(x)}=\\frac{x}{\\sqrt{2x^2+1}}$. Since $\\frac{x}{\\sqrt{2x^2+1}}=\\frac{1}{2}\\cdot\\frac{(2x^2+1)'}{\\sqrt{2x^2+1}}$, the integral is $\\left.\\frac{1}{2}\\sqrt{2x^2+1}\\right|_0^2=\\frac{3}{2}-\\frac{1}{2}=1$.",
+   "barem": "3p: $\\int_0^2\\frac{x}{\\sqrt{2x^2+1}}\\,dx=\\frac{1}{2}\\int_0^2\\frac{(2x^2+1)'}{\\sqrt{2x^2+1}}\\,dx=\\left.\\frac{1}{2}\\sqrt{2x^2+1}\\right|_0^2$; 2p: $=\\frac{3}{2}-\\frac{1}{2}=1$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ coming from the derivative of $2x^2+1$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{2x^2+1}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1\\frac{x^n}{f\\left(\\sqrt{e^x}\\right)}\\,dx$. Arătați că $(n+1)I_n-I_{n+1}=\\frac{2(n+1)}{n+2}+\\frac{1}{e}$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(\\sqrt{e^x})=\\frac{e^x}{2e^x+1}$, so $\\frac{1}{f(\\sqrt{e^x})}=2+e^{-x}$ and $I_n=\\int_0^1x^n(2+e^{-x})\\,dx$. Then $(n+1)I_n-I_{n+1}=\\int_0^1\\left((n+1)x^n-x^{n+1}\\right)(2+e^{-x})\\,dx$. The part with $2$ gives $2-\\frac{2}{n+2}=\\frac{2(n+1)}{n+2}$. For the part with $e^{-x}$, integrate by parts: $\\int_0^1(x^{n+1})'e^{-x}\\,dx=\\left.x^{n+1}e^{-x}\\right|_0^1+\\int_0^1x^{n+1}e^{-x}\\,dx=e^{-1}+\\int_0^1x^{n+1}e^{-x}\\,dx$, which cancels the $-\\int_0^1x^{n+1}e^{-x}\\,dx$ term and leaves $\\frac{1}{e}$. Hence the identity holds.",
+   "barem": "2p: $(n+1)I_n-I_{n+1}=\\int_0^1\\left((n+1)x^n-x^{n+1}\\right)(2+e^{-x})\\,dx$; 3p: $=2x^{n+1}\\Big|_0^1-\\frac{2x^{n+2}}{n+2}\\Big|_0^1+\\left.x^{n+1}e^{-x}\\right|_0^1=\\frac{2(n+1)}{n+2}+\\frac{1}{e}$",
+   "trap": "Mishandling the integration by parts sign, or simplifying $\\frac{1}{f(\\sqrt{e^x})}$ incorrectly (it is $2+e^{-x}$, not $2+e^{x}$)."
+  }
+ }
+}

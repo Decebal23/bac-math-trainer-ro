@@ -1,0 +1,95 @@
+{
+ "paper": "2009 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Aplicăm formula binomială: $(1+i\\sqrt{3})^3=1+3i\\sqrt{3}+3(i\\sqrt{3})^2+(i\\sqrt{3})^3$. Deoarece $(i\\sqrt{3})^2=-3$ și $(i\\sqrt{3})^3=-3i\\sqrt{3}$, suma este $1+3i\\sqrt{3}-9-3i\\sqrt{3}=-8$. Deoarece $-8\\in\\mathbb{Z}$, numărul este întreg.",
+   "trap_ro": "Puteri greșite ale lui $i\\sqrt{3}$, de exemplu luarea lui $(i\\sqrt{3})^2=3$ în loc de $-3$.",
+   "barem_ro": "2p: aplicarea corectă a formulei cubului; 3p: rezultatul $=-8\\in\\mathbb{Z}$"
+  },
+  "I.2": {
+   "solution_ro": "Scriem $f(x)=\\left(x-\\frac{1}{2}\\right)^2+\\frac{7}{4}$, sau calculăm $\\Delta=1-8=-7$. Minimul parabolei este $\\frac{-\\Delta}{4}=\\frac{7}{4}$, iar parabola are ramurile orientate în sus, deci imaginea este $\\left[\\frac{7}{4},+\\infty\\right)$.",
+   "trap_ro": "Darea valorii minime ca $-\\frac{7}{4}$ (eroare de semn în $-\\Delta/4$) sau scrierea unui interval deschis.",
+   "barem_ro": "2p: $\\Delta=1-8=-7$ (sau calculul vârfului); 3p: $\\operatorname{Im} f=\\left[\\frac{7}{4},+\\infty\\right)$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicăm la pătrat ambii membri: $-2x+1=25$, deci $-2x=24$ și $x=-12$. Verificare: $-2(-12)+1=25$, deci $\\sqrt{25}=5$ este adevărat.",
+   "trap_ro": "Greșeală de calcul la izolarea lui $x$ (de exemplu $x=12$) sau omiterea pasului de verificare.",
+   "barem_ro": "3p: $-2x+1=25\\Rightarrow x=-12$; 2p: verificarea că $-12$ verifică ecuația"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere de două cifre, deci spațiul probabilităților are 90 de elemente. Condiția $a+b=4$ cu $a\\in\\{1,\\dots,9\\}$, $b\\in\\{0,\\dots,9\\}$ dă $13,22,31,40$: 4 cazuri favorabile. Deci $p=\\frac{4}{90}=\\frac{2}{45}$.",
+   "trap_ro": "Uitarea faptului că $b=0$ este permis (lipsește 40) sau nesimplificarea fracției.",
+   "barem_ro": "2p: 90 de numere de două cifre; 2p: cazurile favorabile $13,22,31,40$; 1p: $p=\\frac{4}{90}=\\frac{2}{45}$"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $d$ este $m_d=\\frac{5}{4}$, deci perpendiculara are panta $m=-\\frac{4}{5}$. Prin $A(-1,1)$: $y-1=-\\frac{4}{5}(x+1)$, de unde $5y-5=-4x-4$, adică $4x+5y-1=0$.",
+   "trap_ro": "Folosirea lui $m=\\frac{4}{5}$ (aceeași pantă în loc de inversul opus) sau o eroare de semn în ecuația finală.",
+   "barem_ro": "2p: $m_d=\\frac{5}{4}\\Rightarrow m=-\\frac{4}{5}$; 3p: $y-1=-\\frac{4}{5}(x+1)\\Leftrightarrow 4x+5y-1=0$"
+  },
+  "I.6": {
+   "solution_ro": "$A=\\pi-\\frac{\\pi}{4}-\\frac{\\pi}{6}=\\frac{7\\pi}{12}$, iar $\\sin A=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$. Din teorema sinusurilor, $\\frac{AB}{\\sin C}=12$, deci $AC=12\\sin B=6\\sqrt{2}$ și $BC=12\\sin A=3(\\sqrt{2}+\\sqrt{6})$. Atunci $P=6+6\\sqrt{2}+3\\sqrt{2}+3\\sqrt{6}=3(2+3\\sqrt{2}+\\sqrt{6})$.",
+   "trap_ro": "Folosirea incorectă a lui $\\sin A$, de exemplu calculul greșit al lui $\\sin(\\frac{\\pi}{4}+\\frac{\\pi}{6})$, sau uitarea adunării lui $AB$ la perimetru.",
+   "barem_ro": "2p: $A=\\pi-(\\frac{\\pi}{4}+\\frac{\\pi}{6})$, $\\sin A=\\frac{\\sqrt{6}+\\sqrt{2}}{4}$; 2p: $AC=6\\sqrt{2}$ și $BC=3(\\sqrt{2}+\\sqrt{6})$ din teorema sinusurilor; 1p: $P=3(2+3\\sqrt{2}+\\sqrt{6})$"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim linia 1 cu $R_1-R_2$; fiecare element devine $a-b$, deci $\\det(A)=(a-b)\\begin{vmatrix}1&1&1\\\\ b&b+1&b+2\\\\ 1&1&a\\end{vmatrix}$. Apoi $C_2\\leftarrow C_2-C_1$ și $C_3\\leftarrow C_3-C_1$ dau $\\begin{vmatrix}1&0&0\\\\ b&1&2\\\\ 1&0&a-1\\end{vmatrix}$. Dezvoltând după prima linie, determinantul este $1\\cdot(a-1)-0=a-1$, deci $\\det(A)=(a-b)(a-1)$.",
+   "trap_ro": "Erori de semn la operațiile pe linii/coloane sau eliminarea factorului $(a-b)$.",
+   "barem_ro": "3p: operații pe coloane care dau $(a-b)\\begin{vmatrix}1&1&1\\\\ b&b+1&b+2\\\\ 1&1&a\\end{vmatrix}$; 2p: evaluarea care dă $(a-b)(a-1)$"
+  },
+  "II.1b": {
+   "solution_ro": "$A-A^t$ este antisimetrică: $(A-A^t)^t=A^t-A=-(A-A^t)$. Deci $\\det(A-A^t)=\\det\\left((A-A^t)^t\\right)=\\det(-(A-A^t))=-\\det(A-A^t)$ (deoarece ordinul este 3), deci $\\det(A-A^t)=0$.",
+   "trap_ro": "Încercarea de a dezvolta direct determinantul în loc de a observa antisimetria, apoi greșeli de calcul algebric.",
+   "barem_ro": "4p: $\\det(A-A^t)=\\det((A-A^t)^t)=\\det(A^t-A)=-\\det(A-A^t)$; 1p: $\\det(A-A^t)=0$"
+  },
+  "II.1c": {
+   "solution_ro": "Considerăm minorul format din liniile 2, 3 și coloanele 1, 2: $\\begin{vmatrix} b & b+1 \\\\ 1 & 1 \\end{vmatrix}=b-(b+1)=-1\\neq 0$ pentru orice $a,b$. Un minor nenul de ordinul 2 dă $\\operatorname{rang} A\\geq 2$.",
+   "trap_ro": "Alegerea unui minor care depinde de $a,b$ și concluzia doar pentru anumite valori.",
+   "barem_ro": "4p: minorul $\\begin{vmatrix} b & b+1 \\\\ 1 & 1 \\end{vmatrix}=-1\\neq 0$; 1p: concluzia $\\operatorname{rang} A\\geq 2$"
+  },
+  "II.2a": {
+   "solution_ro": "Pentru $\\alpha\\geq 0$, fiecare termen din $f(\\alpha)=\\alpha^3+p\\alpha^2+q\\alpha+r$ este nenegativ, iar $r>0$. Deci $f(\\alpha)\\geq r>0$, prin urmare $f(\\alpha)\\neq 0$ pentru orice $\\alpha\\in[0,\\infty)$.",
+   "trap_ro": "Uitarea faptului că este necesar $r>0$, pentru ca suma să fie strict pozitivă.",
+   "barem_ro": "4p: $f(\\alpha)=\\alpha^3+p\\alpha^2+q\\alpha+r>0$ pentru $\\alpha\\in[0,\\infty)$; 1p: concluzia $f(\\alpha)\\neq 0$"
+  },
+  "II.2b": {
+   "solution_ro": "Relațiile lui Viète: $x_1+x_2+x_3=-p$, $x_1x_2+x_1x_3+x_2x_3=q$, $x_1x_2x_3=-r$. Atunci $\\sum x_i^2=p^2-2q$. Folosind $x_i^3=-p\\,x_i^2-q\\,x_i-r$ sumat după $i$: $\\sum x_i^3=-p(p^2-2q)-q(-p)-3r=-p^3+3pq-3r$.",
+   "trap_ro": "Erori de semn în relațiile lui Viète ($x_1x_2x_3=-r$, nu $r$) sau eliminarea termenului $-3r$.",
+   "barem_ro": "1p: relațiile lui Viète $S_1=-p$, $S_2=q$; 2p: $x_1^2+x_2^2+x_3^2=p^2-2q$; 2p: $x_1^3+x_2^3+x_3^3=-p^3+3pq-3r$"
+  },
+  "II.2c": {
+   "solution_ro": "Fie $g=X^3-(a+b+c)X^2+(ab+bc+ca)X-abc$, ale cărui rădăcini sunt $a,b,c$. Coeficienții sunt $p=-(a+b+c)>0$, $q=ab+bc+ca>0$, $r=-abc>0$, deci $g$ are forma de la a) cu $p,q,r$ pozitivi. Din a), $g$ nu are rădăcini în $[0,\\infty)$, deci $a,b,c<0$, adică $a,b,c\\in(-\\infty,0)$.",
+   "trap_ro": "Neidentificarea lui $g$ cu polinomul de la punctul a) sau uitarea semnului lui $r=-abc$.",
+   "barem_ro": "2p: $g$ are rădăcinile $a,b,c$ și $p=-(a+b+c)>0$, $q=ab+bc+ca>0$, $r=-abc>0$; 2p: din a) rădăcinile nu sunt în $[0,\\infty)$; 1p: concluzia $a,b,c\\in(-\\infty,0)$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=2+\\frac{2x+1}{x^2+x+1}=\\frac{2x^2+4x+3}{x^2+x+1}$. Numărătorul este $2(x+1)^2+1>0$, iar numitorul este $\\left(x+\\frac{1}{2}\\right)^2+\\frac{3}{4}>0$, deci $f'(x)>0$ pentru orice $x\\in\\mathbb{R}$, prin urmare $f$ este strict crescătoare.",
+   "trap_ro": "Eroare de calcul în $f'(x)$ (de exemplu la numărătorul $2x^2+4x+3$).",
+   "barem_ro": "3p: $f'(x)=\\frac{2x^2+4x+3}{x^2+x+1}$; 2p: $f'(x)>0$ pentru orice $x\\in\\mathbb{R}$ și concluzia"
+  },
+  "III.1b": {
+   "solution_ro": "$f$ este strict crescătoare, deci injectivă. $\\lim_{x\\to\\infty}f(x)=+\\infty$ și $\\lim_{x\\to-\\infty}f(x)=-\\infty$, iar $f$ este continuă pe $\\mathbb{R}$, deci conform teoremei valorii intermediare $\\operatorname{Im} f=\\mathbb{R}$. Prin urmare $f$ este bijectivă.",
+   "trap_ro": "Demonstrarea doar a injectivității și uitarea surjectivității, care necesită limitele și continuitatea.",
+   "barem_ro": "2p: $f$ strict crescătoare, deci injectivă; 3p: $\\lim_{x\\to\\pm\\infty}f(x)=\\pm\\infty$, continuitatea, deci $\\operatorname{Im} f=\\mathbb{R}$"
+  },
+  "III.1c": {
+   "solution_ro": "$m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=2$ și $n=\\lim_{x\\to\\infty}(f(x)-2x)=\\lim_{x\\to\\infty}\\ln(x^2+x+1)=+\\infty$, care nu este finită. Deci nu există asimptotă oblică $y=mx+n$ când $x\\to+\\infty$.",
+   "trap_ro": "Concluzia doar din $m=2$, fără a verifica dacă $n$ este finit.",
+   "barem_ro": "2p: $m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=2$; 2p: $n=\\lim_{x\\to\\infty}(f(x)-2x)=+\\infty$; 1p: concluzia"
+  },
+  "III.2a": {
+   "solution_ro": "Pe $[0,1]$, $\\{x\\}=x$, deci $f(x)=x(1-x)$. Atunci $\\int_0^1 x(1-x)\\,dx=\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1=\\frac{1}{2}-\\frac{1}{3}=\\frac{1}{6}$.",
+   "trap_ro": "Folosirea incorectă a lui $\\{x\\}$ pe $[0,1)$ față de capăt, sau o greșeală de calcul în primitivă.",
+   "barem_ro": "3p: $f(x)=x(1-x)$ pe $[0,1]$; 2p: $\\int_0^1 x(1-x)\\,dx=\\frac{1}{6}$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x+1)=f(x)$, deci $f$ este periodică de perioadă 1. Pe $[0,1]$, $f(x)=x(1-x)$, iar $\\lim_{x\\nearrow 1}f(x)=0=f(1)$, deci $f$ este continuă pe $[0,1]$ și, prin periodicitate, pe $\\mathbb{R}$. O funcție continuă pe $\\mathbb{R}$ admite primitive.",
+   "trap_ro": "Afirmarea că există primitive deoarece $f$ este mărginită, sau uitarea verificării continuității în puncte întregi.",
+   "barem_ro": "1p: $f(x+1)=f(x)$, $f$ periodică de perioadă 1; 2p: $\\lim_{x\\to 1}f(x)=0=f(1)$, deci $f$ este continuă; 2p: $f$ continuă pe $\\mathbb{R}$, deci admite primitive"
+  },
+  "III.2c": {
+   "solution_ro": "Fie $g(a)=\\int_a^{a+1}f(x)\\,dx$. Deoarece $f$ este continuă, $g$ este derivabilă cu $g'(a)=f(a+1)-f(a)=0$ prin periodicitate. Deci $g$ este constantă pe $\\mathbb{R}$.",
+   "trap_ro": "Uitarea justificării derivabilității lui $g$ (necesită continuitatea lui $f$).",
+   "barem_ro": "2p: $g(a)=\\int_a^{a+1}f(x)\\,dx$ este derivabilă; 2p: $g'(a)=f(a+1)-f(a)=0$; 1p: $g$ este constantă"
+  }
+ }
+}

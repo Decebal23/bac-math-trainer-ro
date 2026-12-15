@@ -1,0 +1,95 @@
+{
+ "paper": "2026 Simulation",
+ "items": {
+  "I.1": {
+   "solution_ro": "$\\overline{z}=2-i$, deci $z+\\overline{z}=4$ și $z\\cdot\\overline{z}=(2+i)(2-i)=4-i^2=5$. Prin urmare $z+\\overline{z}+z\\cdot\\overline{z}=4+5=9$.",
+   "trap_ro": "Scrierea lui $i^2=+1$ sau uitarea faptului că $z\\cdot\\overline{z}=|z|^2$ este real și egal cu 5.",
+   "barem_ro": "2p: $z\\cdot\\overline{z}=4-i^2$ și $2+i+2-i$; 3p: $4+4-i^2=8+1=9$"
+  },
+  "I.2": {
+   "solution_ro": "Punctele comune verifică $f(x)=g(x)$, adică $x^2-6x+m+1=0$. Un singur punct comun înseamnă că discriminantul este nul: $\\Delta=36-4(m+1)=32-4m=0$, deci $m=8$.",
+   "trap_ro": "Calcularea discriminantului lui $x^2-4x+m$ în loc de ecuația $f(x)=g(x)$.",
+   "barem_ro": "2p: $x^2-6x+m+1=0$ și soluție unică înseamnă $\\Delta=0$; 3p: $\\Delta=32-4m$, $m=8$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul: $x>0$, $x\\neq 1$. Deoarece $\\log_x 2\\cdot\\log_2 x=1$, ecuația devine $\\log_2 x+1=5$, deci $\\log_2 x=4$ și $x=16$, care aparține domeniului.",
+   "trap_ro": "Uitarea faptului că $\\log_x 2\\cdot\\log_2 x=1$ (schimbarea de bază se simplifică).",
+   "barem_ro": "3p: $\\log_2 x+\\log_x 2\\cdot\\log_2 x=5$ și $\\log_2 x=4$; 2p: $x=16$ valid"
+  },
+  "I.4": {
+   "solution_ro": "$A$ are $9\\cdot 9=81$ de elemente (ambele cifre din $1,\\ldots,9$). Produsul cifrelor este divizibil cu 5 dacă și numai dacă una dintre cifre este 5: cifra zecilor 5 dă 9 numere, cifra unităților 5 dă 9 numere, iar ambele dau 1 număr, deci $9+9-1=17$ cazuri favorabile. Astfel $p=\\frac{17}{81}$.",
+   "trap_ro": "Numărarea celor 17 cazuri favorabile fără scăderea numărului $55$, numărat de două ori, sau folosirea a 10 cifre în loc de 9.",
+   "barem_ro": "2p: $|A|=81$ de cazuri; 3p: 17 numere favorabile și $p=\\frac{17}{81}$"
+  },
+  "I.5": {
+   "solution_ro": "$m_{OB}=\\frac{2}{4}=\\frac{1}{2}$, deci perpendiculara are panta $m_d=-2$. Prin $A(0,5)$: $y-5=-2(x-0)$, adică $y=-2x+5$.",
+   "trap_ro": "Folosirea pantei $\\frac{1}{2}$ în loc de opusul inversului ei.",
+   "barem_ro": "3p: $m_{OB}=\\frac{1}{2}$ și $m_{OB}\\cdot m_d=-1$, deci $m_d=-2$; 2p: $y-5=-2x$, adică $y=-2x+5$"
+  },
+  "I.6": {
+   "solution_ro": "Într-un triunghi dreptunghic, mijlocul ipotenuzei este egal depărtat de vârfuri, deci $AM=CM$ și triunghiul $AMC$ este isoscel. Atunci $d(C,AM)=d(A,CM)=AD$, unde $AD$ este înălțimea din $A$ în $ABC$. $BC=\\sqrt{81+144}=15$, iar $AD=\\frac{AB\\cdot AC}{BC}=\\frac{9\\cdot 12}{15}=7{,}2$.",
+   "trap_ro": "Calculul lui $d(C,AM)$ ca înălțime din $C$ într-un triunghi greșit sau folosirea lui $AM$ drept înălțime.",
+   "barem_ro": "3p: $AM=CM$ și $d(C,AM)=d(A,CM)=AD$; 2p: $BC=15$ și $\\frac{15\\cdot AD}{2}=\\frac{9\\cdot 12}{2}$ dă $AD=7{,}2$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 3 & 2 & 1 \\end{pmatrix}$. Dezvoltând: $\\det A(1)=1(-1-2)-1(1-3)+1(2+3)=-3+2+5=4$.",
+   "trap_ro": "Eroare de semn la dezvoltarea după a doua coloană.",
+   "barem_ro": "2p: $A(1)$ și determinantul pus corect; 3p: $-1+2+3+3-2-1=4$"
+  },
+  "II.1b": {
+   "solution_ro": "$\\det A(a)=-2a^2+2a+4=-2(a-2)(a+1)$. Matricea este inversabilă dacă și numai dacă $\\det A(a)\\neq 0$, adică $a\\neq -1$ și $a\\neq 2$.",
+   "trap_ro": "Pierderea semnului la dezvoltare, ceea ce dă rădăcinile greșite $a=1$, $a=-2$.",
+   "barem_ro": "3p: $\\det A(a)=-2a^2+2a+4$; 2p: $\\det A(a)=0\\iff a\\in\\{-1,2\\}$, deci $a\\in\\mathbb{R}\\setminus\\{-1,2\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=2$, sistemul $2x+y+z=4$, $x-y+2z=-4$, $3x+2y+z=8$ are soluțiile $(\\alpha,\\,4-\\alpha,\\,-\\alpha)$, $\\alpha\\in\\mathbb{R}$ (verificate în fiecare ecuație). Pentru $a=1$: scăzând primele două ecuații din $x+y+z=2$ și $x-y+z=-4$ obținem $y_1=3$. Condiția $x_0y_0=3$ dă $\\alpha(4-\\alpha)=3$, deci $\\alpha^2-4\\alpha+3=0$, $\\alpha\\in\\{1,3\\}$. Soluțiile sunt $(1,3,-1)$ și $(3,1,-3)$.",
+   "trap_ro": "Folosirea lui $y_1$ pentru o valoare greșită a lui $a$ sau păstrarea doar a uneia dintre cele două soluții.",
+   "barem_ro": "2p: soluția generală $(\\alpha,4-\\alpha,-\\alpha)$ pentru $a=2$; 3p: $y_1=3$, $\\alpha(4-\\alpha)=3$, soluțiile $(1,3,-1)$ și $(3,1,-3)$"
+  },
+  "II.2a": {
+   "solution_ro": "$0*1=\\sqrt{(0^2+2)(1^2+2)+3}=\\sqrt{2\\cdot 3+3}=\\sqrt{9}=3$.",
+   "trap_ro": "Calcularea lui $(1^2+2)$ ca $1$ sau uitarea lui $+3$ de sub radical.",
+   "barem_ro": "3p: $\\sqrt{(0^2+2)(1^2+2)+3}$; 2p: $\\sqrt{9}=3$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*(2x)=\\sqrt{(x^2+2)(4x^2+2)+7}=5$ dă $(x^2+2)(4x^2+2)+7=25$, adică $4x^4+10x^2-14=0$, sau $2x^4+5x^2-7=0$. Descompunând în factori: $(x^2-1)(2x^2+7)=0$, deci $x=\\pm 1$.",
+   "trap_ro": "Eliminarea rădăcinii negative $x=-1$.",
+   "barem_ro": "2p: $\\sqrt{(x^2+2)(4x^2+2)+7}=5$ și $2x^4+5x^2-7=0$; 3p: $x=-1$ sau $x=1$"
+  },
+  "II.2c": {
+   "solution_ro": "Asociativitatea înseamnă $(x*y)*z=x*(y*z)$. Ridicând la pătrat ambii membri: $\\left((x^2+2)(y^2+2)+m+2\\right)(z^2+2)+m=(x^2+2)\\left((y^2+2)(z^2+2)+m+2\\right)+m$, ceea ce se simplifică la $(m+2)(z^2+2)=(x^2+2)(m+2)$ pentru orice $x,z$ reali. Aceasta are loc pentru orice $x,z$ dacă și numai dacă $m+2=0$, deci $m=-2$, care aparține intervalului $[-4,+\\infty)$.",
+   "trap_ro": "Verificarea doar pentru anumite valori particulare ale lui $x,y,z$ fără a cere identitatea pentru toate numerele reale.",
+   "barem_ro": "3p: $(x*y)*z=x*(y*z)$ redus la $(m+2)(z^2+2)=(x^2+2)(m+2)$; 2p: $m=-2$"
+  },
+  "III.1a": {
+   "solution_ro": "Conform regulii câtului, $f'(x)=\\frac{e^{x-2}\\sqrt{x-1}-e^{x-2}\\cdot\\frac{1}{2\\sqrt{x-1}}}{x-1}$. Înmulțind numărătorul și numitorul cu $2\\sqrt{x-1}$, numărătorul devine $e^{x-2}(2(x-1)-1)=e^{x-2}(2x-3)$, deci $f'(x)=\\frac{e^{x-2}(2x-3)}{2(x-1)\\sqrt{x-1}}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ din derivata lui $\\sqrt{x-1}$ sau eroarea de calcul $2(x-1)-1=2x-3$.",
+   "barem_ro": "3p: regula câtului cu $\\left(\\sqrt{x-1}\\right)'=\\frac{1}{2\\sqrt{x-1}}$; 2p: simplificarea la $\\frac{e^{x-2}(2x-3)}{2(x-1)\\sqrt{x-1}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(2)=1$, deci limita are forma $1^\\infty$. O scriem ca $e^{L}$ cu $L=\\lim_{x\\to 2}\\frac{\\ln f(x)}{x-2}=\\lim_{x\\to 2}\\frac{f(x)-1}{x-2}=f'(2)$ (derivata în 2, deoarece $f(2)=1$ și $\\ln f(x)\\sim f(x)-1$). Apoi $f'(2)=\\frac{1\\cdot(4-3)}{2\\cdot 1\\cdot 1}=\\frac{1}{2}$, deci limita este $e^{1/2}=\\sqrt{e}$.",
+   "trap_ro": "Folosirea greșită a lui $f(2)$ sau uitarea faptului că limita este de tipul $1^\\infty$ și trebuie transformată cu ajutorul lui $e$.",
+   "barem_ro": "3p: rescrierea ca $\\left(1+(f(x)-1)\\right)^{\\frac{1}{x-2}}$ și $\\lim_{x\\to 2}\\frac{f(x)-1}{x-2}=f'(2)$; 2p: $f'(2)=\\frac{1}{2}$, limita $e^{1/2}=\\sqrt{e}$"
+  },
+  "III.1c": {
+   "solution_ro": "$f(x)=mx$ cu $x>1$ este echivalentă cu $g(x)=m$, unde $g(x)=\\frac{f(x)}{x}=\\frac{e^{x-2}}{x\\sqrt{x-1}}$. $g'(x)=\\frac{e^{x-2}(2x^2-5x+2)}{2x^2(x-1)\\sqrt{x-1}}$, care este negativă pe $(1,2)$ și pozitivă pe $(2,+\\infty)$. Deci $g$ descrește de la $+\\infty$ la $g(2)=\\frac{1}{2}$, apoi crește până la $+\\infty$. Ecuația $g(x)=m$ are exact două soluții dacă și numai dacă $m>\\frac{1}{2}$.",
+   "trap_ro": "Includerea lui $m=\\frac{1}{2}$, care dă o singură soluție, $x=2$.",
+   "barem_ro": "3p: $g(x)=\\frac{f(x)}{x}$ și semnul lui $g'$ cu $g(2)=\\frac{1}{2}$; 2p: limitele $+\\infty$ în $1$ și în $+\\infty$, concluzia $m\\in\\left(\\frac{1}{2},+\\infty\\right)$"
+  },
+  "III.2a": {
+   "solution_ro": "$\\frac{f(x)}{\\ln x}=4x+\\frac{6}{x^2}$ pentru $x\\in[2,3]$, deci integrala este $\\int_2^3\\left(4x+\\frac{6}{x^2}\\right)dx=\\left.\\left(2x^2-\\frac{6}{x}\\right)\\right|_2^3=\\left(18-2\\right)-\\left(8-3\\right)=16-5=11$.",
+   "trap_ro": "Primitiva lui $\\frac{6}{x^2}$ calculată greșit: ea este $-\\frac{6}{x}$.",
+   "barem_ro": "3p: $\\int_2^3\\left(4x+\\frac{6}{x^2}\\right)dx=\\left.2x^2-\\frac{6}{x}\\right|_2^3$; 2p: $10+1=11$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-4x\\ln x=\\frac{6}{x^2}\\ln x$, deci $x(f(x)-4x\\ln x)=\\frac{6\\ln x}{x}$. Integrala este $\\int_1^e\\frac{6\\ln x}{x}dx=\\left.3\\ln^2 x\\right|_1^e=3-0=3$.",
+   "trap_ro": "Uitarea factorului $x$ la simplificarea lui $x\\cdot\\frac{6}{x^2}\\ln x$.",
+   "barem_ro": "3p: $\\int_1^e\\frac{6\\ln x}{x}dx=6\\int_1^e\\ln x\\,(\\ln x)'\\,dx$; 2p: $3\\ln^2 e-3\\ln^2 1=3$"
+  },
+  "III.2c": {
+   "solution_ro": "Fie $F(a)=0$ și $F'(a)=f(a)=0$ în punctul de tangență. Deoarece $4a+\\frac{6}{a^2}>0$, $f(a)=0$ dă $\\ln a=0$, deci $a=1$. Luăm $F(x)=\\int_1^x f(t)\\,dt$, care satisface $F(1)=0$. Integrând prin părți: $F(x)=\\left.\\left(2t^2-\\frac{6}{t}\\right)\\ln t-t^2-\\frac{6}{t}\\right|_1^x=\\left(2x^2-\\frac{6}{x}\\right)\\ln x-x^2-\\frac{6}{x}+7$.",
+   "trap_ro": "Integrarea prin părți greșită: termenul $\\int\\left(2t-\\frac{6}{t^2}\\right)dt$ dă $-t^2-\\frac{6}{t}$, iar constanta $+7$ este necesară pentru ca $F(1)=0$.",
+   "barem_ro": "2p: $F(a)=0$ și $F'(a)=f(a)=0$ dau $a=1$; 3p: $F(x)=\\left(2x^2-\\frac{6}{x}\\right)\\ln x-x^2-\\frac{6}{x}+7$"
+  }
+ }
+}

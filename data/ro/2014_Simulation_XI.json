@@ -1,0 +1,95 @@
+{
+ "paper": "2014 Simulation XI",
+ "items": {
+  "I.1": {
+   "solution_ro": "$\\overline{z}=3-4i$, deci $z+\\overline{z}=6$.",
+   "trap_ro": "Obținerea unor rezultate de tipul 6+8i prin adunarea părților imaginare.",
+   "barem_ro": "2p: conjugatul z̄=3-4i; 3p: z+z̄=6"
+  },
+  "I.2": {
+   "solution_ro": "Axa de simetrie este $x=\\frac{m^2-1}{4}=2$, deci $m^2=9$, de unde $m=\\pm 3$. Deoarece $m$ este pozitiv, $m=3$.",
+   "trap_ro": "Uitarea condiției de pozitivitate și păstrarea lui m=-3.",
+   "barem_ro": "3p: (m^2-1)/4=2 dacă și numai dacă m^2-9=0; 2p: m=3 (m=-3 respins)"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul: $x>\\frac12$. Apoi $2\\log_2 x=\\log_2 x^2$, deci $2x-1=x^2$, adică $(x-1)^2=0$, de unde $x=1$, care aparține domeniului.",
+   "trap_ro": "Scrierea lui 2log2 x ca log2(2x), ceea ce modifică ecuația.",
+   "barem_ro": "2p: 2x-1=x^2; 3p: x=1 verifică condițiile"
+  },
+  "I.4": {
+   "solution_ro": "Cifre nenule cu suma 5: $\\{1,1,3\\}$ sau $\\{1,2,2\\}$. Multiseturile $\\{1,1,3\\}$ dau 3 numere (113, 131, 311), iar $\\{1,2,2\\}$ dă 3 numere (122, 212, 221), în total 6.",
+   "trap_ro": "Omiterea permutărilor multiseturilor de cifre, de exemplu numărarea doar a lui 113 și 122.",
+   "barem_ro": "2p: a+b+c=5 cu cifrele {1,1,3} sau {1,2,2}; 1p: 113, 131, 311; 2p: total 6 numere"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{DB}+\\overrightarrow{DC}=\\vec 0$ înseamnă că $D$ este mijlocul lui $BC$, deci $\\overrightarrow{AD}=\\frac12\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$, de unde $p=\\frac12$.",
+   "trap_ro": "Răspunsul p=1, prin uitarea faptului că D este mijlocul segmentului, nu punctul sumei.",
+   "barem_ro": "3p: D este mijlocul lui BC; 2p: AD = (1/2)(AB+AC), p=1/2"
+  },
+  "I.6": {
+   "solution_ro": "$\\sin B=\\sqrt{1-\\cos^2 B}=\\frac35$. Prin teorema sinusurilor extinse, $\\frac{AC}{\\sin B}=2R$, deci $2R=\\frac{6}{3/5}=10$ și $R=5$.",
+   "trap_ro": "Folosirea lui cos B în locul lui sin B în teorema sinusurilor.",
+   "barem_ro": "2p: sin B=3/5; 3p: AC/sin B=2R, R=5"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $x=1$, $y=-1$: $D=\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & -1 & 2 \\\\ 2 & 2 & 5 \\end{vmatrix}=1(-5-4)-1(5-4)+1(2+2)=-6$.",
+   "trap_ro": "Erori de semn la dezvoltarea după cofactori.",
+   "barem_ro": "2p: determinantul cu valorile substituite; 3p: D(1,-1)=-6"
+  },
+  "II.1b": {
+   "solution_ro": "Se înlocuiesc coloanele 2 și 3 cu $C_2-C_1$ și $C_3-C_1$, apoi se dezvoltă după primul rând: $D=\\begin{vmatrix} y-x & 2-x \\\\ y^2-x^2 & 4-x^2 \\end{vmatrix}=(y-x)(2-x)(2+x)-(2-x)(y-x)(y+x)=(y-x)(2-x)(2-y)=(x-2)(y-2)(y-x)$.",
+   "trap_ro": "Pierderea factorului (y-x) sau inversarea semnului lui (y-x).",
+   "barem_ro": "2p: operații pe coloane C_2-C_1, C_3-C_1 și dezvoltare; 3p: factorizarea D=(x-2)(y-2)(y-x)"
+  },
+  "II.1c": {
+   "solution_ro": "$D(2^x,4^x)=(2^x-2)(4^x-2)(4^x-2^x)=0$. Aceasta dă $2^x=2$ (x=1), $4^x=2$ (x=1/2) sau $4^x=2^x$ (x=0).",
+   "trap_ro": "Omiterea uneia dintre cele trei ecuații ale factorilor, adesea x=0 din 4^x=2^x.",
+   "barem_ro": "2p: D(2^x,4^x)=(2^x-2)(4^x-2)(4^x-2^x); 1p: x=1; 1p: x=1/2; 1p: x=0"
+  },
+  "II.2a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}$ și $A(-2)=\\begin{pmatrix} 1 & 1 & -2 \\\\ 1 & -2 & 1 \\\\ -2 & 1 & 1 \\end{pmatrix}$, deci diferența este $\\begin{pmatrix} 0 & 0 & 3 \\\\ 0 & 3 & 0 \\\\ 3 & 0 & 0 \\end{pmatrix}$.",
+   "trap_ro": "Erori de semn în A(-2), unde elementele x devin -2.",
+   "barem_ro": "3p: A(1) și A(-2) calculate; 2p: matricea diferență"
+  },
+  "II.2b": {
+   "solution_ro": "$\\det A(n)=-n^3+3n-2=-(n+2)(n-1)^2$. Pentru numere naturale $n\\neq 1$, avem $n+2>0$ și $(n-1)^2>0$, deci $\\det A(n)\\neq 0$ și $A(n)$ este inversabilă.",
+   "trap_ro": "Dezvoltarea determinantului cu o greșeală de semn, care dă o altă factorizare.",
+   "barem_ro": "3p: det A(n) = -(n+2)(n-1)^2; 2p: determinant nenul pentru n natural, n != 1, deci inversabilă"
+  },
+  "II.2c": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 1 \\end{pmatrix}$ are $\\det A(0)=-2\\neq 0$. Adjuncta împărțită la determinant dă inversa de mai sus, care poate fi verificată prin înmulțire.",
+   "trap_ro": "Împărțirea la determinant, dar transpunerea incorectă a matricei cofactorilor.",
+   "barem_ro": "2p: det A(0)=-2; 3p: matricea inversă"
+  },
+  "III.1a": {
+   "solution_ro": "$\\frac{a_{n+1}}{a_n}=\\frac{n+2}{(n+1)^2}\\cdot\\frac{n^2}{n+1}=\\frac{n^2(n+2)}{(n+1)^3}=\\frac{n^3+2n^2}{n^3+3n^2+3n+1}<1$, deoarece numărătorul este mai mic decât numitorul.",
+   "trap_ro": "Greșeală de calcul algebric la dezvoltarea lui (n+1)^3.",
+   "barem_ro": "2p: raportul a_{n+1}/a_n scris ca n^2(n+2)/(n+1)^3; 3p: fracția este < 1"
+  },
+  "III.1b": {
+   "solution_ro": "$a_n>0$ pentru orice $n\\geq 1$, iar $a_n=\\frac{n+1}{n^2}\\leq\\frac{n+n}{n^2}=\\frac{2}{n}\\leq 2$. Deci $0<a_n\\leq 2$, iar șirul este mărginit.",
+   "trap_ro": "Demonstrarea doar a unei singure margini, de obicei uitarea marginii inferioare 0.",
+   "barem_ro": "2p: a_n>0; 3p: a_n<=2/n<=2, mărginit"
+  },
+  "III.1c": {
+   "solution_ro": "$na_n=\\frac{n+1}{n}=1+\\frac1n$, deci limita este $\\lim_{n\\to\\infty}\\left(1+\\frac1n\\right)^{\\sqrt{n^2+2}}=\\lim_{n\\to\\infty}\\left[\\left(1+\\frac1n\\right)^{n}\\right]^{\\sqrt{n^2+2}/n}=e^1=e$.",
+   "trap_ro": "Tratarea formei 1^infinit ca fiind 1, în loc să fie rescrisă cu limita exponențială.",
+   "barem_ro": "2p: rescriere ca ((n+1)/n)^{sqrt(n^2+2)}; 3p: limita = e"
+  },
+  "III.2a": {
+   "solution_ro": "Pentru $x>2$, $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x-b}{2x+1}=\\frac12$, deci asimptota orizontală este $y=\\frac12$.",
+   "trap_ro": "Folosirea limitei lui (x-b)/x în loc de (x-b)/(2x+1), ceea ce dă 1.",
+   "barem_ro": "3p: lim f(x) = 1/2; 2p: asimptota y=1/2"
+  },
+  "III.2b": {
+   "solution_ro": "$f$ este continuă pe $(-\\infty,2)$ și pe $(2,+\\infty)$. Continuitatea în $x=2$ cere $\\lim_{x\\to2^-}f(x)=4+a=f(2)=0$, deci $a=-4$, iar $\\lim_{x\\to2^+}f(x)=\\frac{2-b}{5}=0$, deci $b=2$.",
+   "trap_ro": "Uitarea că valoarea f(2)=0 trebuie să coincidă cu ambele limite laterale.",
+   "barem_ro": "2p: f continuă pe (-inf,2) și (2,inf); 3p: limitele în 2 egale cu f(2)=0, a=-4, b=2"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x>2$, $f(x)=\\frac{x-2}{2x+1}$. $7f(x)-1=0$ dă $x=3$, iar $2^x-16=0$ dă $x=4$. Pe $(2,+\\infty)$ produsul este $\\le 0$ exact pe $[3,4]$, prin studiul semnului, deoarece $f$ este continuă acolo.",
+   "trap_ro": "Scrierea mulțimii soluțiilor ca fiind complementara lui [3,4] în (2,+infinit).",
+   "barem_ro": "2p: rădăcinile x=3 și x=4; 3p: mulțimea soluțiilor [3,4] din studiul semnului"
+  }
+ }
+}

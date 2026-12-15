@@ -1,0 +1,95 @@
+{
+ "paper": "2024 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "$3+\\lg\\frac{1}{10}=3-1=2$, deoarece $\\lg\\frac{1}{10}=-1$. De asemenea, $\\lg\\sqrt{10}=\\frac{1}{2}\\lg 10=\\frac{1}{2}$. Deci produsul este $2\\cdot\\frac{1}{2}=1$.",
+   "trap_ro": "Greșeală de semn la $\\lg\\frac{1}{10}=-1$ sau uitarea faptului că $\\lg\\sqrt{10}=\\frac{1}{2}$.",
+   "barem_ro": "3p: $\\left(3+\\lg\\frac{1}{10}\\right)\\cdot\\lg\\sqrt{10}=2\\lg\\sqrt{10}$; 2p: $=2\\cdot\\frac{1}{2}=1$"
+  },
+  "I.2": {
+   "solution_ro": "$f(1)=1+a-1=a$. Apoi $(f\\circ f)(1)=f(f(1))=f(a)=a^2+a^2-1=2a^2-1$. Din $2a^2-1=1$ rezultă $a^2=1$, deci $a=-1$ sau $a=1$.",
+   "trap_ro": "Calcularea lui $f(f(1))$ ca $f(1)^2+a\\cdot 1-1$ în loc de $f(a)$, sau pierderea uneia dintre rădăcini.",
+   "barem_ro": "2p: $f(1)=a$, $(f\\circ f)(1)=2a^2-1$; 3p: $2a^2-1=1$, de unde $a=-1$ sau $a=1$"
+  },
+  "I.3": {
+   "solution_ro": "$8^x=2^{3x}$, deci $2^{x+1}\\cdot 2^{3x}=2^{4x+1}=2^5$. Bazele fiind egale, $4x+1=5$, deci $x=1$.",
+   "trap_ro": "Uitarea rescrierii lui $8=2^3$ sau rezolvarea greșită a ecuației $4x+1=5$.",
+   "barem_ro": "3p: $2^{x+1}\\cdot 2^{3x}=2^5$, deci $2^{4x+1}=2^5$, de unde $4x+1=5$; 2p: $x=1$"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere naturale de două cifre, deci $90$ de cazuri egal posibile. Pentru $n\\in[10,99]$ avem $110\\le n+100\\le 199$. Pătratele perfecte din acest interval sunt $121,144,169,196$, care dau $n=21,44,69,96$. Deci $p=\\frac{4}{90}=\\frac{2}{45}$.",
+   "trap_ro": "Omiterea unuia dintre cele patru pătrate perfecte sau numărarea greșită a numerelor de două cifre.",
+   "barem_ro": "2p: $90$ cazuri posibile; 3p: $110\\le n+100\\le 199$, pătrate perfecte $121,144,169,196$, deci $n\\in\\{21,44,69,96\\}$, $p=\\frac{4}{90}=\\frac{2}{45}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AB}=3\\vec{i}+2\\vec{j}$ și $\\overrightarrow{AC}=3\\vec{i}-2\\vec{j}$. Suma lor este $6\\vec{i}$, deci $\\overrightarrow{OD}=\\frac{1}{2}\\cdot 6\\vec{i}=3\\vec{i}$. Deci $D(3,0)$.",
+   "trap_ro": "Folosirea lui $\\overrightarrow{AB}=B-O$ în loc de $B-A$.",
+   "barem_ro": "3p: $\\overrightarrow{OD}=\\frac{1}{2}\\left(3\\vec{i}+2\\vec{j}+3\\vec{i}-2\\vec{j}\\right)=3\\vec{i}$; 2p: $x_D=3$, $y_D=0$"
+  },
+  "I.6": {
+   "solution_ro": "$\\operatorname{tg}\\frac{\\pi}{3}=\\sqrt{3}$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$ și $\\cos\\frac{\\pi}{3}=\\frac{1}{2}$. Atunci $E\\left(\\frac{\\pi}{3}\\right)=\\sqrt{3}-4\\cdot\\frac{\\sqrt{3}}{2}\\cdot\\frac{1}{2}=\\sqrt{3}-\\sqrt{3}=0$.",
+   "trap_ro": "Folosirea valorii greșite a cosinusului jumătății de unghi, de exemplu $\\cos\\frac{\\pi}{3}$ în loc de $\\cos\\frac{\\pi}{6}$.",
+   "barem_ro": "3p: $\\operatorname{tg}\\frac{\\pi}{3}=\\sqrt{3}$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$, $\\cos\\frac{\\pi}{3}=\\frac{1}{2}$; 2p: $E\\left(\\frac{\\pi}{3}\\right)=\\sqrt{3}-\\sqrt{3}=0$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 0 & 0 \\\\ 0 & 0 & -1 \\end{pmatrix}$. Dezvoltând după linia a treia: $\\det A(0)=-1\\cdot\\det\\begin{pmatrix} 1 & -1 \\\\ -1 & 0 \\end{pmatrix}=-1\\cdot(0-1)=1$.",
+   "trap_ro": "Greșeală de semn la dezvoltarea determinantului după linia cu elementul $-1$.",
+   "barem_ro": "2p: matricea $A(0)$ și dezvoltarea determinantului; 3p: $\\det\\left(A(0)\\right)=1$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(x)\\cdot A(x)=\\begin{pmatrix} 2+x^2 & -1 & 0 \\\\ -1 & 1 & -x \\\\ 0 & -x & x^2+1 \\end{pmatrix}$, deci $A(x)\\cdot A(x)-I_3=\\begin{pmatrix} 1+x^2 & -1 & 0 \\\\ -1 & 0 & -x \\\\ 0 & -x & x^2 \\end{pmatrix}$. Determinantul său este $-x^2(1+x^2)-x^2=-x^2(2+x^2)$, care este $\\le 0$ pentru orice număr real $x$.",
+   "trap_ro": "Uitarea scăderii lui $I_3$ înainte de calculul determinantului sau o greșeală de semn la dezvoltarea după cofactori.",
+   "barem_ro": "3p: $A(x)\\cdot A(x)-I_3=\\begin{pmatrix} 1+x^2 & -1 & 0 \\\\ -1 & 0 & -x \\\\ 0 & -x & x^2 \\end{pmatrix}$; 2p: $\\det=-x^2(1+x^2)-x^2=-x^2(2+x^2)\\le 0$"
+  },
+  "II.1c": {
+   "solution_ro": "Înmulțind la dreapta cu $A(0)$ se obține $X=B\\cdot A(0)\\cdot A(0)=B\\cdot A(0)^2$. Aici $A(0)^2=\\begin{pmatrix} 2 & -1 & 0 \\\\ -1 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Apoi $B\\cdot A(0)^2=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}$.",
+   "trap_ro": "Înmulțirea cu $A(0)^{-1}$ pe partea greșită sau uitarea înmulțirii de două ori cu $A(0)$.",
+   "barem_ro": "2p: $X=B\\cdot A(0)\\cdot A(0)$; 3p: $X=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*2=\\frac{1^2+2^2+1+2}{1+2+1}=\\frac{8}{4}=2$.",
+   "trap_ro": "Greșeală de calcul în $1^2+2^2+1+2=8$ sau la numitorul $1+2+1=4$.",
+   "barem_ro": "3p: $1*2=\\frac{1^2+2^2+1+2}{1+2+1}$; 2p: $=\\frac{8}{4}=2$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*0=\\frac{x^2+x}{x+1}=\\frac{x(x+1)}{x+1}=x$ pentru orice $x\\in M$. Din comutativitate, $0*x=\\frac{x^2+x}{x+1}=x$ de asemenea. Deci $e=0$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a egalității $x*0=x$ fără a verifica și cealaltă parte, sau simplificarea cu $x+1$ fără a observa că $x+1\\neq 0$.",
+   "barem_ro": "2p: $x*0=\\frac{x(x+1)}{x+1}=x$, pentru orice $x\\in M$; 3p: $0*x=x$, deci $e=0$ este elementul neutru"
+  },
+  "II.2c": {
+   "solution_ro": "$m*n=5$ dă $m^2+n^2+m+n=5(m+n+1)$, adică $m^2-4m+n^2-4n=5$. Completând pătratele: $(m-2)^2+(n-2)^2=13$. Deoarece $13=4+9$, unul dintre $|m-2|,|n-2|$ este $2$, iar celălalt este $3$. Cu $m,n$ numere naturale, aceasta dă $m\\in\\{0,4,5\\}$ și $n\\in\\{0,4,5\\}$ cu condiția de asociere, deci perechile sunt $(0,5),(4,5),(5,0),(5,4)$.",
+   "trap_ro": "Omiterea unor perechi prin necontrolarea tuturor combinațiilor $|m-2|=2,|n-2|=3$ și $|m-2|=3,|n-2|=2$.",
+   "barem_ro": "3p: $m^2+n^2+m+n=5(m+n+1)$, de unde $(m-2)^2+(n-2)^2=13$; 2p: $(0,5),(4,5),(5,0),(5,4)$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula produsului: $f'(x)=\\sqrt{x^2+4}+(x+6)\\cdot\\frac{2x}{2\\sqrt{x^2+4}}$. Peste numitorul comun $\\sqrt{x^2+4}$: $f'(x)=\\frac{x^2+4+x^2+6x}{\\sqrt{x^2+4}}=\\frac{2x^2+6x+4}{\\sqrt{x^2+4}}=\\frac{2\\left(x^2+3x+2\\right)}{\\sqrt{x^2+4}}$.",
+   "trap_ro": "Uitarea factorului din derivata lui $\\sqrt{x^2+4}$, care este $\\frac{2x}{2\\sqrt{x^2+4}}$.",
+   "barem_ro": "3p: $f'(x)=\\sqrt{x^2+4}+(x+6)\\cdot\\frac{2x}{2\\sqrt{x^2+4}}$; 2p: $=\\frac{2x^2+6x+4}{\\sqrt{x^2+4}}=\\frac{2\\left(x^2+3x+2\\right)}{\\sqrt{x^2+4}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=\\frac{2(x+1)(x+2)}{\\sqrt{x^2+4}}$. Deoarece numitorul este pozitiv, $f'(x)\\ge 0$ pentru $x\\le -2$ sau $x\\ge -1$, iar $f'(x)\\le 0$ pentru $-2\\le x\\le -1$. Deci $f$ este crescătoare pe $(-\\infty,-2]$ și pe $[-1,+\\infty)$, și descrescătoare pe $[-2,-1]$.",
+   "trap_ro": "Scrierea inconsecventă a capetelor închise sau deschise ale intervalelor sau confundarea semnului lui $f'$ pe intervalul din mijloc.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=-2$ sau $x=-1$; 3p: $f$ crescătoare pe $(-\\infty,-2]$, descrescătoare pe $[-2,-1]$, crescătoare pe $[-1,+\\infty)$"
+  },
+  "III.1c": {
+   "solution_ro": "Avem $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $f(-2)=\\sqrt{128}$, $f(-1)=\\sqrt{125}$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Deoarece $11<\\sqrt{125}<\\sqrt{128}<12$, niciun număr întreg nu se află în $[\\sqrt{125},\\sqrt{128}]$. Pe $(-\\infty,-2]$, $f$ crește de la $-\\infty$ la $\\sqrt{128}$; pe $[-2,-1]$ scade de la $\\sqrt{128}$ la $\\sqrt{125}$; pe $[-1,+\\infty)$ crește de la $\\sqrt{125}$ la $+\\infty$. Prin continuitate și monotonie strictă pe fiecare porțiune, $f(x)=m$ are exact o soluție pentru fiecare număr întreg $m$: în $(-\\infty,-2)$ dacă $m<\\sqrt{125}$ (adică $m\\le 11$), și în $(-1,+\\infty)$ dacă $m>\\sqrt{128}$ (adică $m\\ge 12$).",
+   "trap_ro": "Uitarea faptului că valoarea $m$ pe porțiunea din mijloc poate da soluții suplimentare sau neutilizarea lui $11<\\sqrt{125}<\\sqrt{128}<12$ pentru a exclude numerele întregi dintre ele.",
+   "barem_ro": "3p: limite, $f(-2)=\\sqrt{128}$, $f(-1)=\\sqrt{125}$ și $11<\\sqrt{125}<\\sqrt{128}<12$; 2p: intervalele de monotonie și concluzia pentru fiecare număr întreg $m$"
+  },
+  "III.2a": {
+   "solution_ro": "$e^x f(x)=x+1$, deci $\\int_0^4(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_0^4=8+4=12$.",
+   "trap_ro": "Neasimplificarea mai întâi a lui $e^xf(x)$, ceea ce face integrala să pară mai grea decât este.",
+   "barem_ro": "3p: $\\int_0^4(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_0^4$; 2p: $=8+4=12$"
+  },
+  "III.2b": {
+   "solution_ro": "Prin părți, cu $f(x)=(x+1)\\cdot\\left(-e^{-x}\\right)'$: $\\int_0^1 f(x)\\,dx=\\left.(x+1)\\left(-e^{-x}\\right)\\right|_0^1+\\int_0^1 e^{-x}\\,dx=-\\frac{2}{e}+1+\\left(1-\\frac{1}{e}\\right)=\\frac{2e-3}{e}$.",
+   "trap_ro": "Greșeală de semn în formula integrării prin părți sau evaluarea greșită a lui $(x+1)e^{-x}$ în $0$.",
+   "barem_ro": "3p: $\\int_0^1(x+1)\\left(-e^{-x}\\right)'dx=\\left.(x+1)\\left(-e^{-x}\\right)\\right|_0^1-\\int_0^1\\left(-e^{-x}\\right)dx$ (integrare prin părți); 2p: $-\\frac{2}{e}+1-\\frac{1}{e}+1=\\frac{2e-3}{e}$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $\\frac{1}{f(x^n)}=\\frac{e^{x^n}}{x^n+1}$, se face substituția $t=x^n$, deci $dt=n x^{n-1}dx$: $I_n=\\frac{1}{n}\\int_0^1\\frac{e^t}{t+1}\\,dt$. Pentru $t\\in[0,1]$, $1\\le e^t$ dă $I_n\\ge\\frac{1}{n}\\int_0^1\\frac{1}{t+1}\\,dt=\\frac{\\ln 2}{n}$. De asemenea, $\\frac{1}{t+1}\\le 1$ dă $I_n\\le\\frac{1}{n}\\int_0^1 e^t\\,dt=\\frac{e-1}{n}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{n}$ după substituția $t=x^n$, sau inversarea inegalităților la majorarea lui $e^t$ și a lui $\\frac{1}{t+1}$.",
+   "barem_ro": "3p: $I_n=\\frac{1}{n}\\int_0^1\\frac{e^t}{t+1}\\,dt$; 2p: $I_n\\ge\\frac{1}{n}\\ln(t+1)\\big|_0^1=\\frac{\\ln 2}{n}$ și $I_n\\le\\frac{1}{n}\\int_0^1 e^t\\,dt=\\frac{e-1}{n}$"
+  }
+ }
+}

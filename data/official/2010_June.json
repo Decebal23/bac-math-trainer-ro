@@ -1,0 +1,227 @@
+{
+ "paper": "2010 June",
+ "no_barem": false,
+ "notes": "Header reads 'Proba E c) Varianta 9'. II.2b asks to show existence of a nonzero M; the barem example M=[[1,3],[-3,1]] (mod 5) is given in the solution. III.1b and III.1c are answered by the variation and inflection results; the inflection point is (-1/2,-pi/4).",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați $\\left((1-i)(i-1)\\right)^4$.",
+   "kind": "answer",
+   "answer": "16",
+   "accepted": [
+    "16"
+   ],
+   "solution": "$(1-i)(i-1)=-(1-i)^2=-(1-2i+i^2)=-(-2i)=2i$. Then $(2i)^4=16$.",
+   "barem": "3p: $\\left((1-i)(i-1)\\right)^4=(2i)^4$; 2p: result $16$",
+   "trap": "Expanding $(1-i)^4$ and $(i-1)^4$ separately with sign errors, or using $(2i)^4=-16$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Arătați că funcția $f:(-3,3)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{3-x}{3+x}$ este impară.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(-x)=\\ln\\frac{3+x}{3-x}=\\ln\\left(\\frac{3-x}{3+x}\\right)^{-1}=-\\ln\\frac{3-x}{3+x}=-f(x)$ for all $x\\in(-3,3)$. Hence $f$ is odd.",
+   "barem": "2p: $f(-x)=\\ln\\frac{3+x}{3-x}$; 2p: $\\ln\\left(\\frac{3-x}{3+x}\\right)^{-1}=-\\ln\\frac{3-x}{3+x}$; 1p: $f(-x)=-f(x)$",
+   "trap": "Forgetting the domain check that $(-3,3)$ is symmetric about $0$."
+  },
+  "I.3": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați soluțiile întregi ale inecuației $x^2+2x-8<0$.",
+   "kind": "answer",
+   "answer": "\\{-3,-2,-1,0,1\\}",
+   "accepted": [
+    "-3,-2,-1,0,1"
+   ],
+   "solution": "$x^2+2x-8=(x-2)(x+4)$, which is negative iff $x\\in(-4,2)$. The integers in $(-4,2)$ are $-3,-2,-1,0,1$.",
+   "barem": "2p: $x^2+2x-8=(x-2)(x+4)$; 1p: $x\\in(-4,2)$; 2p: integer solutions $\\{-3,-2,-1,0,1\\}$",
+   "trap": "Including the endpoints $-4$ or $2$ (strict inequality), or missing $-3$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Câte elemente din mulțimea $A=\\{1,2,3,\\dots,100\\}$ sunt divizibile cu $4$ sau cu $5$?",
+   "kind": "answer",
+   "answer": "40",
+   "accepted": [
+    "40"
+   ],
+   "solution": "There are $25$ multiples of $4$ and $20$ multiples of $5$ in $A$. Multiples of both $4$ and $5$ (i.e. of $20$) number $5$. By inclusion-exclusion, $25+20-5=40$.",
+   "barem": "1p: $25$ multiples of $4$; 1p: $20$ multiples of $5$; 1p: $5$ multiples of $20$; 2p: $25+20-5=40$",
+   "trap": "Forgetting to subtract the multiples of $20$ (double counting)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În sistemul de coordonate $xOy$ se consideră punctele $M(1,-2)$, $N(-3,-1)$ și $P(-1,2)$. Determinați coordonatele punctului $Q$ astfel încât $MNPQ$ să fie paralelogram.",
+   "kind": "answer",
+   "answer": "Q(3,1)",
+   "accepted": [
+    "(3,1)",
+    "3,1"
+   ],
+   "solution": "In parallelogram $MNPQ$, $\\overrightarrow{MQ}=\\overrightarrow{NP}$. $\\overrightarrow{NP}=(-1+3)\\vec{i}+(2+1)\\vec{j}=2\\vec{i}+3\\vec{j}$. So $Q=M+(2,3)=(3,1)$.",
+   "barem": "2p: $\\overrightarrow{MQ}=(a-1)\\vec{i}+(b+2)\\vec{j}$ and $\\overrightarrow{NP}=2\\vec{i}+3\\vec{j}$; 2p: $\\overrightarrow{MQ}=\\overrightarrow{NP}$ gives $a-1=2$ and $b+2=3$; 1p: $Q(3,1)$",
+   "trap": "Using the diagonal vector $\\overrightarrow{MP}$ or $\\overrightarrow{NM}$ instead of the side $\\overrightarrow{NP}$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Triunghiul $ABC$ are $AB=6$, $AC=3$ și $BC=5$. Calculați lungimea înălțimii $[AD]$.",
+   "kind": "answer",
+   "answer": "AD=\\frac{4\\sqrt{14}}{5}",
+   "accepted": [
+    "4*sqrt(14)/5",
+    "4sqrt(14)/5"
+   ],
+   "solution": "The semiperimeter is $s=\\frac{6+3+5}{2}=7$. By Heron's formula, $\\mathcal{A}_{ABC}=\\sqrt{7\\cdot1\\cdot4\\cdot2}=2\\sqrt{14}$. Since $\\mathcal{A}=\\frac{BC\\cdot AD}{2}$, we get $AD=\\frac{2\\cdot2\\sqrt{14}}{5}=\\frac{4\\sqrt{14}}{5}$.",
+   "barem": "3p: $\\mathcal{A}_{ABC}=2\\sqrt{14}$; 2p: $AD=\\frac{4\\sqrt{14}}{5}$",
+   "trap": "Using $\\frac{AB\\cdot AC}{2}$ as the area, or dividing by $AB$ instead of $BC$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Fie sistemul $\\begin{cases} x-2y-8z=-65 \\\\ 3x+y-3z=22 \\\\ x+y+z=28 \\end{cases}$, unde $x,y,z\\in\\mathbb{R}$ și matricea asociată sistemului $A=\\begin{pmatrix} 1 & -2 & -8 \\\\ 3 & 1 & -3 \\\\ 1 & 1 & 1 \\end{pmatrix}$.",
+   "statement": "Arătați că rangul matricei $A$ este egal cu $2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\det A=1\\cdot(1+3)+2\\cdot(3+3)-8\\cdot(3-1)=4+12-16=0$. The minor $\\begin{vmatrix}1&-2\\\\3&1\\end{vmatrix}=7\\neq0$, so $\\operatorname{rang}A=2$.",
+   "barem": "3p: $\\det A=0$; 2p: minor $\\begin{vmatrix}1&-2\\\\3&1\\end{vmatrix}=7\\neq0$, so $\\operatorname{rang}A=2$",
+   "trap": "Claiming rank 3 from a nonzero determinant of a submatrix, or failing to show $\\det A=0$."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Fie sistemul $\\begin{cases} x-2y-8z=-65 \\\\ 3x+y-3z=22 \\\\ x+y+z=28 \\end{cases}$, unde $x,y,z\\in\\mathbb{R}$ și matricea asociată sistemului $A=\\begin{pmatrix} 1 & -2 & -8 \\\\ 3 & 1 & -3 \\\\ 1 & 1 & 1 \\end{pmatrix}$.",
+   "statement": "Rezolvați sistemul în $\\mathbb{R}\\times\\mathbb{R}\\times\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "(x,y,z)=(2\\alpha-3,\\ 31-3\\alpha,\\ \\alpha),\\ \\alpha\\in\\mathbb{R}",
+   "accepted": [],
+   "solution": "Since $\\operatorname{rang}A=2$ and the system has 3 unknowns, take $z=\\alpha$ as the secondary unknown. Solve $x-2y=-65+8\\alpha$ and $3x+y=22+3\\alpha$ to get $x=2\\alpha-3$ and $y=31-3\\alpha$. Check: $x+y+z=2\\alpha-3+31-3\\alpha+\\alpha=28$.",
+   "barem": "2p: system is compatible indeterminate (characteristic minor zero); 3p: with $z=\\alpha$, $x=2\\alpha-3$, $y=31-3\\alpha$, $z=\\alpha$",
+   "trap": "Choosing a different secondary unknown and then writing the solution in the wrong form, or arithmetic slip solving the $2\\times2$ system."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Fie sistemul $\\begin{cases} x-2y-8z=-65 \\\\ 3x+y-3z=22 \\\\ x+y+z=28 \\end{cases}$, unde $x,y,z\\in\\mathbb{R}$ și matricea asociată sistemului $A=\\begin{pmatrix} 1 & -2 & -8 \\\\ 3 & 1 & -3 \\\\ 1 & 1 & 1 \\end{pmatrix}$.",
+   "statement": "Determinați numărul soluțiilor sistemului din mulțimea $\\mathbb{N}\\times\\mathbb{N}\\times\\mathbb{N}$.",
+   "kind": "answer",
+   "answer": "9",
+   "accepted": [
+    "9"
+   ],
+   "solution": "From the general solution, $x=2\\alpha-3\\geq0$ requires $\\alpha\\geq\\frac{3}{2}$, and $y=31-3\\alpha\\geq0$ requires $\\alpha\\leq\\frac{31}{3}$. With $\\alpha\\in\\mathbb{N}$, $\\alpha\\in\\{2,3,\\dots,10\\}$, giving 9 solutions.",
+   "barem": "1p: $x=2\\alpha-3\\geq 0$, $y=31-3\\alpha\\geq 0$; 2p: $\\frac{3}{2}\\leq\\alpha\\leq\\frac{31}{3}$; 1p: $\\alpha\\in\\{2,\\dots,10\\}$; 1p: 9 solutions",
+   "trap": "Including $\\alpha=1$ (which gives $x<0$) or $\\alpha=11$ (which gives $y<0$)."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Fie mulțimea de matrice $A=\\left\\{\\begin{pmatrix} a & b \\\\ -b & a \\end{pmatrix}\\ \\middle|\\ a,b\\in\\mathbb{Z}_5\\right\\}$.",
+   "statement": "Determinați numărul elementelor mulțimii $A$.",
+   "kind": "answer",
+   "answer": "25",
+   "accepted": [
+    "25"
+   ],
+   "solution": "Each matrix is determined by $(a,b)$ with $a,b\\in\\mathbb{Z}_5$, and $\\operatorname{card}\\mathbb{Z}_5=5$. So $\\operatorname{card}A=5\\cdot5=25$.",
+   "barem": "2p: $a,b\\in\\mathbb{Z}_5$ and $\\operatorname{card}\\mathbb{Z}_5=5$; 3p: $\\operatorname{card}A=25$",
+   "trap": "Counting $\\mathbb{Z}_5$ as having 4 elements (nonzero) or forgetting the $b$ parameter."
+  },
+  "II.2b": {
+   "category": "Matrices and determinants",
+   "stem": "Fie mulțimea de matrice $A=\\left\\{\\begin{pmatrix} a & b \\\\ -b & a \\end{pmatrix}\\ \\middle|\\ a,b\\in\\mathbb{Z}_5\\right\\}$.",
+   "statement": "Arătați că există o matrice nenulă $M\\in A$ astfel încât $\\begin{pmatrix} \\hat{3} & \\hat{1} \\\\ -\\hat{1} & \\hat{3} \\end{pmatrix}\\cdot M=\\begin{pmatrix} \\hat{0} & \\hat{0} \\\\ \\hat{0} & \\hat{0} \\end{pmatrix}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $M=\\begin{pmatrix}a&b\\\\-b&a\\end{pmatrix}$. The product gives $\\begin{pmatrix}3a-b&3b+a\\\\-a-3b&-b+3a\\end{pmatrix}$, which is zero iff $3a=b$ and $3b=-a$ in $\\mathbb{Z}_5$. Taking $a=1$, $b=3$ gives $3\\cdot1-3=0$ and $3\\cdot3+1=10=0$. So $M=\\begin{pmatrix}\\hat1&\\hat3\\\\-\\hat3&\\hat1\\end{pmatrix}\\in A$ is a nonzero matrix with the required property.",
+   "barem": "2p: product $=\\begin{pmatrix}3a-b&3b+a\\\\-a-3b&3a-b\\end{pmatrix}$; 1p: zero iff $3a=b$ and $3b=-a$; 2p: example $M=\\begin{pmatrix}\\hat1&\\hat3\\\\-\\hat3&\\hat1\\end{pmatrix}$",
+   "trap": "Using $\\mathbb{Z}$ arithmetic instead of $\\mathbb{Z}_5$ (forgetting that $10=0$)."
+  },
+  "II.2c": {
+   "category": "Matrices and determinants",
+   "stem": "Fie mulțimea de matrice $A=\\left\\{\\begin{pmatrix} a & b \\\\ -b & a \\end{pmatrix}\\ \\middle|\\ a,b\\in\\mathbb{Z}_5\\right\\}$.",
+   "statement": "Rezolvați în mulțimea $A$ ecuația $X^2=I_2$.",
+   "kind": "answer",
+   "answer": "X\\in\\left\\{\\begin{pmatrix}\\hat0&\\hat2\\\\-\\hat2&\\hat0\\end{pmatrix},\\ \\begin{pmatrix}\\hat0&\\hat3\\\\-\\hat3&\\hat0\\end{pmatrix},\\ I_2,\\ \\begin{pmatrix}\\hat4&\\hat0\\\\\\hat0&\\hat4\\end{pmatrix}\\right\\}",
+   "accepted": [],
+   "solution": "For $X=\\begin{pmatrix}x&y\\\\-y&x\\end{pmatrix}$, $X^2=\\begin{pmatrix}x^2-y^2&2xy\\\\-2xy&x^2-y^2\\end{pmatrix}$. So $X^2=I_2$ iff $x^2-y^2=1$ and $xy=0$. If $x=0$: $y^2=-1=4$, so $y\\in\\{2,3\\}$. If $y=0$: $x^2=1$, so $x\\in\\{1,4\\}$. This gives the 4 matrices $\\begin{pmatrix}0&2\\\\-2&0\\end{pmatrix}$, $\\begin{pmatrix}0&3\\\\-3&0\\end{pmatrix}$, $I_2$, $\\begin{pmatrix}4&0\\\\0&4\\end{pmatrix}$.",
+   "barem": "1p: $X^2=\\begin{pmatrix}x^2-y^2&2xy\\\\-2xy&x^2-y^2\\end{pmatrix}=I_2$ iff $x^2-y^2=\\hat1$ and $xy=\\hat0$; 2p: $x=\\hat0\\Rightarrow y\\in\\{\\hat2,\\hat3\\}$; $y=\\hat0\\Rightarrow x\\in\\{\\hat1,\\hat4\\}$; 2p: the four matrices",
+   "trap": "Forgetting the case $x=0$ or $y=0$ separately, or solving $y^2=-1$ without working in $\\mathbb{Z}_5$."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1\\}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}\\frac{x}{x+1}$.",
+   "statement": "Determinați ecuația asimptotei spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=\\frac{\\pi}{4}",
+   "accepted": [
+    "y=pi/4"
+   ],
+   "solution": "As $x\\to+\\infty$, $\\frac{x}{x+1}\\to1$, so $f(x)\\to\\operatorname{arctg}1=\\frac{\\pi}{4}$. The horizontal asymptote is $y=\\frac{\\pi}{4}$ as $x\\to+\\infty$.",
+   "barem": "3p: $\\lim_{x\\to\\infty}f(x)=\\frac{\\pi}{4}$; 2p: $y=\\frac{\\pi}{4}$ is the asymptote spre $+\\infty$",
+   "trap": "Writing $y=1$ (the limit of the argument) instead of $y=\\frac{\\pi}{4}$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1\\}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}\\frac{x}{x+1}$.",
+   "statement": "Studiați monotonia funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ este strict crescătoare pe } (-\\infty,-1) \\text{ și pe } (-1,+\\infty)",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{1}{2x^2+2x+1}$, since $\\frac{1}{1+\\left(\\frac{x}{x+1}\\right)^2}\\cdot\\frac{1}{(x+1)^2}=\\frac{1}{(x+1)^2+x^2}$. The denominator $2x^2+2x+1=2\\left(x+\\frac12\\right)^2+\\frac12>0$ for all $x$, so $f'(x)>0$ on $\\mathbb{R}\\setminus\\{-1\\}$. Hence $f$ is strictly increasing on $(-\\infty,-1)$ and on $(-1,+\\infty)$.",
+   "barem": "2p: $f'(x)=\\frac{1}{2x^2+2x+1}$; 2p: $2x^2+2x+1>0$ for all $x$, so $f'(x)>0$; 1p: $f$ strictly increasing on $(-\\infty,-1)$ and on $(-1,+\\infty)$",
+   "trap": "Claiming $f$ is increasing on all of $\\mathbb{R}\\setminus\\{-1\\}$ (it is not defined as one interval across $-1$)."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\setminus\\{-1\\}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}\\frac{x}{x+1}$.",
+   "statement": "Determinați punctele de inflexiune ale funcției $f$.",
+   "kind": "answer",
+   "answer": "x=-\\frac{1}{2}",
+   "accepted": [
+    "-1/2"
+   ],
+   "solution": "$f''(x)=\\frac{-2(2x+1)}{(2x^2+2x+1)^2}$. $f''$ changes sign at $x=-\\frac12$ (and $f''$ is not defined at $-1$, which is not in the domain). So $x=-\\frac12$ is an inflection point, with $f\\left(-\\frac12\\right)=\\operatorname{arctg}(-1)=-\\frac{\\pi}{4}$, i.e. the point $\\left(-\\frac12,-\\frac{\\pi}{4}\\right)$.",
+   "barem": "2p: $f''(x)=\\frac{-2(2x+1)}{(2x^2+2x+1)^2}$; 1p: $f''(x)=0\\Leftrightarrow x=-\\frac12$; 2p: sign change in the variation table, so $x=-\\frac12$ is an inflection point",
+   "trap": "Forgetting to check that $f''$ changes sign at the root, or including $x=-1$ (not in the domain)."
+  },
+  "III.2a": {
+   "category": "Sequences and their limits",
+   "stem": "Fie șirul $(I_n)_{n\\geq1}$, $I_n=\\int_n^{n+1}\\frac{2x-1}{x}\\,dx$.",
+   "statement": "Arătați că șirul $(I_n)_{n\\geq1}$ este strict crescător.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\frac{2x-1}{x}=2-\\frac{1}{x}$, so $I_n=\\left(2x-\\ln x\\right)\\Big|_n^{n+1}=2-\\ln\\frac{n+1}{n}$. Then $I_{n+1}-I_n=\\ln\\frac{n+1}{n}-\\ln\\frac{n+2}{n+1}=\\ln\\frac{(n+1)^2}{n(n+2)}=\\ln\\left(1+\\frac{1}{n^2+2n}\\right)>0$. So $(I_n)$ is strictly increasing.",
+   "barem": "2p: $I_n=2-\\ln\\frac{n+1}{n}$; 1p: $I_{n+1}-I_n=\\ln\\frac{n+1}{n}-\\ln\\frac{n+2}{n+1}$; 2p: $\\ln\\frac{(n+1)^2}{n(n+2)}>0$, so strictly increasing",
+   "trap": "Giving the wrong sign for $I_{n+1}-I_n$; note the barem's argument is $\\ln\\left(1+\\frac{1}{n^2+2n}\\right)>0$."
+  },
+  "III.2b": {
+   "category": "Sequences and their limits",
+   "stem": "Fie șirul $(I_n)_{n\\geq1}$, $I_n=\\int_n^{n+1}\\frac{2x-1}{x}\\,dx$.",
+   "statement": "Arătați că șirul $(I_n)_{n\\geq1}$ este mărginit.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $0<\\ln\\frac{n+1}{n}<1$ for $n\\geq1$ (as $1<\\frac{n+1}{n}\\leq2<e$), we have $1<2-\\ln\\frac{n+1}{n}<2$. So $1<I_n<2$ for all $n\\geq1$, and the sequence is bounded.",
+   "barem": "2p: $1<\\frac{n+1}{n}\\leq2<e$, so $0<\\ln\\frac{n+1}{n}<1$; 2p: $1<2-\\ln\\frac{n+1}{n}<2$; 1p: $1<I_n<2$, so bounded",
+   "trap": "Checking only the lower bound, or using $\\ln 2>1$ (false)."
+  },
+  "III.2c": {
+   "category": "Sequences and their limits",
+   "stem": "Fie șirul $(I_n)_{n\\geq1}$, $I_n=\\int_n^{n+1}\\frac{2x-1}{x}\\,dx$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}n\\left(2-I_n\\right)$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$2-I_n=\\ln\\frac{n+1}{n}$, so $n(2-I_n)=n\\ln\\left(1+\\frac{1}{n}\\right)=\\ln\\left(1+\\frac{1}{n}\\right)^n$. As $n\\to\\infty$, $\\left(1+\\frac{1}{n}\\right)^n\\to e$, so the limit is $\\ln e=1$.",
+   "barem": "2p: $\\lim n\\ln\\frac{n+1}{n}$; 3p: $\\lim\\ln\\left(1+\\frac{1}{n}\\right)^n=\\ln e=1$",
+   "trap": "Trying to evaluate $\\lim I_n$ instead of the rate $n(2-I_n)$, or forgetting to use $\\left(1+\\frac1n\\right)^n\\to e$."
+  }
+ }
+}

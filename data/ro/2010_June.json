@@ -1,0 +1,95 @@
+{
+ "paper": "2010 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$(1-i)(i-1)=-(1-i)^2=-(1-2i+i^2)=-(-2i)=2i$. Apoi $(2i)^4=16$.",
+   "trap_ro": "Dezvoltarea separată a lui $(1-i)^4$ și $(i-1)^4$ cu erori de semn, sau folosirea lui $(2i)^4=-16$.",
+   "barem_ro": "3p: $\\left((1-i)(i-1)\\right)^4=(2i)^4$; 2p: rezultatul $16$"
+  },
+  "I.2": {
+   "solution_ro": "$f(-x)=\\ln\\frac{3+x}{3-x}=\\ln\\left(\\frac{3-x}{3+x}\\right)^{-1}=-\\ln\\frac{3-x}{3+x}=-f(x)$ pentru orice $x\\in(-3,3)$. Prin urmare $f$ este impară.",
+   "trap_ro": "Uitarea verificării domeniului: intervalul $(-3,3)$ este simetric față de $0$.",
+   "barem_ro": "2p: $f(-x)=\\ln\\frac{3+x}{3-x}$; 2p: $\\ln\\left(\\frac{3-x}{3+x}\\right)^{-1}=-\\ln\\frac{3-x}{3+x}$; 1p: $f(-x)=-f(x)$"
+  },
+  "I.3": {
+   "solution_ro": "$x^2+2x-8=(x-2)(x+4)$, care este negativ dacă și numai dacă $x\\in(-4,2)$. Numerele întregi din $(-4,2)$ sunt $-3,-2,-1,0,1$.",
+   "trap_ro": "Includerea capetelor $-4$ sau $2$ (inegalitatea este strictă), sau omiterea lui $-3$.",
+   "barem_ro": "2p: $x^2+2x-8=(x-2)(x+4)$; 1p: $x\\in(-4,2)$; 2p: soluțiile întregi $\\{-3,-2,-1,0,1\\}$"
+  },
+  "I.4": {
+   "solution_ro": "În $A$ există $25$ de multipli ai lui $4$ și $20$ de multipli ai lui $5$. Multiplii comuni ai lui $4$ și $5$ (adică ai lui $20$) sunt $5$. Conform principiului incluziunii și excluziunii, $25+20-5=40$.",
+   "trap_ro": "Uitarea scăderii multiplilor lui $20$ (numărare dublă).",
+   "barem_ro": "1p: $25$ de multipli ai lui $4$; 1p: $20$ de multipli ai lui $5$; 1p: $5$ multipli ai lui $20$; 2p: $25+20-5=40$"
+  },
+  "I.5": {
+   "solution_ro": "În paralelogramul $MNPQ$, $\\overrightarrow{MQ}=\\overrightarrow{NP}$. $\\overrightarrow{NP}=(-1+3)\\vec{i}+(2+1)\\vec{j}=2\\vec{i}+3\\vec{j}$. Deci $Q=M+(2,3)=(3,1)$.",
+   "trap_ro": "Folosirea vectorului diagonal $\\overrightarrow{MP}$ sau $\\overrightarrow{NM}$ în loc de latura $\\overrightarrow{NP}$.",
+   "barem_ro": "2p: $\\overrightarrow{MQ}=(a-1)\\vec{i}+(b+2)\\vec{j}$ și $\\overrightarrow{NP}=2\\vec{i}+3\\vec{j}$; 2p: $\\overrightarrow{MQ}=\\overrightarrow{NP}$ dă $a-1=2$ și $b+2=3$; 1p: $Q(3,1)$"
+  },
+  "I.6": {
+   "solution_ro": "Semiperimetrul este $s=\\frac{6+3+5}{2}=7$. Conform formulei lui Heron, $\\mathcal{A}_{ABC}=\\sqrt{7\\cdot1\\cdot4\\cdot2}=2\\sqrt{14}$. Deoarece $\\mathcal{A}=\\frac{BC\\cdot AD}{2}$, obținem $AD=\\frac{2\\cdot2\\sqrt{14}}{5}=\\frac{4\\sqrt{14}}{5}$.",
+   "trap_ro": "Folosirea lui $\\frac{AB\\cdot AC}{2}$ drept arie, sau împărțirea la $AB$ în loc de $BC$.",
+   "barem_ro": "3p: $\\mathcal{A}_{ABC}=2\\sqrt{14}$; 2p: $AD=\\frac{4\\sqrt{14}}{5}$"
+  },
+  "II.1a": {
+   "solution_ro": "$\\det A=1\\cdot(1+3)+2\\cdot(3+3)-8\\cdot(3-1)=4+12-16=0$. Minorul $\\begin{vmatrix}1&-2\\\\3&1\\end{vmatrix}=7\\neq0$, deci $\\operatorname{rang}A=2$.",
+   "trap_ro": "Afirmarea că rangul este $3$ pe baza unui determinant nenul al unei submatrice, sau nedemonstrarea lui $\\det A=0$.",
+   "barem_ro": "3p: $\\det A=0$; 2p: minorul $\\begin{vmatrix}1&-2\\\\3&1\\end{vmatrix}=7\\neq0$, deci $\\operatorname{rang}A=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Deoarece $\\operatorname{rang}A=2$ și sistemul are $3$ necunoscute, luăm $z=\\alpha$ ca necunoscută secundară. Rezolvăm $x-2y=-65+8\\alpha$ și $3x+y=22+3\\alpha$ pentru a obține $x=2\\alpha-3$ și $y=31-3\\alpha$. Verificare: $x+y+z=2\\alpha-3+31-3\\alpha+\\alpha=28$.",
+   "trap_ro": "Alegerea unei alte necunoscute secundare și scrierea soluției în forma greșită, sau o eroare de calcul la rezolvarea sistemului $2\\times2$.",
+   "barem_ro": "2p: sistemul este compatibil nedeterminat (minorul caracteristic este nul); 3p: cu $z=\\alpha$, $x=2\\alpha-3$, $y=31-3\\alpha$, $z=\\alpha$"
+  },
+  "II.1c": {
+   "solution_ro": "Din soluția generală, $x=2\\alpha-3\\geq0$ cere $\\alpha\\geq\\frac{3}{2}$, iar $y=31-3\\alpha\\geq0$ cere $\\alpha\\leq\\frac{31}{3}$. Cu $\\alpha\\in\\mathbb{N}$, avem $\\alpha\\in\\{2,3,\\dots,10\\}$, ceea ce dă $9$ soluții.",
+   "trap_ro": "Includerea lui $\\alpha=1$ (care dă $x<0$) sau a lui $\\alpha=11$ (care dă $y<0$).",
+   "barem_ro": "1p: $x=2\\alpha-3\\geq 0$, $y=31-3\\alpha\\geq 0$; 2p: $\\frac{3}{2}\\leq\\alpha\\leq\\frac{31}{3}$; 1p: $\\alpha\\in\\{2,\\dots,10\\}$; 1p: $9$ soluții"
+  },
+  "II.2a": {
+   "solution_ro": "Fiecare matrice este determinată de $(a,b)$ cu $a,b\\in\\mathbb{Z}_5$, iar $\\operatorname{card}\\mathbb{Z}_5=5$. Deci $\\operatorname{card}A=5\\cdot5=25$.",
+   "trap_ro": "Considerarea lui $\\mathbb{Z}_5$ ca având $4$ elemente (cele nenule), sau uitarea parametrului $b$.",
+   "barem_ro": "2p: $a,b\\in\\mathbb{Z}_5$ și $\\operatorname{card}\\mathbb{Z}_5=5$; 3p: $\\operatorname{card}A=25$"
+  },
+  "II.2b": {
+   "solution_ro": "Fie $M=\\begin{pmatrix}a&b\\\\-b&a\\end{pmatrix}$. Produsul dă $\\begin{pmatrix}3a-b&3b+a\\\\-a-3b&-b+3a\\end{pmatrix}$, care este nul dacă și numai dacă $3a=b$ și $3b=-a$ în $\\mathbb{Z}_5$. Luând $a=1$, $b=3$, avem $3\\cdot1-3=0$ și $3\\cdot3+1=10=0$. Deci $M=\\begin{pmatrix}\\hat1&\\hat3\\\\-\\hat3&\\hat1\\end{pmatrix}\\in A$ este o matrice nenulă cu proprietatea cerută.",
+   "trap_ro": "Folosirea aritmeticii din $\\mathbb{Z}$ în loc de $\\mathbb{Z}_5$ (uitând că $10=0$).",
+   "barem_ro": "2p: produsul $=\\begin{pmatrix}3a-b&3b+a\\\\-a-3b&3a-b\\end{pmatrix}$; 1p: nul dacă și numai dacă $3a=b$ și $3b=-a$; 2p: exemplul $M=\\begin{pmatrix}\\hat1&\\hat3\\\\-\\hat3&\\hat1\\end{pmatrix}$"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru $X=\\begin{pmatrix}x&y\\\\-y&x\\end{pmatrix}$, $X^2=\\begin{pmatrix}x^2-y^2&2xy\\\\-2xy&x^2-y^2\\end{pmatrix}$. Deci $X^2=I_2$ dacă și numai dacă $x^2-y^2=1$ și $xy=0$. Dacă $x=0$: $y^2=-1=4$, deci $y\\in\\{2,3\\}$. Dacă $y=0$: $x^2=1$, deci $x\\in\\{1,4\\}$. Rezultă cele $4$ matrice $\\begin{pmatrix}0&2\\\\-2&0\\end{pmatrix}$, $\\begin{pmatrix}0&3\\\\-3&0\\end{pmatrix}$, $I_2$, $\\begin{pmatrix}4&0\\\\0&4\\end{pmatrix}$.",
+   "trap_ro": "Uitarea cazurilor $x=0$ sau $y=0$ tratate separat, sau rezolvarea lui $y^2=-1$ fără a lucra în $\\mathbb{Z}_5$.",
+   "barem_ro": "1p: $X^2=\\begin{pmatrix}x^2-y^2&2xy\\\\-2xy&x^2-y^2\\end{pmatrix}=I_2$ dacă și numai dacă $x^2-y^2=\\hat1$ și $xy=\\hat0$; 2p: $x=\\hat0\\Rightarrow y\\in\\{\\hat2,\\hat3\\}$; $y=\\hat0\\Rightarrow x\\in\\{\\hat1,\\hat4\\}$; 2p: cele patru matrice"
+  },
+  "III.1a": {
+   "solution_ro": "Când $x\\to+\\infty$, $\\frac{x}{x+1}\\to1$, deci $f(x)\\to\\operatorname{arctg}1=\\frac{\\pi}{4}$. Asimptota orizontală este $y=\\frac{\\pi}{4}$ pentru $x\\to+\\infty$.",
+   "trap_ro": "Scrierea lui $y=1$ (limita argumentului) în loc de $y=\\frac{\\pi}{4}$.",
+   "barem_ro": "3p: $\\lim_{x\\to\\infty}f(x)=\\frac{\\pi}{4}$; 2p: $y=\\frac{\\pi}{4}$ este asimptota spre $+\\infty$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=\\frac{1}{2x^2+2x+1}$, deoarece $\\frac{1}{1+\\left(\\frac{x}{x+1}\\right)^2}\\cdot\\frac{1}{(x+1)^2}=\\frac{1}{(x+1)^2+x^2}$. Numitorul $2x^2+2x+1=2\\left(x+\\frac12\\right)^2+\\frac12>0$ pentru orice $x$, deci $f'(x)>0$ pe $\\mathbb{R}\\setminus\\{-1\\}$. Prin urmare $f$ este strict crescătoare pe $(-\\infty,-1)$ și pe $(-1,+\\infty)$.",
+   "trap_ro": "Afirmarea că $f$ este crescătoare pe întreaga mulțime $\\mathbb{R}\\setminus\\{-1\\}$ (aceasta nu este un singur interval care trece prin $-1$).",
+   "barem_ro": "2p: $f'(x)=\\frac{1}{2x^2+2x+1}$; 2p: $2x^2+2x+1>0$ pentru orice $x$, deci $f'(x)>0$; 1p: $f$ strict crescătoare pe $(-\\infty,-1)$ și pe $(-1,+\\infty)$"
+  },
+  "III.1c": {
+   "solution_ro": "$f''(x)=\\frac{-2(2x+1)}{(2x^2+2x+1)^2}$. $f''$ își schimbă semnul în $x=-\\frac12$ (iar $f''$ nu este definită în $-1$, care nu aparține domeniului). Deci $x=-\\frac12$ este punct de inflexiune, cu $f\\left(-\\frac12\\right)=\\operatorname{arctg}(-1)=-\\frac{\\pi}{4}$, adică punctul $\\left(-\\frac12,-\\frac{\\pi}{4}\\right)$.",
+   "trap_ro": "Uitarea verificării schimbării de semn a lui $f''$ în rădăcină, sau includerea lui $x=-1$ (care nu aparține domeniului).",
+   "barem_ro": "2p: $f''(x)=\\frac{-2(2x+1)}{(2x^2+2x+1)^2}$; 1p: $f''(x)=0\\Leftrightarrow x=-\\frac12$; 2p: schimbare de semn în tabelul de variație, deci $x=-\\frac12$ este punct de inflexiune"
+  },
+  "III.2a": {
+   "solution_ro": "$\\frac{2x-1}{x}=2-\\frac{1}{x}$, deci $I_n=\\left(2x-\\ln x\\right)\\Big|_n^{n+1}=2-\\ln\\frac{n+1}{n}$. Apoi $I_{n+1}-I_n=\\ln\\frac{n+1}{n}-\\ln\\frac{n+2}{n+1}=\\ln\\frac{(n+1)^2}{n(n+2)}=\\ln\\left(1+\\frac{1}{n^2+2n}\\right)>0$. Deci $(I_n)$ este strict crescător.",
+   "trap_ro": "Obținerea semnului greșit pentru $I_{n+1}-I_n$; observați că argumentul din barem este $\\ln\\left(1+\\frac{1}{n^2+2n}\\right)>0$.",
+   "barem_ro": "2p: $I_n=2-\\ln\\frac{n+1}{n}$; 1p: $I_{n+1}-I_n=\\ln\\frac{n+1}{n}-\\ln\\frac{n+2}{n+1}$; 2p: $\\ln\\frac{(n+1)^2}{n(n+2)}>0$, deci strict crescător"
+  },
+  "III.2b": {
+   "solution_ro": "Deoarece $0<\\ln\\frac{n+1}{n}<1$ pentru $n\\geq1$ (căci $1<\\frac{n+1}{n}\\leq2<e$), avem $1<2-\\ln\\frac{n+1}{n}<2$. Deci $1<I_n<2$ pentru orice $n\\geq1$, iar șirul este mărginit.",
+   "trap_ro": "Verificarea doar a marginii inferioare, sau folosirea lui $\\ln 2>1$ (fals).",
+   "barem_ro": "2p: $1<\\frac{n+1}{n}\\leq2<e$, deci $0<\\ln\\frac{n+1}{n}<1$; 2p: $1<2-\\ln\\frac{n+1}{n}<2$; 1p: $1<I_n<2$, deci mărginit"
+  },
+  "III.2c": {
+   "solution_ro": "$2-I_n=\\ln\\frac{n+1}{n}$, deci $n(2-I_n)=n\\ln\\left(1+\\frac{1}{n}\\right)=\\ln\\left(1+\\frac{1}{n}\\right)^n$. Când $n\\to\\infty$, $\\left(1+\\frac{1}{n}\\right)^n\\to e$, deci limita este $\\ln e=1$.",
+   "trap_ro": "Încercarea de a calcula $\\lim I_n$ în loc de viteza $n(2-I_n)$, sau uitarea folosirii lui $\\left(1+\\frac1n\\right)^n\\to e$.",
+   "barem_ro": "2p: $\\lim n\\ln\\frac{n+1}{n}$; 3p: $\\lim\\ln\\left(1+\\frac{1}{n}\\right)^n=\\ln e=1$"
+  }
+ }
+}

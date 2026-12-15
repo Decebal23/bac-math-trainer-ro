@@ -1,0 +1,95 @@
+{
+ "paper": "2025 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$2z_1+iz_2=2(1-i)+i(2+i)=2-2i+2i+i^2=2+i^2$. Folosind $i^2=-1$: $2-1=1$.",
+   "trap_ro": "Uitarea lui $i^2=-1$ și lăsarea lui $2+i^2$ drept rezultat final.",
+   "barem_ro": "2p: $2(1-i)+i(2+i)=2-2i+2i+i^2$; 3p: $=2-1=1$"
+  },
+  "I.2": {
+   "solution_ro": "$(f\\circ f)(a)=f(f(a))=f(a+3)=a+6$. Din $a+6=9$ rezultă $a=3$.",
+   "trap_ro": "Aplicarea lui $f$ o singură dată, ceea ce dă $a+3=9$ și $a=6$.",
+   "barem_ro": "3p: $f(a)=a+3$, $(f\\circ f)(a)=a+6$ pentru orice număr real $a$; 2p: $a+6=9$, de unde $a=3$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicând la pătrat (cu $x\\ge 0$) se obține $2x^2-3x+2=x^2$, deci $x^2-3x+2=0$ și $x\\in\\{1,2\\}$. Ambele verifică $x\\ge 0$ și ecuația inițială: $\\sqrt{2-3+2}=1$ și $\\sqrt{8-6+2}=2$.",
+   "trap_ro": "Uitarea faptului că $x\\ge 0$ este necesar pentru ca radicalul să fie egal cu $x$.",
+   "barem_ro": "2p: $2x^2-3x+2=x^2$, de unde $x^2-3x+2=0$; 3p: $x=1$ sau $x=2$, care convin"
+  },
+  "I.4": {
+   "solution_ro": "Sunt $90$ de numere naturale de două cifre. Divizorii lui $2^6=64$ de două cifre sunt $16$, $32$ și $64$, deci există $3$ cazuri favorabile. Astfel $p=\\frac{3}{90}=\\frac{1}{30}$.",
+   "trap_ro": "Listarea doar a lui $16$ și $32$, sau includerea lui $8$ și $4$, care nu sunt numere de două cifre.",
+   "barem_ro": "2p: $90$ cazuri posibile; 3p: $3$ divizori ai lui $2^6$ de două cifre, deci $p=\\frac{3}{90}=\\frac{1}{30}$"
+  },
+  "I.5": {
+   "solution_ro": "Mijlocul lui $AC$ este $\\left(\\frac{0+6}{2},\\frac{1+3}{2}\\right)=(3,2)$. Mijlocul lui $BD$ este $\\left(\\frac{5+a}{2},\\frac{b}{2}\\right)$. Egalând: $\\frac{5+a}{2}=3$ dă $a=1$, iar $\\frac{b}{2}=2$ dă $b=4$.",
+   "trap_ro": "Utilizarea greșită a coordonatelor lui $A$ și $C$ în formula mijlocului, de exemplu $\\frac{1+3}{2}$ ca abscisă.",
+   "barem_ro": "3p: mijlocul lui $AC$ are coordonatele $(3,2)$, mijlocul lui $BD$ are coordonatele $\\left(\\frac{5+a}{2},\\frac{b}{2}\\right)$; 2p: $a=1$ și $b=4$"
+  },
+  "I.6": {
+   "solution_ro": "În triunghiul dreptunghic $ABC$, $\\operatorname{tg}B=\\frac{AC}{AB}$, deci $AC=3\\cdot 2=6$. Din teorema lui Pitagora, $BC^2=AB^2+AC^2=4+36=40$, deci $BC=\\sqrt{40}=2\\sqrt{10}$.",
+   "trap_ro": "Plasarea lui $AC$ la numitorul tangentei, ceea ce dă $AC=\\frac{2}{3}$.",
+   "barem_ro": "2p: $\\operatorname{tg}B=\\frac{AC}{AB}$, de unde $AC=6$; 3p: $BC^2=2^2+6^2$, de unde $BC=2\\sqrt{10}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} -1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ -9 & 0 & 5 \\end{pmatrix}$. Dezvoltând după a doua linie: $\\det=2\\cdot\\det\\begin{pmatrix} -1 & 1 \\\\ -9 & 5 \\end{pmatrix}=2\\cdot(-5+9)=8$.",
+   "trap_ro": "Greșeală de semn la $-9\\cdot 1\\cdot 2$ sau la $(-1)\\cdot 5$ la dezvoltare.",
+   "barem_ro": "2p: $\\det A(1)=\\begin{vmatrix} -1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ -9 & 0 & 5 \\end{vmatrix}$; 3p: $=-10+0+0+18-0-0=8$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(x)\\cdot A(y)=\\begin{pmatrix} 4-6x-6y & 0 & 2x+2y \\\\ 0 & 4 & 0 \\\\ -18x-18y & 0 & 4+6x+6y \\end{pmatrix}$, deoarece, de exemplu, elementul $(1,1)$ este $(2-3x)(2-3y)+x(-9y)=4-6x-6y$. Acesta este egal cu $2\\begin{pmatrix} 2-3(x+y) & 0 & x+y \\\\ 0 & 2 & 0 \\\\ -9(x+y) & 0 & 2+3(x+y) \\end{pmatrix}=2A(x+y)$.",
+   "trap_ro": "Greșeală de semn în elementul $(1,1)$ sau $(3,3)$ al produsului.",
+   "barem_ro": "3p: $A(x)\\cdot A(y)=\\begin{pmatrix} 4-6x-6y & 0 & 2x+2y \\\\ 0 & 4 & 0 \\\\ -18x-18y & 0 & 4+6x+6y \\end{pmatrix}$; 2p: $=2A(x+y)$"
+  },
+  "II.1c": {
+   "solution_ro": "Din formula $A(x)+A(3x)=2A(2x)$ (valabilă pentru orice $x$ real) și din punctul b), $\\left(A(x)+A(3x)\\right)\\cdot A(2x)=2A(2x)\\cdot A(2x)=2\\cdot 2A(4x)=4A(4x)$. Ecuația devine $4A(4x)=4A(x^2)$, adică $A(4x)=A(x^2)$. Comparând elementele $(1,1)$, $2-12x=2-3x^2$, adică $x^2=4x$, deci $x\\in\\{0,4\\}$.",
+   "trap_ro": "Eliminarea lui $x=0$ din $4x=x^2$.",
+   "barem_ro": "3p: $A(x)+A(3x)=2A(2x)$ și $\\left(A(x)+A(3x)\\right)\\cdot A(2x)=4A(4x)$; 2p: $4A(4x)=4A(x^2)$, de unde $4x=x^2$, deci $x=0$ sau $x=4$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(1)=a\\cdot 1^3+3\\cdot 1^2-a\\cdot 1-6=a+3-a-6=-3$, ceea ce nu depinde de $a$.",
+   "trap_ro": "Pierderea termenului liber sau greșeală de semn la $-aX$.",
+   "barem_ro": "3p: $f(1)=a\\cdot 1^3+3\\cdot 1^2-a\\cdot 1-6$; 2p: $=a+3-a-6=-3$, pentru orice număr real nenul $a$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $a=1$, $f=X^3+3X^2-X-6$. Deoarece $X\\left(X^2+3X-1\\right)=X^3+3X^2-X$, obținem $f=X\\left(X^2+3X-1\\right)-6$. Deci câtul este $X$, iar restul este $-6$.",
+   "trap_ro": "Împărțirea greșită astfel încât termenul liber să fie absorbit în cât.",
+   "barem_ro": "3p: $f=X\\left(X^2+3X-1\\right)-6$, câtul este $X$; 2p: restul este $-6$"
+  },
+  "II.2c": {
+   "solution_ro": "Deoarece $f=a(X-x_1)(X-x_2)(X-x_3)$, avem $f(-1)=-a(1+x_1)(1+x_2)(1+x_3)$, deci $(1+x_1)(1+x_2)(1+x_3)=-\\frac{f(-1)}{a}$. Calculăm direct: $f(-1)=-a+3+a-6=-3$. Deci produsul este egal cu $\\frac{3}{a}$. Din $\\frac{3}{a}=1$ rezultă $a=3$.",
+   "trap_ro": "Folosirea convenției de semn $(1+x_1)(1+x_2)(1+x_3)=\\frac{f(-1)}{a}$, care inversează semnul rezultatului.",
+   "barem_ro": "3p: $(1+x_1)(1+x_2)(1+x_3)=-\\frac{f(-1)}{a}$, pentru orice număr real nenul $a$; 2p: $-\\frac{f(-1)}{a}=1$, de unde $a=3$"
+  },
+  "III.1a": {
+   "solution_ro": "$f(x)=2x+\\ln x-\\ln(x+2)$, deci $f'(x)=2+\\frac{1}{x}-\\frac{1}{x+2}=2+\\frac{2}{x(x+2)}$. Peste numitorul comun: $\\frac{2x(x+2)+2}{x(x+2)}=\\frac{2(x^2+2x+1)}{x(x+2)}=\\frac{2(x+1)^2}{x(x+2)}$.",
+   "trap_ro": "Greșeală de semn la derivata lui $\\ln(x+2)$ sau eliminarea termenului $+2$ din derivata lui $2x$.",
+   "barem_ro": "3p: $f'(x)=2+\\frac{x+2}{x}\\cdot\\frac{(x+2)-x}{(x+2)^2}=2+\\frac{2}{x(x+2)}$; 2p: $=\\frac{2x^2+4x+2}{x(x+2)}=\\frac{2(x+1)^2}{x(x+2)}$"
+  },
+  "III.1b": {
+   "solution_ro": "Panta: $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(2+\\frac{1}{x}\\ln\\frac{x}{x+2}\\right)=2$. Ordonata la origine: $n=\\lim_{x\\to+\\infty}\\left(f(x)-2x\\right)=\\lim_{x\\to+\\infty}\\ln\\frac{x}{x+2}=\\ln 1=0$. Deci asimptota oblică este $y=2x$.",
+   "trap_ro": "Calcularea corectă a pantei, dar uitarea faptului că $\\ln\\frac{x}{x+2}\\to\\ln 1=0$ dă ordonata la origine.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=2$; 3p: $\\lim_{x\\to+\\infty}\\left(f(x)-2x\\right)=0$, deci $y=2x$"
+  },
+  "III.1c": {
+   "solution_ro": "Conform punctului a), $f'(x)>0$ pe $(0,+\\infty)$, deci $f$ este strict crescătoare și, prin urmare, injectivă. De asemenea, $\\lim_{x\\to 0}f(x)=-\\infty$ (deoarece $\\ln\\frac{x}{x+2}\\to-\\infty$) și $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Deoarece $f$ este continuă, imaginea sa este $\\mathbb{R}$, deci $f$ este surjectivă. Prin urmare $f$ este bijectivă.",
+   "trap_ro": "Demonstrarea doar a injectivității și necontrolarea limitelor în ambele capete pentru surjectivitate.",
+   "barem_ro": "2p: $f'(x)>0$ pe $(0,+\\infty)$, deci $f$ strict crescătoare, injectivă; 3p: $\\lim_{x\\to 0}f(x)=-\\infty$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, $f$ continuă, deci surjectivă"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)(x+1)^3=x^2$, deci $\\int_0^3 x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_0^3=9-0=9$.",
+   "trap_ro": "Neasimplificarea mai întâi a lui $f(x)(x+1)^3$ la $x^2$.",
+   "barem_ro": "3p: $\\int_0^3 x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_0^3$; 2p: $=9-0=9$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)(x+1)=\\frac{x^2}{(x+1)^2}$, iar pentru $x\\in[0,1]$ radicalul său este $\\frac{x}{x+1}$. Deci $\\int_0^1\\frac{x}{x+1}\\,dx=\\int_0^1\\left(1-\\frac{1}{x+1}\\right)dx=\\left.\\left(x-\\ln(x+1)\\right)\\right|_0^1=1-\\ln 2$.",
+   "trap_ro": "Uitarea faptului că $\\sqrt{\\frac{x^2}{(x+1)^2}}=\\frac{x}{x+1}$ necesită $x\\ge 0$, sau eliminarea termenului $\\ln 1=0$.",
+   "barem_ro": "3p: $\\int_0^1\\frac{x}{x+1}\\,dx=\\int_0^1\\left(1-\\frac{1}{x+1}\\right)dx=\\left.\\left(x-\\ln(x+1)\\right)\\right|_0^1$; 2p: $=1-\\ln 2+\\ln 1=1-\\ln 2$"
+  },
+  "III.2c": {
+   "solution_ro": "Din $g(x)=\\frac{e^{2x}}{e^x\\left(e^x+1\\right)^3}=\\frac{e^x}{\\left(e^x+1\\right)^3}>0$, aria este $\\int_{-1}^1 g(x)\\,dx=\\int_{-1}^1\\frac{\\left(e^x+1\\right)'}{\\left(e^x+1\\right)^3}\\,dx=\\left.-\\frac{1}{2\\left(e^x+1\\right)^2}\\right|_{-1}^1=\\frac{1}{2\\left(e^{-1}+1\\right)^2}-\\frac{1}{2\\left(e+1\\right)^2}=\\frac{e^2-1}{2(e+1)^2}=\\frac{e-1}{2(e+1)}$.",
+   "trap_ro": "Uitarea faptului că $g(x)>0$, deci valoarea absolută nu este necesară, sau tratarea greșită a lui $\\left(e^{-1}+1\\right)^2$ la evaluarea în $x=-1$.",
+   "barem_ro": "3p: $g(x)=\\frac{e^x}{\\left(e^x+1\\right)^3}$, $\\mathcal{A}=\\int_{-1}^1\\frac{\\left(e^x+1\\right)'}{\\left(e^x+1\\right)^3}dx=\\left.-\\frac{1}{2\\left(e^x+1\\right)^2}\\right|_{-1}^1$; 2p: $=\\frac{e^2-1}{2(e+1)^2}=\\frac{e-1}{2(e+1)}$"
+  }
+ }
+}

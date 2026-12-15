@@ -1,0 +1,227 @@
+{
+ "paper": "2011 June",
+ "no_barem": false,
+ "notes": "Variant 5 (Varianta 5) of the June 2011 session. All pages read. I.1 (intersection of intervals with Z) has no exact category; placed under Functions as the catch-all.",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Arătați că $\\left(\\sqrt{2},\\sqrt{5}\\right)\\cap\\mathbb{Z}=\\{2\\}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $1<\\sqrt{2}<2$ and $2<\\sqrt{5}<3$, the interval $\\left(\\sqrt{2},\\sqrt{5}\\right)$ contains $2$ and lies within $(1,3)$. The only integer in $(1,3)$ that is in the interval is $2$. So the intersection with $\\mathbb{Z}$ is $\\{2\\}$.",
+   "barem": "2p: $1<\\sqrt{2}<2$; 2p: $2<\\sqrt{5}<3$; 1p: $2$ is the only integer in the interval",
+   "trap": "Checking only the endpoints and not confirming that $2$ lies strictly inside the interval."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați valorile reale ale lui $m$ pentru care dreapta $x=2$ este axa de simetrie a parabolei $y=x^2+mx+4$.",
+   "kind": "answer",
+   "answer": "m=-4",
+   "accepted": [
+    "-4"
+   ],
+   "solution": "The axis of symmetry of $y=ax^2+bx+c$ is $x=-\\frac{b}{2a}$. Here $a=1$, $b=m$, so $-\\frac{m}{2}=2$, giving $m=-4$.",
+   "barem": "2p: axis $x=x_V=-\\frac{b}{2a}$; 3p: $-\\frac{m}{2}=2$, so $m=-4$",
+   "trap": "Using $x=\\frac{b}{2a}$ with the wrong sign."
+  },
+  "I.3": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea $[0,2\\pi)$ ecuația $\\sin\\left(x-\\frac{\\pi}{6}\\right)=\\frac{1}{2}$.",
+   "kind": "answer",
+   "answer": "S=\\left\\{\\frac{\\pi}{3},\\pi\\right\\}",
+   "accepted": [
+    "pi/3,pi"
+   ],
+   "solution": "The general solution is $x-\\frac{\\pi}{6}=(-1)^k\\frac{\\pi}{6}+k\\pi$. Requiring $x\\in[0,2\\pi)$ gives $x=\\frac{\\pi}{3}$ and $x=\\pi$.",
+   "barem": "3p: $x-\\frac{\\pi}{6}\\in\\left\\{(-1)^k\\frac{\\pi}{6}+k\\pi\\mid k\\in\\mathbb{Z}\\right\\}$; 2p: $x\\in\\left\\{\\frac{\\pi}{3},\\pi\\right\\}$ in $[0,2\\pi)$",
+   "trap": "Forgetting the restriction to $[0,2\\pi)$ and listing values outside the interval."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați $n\\in\\mathbb{N}$, $n\\ge2$, pentru care $C_n^2+A_n^2=18$.",
+   "kind": "answer",
+   "answer": "n=4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$A_n^2=n(n-1)$ and $C_n^2=\\frac{n(n-1)}{2}$. So $C_n^2+A_n^2=\\frac{3n(n-1)}{2}=18$, which gives $n(n-1)=12$, so $n=4$. Check: $C_4^2=6$, $A_4^2=12$, sum $18$.",
+   "barem": "2p: $A_n^2=n(n-1)$; 2p: $C_n^2=\\frac{n(n-1)}{2}$; 1p: $n(n-1)=12$, so $n=4$",
+   "trap": "Forgetting that $A_n^2$ and $C_n^2$ are different, or solving $n(n-1)=12$ with the wrong root."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Determinați $a\\in\\mathbb{R}$ pentru care dreptele $d_1: ax+y+2011=0$ și $d_2: x-2y=0$ sunt paralele.",
+   "kind": "answer",
+   "answer": "a=-\\frac{1}{2}",
+   "accepted": [
+    "-1/2"
+   ],
+   "solution": "Two lines $A_1x+B_1y+C_1=0$ and $A_2x+B_2y+C_2=0$ are parallel when $\\frac{A_1}{A_2}=\\frac{B_1}{B_2}$. Here $\\frac{a}{1}=\\frac{1}{-2}$, so $a=-\\frac{1}{2}$.",
+   "barem": "3p: $\\frac{a}{1}=\\frac{1}{-2}$; 2p: $a=-\\frac{1}{2}$",
+   "trap": "Swapping the coefficients in the proportionality condition."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Fie $x$ un număr real care verifică egalitatea $\\operatorname{tg}x+\\operatorname{ctg}x=2$. Arătați că $\\sin 2x=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\operatorname{tg}x+\\operatorname{ctg}x=\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\frac{1}{\\sin x\\cos x}=2$. So $2\\sin x\\cos x=1$, i.e. $\\sin 2x=1$.",
+   "barem": "2p: $\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=2$; 2p: $1=2\\sin x\\cos x$; 1p: $\\sin 2x=1$",
+   "trap": "Forgetting that $\\sin x\\cos x\\neq0$ is needed to write the common denominator."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x^2 \\\\ 0 & 1 & 2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x\\in\\mathbb{R}$.",
+   "statement": "Arătați că $A(x)\\cdot A(y)=A(x+y)$, oricare ar fi $x,y\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiply the matrices: the $(1,2)$ entry is $x+y$, the $(1,3)$ entry is $x^2+y^2+2xy=(x+y)^2$, and the $(2,3)$ entry is $2x+2y=2(x+y)$. All other entries are as in $A(x+y)$. So $A(x)A(y)=A(x+y)$.",
+   "barem": "1p: setting up the product $A(x)\\cdot A(y)$; 4p: product $=\\begin{pmatrix} 1 & x+y & (x+y)^2 \\\\ 0 & 1 & 2(x+y) \\\\ 0 & 0 & 1 \\end{pmatrix}=A(x+y)$",
+   "trap": "Expanding $(x+y)^2$ incorrectly in the $(1,3)$ entry."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x^2 \\\\ 0 & 1 & 2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x\\in\\mathbb{R}$.",
+   "statement": "Arătați că $\\left(A(x)-A(y)\\right)^{2011}=O_3$, pentru orice $x,y\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $N=A(x)-A(y)=\\begin{pmatrix}0&x-y&x^2-y^2\\\\0&0&2(x-y)\\\\0&0&0\\end{pmatrix}$. Then $N^2=\\begin{pmatrix}0&0&2(x-y)^2\\\\0&0&0\\\\0&0&0\\end{pmatrix}$ and $N^3=O_3$. So $N^{2011}=N^3\\cdot N^{2008}=O_3$.",
+   "barem": "1p: $A(x)-A(y)=\\begin{pmatrix}0&x-y&x^2-y^2\\\\0&0&2(x-y)\\\\0&0&0\\end{pmatrix}$; 2p: $(A(x)-A(y))^2=\\begin{pmatrix}0&0&2(x-y)^2\\\\0&0&0\\\\0&0&0\\end{pmatrix}$; 2p: $(A(x)-A(y))^3=O_3$, so the 2011th power is $O_3$",
+   "trap": "Trying to expand the 2011th power directly instead of using that $N^3=O_3$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} 1 & x & x^2 \\\\ 0 & 1 & 2x \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $x\\in\\mathbb{R}$.",
+   "statement": "Determinați inversa matricei $A(x)$, unde $x\\in\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "\\left(A(x)\\right)^{-1}=\\begin{pmatrix} 1 & -x & x^2 \\\\ 0 & 1 & -2x \\\\ 0 & 0 & 1 \\end{pmatrix}=A(-x)",
+   "accepted": [
+    "A(-x)"
+   ],
+   "solution": "Since $\\det A(x)=1\\neq0$, $A(x)$ is invertible. By part a), $A(x)\\cdot A(-x)=A(x+(-x))=A(0)=I_3$. So $\\left(A(x)\\right)^{-1}=A(-x)=\\begin{pmatrix}1&-x&x^2\\\\0&1&-2x\\\\0&0&1\\end{pmatrix}$.",
+   "barem": "1p: $\\det A(x)=1\\neq0$, so $A(x)$ is invertible; 4p: $\\left(A(x)\\right)^{-1}=\\begin{pmatrix}1&-x&x^2\\\\0&1&-2x\\\\0&0&1\\end{pmatrix}=A(-x)$",
+   "trap": "Writing the inverse entries with the wrong signs, e.g. keeping $x^2$ as $-x^2$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră $\\alpha\\in\\mathbb{C}$ și polinomul $f=X^3+(1-\\alpha)X^2+(\\alpha-2)iX+\\alpha+(\\alpha-2)i\\in\\mathbb{C}[X]$.",
+   "statement": "Arătați că polinomul $f$ are rădăcina $-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(-1)=-1+(1-\\alpha)-(\\alpha-2)i+\\alpha+(\\alpha-2)i=-1+1-\\alpha+\\alpha=0$. So $-1$ is a root of $f$.",
+   "barem": "2p: $f(-1)=-1+1-\\alpha-(\\alpha-2)i+\\alpha+(\\alpha-2)i$; 3p: finalization $f(-1)=0$",
+   "trap": "Dropping the sign of $(\\alpha-2)iX$ when substituting $X=-1$."
+  },
+  "II.2b": {
+   "category": "Quadratic functions and equations",
+   "stem": "Se consideră $g=X^2+pX+q\\in\\mathbb{C}[X]$, cu $p,q\\in\\mathbb{C}$.",
+   "statement": "Arătați că, dacă $p,q$ sunt numere complexe și polinomul $g=X^2+pX+q\\in\\mathbb{C}[X]$ are două rădăcini distincte, complex conjugate, atunci $p$ și $q$ sunt numere reale și $p^2<4q$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let the roots be $x_1=u+iv$ and $x_2=u-iv$ with $u,v\\in\\mathbb{R}$, $v\\neq0$. By Viete, $p=-(x_1+x_2)=-2u\\in\\mathbb{R}$ and $q=x_1x_2=u^2+v^2\\in\\mathbb{R}$. The roots are distinct non-real, so the discriminant satisfies $\\Delta=p^2-4q<0$, i.e. $p^2<4q$.",
+   "barem": "1p: roots $x_1=u+iv$, $x_2=u-iv$; 1p: Viete relations; 2p: $p=-2u\\in\\mathbb{R}$ and $q=u^2+v^2\\in\\mathbb{R}$; 1p: the equation has distinct complex conjugate roots iff $\\Delta<0$, so $p^2<4q$",
+   "trap": "Concluding $p^2<4q$ without showing that the discriminant must be negative for non-real roots."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră $\\alpha\\in\\mathbb{C}$ și polinomul $f=X^3+(1-\\alpha)X^2+(\\alpha-2)iX+\\alpha+(\\alpha-2)i\\in\\mathbb{C}[X]$.",
+   "statement": "Determinați $\\alpha\\in\\mathbb{C}$ pentru care polinomul $f$ are două rădăcini distincte, complex conjugate.",
+   "kind": "answer",
+   "answer": "\\alpha=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Since $-1$ is a root, $f=(X+1)\\left(X^2-\\alpha X+\\alpha+(\\alpha-2)i\\right)$. Let $h=X^2-\\alpha X+\\alpha+(\\alpha-2)i$. By part b), the two distinct complex conjugate roots of $h$ require $p=-\\alpha\\in\\mathbb{R}$ and $q=\\alpha+(\\alpha-2)i\\in\\mathbb{R}$. The imaginary part of $q$ is $\\alpha-2=0$, so $\\alpha=2$. Check: $h=X^2-2X+2$ has roots $1\\pm i$, which are distinct and conjugate.",
+   "barem": "2p: $f=(X+1)(X^2-\\alpha X+\\alpha+(\\alpha-2)i)$; 1p: $h$ has two distinct complex conjugate roots; 2p: $\\alpha\\in\\mathbb{R}$ and $\\alpha+(\\alpha-2)i\\in\\mathbb{R}$, so $\\alpha=2$",
+   "trap": "Forgetting to check that $\\alpha$ must also be real, not just that $\\alpha-2=0$."
+  },
+  "III.1a": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln(x+1)-\\ln(x-1)$.",
+   "statement": "Arătați că funcția $f$ este strict descrescătoare pe $(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{1}{x+1}-\\frac{1}{x-1}=\\frac{-2}{x^2-1}$. For $x>1$, $x^2-1>0$, so $f'(x)<0$. Hence $f$ is strictly decreasing on $(1,+\\infty)$.",
+   "barem": "3p: $f'(x)=\\frac{1}{x+1}-\\frac{1}{x-1}=\\frac{-2}{x^2-1}$; 2p: $f'(x)<0$ for all $x>1$, so $f$ is strictly decreasing",
+   "trap": "Getting the sign of $f'$ wrong by writing $\\frac{1}{x-1}-\\frac{1}{x+1}$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln(x+1)-\\ln(x-1)$.",
+   "statement": "Determinați asimptotele graficului funcției $f$.",
+   "kind": "answer",
+   "answer": "x=1 (asimptotă verticală), y=0 (asimptotă orizontală spre $+\\infty$)",
+   "accepted": [
+    "x=1,y=0",
+    "x=1 and y=0"
+   ],
+   "solution": "As $x\\to1^+$, $\\ln(x-1)\\to-\\infty$, so $f(x)\\to+\\infty$. The line $x=1$ is a vertical asymptote. $f$ is continuous on $(1,+\\infty)$, so there are no other vertical asymptotes. As $x\\to+\\infty$, $f(x)=\\ln\\frac{x+1}{x-1}\\to\\ln1=0$, so $y=0$ is a horizontal asymptote to $+\\infty$.",
+   "barem": "2p: $\\lim_{x\\to1}f(x)=+\\infty$, so $x=1$ is a vertical asymptote; 1p: $f$ is continuous on $(1,+\\infty)$, so no other vertical asymptotes; 2p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\ln\\frac{x+1}{x-1}=0$, so $y=0$ is a horizontal asymptote to $+\\infty$",
+   "trap": "Looking for an oblique asymptote, or forgetting to state the asymptote direction at $+\\infty$."
+  },
+  "III.1c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln(x+1)-\\ln(x-1)$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}x\\,f(x)$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Write $xf(x)=\\frac{\\ln(x+1)-\\ln(x-1)}{1/x}$, a $\\frac{0}{0}$ form. By l'Hospital, the limit equals $\\lim_{x\\to+\\infty}\\frac{-\\frac{2}{x^2-1}}{-\\frac{1}{x^2}}=\\lim_{x\\to+\\infty}\\frac{2x^2}{x^2-1}=2$.",
+   "barem": "2p: $\\lim_{x\\to+\\infty}xf(x)=\\lim_{x\\to+\\infty}\\frac{\\ln(x+1)-\\ln(x-1)}{x^{-1}}$, a $\\frac{0}{0}$ form; 3p: l'Hospital gives $\\lim_{x\\to+\\infty}\\frac{2x^2}{x^2-1}=2$",
+   "trap": "Applying l'Hospital without first checking that the limit is a $\\frac{0}{0}$ form."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:[1,2]\\to\\mathbb{R}$, $f(x)=x^2-3x+2$.",
+   "statement": "Calculați $\\int_1^4 f(\\sqrt{x})\\,dx$.",
+   "kind": "answer",
+   "answer": "-\\frac{1}{2}",
+   "accepted": [
+    "-1/2"
+   ],
+   "solution": "$f(\\sqrt{x})=x-3\\sqrt{x}+2$. Its primitive is $\\frac{x^2}{2}-2x^{3/2}+2x$. Then $\\int_1^4(x-3\\sqrt{x}+2)\\,dx=\\left(8-16+8\\right)-\\left(\\frac{1}{2}-2+2\\right)=0-\\frac{1}{2}=-\\frac{1}{2}$.",
+   "barem": "4p: primitive $\\left(\\frac{1}{2}x^2-3\\cdot\\frac{2}{3}x^{3/2}+2x\\right)\\Big|_1^4$; 1p: result $-\\frac{1}{2}$",
+   "trap": "Making a sign error in $-3\\sqrt{x}$ when integrating $x^{1/2}$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:[1,2]\\to\\mathbb{R}$, $f(x)=x^2-3x+2$.",
+   "statement": "Calculați aria suprafeței determinate de graficul funcției $g:[1,2]\\to\\mathbb{R}$, $g(x)=\\frac{f(x)}{x}$ și de axa $Ox$.",
+   "kind": "answer",
+   "answer": "\\frac{3}{2}-2\\ln 2",
+   "accepted": [
+    "3/2-2ln2",
+    "3/2-2*ln(2)"
+   ],
+   "solution": "On $[1,2]$, $f(x)=(x-1)(x-2)\\le0$, so $g\\le0$. The area is $A=\\int_1^2\\left|\\frac{f(x)}{x}\\right|dx=-\\int_1^2\\left(x-3+\\frac{2}{x}\\right)dx=-\\left(\\frac{x^2}{2}-3x+2\\ln x\\right)\\Big|_1^2=\\frac{3}{2}-2\\ln2$.",
+   "barem": "2p: $A=\\int_1^2\\left|\\frac{f(x)}{x}\\right|dx=-\\int_1^2\\frac{f(x)}{x}\\,dx$, since $f\\le0$ on $[1,2]$; 1p: $-\\int_1^2x\\,dx+3\\int_1^2dx-\\int_1^2\\frac{2}{x}\\,dx$; 2p: $A=\\frac{3}{2}-2\\ln2$",
+   "trap": "Dropping the absolute value, which gives a negative area, or mishandling the $\\frac{2}{x}$ term."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:[1,2]\\to\\mathbb{R}$, $f(x)=x^2-3x+2$.",
+   "statement": "Arătați că $(4n+2)\\int_1^2f^n(x)\\,dx+n\\int_1^2f^{n-1}(x)\\,dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $f^n=\\frac{1}{2}(2x-3)'f^n$ and integrate by parts: $\\int_1^2f^n\\,dx=\\frac{1}{2}(2x-3)f^n\\Big|_1^2-\\frac{1}{2}\\int_1^2(2x-3)\\,n f^{n-1}(2x-3)\\,dx$. The boundary term is $0$ since $f(1)=f(2)=0$. Using $(2x-3)^2=4f(x)+1$, we get $\\int_1^2f^n\\,dx=-\\frac{n}{2}\\int_1^2(4f+1)f^{n-1}\\,dx=-2n\\int_1^2f^n\\,dx-\\frac{n}{2}\\int_1^2f^{n-1}\\,dx$. Rearranging gives $(4n+2)\\int_1^2f^n\\,dx+n\\int_1^2f^{n-1}\\,dx=0$.",
+   "barem": "3p: integration by parts $\\int_1^2f^n\\,dx=\\frac{1}{2}(2x-3)(x^2-3x+2)^n\\Big|_1^2-\\frac{1}{2}\\int_1^2(2x-3)^2nf^{n-1}\\,dx$, with boundary term $0$, and $(2x-3)^2=4f+1$; 2p: $\\int_1^2f^n\\,dx=-\\frac{4n}{2}\\int_1^2f^n\\,dx-\\frac{n}{2}\\int_1^2f^{n-1}\\,dx$, which gives the conclusion",
+   "trap": "Forgetting that the boundary term vanishes, or not rewriting $(2x-3)^2$ in terms of $f$."
+  }
+ }
+}

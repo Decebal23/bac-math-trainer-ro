@@ -1,0 +1,95 @@
+{
+ "paper": "2025 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Se desfac parantezele: $3(4-5i)=12-15i$ și $5i(3+2i)=15i+10i^2$. Suma: $12-15i+15i+10i^2=12+10i^2$. Folosind $i^2=-1$: $12-10=2$.",
+   "trap_ro": "Uitarea faptului că $10i^2=-10$, ceea ce lasă $12+10i^2$ nesimplificat.",
+   "barem_ro": "3p: $12-15i+15i+10i^2$; 2p: $12-10=2$"
+  },
+  "I.2": {
+   "solution_ro": "$f(1)=5$, deci $(g\\circ f)(1)=g(5)=10+a$. Din $10+a=1$ rezultă $a=-9$.",
+   "trap_ro": "Calcularea lui $(g\\circ f)(1)$ ca $g(1)\\circ f(1)$ sau evaluarea greșită a lui $g(f(x))$ ca $2x+4+a$.",
+   "barem_ro": "3p: $f(1)=5$, $(g\\circ f)(1)=g(5)=10+a$; 2p: $10+a=1$, de unde $a=-9$"
+  },
+  "I.3": {
+   "solution_ro": "Logaritmii egali dau $6x-x^2=4+x$, deci $x^2-5x+4=0$ și $x\\in\\{1,4\\}$. Ambele valori verifică condițiile de existență $6x-x^2>0$ și $4+x>0$.",
+   "trap_ro": "Neverificarea condițiilor de existență a logaritmilor sau pierderea uneia dintre rădăcinile lui $x^2-5x+4=0$.",
+   "barem_ro": "2p: $6x-x^2=4+x$, de unde $x^2-5x+4=0$; 3p: $x=1$ sau $x=4$, care convin"
+  },
+  "I.4": {
+   "solution_ro": "Cifra unităților trebuie să fie impară, deci este una dintre $3,5,7,9$: 4 alegeri. Cifra zecilor trebuie să fie diferită de cifra unităților și luată din $A$, deci rămân 4 alegeri. Total: $4\\cdot 4=16$ numere.",
+   "trap_ro": "Numărarea cifrei zecilor în 5 moduri, uitând că cifrele trebuie să fie distincte.",
+   "barem_ro": "2p: cifra unităților se poate alege în 4 moduri; 3p: cifra zecilor în 4 moduri, deci $4\\cdot 4=16$ numere"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{OB}=6\\vec{i}+4\\vec{j}$ și $\\overrightarrow{AC}=x_C\\vec{i}+(y_C-2)\\vec{j}$. Egalând coeficienții în $2x_C\\vec{i}+2(y_C-2)\\vec{j}=6\\vec{i}+4\\vec{j}$ rezultă $x_C=3$ și $y_C=4$. Deci $C(3,4)$.",
+   "trap_ro": "Uitarea factorului $2$ din $2\\overrightarrow{AC}$, ceea ce dă $C(6,\\cdot)$ în loc de $C(3,\\cdot)$.",
+   "barem_ro": "2p: $2x_C\\vec{i}+2(y_C-2)\\vec{j}=6\\vec{i}+4\\vec{j}$; 3p: $x_C=3$ și $y_C=4$"
+  },
+  "I.6": {
+   "solution_ro": "Într-un triunghi dreptunghic, ipotenuza este diametrul cercului circumscris, deci $BC=2R=8$. Apoi $AC=\\sqrt{BC^2-AB^2}=\\sqrt{64-16}=4\\sqrt{3}$. Aria este $\\frac{AB\\cdot AC}{2}=\\frac{4\\cdot 4\\sqrt{3}}{2}=8\\sqrt{3}$.",
+   "trap_ro": "Folosirea lui $BC=R=4$ în loc de diametrul $2R=8$.",
+   "barem_ro": "3p: $BC=8$, deci $AC=4\\sqrt{3}$; 2p: $\\mathcal{A}_{ABC}=\\frac{4\\cdot 4\\sqrt{3}}{2}=8\\sqrt{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(2)=\\begin{pmatrix} 2 & 1 & 4 \\\\ 2 & 1 & 0 \\\\ 1 & 1 & -2 \\end{pmatrix}$. Prin Sarrus: $\\det=2\\cdot1\\cdot(-2)+1\\cdot0\\cdot1+4\\cdot2\\cdot1-4\\cdot1\\cdot1-2\\cdot0\\cdot1-1\\cdot2\\cdot(-2)=-4+0+8-4-0+4=4$.",
+   "trap_ro": "Greșeală de semn la termenul $-a_{12}a_{21}a_{33}$, care trebuie să fie $+4$ aici.",
+   "barem_ro": "2p: $\\det\\left(A(2)\\right)$ scris explicit; 3p: $=-4+8+0-4-0+4=4$"
+  },
+  "II.1b": {
+   "solution_ro": "Pentru $a=1$ sistemul este $x+y+2z=2$, $x+y=0$, $x+y-z=-1$. Determinantul lui $A(1)$ este $0$, deoarece primele două coloane sunt egale. Minorul $\\begin{vmatrix} 1 & 0 \\\\ 1 & -1 \\end{vmatrix}=-1\\neq 0$ este nenul, deci rangul este $2$, în timp ce sistemul are $3$ necunoscute. Sistemul este compatibil (rangul matricei sistemului este egal cu rangul matricei extinse) și are o infinitate de soluții care depind de un parametru.",
+   "trap_ro": "Concluzia doar din $\\det=0$, fără a verifica și faptul că determinantul extins este tot zero.",
+   "barem_ro": "2p: $\\det A(1)=0$ și $\\begin{vmatrix} 1 & 1 & 2 \\\\ 1 & 1 & 0 \\\\ 1 & 1 & -1 \\end{vmatrix}=0$; 3p: minorul $\\begin{vmatrix} 1 & 0 \\\\ 1 & -1 \\end{vmatrix}\\neq 0$ și minorul extins $\\begin{vmatrix} 1 & 2 & 2 \\\\ 1 & 0 & 0 \\\\ 1 & -1 & -1 \\end{vmatrix}=0$, deci sistemul are o infinitate de soluții"
+  },
+  "II.1c": {
+   "solution_ro": "$\\det A(a)=2a^2-2a$, care este nenul dacă și numai dacă $a\\notin\\{0,1\\}$; aceasta este condiția pentru soluție unică. Rezolvând sistemul pentru astfel de $a$ și impunând $x_0=a$ se ajunge la $x_0=-\\frac{1}{2}$, deci $a=-\\frac{1}{2}$. Verificare: pentru $a=-\\frac{1}{2}$ sistemul dă $z_0=-\\frac{1}{2}$, $y_0=\\frac{x_0}{2}$ și $x_0=-\\frac{1}{2}=a$, ceea ce este consecvent.",
+   "trap_ro": "Uitarea excluderii lui $a=0$ și $a=1$ înainte de impunerea lui $x_0=a$.",
+   "barem_ro": "2p: $\\det A(a)=2a^2-2a$, deci $a\\in\\mathbb{R}\\setminus\\{0,1\\}$; 3p: $x_0=-\\frac{1}{2}$, deci $a=-\\frac{1}{2}$, care convine"
+  },
+  "II.2a": {
+   "solution_ro": "Pentru $m=3$, $f(1)=1^4-3\\cdot 1^3+1^2-2\\cdot 1+3=1-3+1-2+3=0$.",
+   "trap_ro": "Greșeală de semn la substituirea lui $X=1$ în $-3X^3$ sau $-2X$.",
+   "barem_ro": "3p: $f(1)=1^4-3\\cdot 1^3+1^2-2\\cdot 1+3$; 2p: $=1-3+1-2+3=0$"
+  },
+  "II.2b": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1x_2x_3x_4=m$ și $x_1+x_2+x_3+x_4=3$. Condiția devine $m^2-3=1$, deci $m^2=4$ și $m\\in\\{-2,2\\}$.",
+   "trap_ro": "Folosirea semnului greșit pentru suma rădăcinilor, care trebuie să fie $+3$ din coeficientul $-3$.",
+   "barem_ro": "3p: $x_1x_2x_3x_4=m$, $x_1+x_2+x_3+x_4=3$, deci $m^2-3=1$; 2p: $m^2-4=0$, de unde $m=-2$ sau $m=2$"
+  },
+  "II.2c": {
+   "solution_ro": "Prin teorema restului, restul este $f(a)$. Cu $m=0$, $f(a)=a^4-3a^3+a^2-2a$. Impunând $f(a)=a$ rezultă $a^4-3a^3+a^2-3a=0$, adică $a(a-3)(a^2+1)=0$. Deoarece $a^2+1>0$, soluțiile sunt $a=0$ și $a=3$.",
+   "trap_ro": "Eliminarea lui $a=0$ pentru că pare banal sau uitarea faptului că restul este egal cu $f(a)$.",
+   "barem_ro": "3p: $f(a)=a$, de unde $a^4-3a^3+a^2-3a=0$; 2p: $a(a-3)(a^2+1)=0$, deci $a=0$ sau $a=3$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula câtului: $f'(x)=\\frac{2x\\sqrt{x^2+1}-(x^2+6)\\cdot\\frac{2x}{2\\sqrt{x^2+1}}}{x^2+1}$. Înmulțind numărătorul și numitorul cu $\\sqrt{x^2+1}$ se obține numărătorul $2x(x^2+1)-x(x^2+6)=x^3-4x$ peste $(x^2+1)\\sqrt{x^2+1}$. Deci $f'(x)=\\frac{x(x^2-4)}{(x^2+1)\\sqrt{x^2+1}}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2\\sqrt{x^2+1}}$ la derivarea radicalului.",
+   "barem_ro": "3p: $f'(x)=\\frac{2x\\sqrt{x^2+1}-\\left(x^2+6\\right)\\cdot\\frac{2x}{2\\sqrt{x^2+1}}}{x^2+1}$; 2p: $=\\frac{2x^3+2x-x^3-6x}{\\left(x^2+1\\right)\\sqrt{x^2+1}}=\\frac{x\\left(x^2-4\\right)}{\\left(x^2+1\\right)\\sqrt{x^2+1}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=\\frac{6}{1}=6$ și $f'(0)=0$ conform punctului a). Ecuația tangentei este $y-f(0)=f'(0)(x-0)$, adică $y=6$.",
+   "trap_ro": "Scrierea tangentei ca $y=f'(0)x+f(0)$ cu o valoare greșită a lui $f'(0)$, sau confundarea lui $f(0)$ cu $f'(0)$.",
+   "barem_ro": "2p: $f(0)=6$, $f'(0)=0$; 3p: $y-f(0)=f'(0)(x-0)$, adică $y=6$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=\\frac{x(x^2-4)}{(x^2+1)\\sqrt{x^2+1}}$, $f$ este descrescătoare pe $[0,2]$ și crescătoare pe $[2,+\\infty)$. Pentru $x\\in[0,1]$ avem $7x\\in[0,7]$, deci $f(7x)\\le\\max\\{f(0),f(7)\\}=\\max\\{6,\\frac{11}{\\sqrt{2}}\\}=\\frac{11}{\\sqrt{2}}$, deoarece $\\frac{11}{\\sqrt{2}}>6$. De asemenea, $f(x)\\ge f(1)=\\frac{7}{\\sqrt{2}}$ pe $[0,1]$. Deci $f(7x)-f(x)\\le\\frac{11}{\\sqrt{2}}-\\frac{7}{\\sqrt{2}}=\\frac{4}{\\sqrt{2}}=2\\sqrt{2}$.",
+   "trap_ro": "Folosirea lui $f(0)=6$ drept maxim fără compararea cu $f(7)=\\frac{11}{\\sqrt{2}}$.",
+   "barem_ro": "2p: $f$ descrescătoare pe $[0,2]$ și crescătoare pe $[2,+\\infty)$; 3p: $f(7x)\\le\\frac{11}{\\sqrt{2}}$, $f(x)\\ge\\frac{7}{\\sqrt{2}}$, deci $f(7x)-f(x)\\le 2\\sqrt{2}$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)-e^{2x}=3x^2-1$, deci $\\int_0^3(3x^2-1)\\,dx=\\left.\\left(x^3-x\\right)\\right|_0^3=24-0=24$.",
+   "trap_ro": "Uitarea termenului $-1$ la integrarea lui $3x^2-1$.",
+   "barem_ro": "3p: $\\int_0^3(3x^2-1)\\,dx=\\left.\\left(x^3-x\\right)\\right|_0^3$; 2p: $=24-0=24$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-3x^2+1=e^{2x}$, deci integrala este $\\int_0^1 4x\\,e^{2x}\\,dx=\\int_0^1 2x\\left(e^{2x}\\right)'dx$. Integrând prin părți: $\\left.2xe^{2x}\\right|_0^1-\\int_0^1 2e^{2x}\\,dx=2e^2-\\left.e^{2x}\\right|_0^1=2e^2-(e^2-1)=e^2+1$.",
+   "trap_ro": "Uitarea factorului $2$ din termenul $\\int_0^1 2e^{2x}\\,dx$ la integrarea prin părți.",
+   "barem_ro": "3p: $\\int_0^1 2x\\left(e^{2x}\\right)'dx=\\left.2xe^{2x}\\right|_0^1-\\left.e^{2x}\\right|_0^1$; 2p: $=2e^2-e^2+1=e^2+1$"
+  },
+  "III.2c": {
+   "solution_ro": "Limita are forma $\\frac{0}{0}$. Conform regulii lui L'Hôpital, cu derivata numărătorului $\\frac{f(x)}{x+1}$ și derivata numitorului $2x$: $\\lim_{x\\to 0}\\frac{f(x)}{2x(x+1)}$. Este din nou $\\frac{0}{0}$, deoarece $f(0)=0$. Aplicând din nou regula lui L'Hôpital: $\\lim_{x\\to 0}\\frac{f'(x)}{4x+2}$, unde $f'(x)=6x+2e^{2x}$. Deci limita este $\\frac{6\\cdot 0+2}{2}=1$.",
+   "trap_ro": "Aplicarea regulii lui L'Hôpital fără verificarea formei $\\frac{0}{0}$, sau derivarea greșită a numitorului $x^2$ ca $x$.",
+   "barem_ro": "3p: $\\lim_{x\\to 0}\\frac{f(x)}{2x(x+1)}$ (l'Hôpital); 2p: $\\lim_{x\\to 0}\\frac{f'(x)}{4x+2}=\\lim_{x\\to 0}\\frac{6x+2e^{2x}}{4x+2}=1$"
+  }
+ }
+}

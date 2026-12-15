@@ -1,0 +1,227 @@
+{
+ "paper": "2016 Simulation XI",
+ "no_barem": false,
+ "notes": "Subject III.2: the radical in f(x) for x>=1 covers only x^2+4x-4 (the barem uses lim (sqrt(x^2+4x-4)+a) = 1+a, f(1)=1+a); transcribed as sqrt(x^2+4x-4)+a. Subject I.4 barem result p=1/10 as given.",
+ "items": {
+  "I.1": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Arătați că $\\log_{2016} 63+\\log_{2016} 32+\\sqrt{0,0625}=\\frac{5}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Use $\\log_{2016}63+\\log_{2016}32=\\log_{2016}(63\\cdot 32)=\\log_{2016}2016$ since $63\\cdot 32=2016$. Then $\\log_{2016}2016=1$. Also $\\sqrt{0{,}0625}=0{,}25=\\frac{1}{4}$. The sum is $1+\\frac{1}{4}=\\frac{5}{4}$.",
+   "barem": "3p: $\\log_{2016}2016+0{,}25$ (rewriting the sum using the product and the square root); 2p: $1+\\frac{1}{4}=\\frac{5}{4}$",
+   "trap": "Forgetting that $\\sqrt{0{,}0625}=0{,}25$, or not seeing that $63\\cdot 32=2016$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați numărul real $m$, pentru care soluțiile ecuației $x^2-(3m-4)x+m-3=0$ verifică relația $x_1+x_2=2x_1x_2$.",
+   "kind": "answer",
+   "answer": "m=-2",
+   "accepted": [
+    "-2",
+    "m=-2"
+   ],
+   "solution": "Vieta: $x_1+x_2=3m-4$ and $x_1x_2=m-3$. The condition $x_1+x_2=2x_1x_2$ gives $3m-4=2(m-3)$, so $3m-4=2m-6$, hence $m=-2$.",
+   "barem": "2p: $x_1+x_2=3m-4$, $x_1x_2=m-3$; 3p: $3m-4=2m-6 \\Leftrightarrow m=-2$",
+   "trap": "Using the wrong Vieta sign for the sum, or forgetting to check that the equation has real solutions."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\cdot 2^x+4^x-8^x=0$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Write $4^x=2^{2x}$ and $8^x=2^{3x}$, so $2^x(2+2^x-4^x)=0$, i.e. $2^x(2-2^x)(1+2^x)=0$. Since $2^x>0$ and $1+2^x>0$, we need $2^x=2$, so $x=1$.",
+   "barem": "3p: $2^x(2+2^x-4^x)=0 \\Leftrightarrow 2^x(2-2^x)(1+2^x)=0$; 2p: $2^x>0$ gives $x=1$",
+   "trap": "Dividing by $2^x$ incorrectly or missing the factor $2-2^x$ and getting only the solution $x=1$ without justification."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un element din mulțimea $\\{0, 1, 2,\\ldots, 9\\}$, acesta să fie soluție a ecuației $f(n)=0$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(n)=n^3+3n-4$.",
+   "kind": "answer",
+   "answer": "p=\\frac{1}{10}",
+   "accepted": [
+    "1/10"
+   ],
+   "solution": "The set $\\{0,\\ldots,9\\}$ has 10 elements, so there are 10 possible cases. The equation $n^3+3n-4=0$ has the solution $n=1$ only, since $f$ is strictly increasing and $f(1)=0$. There is 1 favorable case, so $p=\\frac{1}{10}$.",
+   "barem": "1p: the set has 10 elements; 2p: $1$ is the only element with $f(n)=0$; 2p: $p=\\frac{1}{10}$",
+   "trap": "Counting solutions of the equation over the reals as more than one, or forgetting that the set has 10 elements in the denominator."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$ cu $AB=AC=6\\sqrt{3}$ și $m(\\sphericalangle A)=120^\\circ$. Calculați lungimea vectorului $\\overrightarrow{AC}-\\overrightarrow{AB}$.",
+   "kind": "answer",
+   "answer": "18",
+   "accepted": [
+    "18"
+   ],
+   "solution": "$\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{BC}$, so its length is $BC$. By the law of cosines, $BC^2=AB^2+AC^2-2\\cdot AB\\cdot AC\\cos 120^\\circ=108+108+108=324$, hence $BC=18$.",
+   "barem": "2p: $\\overrightarrow{AC}-\\overrightarrow{AB}=\\overrightarrow{BC}$; 3p: $BC=18$",
+   "trap": "Using $\\cos 120^\\circ=+\\frac{1}{2}$ in the law of cosines, which gives the wrong length."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin(a+b)=1$, știind că $a,b\\in\\left(0,\\frac{\\pi}{2}\\right)$, $a\\neq b$ și $\\sin a+\\cos a=\\sin b+\\cos b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Square both sides of $\\sin a+\\cos a=\\sin b+\\cos b$: $1+2\\sin a\\cos a=1+2\\sin b\\cos b$, so $\\sin 2a=\\sin 2b$. Since $a\\neq b$ and $2a,2b\\in(0,\\pi)$, we get $2a=\\pi-2b$, so $a+b=\\frac{\\pi}{2}$ and $\\sin(a+b)=1$.",
+   "barem": "2p: $1+2\\sin a\\cos a=1+2\\sin b\\cos b \\Rightarrow \\sin 2a=\\sin 2b$; 3p: $2a=\\pi-2b$, so $a+b=\\frac{\\pi}{2}$ and $\\sin(a+b)=1$",
+   "trap": "Forgetting to use $a\\neq b$ to rule out the case $2a=2b$, or to check that $2a,2b\\in(0,\\pi)$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $\\Delta(x,y)=\\begin{vmatrix} x & 3 & y \\\\ x^2 & 2 & y^2 \\\\ 1 & 1 & 1 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Calculați $\\Delta(-1,0)$.",
+   "kind": "answer",
+   "answer": "-5",
+   "accepted": [
+    "-5"
+   ],
+   "solution": "Substitute $x=-1$, $y=0$: $\\Delta(-1,0)=\\begin{vmatrix} -1 & 3 & 0 \\\\ 1 & 2 & 0 \\\\ 1 & 1 & 1 \\end{vmatrix}$. Expanding along the third column gives $1\\cdot\\begin{vmatrix} -1 & 3 \\\\ 1 & 2 \\end{vmatrix}=-2-3=-5$.",
+   "barem": "3p: the determinant expanded with the values substituted ($-2+0+0-0-3-0$); 2p: $-5$",
+   "trap": "Sign errors when expanding $\\begin{vmatrix} -1 & 3 \\\\ 1 & 2 \\end{vmatrix}$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $\\Delta(x,y)=\\begin{vmatrix} x & 3 & y \\\\ x^2 & 2 & y^2 \\\\ 1 & 1 & 1 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Demonstrați că $\\Delta(x,y)=(x-y)(xy-3x-3y+2)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Subtract the third column from the first and from the second: $C_1-C_3=(x-y,\\ x^2-y^2,\\ 0)^T$ and $C_2-C_3=(3-y,\\ 2-y^2,\\ 0)^T$. Expanding along the third row gives $\\Delta=(x-y)\\begin{vmatrix} 1 & 3-y \\\\ x+y & 2-y^2 \\end{vmatrix}$, where $x^2-y^2=(x-y)(x+y)$ was factored out of the first column. The $2\\times 2$ determinant is $2-y^2-(3-y)(x+y)=xy-3x-3y+2$, so $\\Delta(x,y)=(x-y)(xy-3x-3y+2)$.",
+   "barem": "2p: $\\Delta(x,y)=(x-y)\\begin{vmatrix} 1 & 3-y \\\\ x+y & 2-y^2 \\end{vmatrix}$; 3p: expansion and factorization to $(x-y)(xy-3x-3y+2)$",
+   "trap": "Wrong column operations, or dropping the factor $x-y$ after factoring $x^2-y^2$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $\\Delta(x,y)=\\begin{vmatrix} x & 3 & y \\\\ x^2 & 2 & y^2 \\\\ 1 & 1 & 1 \\end{vmatrix}$, unde $x$ și $y$ sunt numere reale.",
+   "statement": "Determinați numerele întregi distincte $x$ și $y$, știind că $\\frac{1}{y-x}\\Delta(x,y)=8$.",
+   "kind": "answer",
+   "answer": "\\{(4,2),(2,4)\\}",
+   "accepted": [
+    "(4,2),(2,4)",
+    "(2,4),(4,2)"
+   ],
+   "solution": "By part b), $\\frac{\\Delta(x,y)}{y-x}=\\frac{(x-y)(xy-3x-3y+2)}{y-x}=-(xy-3x-3y+2)$. The condition becomes $xy-3x-3y+2=-8$, i.e. $xy-3x-3y+10=0 \\Leftrightarrow (x-3)(y-3)=-1$. With $x,y$ integers and distinct, $\\{x-3,y-3\\}=\\{1,-1\\}$, so $(x,y)=(4,2)$ or $(2,4)$.",
+   "barem": "3p: $xy-3x-3y+2=-8 \\Leftrightarrow (x-3)(y-3)=-1$; 2p: $x=4,y=2$ or $x=2,y=4$",
+   "trap": "Sign error from $\\frac{x-y}{y-x}=-1$, which turns $-8$ into $8$, or forgetting that $x$ and $y$ must be distinct."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(n)=\\begin{pmatrix} 1 & 2^n & 3^n \\\\ 0 & 1 & 2^n \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $n$ este număr natural.",
+   "statement": "Calculați $A(1)-A(0)$.",
+   "kind": "answer",
+   "answer": "\\begin{pmatrix} 0 & 1 & 2 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ and $A(0)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Subtracting entry by entry gives $\\begin{pmatrix} 0 & 1 & 2 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}$.",
+   "barem": "2p: $A(1)$ and $A(0)$ written correctly; 3p: the difference $\\begin{pmatrix} 0 & 1 & 2 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}$",
+   "trap": "Computing $2^0$ or $3^0$ incorrectly (they are 1), which changes the entries of $A(0)$."
+  },
+  "II.2b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(n)=\\begin{pmatrix} 1 & 2^n & 3^n \\\\ 0 & 1 & 2^n \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $n$ este număr natural.",
+   "statement": "Determinați inversa matricei $A(1)$.",
+   "kind": "answer",
+   "answer": "\\begin{pmatrix} 1 & -2 & 1 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ is upper triangular with determinant $1\\neq 0$, so it is invertible. Its inverse is $\\begin{pmatrix} 1 & -2 & 1 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Check: the product with $A(1)$ equals $I_3$.",
+   "barem": "2p: $\\det A(1)=1\\neq 0$; 3p: the inverse $\\begin{pmatrix} 1 & -2 & 1 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}$",
+   "trap": "Sign errors in the off-diagonal entries of the inverse, such as $+2$ instead of $-2$."
+  },
+  "II.2c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(n)=\\begin{pmatrix} 1 & 2^n & 3^n \\\\ 0 & 1 & 2^n \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $n$ este număr natural.",
+   "statement": "Demonstrați că, dacă $A(n)\\cdot A(n)=A(p)$, atunci $n=0$ și $p=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $A(n)\\cdot A(n)=\\begin{pmatrix} 1 & 2\\cdot 2^n & 2\\cdot 3^n+2^{2n} \\\\ 0 & 1 & 2\\cdot 2^n \\\\ 0 & 0 & 1 \\end{pmatrix}$. Comparing with $A(p)$: $2^{n+1}=2^p$ gives $n+1=p$, and $2\\cdot 3^n+2^{2n}=3^{n+1}$ gives $2^{2n}=3^n$, i.e. $4^n=3^n$, so $n=0$. Then $p=1$.",
+   "barem": "2p: $A(n)\\cdot A(n)$ computed correctly; 1p: $2^{n+1}=2^p \\Leftrightarrow n+1=p$; 2p: $2\\cdot 3^n+2^{2n}=3^{n+1} \\Leftrightarrow 2^{2n}=3^n$, so $n=0$ and $p=1$",
+   "trap": "Writing $2^{2n}=3^n$ and concluding wrongly, or forgetting to deduce $p=1$ from $n+1=p$."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{2x+1}{x}$ și șirul de numere reale $(x_n)_{n\\geq 1}$, $x_n=f(n)$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=\\ln 2",
+   "accepted": [
+    "y=ln(2)"
+   ],
+   "solution": "Compute $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\ln\\left(2+\\frac{1}{x}\\right)=\\ln 2$ by continuity of $\\ln$. The horizontal asymptote towards $+\\infty$ is $y=\\ln 2$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=\\ln 2$; 2p: asymptote $y=\\ln 2$",
+   "trap": "Writing the limit of $\\frac{2x+1}{x}$ as $\\frac{1}{x}$ or forgetting the logarithm around the limit."
+  },
+  "III.1b": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{2x+1}{x}$ și șirul de numere reale $(x_n)_{n\\geq 1}$, $x_n=f(n)$.",
+   "statement": "Demonstrați că șirul $(x_n)_{n\\geq 1}$ este descrescător.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $x_{n+1}-x_n=\\ln\\frac{2n+3}{n+1}-\\ln\\frac{2n+1}{n}=\\ln\\frac{n(2n+3)}{(n+1)(2n+1)}=\\ln\\frac{2n^2+3n}{2n^2+3n+1}$. Since $\\frac{2n^2+3n}{2n^2+3n+1}<1$, the logarithm is negative, so $x_{n+1}-x_n<0$ for all $n\\geq 1$ and the sequence is decreasing.",
+   "barem": "3p: $x_{n+1}-x_n=\\ln\\frac{2n^2+3n}{2n^2+3n+1}<\\ln 1$; 2p: $x_{n+1}-x_n<0$, so the sequence is decreasing",
+   "trap": "Simplifying $\\frac{2n+3}{n+1}\\cdot\\frac{n}{2n+1}$ incorrectly when combining the logarithms."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\ln\\frac{2x+1}{x}$ și șirul de numere reale $(x_n)_{n\\geq 1}$, $x_n=f(n)$.",
+   "statement": "Demonstrați că $\\ln 2<x_n\\leq \\ln 3$, pentru orice număr natural $n$, $n\\geq 1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By part b) the sequence is decreasing, so $x_n\\leq x_1=\\ln 3$ for all $n\\geq 1$. Also $x_n=\\ln\\left(2+\\frac{1}{n}\\right)>\\ln 2$ because $\\frac{1}{n}>0$ and $\\ln$ is increasing.",
+   "barem": "2p: $x_n\\leq x_1=\\ln 3$ (monotonicity); 3p: $x_n=\\ln\\left(2+\\frac{1}{n}\\right)>\\ln 2$",
+   "trap": "Using $x_1=\\ln 3$ incorrectly, or proving only one of the two inequalities."
+  },
+  "III.2a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} \\frac{x^2-8x+7}{x^2-4x+3}, & x<1 \\\\ \\sqrt{x^2+4x-4}+a, & x\\geq 1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Calculați $\\lim_{x\\to-\\infty}f(x)$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "For $x\\to-\\infty$ we use $f(x)=\\frac{x^2-8x+7}{x^2-4x+3}$. Dividing numerator and denominator by $x^2$ gives $\\frac{1-\\frac{8}{x}+\\frac{7}{x^2}}{1-\\frac{4}{x}+\\frac{3}{x^2}}\\to 1$.",
+   "barem": "2p: $\\lim_{x\\to-\\infty}\\frac{x^2-8x+7}{x^2-4x+3}$ written as a fraction in $x$; 3p: limit $=1$",
+   "trap": "Forgetting that the piece $x<1$ is the one used as $x\\to-\\infty$."
+  },
+  "III.2b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} \\frac{x^2-8x+7}{x^2-4x+3}, & x<1 \\\\ \\sqrt{x^2+4x-4}+a, & x\\geq 1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$, pentru care funcția $f$ este continuă în punctul $x=1$.",
+   "kind": "answer",
+   "answer": "a=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Continuity at $1$ requires $\\lim_{x\\to1,x<1}f(x)=\\lim_{x\\to1,x>1}f(x)=f(1)$. The left limit is $\\lim_{x\\to1}\\frac{x-7}{x-3}=3$, while the right limit and $f(1)$ both equal $\\sqrt{1}+a=1+a$. So $1+a=3$, i.e. $a=2$.",
+   "barem": "1p: continuity condition $\\lim_{x\\to1,x<1}f(x)=\\lim_{x\\to1,x>1}f(x)=f(1)$; 3p: $\\lim_{x\\to1,x<1}f(x)=3$ and $\\lim_{x\\to1,x>1}f(x)=f(1)=1+a$; 1p: $a=2$",
+   "trap": "Simplifying $\\frac{x^2-8x+7}{x^2-4x+3}$ to the wrong value, e.g. by not cancelling the factor $x-1$ in both numerator and denominator."
+  },
+  "III.2c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} \\frac{x^2-8x+7}{x^2-4x+3}, & x<1 \\\\ \\sqrt{x^2+4x-4}+a, & x\\geq 1 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=2$, calculați $\\lim_{\\substack{x\\to1\\\\x>1}}\\frac{\\ln(f(x)-2)}{x-1}$.",
+   "kind": "answer",
+   "answer": "3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "For $x>1$ and $a=2$: $f(x)-2=\\sqrt{x^2+4x-4}$, so $\\ln(f(x)-2)=\\frac{1}{2}\\ln(x^2+4x-4)$. Let $g(x)=x^2+4x-4$, with $g(1)=1$ and $g'(1)=6$. Then $\\lim_{x\\to1,x>1}\\frac{\\ln g(x)}{x-1}=\\frac{g'(1)}{g(1)}=6$ (the barem writes this as $\\ln e^3=3$ after rewriting with $\\lim(1+u)^{1/u}=e$). Hence the limit is $\\frac{1}{2}\\cdot 6=3$.",
+   "barem": "3p: $\\lim_{x\\to1,x>1}\\ln\\left(x^2+4x-4\\right)^{\\frac{1}{2(x-1)}}$ rewritten as $\\ln\\left(1+(x-1)(x+5)\\right)^{\\frac{1}{2(x-1)}}$ and the limit computed to $\\ln e^{3}$; 2p: result $=\\ln e^3=3$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ from $\\ln\\sqrt{\\cdot}$, which gives $6$ instead of $3$."
+  }
+ }
+}

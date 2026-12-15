@@ -1,0 +1,226 @@
+{
+ "paper": "2019 August",
+ "no_barem": false,
+ "notes": "Subject is Varianta 7 (session S2, 2019). II.2 polynomial and III.1 function transcribed as printed; no unclear pages.",
+ "items": {
+  "I.1": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Arătați că suma elementelor mulțimii $A=\\{n\\in\\mathbb{N}\\mid n-1\\le4\\}$ este egală cu $15$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$n-1\\le4$ gives $n\\le5$, and $n\\in\\mathbb{N}$, so $A=\\{0,1,2,3,4,5\\}$. Its sum is $0+1+2+3+4+5=15$.",
+   "barem": "3p: $n\\le5\\Rightarrow A=\\{0,1,2,3,4,5\\}$; 2p: sum $=15$",
+   "trap": "Starting the set at 1 instead of 0 (since $0\\in\\mathbb{N}$) and getting 15 by accident, or missing the value $n=5$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-2x+m$, unde $m$ este număr real. Determinați numărul real $m$, știind că vârful parabolei asociate funcției $f$ are ordonata egală cu $2$.",
+   "kind": "answer",
+   "answer": "m=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "The discriminant is $\\Delta=4-4m$. The vertex ordinate is $-\\frac{\\Delta}{4}=\\frac{4m-4}{4}=m-1$. Setting $m-1=2$ gives $m=3$.",
+   "barem": "2p: $\\Delta=4-4m$; 3p: $\\frac{4m-4}{4}=2$, so $m=3$",
+   "trap": "Using $y_V=\\frac{-\\Delta}{4a}$ with the wrong sign, which gives $m=-1$."
+  },
+  "I.3": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x+3}=\\sqrt{9-x}$.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Squaring gives $x+3=9-x$, so $2x=6$ and $x=3$. Check: $\\sqrt{6}=\\sqrt{6}$, so $x=3$ is valid.",
+   "barem": "3p: $x+3=9-x\\Rightarrow 2x=6$; 2p: $x=3$, which satisfies the equation",
+   "trap": "Not checking the domain conditions $x\\ge-3$ and $x\\le9$ (here $x=3$ satisfies them anyway)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul submulțimilor cu cel puțin $8$ elemente ale unei mulțimi cu exact $10$ elemente.",
+   "kind": "answer",
+   "answer": "56",
+   "accepted": [
+    "56"
+   ],
+   "solution": "Subsets with at least 8 elements have 8, 9 or 10 elements: $C_{10}^8+C_{10}^9+C_{10}^{10}=45+10+1=56$.",
+   "barem": "3p: $C_{10}^8+C_{10}^9+C_{10}^{10}$; 2p: $=45+10+1=56$",
+   "trap": "Using $C_{10}^7$ or leaving out the 10 element subset."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(5,1)$, $B(-1,3)$ și $C(8,10)$. Determinați lungimea segmentului $CD$, unde punctul $D$ este mijlocul segmentului $AB$.",
+   "kind": "answer",
+   "answer": "10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "The midpoint is $D=\\left(\\frac{5-1}{2},\\frac{1+3}{2}\\right)=(2,2)$. Then $CD=\\sqrt{(8-2)^2+(10-2)^2}=\\sqrt{100}=10$.",
+   "barem": "2p: $D(2,2)$; 3p: $CD=10$",
+   "trap": "Averaging the coordinates wrongly, for example $D=(2,2)$ mistaken as $(1,2)$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $1+\\cos\\pi+\\cos2\\pi+\\cos3\\pi+\\ldots+\\cos2019\\pi=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\cos2k\\pi=1$ and $\\cos(2k+1)\\pi=-1$ for every integer $k$. The sum is $\\sum_{k=0}^{2019}\\cos k\\pi=\\sum_{k=0}^{2019}(-1)^k$, which has 2020 terms. They group into $1010$ consecutive pairs $1+(-1)$, each equal to $0$, so the sum is $0$.",
+   "barem": "2p: $\\cos2k\\pi=1$ and $\\cos(2k+1)\\pi=-1$; 3p: the sum $1+(-1)+1+\\ldots+(-1)+1+(-1)=0$",
+   "trap": "Miscounting the terms: the sum runs from $\\cos0=1$ to $\\cos2019\\pi$, which is 2020 terms, so the pairs cancel exactly."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} a+1 & 0 & 0 \\\\ 1 & a & 1 \\\\ 0 & 0 & a+1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det(A(1))=4$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 2 \\end{pmatrix}$. Expanding along the first row, $\\det A(1)=2\\cdot\\det\\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}=2\\cdot2=4$.",
+   "barem": "2p: $\\det A(1)=\\begin{vmatrix} 2 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 2 \\end{vmatrix}$; 3p: $=4$",
+   "trap": "Mis-copying the entry $1$ in the middle row of $A(1)$ as $0$, which changes the determinant."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} a+1 & 0 & 0 \\\\ 1 & a & 1 \\\\ 0 & 0 & a+1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că $A(a)A(b)=abI_3+(a+b+1)A(0)$, pentru orice numere reale $a$ și $b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiplying out, the diagonal entries of $A(a)A(b)$ are $ab+a+b+1$, the $(2,1)$ entry is $a+b+1$, and the $(2,3)$ entry is $a+b+1$. Splitting this as $\\begin{pmatrix} ab & 0 & 0 \\\\ 0 & ab & 0 \\\\ 0 & 0 & ab \\end{pmatrix}+\\begin{pmatrix} a+b+1 & 0 & 0 \\\\ a+b+1 & 0 & a+b+1 \\\\ 0 & 0 & a+b+1 \\end{pmatrix}$ gives $abI_3+(a+b+1)A(0)$, since $A(0)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$.",
+   "barem": "3p: product $A(a)A(b)$ written as a sum of two matrices with entries $ab$, $a+b+1$ and $ab+a+b+1$; 2p: $=abI_3+(a+b+1)A(0)$",
+   "trap": "Writing the diagonal entries as $ab$ alone and forgetting the $a+b+1$ term, which is the coefficient of $A(0)$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} a+1 & 0 & 0 \\\\ 1 & a & 1 \\\\ 0 & 0 & a+1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul natural $n$ pentru care $A(0)A(1)A(2)\\ldots A(2019)=n!\\,A(0)$.",
+   "kind": "answer",
+   "answer": "n=2020",
+   "accepted": [
+    "2020"
+   ],
+   "solution": "By II.1b with $a=0$ and $b=a$: $A(0)A(a)=(a+1)A(0)$. Hence $A(0)A(1)\\cdots A(2019)=(2\\cdot3\\cdots2020)A(0)=2020!\\,A(0)$, so $n=2020$.",
+   "barem": "2p: $A(0)A(a)=(a+1)A(0)$; 3p: product $=2\\cdot3\\cdot\\ldots\\cdot2020\\,A(0)$, so $n=2020$",
+   "trap": "Getting $n=2019$ by forgetting that the product of $(a+1)$ over $a=0,\\ldots,2019$ starts at $1$ and ends at $2020$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-mX^2+2X+3-m$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$, știind că $f(1)=0$.",
+   "kind": "answer",
+   "answer": "m=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "$f(1)=1-m+2+3-m=6-2m$. Setting $6-2m=0$ gives $m=3$.",
+   "barem": "3p: $f(1)=6-2m$; 2p: $6-2m=0$, $m=3$",
+   "trap": "Arithmetic slip in $f(1)$, such as dropping the constant $3-m$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-mX^2+2X+3-m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=3$, determinați rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "x_1=0,\\ x_2=1,\\ x_3=2",
+   "accepted": [
+    "0,1,2"
+   ],
+   "solution": "With $m=3$, $f=X^3-3X^2+2X=X(X^2-3X+2)=X(X-1)(X-2)$. The roots are $0$, $1$ and $2$.",
+   "barem": "2p: $f=X(X^2-3X+2)$; 3p: roots $x_1=0$, $x_2=1$, $x_3=2$",
+   "trap": "Forgetting the root $X=0$ from the factor $X$ and listing only $1$ and $2$."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-mX^2+2X+3-m$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$ pentru care $x_1^3+x_2^3+x_3^3=(x_1+x_2+x_3)^3-12$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Vieta: $x_1+x_2+x_3=m$, $x_1x_2+x_1x_3+x_2x_3=2$, $x_1x_2x_3=m-3$. Then $x_1^3+x_2^3+x_3^3=m^3-3m\\cdot2+3(m-3)=m^3-3m-9$. The equation becomes $m^3-3m-9=m^3-12$, so $m=1$.",
+   "barem": "3p: $x_1^3+x_2^3+x_3^3=m^3-3m-9$; 2p: $m^3-3m-9=m^3-12$, so $m=1$",
+   "trap": "Using the wrong sign for $x_1x_2x_3=m-3$ in Vieta's formulas."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=1-\\frac{2}{x+1}-\\ln\\frac{x}{x+1}$.",
+   "statement": "Arătați că $f'(x)=\\frac{x-1}{x(x+1)^2}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{2}{(x+1)^2}-\\left(\\frac{1}{x}-\\frac{1}{x+1}\\right)=\\frac{2}{(x+1)^2}-\\frac{1}{x(x+1)}=\\frac{2x-(x+1)}{x(x+1)^2}=\\frac{x-1}{x(x+1)^2}$.",
+   "barem": "2p: $f'(x)=\\frac{2}{(x+1)^2}-\\frac{1}{x(x+1)}$; 3p: common denominator, $f'(x)=\\frac{x-1}{x(x+1)^2}$",
+   "trap": "Sign error in the derivative of $\\ln\\frac{x}{x+1}$, which should be $\\frac{1}{x(x+1)}$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=1-\\frac{2}{x+1}-\\ln\\frac{x}{x+1}$.",
+   "statement": "Determinați ecuația asimptotei orizontale spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=1",
+   "accepted": [
+    "y=1"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}\\frac{2}{x+1}=0$ and $\\lim_{x\\to+\\infty}\\ln\\frac{x}{x+1}=\\ln1=0$. So $\\lim_{x\\to+\\infty}f(x)=1$, and the horizontal asymptote towards $+\\infty$ is $y=1$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=1-0-0=1$; 2p: asymptote $y=1$",
+   "trap": "Writing $\\ln\\frac{x}{x+1}\\to\\infty$ or forgetting the $\\ln$ term entirely."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=1-\\frac{2}{x+1}-\\ln\\frac{x}{x+1}$, funcțiile $g:(0,+\\infty)\\to\\mathbb{R}$, $g(x)=\\frac{x-1}{x+1}$ și $h:(0,+\\infty)\\to\\mathbb{R}$, $h(x)=\\ln\\frac{x}{x+1}$.",
+   "statement": "Demonstrați că graficele funcțiilor $g$ și $h$ nu au niciun punct comun.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f=g-h$, so common points of the graphs of $g$ and $h$ are zeros of $f$. From $f'(x)=\\frac{x-1}{x(x+1)^2}$, $f$ decreases on $(0,1]$ and increases on $[1,+\\infty)$, so $f(x)\\ge f(1)=\\ln2>0$ for all $x>0$. Hence $g(x)\\ne h(x)$ for every $x>0$.",
+   "barem": "3p: $f$ decreasing on $(0,1]$, increasing on $[1,+\\infty)$, so $f(x)\\ge f(1)$; 2p: $f(1)=\\ln2>0$, so $g(x)=h(x)$ has no solution in $(0,+\\infty)$",
+   "trap": "Checking only the sign of $f$ at a few points instead of using the minimum value $f(1)=\\ln2$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+4}$.",
+   "statement": "Arătați că $\\int_0^1 f^2(x)\\,dx=\\frac{13}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f^2(x)=x^2+4$, so $\\int_0^1f^2(x)\\,dx=\\left.\\left(\\frac{x^3}{3}+4x\\right)\\right|_0^1=\\frac{1}{3}+4=\\frac{13}{3}$.",
+   "barem": "3p: $\\int_0^1(x^2+4)\\,dx=\\left.\\left(\\frac{x^3}{3}+4x\\right)\\right|_0^1$; 2p: $=\\frac{1}{3}+4=\\frac{13}{3}$",
+   "trap": "Writing $\\sqrt{x^2+4}$ squared as $x+4$ instead of $x^2+4$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+4}$, și funcția $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=xf(x)$.",
+   "statement": "Arătați că suprafața plană delimitată de graficul funcției $g$, axa $Ox$ și dreptele de ecuații $x=-1$ și $x=1$, are aria egală cu $\\frac{10\\sqrt{5}-16}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The area is $\\int_{-1}^1|g(x)|\\,dx=-\\int_{-1}^0x\\sqrt{x^2+4}\\,dx+\\int_0^1x\\sqrt{x^2+4}\\,dx$, since $g\\le0$ on $[-1,0]$ and $g\\ge0$ on $[0,1]$. Each part equals $\\frac{1}{3}\\left(5\\sqrt{5}-8\\right)$, so the total is $\\frac{2}{3}(5\\sqrt{5}-8)=\\frac{10\\sqrt{5}-16}{3}$.",
+   "barem": "2p: $\\mathcal{A}=\\int_{-1}^1|g(x)|\\,dx=-\\int_{-1}^0x\\sqrt{x^2+4}\\,dx+\\int_0^1x\\sqrt{x^2+4}\\,dx$; 3p: $=-\\frac{1}{3}(8-5\\sqrt{5})+\\frac{1}{3}(5\\sqrt{5}-8)=\\frac{10\\sqrt{5}-16}{3}$",
+   "trap": "Integrating $g$ without the absolute value on $[-1,0]$, which gives a wrong, possibly negative, area."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+4}$.",
+   "statement": "Calculați $\\lim_{x\\to0}\\frac{1}{x^4}\\int_0^x t^3f(t)\\,dt$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}",
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
+   "solution": "The limit has form $\\frac{0}{0}$. By l'Hôpital's rule, with the derivative of the integral $x^3f(x)$, we get $\\lim_{x\\to0}\\frac{x^3f(x)}{4x^3}=\\lim_{x\\to0}\\frac{f(x)}{4}=\\frac{f(0)}{4}=\\frac{2}{4}=\\frac{1}{2}$.",
+   "barem": "3p: $\\lim_{x\\to0}\\frac{1}{x^4}\\int_0^x t^3f(t)\\,dt=\\lim_{x\\to0}\\frac{x^3f(x)}{4x^3}$; 2p: $=\\lim_{x\\to0}\\frac{\\sqrt{x^2+4}}{4}=\\frac{1}{2}$",
+   "trap": "Forgetting to differentiate the integral with respect to its upper limit, or using $f(0)=0$ instead of $f(0)=2$."
+  }
+ }
+}

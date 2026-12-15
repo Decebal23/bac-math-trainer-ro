@@ -1,0 +1,227 @@
+{
+ "paper": "2013 June",
+ "no_barem": false,
+ "notes": "Varianta 2, M_mate-info, 2013 Proba E. c) (S1). Barem read from pages 1-2. Item I.4 (percent problem) has no dedicated category; assigned Functions. Item II.1 and II.2 stems are shared across sub-items.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că numărul $a=3(3-2i)+2(5+3i)$ este real.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$3(3-2i)=9-6i$ and $2(5+3i)=10+6i$. Adding gives $a=19\\in\\mathbb{R}$.",
+   "barem": "2p: $3(3-2i)=9-6i$; 2p: $2(5+3i)=10+6i$; 1p: $a=19\\in\\mathbb{R}$",
+   "trap": "Sign error in the imaginary parts, so the $i$ terms do not cancel."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=4x-1$. Calculați $f(1)+f(2)+\\ldots+f(10)$.",
+   "kind": "answer",
+   "answer": "210",
+   "accepted": [
+    "210"
+   ],
+   "solution": "$f(1)+\\ldots+f(10)=4(1+2+\\ldots+10)-10=4\\cdot 55-10=210$.",
+   "barem": "3p: $4(1+2+\\ldots+10)-10$; 2p: $210$",
+   "trap": "Forgetting to subtract $10$ (one $-1$ per term) after summing $4x$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x)=\\log_2(1+x)$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Equal bases give $2x=1+x$, so $x=1$. Check: $2x=2>0$ and $1+x=2>0$, so $x=1$ is valid.",
+   "barem": "3p: $2x=1+x$; 2p: $x=1$ (verified)",
+   "trap": "Forgetting to check that both arguments of the logarithms are positive."
+  },
+  "I.4": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "După o scumpire cu $10\\%$ prețul unui produs este $2200$ de lei. Calculați prețul produsului înainte de scumpire.",
+   "kind": "answer",
+   "answer": "2000",
+   "accepted": [
+    "2000"
+   ],
+   "solution": "Let $x$ be the initial price. Then $x+10\\%\\cdot x=1.1x=2200$, so $x=2000$ lei.",
+   "barem": "2p: $x+10\\%\\cdot x=2200$; 3p: $x=2000$ lei",
+   "trap": "Taking $10\\%$ of $2200$ and subtracting it, which gives $1980$ instead of $2000$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Determinați numărul real $a$ pentru care vectorii $\\vec{u}=\\vec{i}+4\\vec{j}$ și $\\vec{v}=2\\vec{i}+(a+1)\\vec{j}$ sunt coliniari.",
+   "kind": "answer",
+   "answer": "a=7",
+   "accepted": [
+    "7"
+   ],
+   "solution": "Collinearity gives $\\frac{1}{2}=\\frac{4}{a+1}$, so $a+1=8$ and $a=7$.",
+   "barem": "3p: $\\frac{2}{1}=\\frac{a+1}{4}$ (proportion of coordinates); 2p: $a=7$",
+   "trap": "Inverting the proportion (writing $\\frac{1}{2}=\\frac{a+1}{4}$ with the wrong order of coordinates)."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, știind că $\\frac{3\\sin x+\\cos x}{\\sin x}=4$.",
+   "kind": "answer",
+   "answer": "x=\\frac{\\pi}{4}",
+   "accepted": [
+    "pi/4"
+   ],
+   "solution": "$3\\sin x+\\cos x=4\\sin x$ gives $\\sin x=\\cos x$. On $\\left(0,\\frac{\\pi}{2}\\right)$ this means $x=\\frac{\\pi}{4}$.",
+   "barem": "3p: $\\sin x=\\cos x$; 2p: $x=\\frac{\\pi}{4}$",
+   "trap": "Forgetting that $\\sin x\\neq 0$ on the interval, so dividing by $\\sin x$ is allowed."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(a,b)=\\begin{vmatrix} 1 & 1 & 1 \\\\ a & a^2 & 1 \\\\ b & b^2 & 1 \\end{vmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Arătați că $D(2,3)=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$D(2,3)=\\begin{vmatrix} 1&1&1\\\\2&4&1\\\\3&9&1\\end{vmatrix}$. Expanding gives $2$.",
+   "barem": "2p: determinant $D(2,3)$ written with the entries; 3p: $D(2,3)=2$",
+   "trap": "Sign error in the cofactor expansion of the $3\\times 3$ determinant."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(a,b)=\\begin{vmatrix} 1 & 1 & 1 \\\\ a & a^2 & 1 \\\\ b & b^2 & 1 \\end{vmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Verificați dacă $D(a,b)=(a-1)(b-1)(b-a)$, pentru orice numere reale $a$ și $b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Subtract the first column from the others: $D(a,b)=\\begin{vmatrix}0&0&1\\\\a-1&a^2-1&1\\\\b-1&b^2-1&1\\end{vmatrix}$. Factor $(a-1)(b-1)$ from the first two columns, giving $(a-1)(b-1)\\begin{vmatrix}1&a+1\\\\1&b+1\\end{vmatrix}=(a-1)(b-1)(b-a)$.",
+   "barem": "2p: column operations giving the $0,0,1$ row; 2p: factorization $(a-1)(b-1)\\begin{vmatrix}1&a+1\\\\1&b+1\\end{vmatrix}$; 1p: $=(a-1)(b-1)(b-a)$",
+   "trap": "Forgetting the factor $(b-a)$ from the $2\\times 2$ determinant $\\begin{vmatrix}1&a+1\\\\1&b+1\\end{vmatrix}$."
+  },
+  "II.1c": {
+   "category": "Vectors and analytic geometry",
+   "stem": "Se consideră determinantul $D(a,b)=\\begin{vmatrix} 1 & 1 & 1 \\\\ a & a^2 & 1 \\\\ b & b^2 & 1 \\end{vmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $P_n(n,n^2)$, unde $n$ este un număr natural nenul. Determinați numărul natural $n$, $n\\geq 3$, pentru care aria triunghiului $P_1P_2P_n$ este egală cu $1$.",
+   "kind": "answer",
+   "answer": "n=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Area $=\\frac{1}{2}|\\Delta|$ with $\\Delta=\\begin{vmatrix}1&1&1\\\\2&4&1\\\\n&n^2&1\\end{vmatrix}=(n-1)(n-2)$. Setting the area to $1$ gives $(n-1)(n-2)=2$, so $n=3$ (since $n\\geq 3$).",
+   "barem": "2p: $\\Delta=(n-1)(n-2)$; 3p: $\\frac{1}{2}|\\Delta|=1 \\Leftrightarrow (n-1)(n-2)=2 \\Leftrightarrow n=3$",
+   "trap": "Using the area formula without the factor $\\frac{1}{2}$, which gives $(n-1)(n-2)=1$ instead of $2$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră $x_1,x_2,x_3$ rădăcinile complexe ale polinomului $f=X^3-4X^2+3X-m$, unde $m$ este număr real.",
+   "statement": "Pentru $m=4$, arătați că $f(4)=8$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $m=4$, $f=X^3-4X^2+3X-4$. Then $f(4)=64-64+12-4=8$.",
+   "barem": "2p: $f=X^3-4X^2+3X-4$; 3p: $f(4)=4^3-4\\cdot 4^2+3\\cdot 4-4=8$",
+   "trap": "Sign error when substituting $X=4$ into $3X-4$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră $x_1,x_2,x_3$ rădăcinile complexe ale polinomului $f=X^3-4X^2+3X-m$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$ pentru care rădăcinile polinomului $f$ verifică relația $x_1+x_2=x_3$.",
+   "kind": "answer",
+   "answer": "m=-2",
+   "accepted": [
+    "-2"
+   ],
+   "solution": "By Vieta, $x_1+x_2+x_3=4$. With $x_1+x_2=x_3$ this gives $x_3=2$. Since $f(2)=0$, we get $8-16+6-m=0$, so $m=-2$.",
+   "barem": "1p: $x_1+x_2+x_3=4$; 2p: $x_3=2$; 2p: $f(2)=0 \\Leftrightarrow m=-2$",
+   "trap": "Using Vieta with the wrong sign for the constant term ($x_1x_2x_3=m$)."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră $x_1,x_2,x_3$ rădăcinile complexe ale polinomului $f=X^3-4X^2+3X-m$, unde $m$ este număr real.",
+   "statement": "Dacă $x_1^3+x_2^3+x_3^3=7(x_1+x_2+x_3)$, arătați că $f$ se divide cu $X-3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Vieta gives $x_1+x_2+x_3=4$, $x_1x_2+x_2x_3+x_3x_1=3$, $x_1x_2x_3=m$. Then $x_1^3+x_2^3+x_3^3=4^3-3\\cdot 4\\cdot 3+3m=28+3m$. The condition $28+3m=28$ gives $m=0$. Then $f(3)=0$, so $f$ is divisible by $X-3$.",
+   "barem": "2p: $x_1^3+x_2^3+x_3^3=3m+28$; 1p: $m=0$; 2p: $f(3)=0$, so $f$ is divisible by $X-3$",
+   "trap": "Using the wrong identity for the sum of cubes (missing the $-3e_1e_2$ term)."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\cos x+\\frac{x^2}{2}$.",
+   "statement": "Calculați $f'(x)$, $x\\in\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "f'(x)=x-\\sin x",
+   "accepted": [
+    "x-sin(x)",
+    "-sin(x)+x",
+    "f'(x)=x-sin(x)"
+   ],
+   "solution": "$f'(x)=-\\sin x+2\\cdot\\frac{x}{2}=x-\\sin x$.",
+   "barem": "2p: $(\\cos x)'+\\left(\\frac{x^2}{2}\\right)'$; 3p: $f'(x)=x-\\sin x$",
+   "trap": "Forgetting the derivative of $\\cos x$ is $-\\sin x$ (not $\\sin x$)."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\cos x+\\frac{x^2}{2}$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x_0=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=1",
+   "accepted": [
+    "y=1"
+   ],
+   "solution": "$f(0)=1$ and $f'(0)=0$. The tangent equation $y-f(0)=f'(0)(x-0)$ gives $y=1$.",
+   "barem": "2p: $y-f(0)=f'(0)(x-0)$; 2p: $f(0)=1$, $f'(0)=0$; 1p: $y=1$",
+   "trap": "Using $f'(0)=1$ (sign of $\\sin$ mixed up) instead of $0$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\cos x+\\frac{x^2}{2}$.",
+   "statement": "Demonstrați că $f(x)\\geq 1$, pentru orice $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f''(x)=-\\cos x+1\\geq 0$, so $f'$ is increasing on $\\mathbb{R}$. Since $f'(0)=0$, $f'(x)\\leq 0$ for $x\\leq 0$ and $f'(x)\\geq 0$ for $x\\geq 0$. So $f$ has its minimum at $x=0$, with $f(0)=1$, hence $f(x)\\geq 1$.",
+   "barem": "2p: $f''(x)=-\\cos x+1\\geq 0$; 2p: sign of $f'$ with $f'(0)=0$; 1p: $f(x)\\geq f(0)=1$",
+   "trap": "Stopping after showing $f'$ is increasing without concluding the minimum at $x=0$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1 x^ne^x\\,dx$.",
+   "statement": "Calculați $I_1$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Integrate by parts: $I_1=\\left.xe^x\\right|_0^1-\\int_0^1 e^x\\,dx=e-\\left.e^x\\right|_0^1=e-(e-1)=1$.",
+   "barem": "3p: $I_1=\\left.xe^x\\right|_0^1-\\int_0^1 e^x\\,dx$; 2p: $I_1=e-(e-1)=1$",
+   "trap": "Dropping the minus sign in the integration by parts formula."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1 x^ne^x\\,dx$.",
+   "statement": "Arătați că $I_{n+1}+(n+1)I_n=e$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=x^{n+1}$, $dv=e^x dx$: $I_{n+1}=\\left.x^{n+1}e^x\\right|_0^1-(n+1)\\int_0^1 x^ne^x\\,dx=e-(n+1)I_n$. Hence $I_{n+1}+(n+1)I_n=e$.",
+   "barem": "3p: integration by parts with $\\left.x^{n+1}e^x\\right|_0^1-(n+1)I_n$; 2p: $I_{n+1}=e-(n+1)I_n$",
+   "trap": "Evaluating the boundary term $\\left.x^{n+1}e^x\\right|_0^1$ as $0$ instead of $e$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1 x^ne^x\\,dx$.",
+   "statement": "Arătați că $1\\leq(n+1)I_n\\leq e$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,1]$, $1\\leq e^x\\leq e$ and $x^n\\geq 0$, so $x^n\\leq x^ne^x\\leq ex^n$. Integrating over $[0,1]$: $\\frac{1}{n+1}\\leq I_n\\leq\\frac{e}{n+1}$, i.e. $1\\leq(n+1)I_n\\leq e$.",
+   "barem": "2p: $1\\leq e^x\\leq e$ and $x^n\\leq x^ne^x\\leq ex^n$ on $[0,1]$; 3p: integration gives $1\\leq(n+1)I_n\\leq e$",
+   "trap": "Integrating $x^n$ incorrectly as $x^n$ instead of $\\frac{1}{n+1}$."
+  }
+ }
+}

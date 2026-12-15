@@ -1,0 +1,234 @@
+{
+ "paper": "2012 August",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Arătați că $\\log_2\\left(\\sqrt{7}+\\sqrt{3}\\right)+\\log_2\\left(\\sqrt{7}-\\sqrt{3}\\right)=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Use $\\log_2 a+\\log_2 b=\\log_2(ab)$ to get $\\log_2\\left[(\\sqrt{7}+\\sqrt{3})(\\sqrt{7}-\\sqrt{3})\\right]$. The product is $7-3=4$. Then $\\log_2 4=2$.",
+   "barem": "3p: $\\log_2(\\sqrt{7}+\\sqrt{3})(\\sqrt{7}-\\sqrt{3})$ after the log sum; 2p: finalizare, the product is 4 and $\\log_2 4=2$",
+   "trap": "Dropping the product step or miscomputing $(\\sqrt{7})^2-(\\sqrt{3})^2$ as something other than 4"
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Calculați distanța dintre punctele de intersecție a graficului funcției $f : \\mathbb{R} \\rightarrow \\mathbb{R}$, $f(x)=x^2+5x+4$ cu axa $Ox$.",
+   "kind": "answer",
+   "answer": "3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Intersection with $Ox$ means $f(x)=0$, so $x^2+5x+4=0$ gives $x=-1$ or $x=-4$. The points are $(-1,0)$ and $(-4,0)$. Their distance is $|-1-(-4)|=3$.",
+   "barem": "3p: $f(x)=0 \\Leftrightarrow x=-1$ sau $x=-4$; 2p: distanța este egală cu 3",
+   "trap": "Treating the roots as $1$ and $4$ (sign error) or adding $|x_1|+|x_2|$ instead of subtracting"
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^x+3^{x+1}=4$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Write $3^{x+1}=3\\cdot 3^x$, so the equation becomes $4\\cdot 3^x=4$. Let $t=3^x>0$: $t+3t=4$ gives $t=1$, so $3^x=1$ and $x=0$.",
+   "barem": "3p: notăm $3^x=t$ și obținem $t+3t=4$; 2p: $t=1 \\Leftrightarrow x=0$",
+   "trap": "Writing $3^{x+1}$ as $3^x+1$ instead of $3\\cdot 3^x$"
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați rangul termenului care conține $x^{14}$ în dezvoltarea binomului $\\left(x+\\frac{1}{\\sqrt{x}}\\right)^{20}$, $x>0$.",
+   "kind": "answer",
+   "answer": "5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "The general term is $T_{k+1}=C_{20}^k x^{20-k}\\left(\\frac{1}{\\sqrt{x}}\\right)^k=C_{20}^k x^{20-k-\\frac{k}{2}}$. Setting $20-k-\\frac{k}{2}=14$ gives $k=4$. The term is $T_5$, so its rank is $5$.",
+   "barem": "2p: $T_{k+1}=C_{20}^k x^{20-k-\\frac{k}{2}}$; 2p: $20-k-\\frac{k}{2}=14 \\Leftrightarrow k=4$; 1p: rangul termenului este 5",
+   "trap": "Answering $k=4$ instead of the rank $k+1=5$"
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Determinați ecuația dreptei care trece prin punctul $A(3,3)$ și este paralelă cu dreapta $d$ de ecuație $3x+2y-1=0$.",
+   "kind": "answer",
+   "answer": "y=-\\frac{3}{2}x+\\frac{15}{2}",
+   "accepted": [
+    "y=-(3/2)x+15/2",
+    "y=-3x/2+15/2",
+    "y=-3/2x+15/2",
+    "3x+2y-15=0"
+   ],
+   "solution": "The line $d$ has slope $m_d=-\\frac{3}{2}$, so the parallel line has the same slope. Through $A(3,3)$: $y-3=-\\frac{3}{2}(x-3)$, which gives $y=-\\frac{3}{2}x+\\frac{15}{2}$.",
+   "barem": "2p: $m_d=-\\frac{3}{2}$; 3p: $y-y_A=-\\frac{3}{2}(x-x_A)$ adică $y=-\\frac{3}{2}x+\\frac{15}{2}$",
+   "trap": "Using slope $+\\frac{3}{2}$ (sign error when reading the line $3x+2y-1=0$)"
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați măsura unghiului $C$ al triunghiului $ABC$, știind că $BC=2$, $AB=\\sqrt{2}$ și măsura unghiului $BAC$ este egală cu $45^{\\circ}$.",
+   "kind": "answer",
+   "answer": "30^{\\circ}",
+   "accepted": [
+    "30",
+    "pi/6"
+   ],
+   "solution": "By the law of sines, $\\frac{BC}{\\sin A}=\\frac{AB}{\\sin C}$, so $\\frac{2}{\\frac{\\sqrt{2}}{2}}=\\frac{\\sqrt{2}}{\\sin C}$, giving $\\sin C=\\frac{1}{2}$. Since $AB<BC$ we have $m(\\widehat{C})<m(\\widehat{A})=45^{\\circ}$, so $m(\\widehat{C})=30^{\\circ}$.",
+   "barem": "3p: $\\frac{BC}{\\sin A}=\\frac{AB}{\\sin C} \\Rightarrow \\sin C=\\frac{1}{2}$; 2p: $m(\\widehat{C})=30^{\\circ}$, deoarece $m(\\widehat{A})>m(\\widehat{C})$",
+   "trap": "Giving $150^{\\circ}$ as the second solution of $\\sin C=\\frac{1}{2}$ without rejecting it (angle A is already $45^{\\circ}$)"
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases}-x+ay+(2a+4)z=1\\\\(a+2)x+ay+(a+1)z=1\\\\(a+1)x+(2a-1)y+3z=2\\end{cases}$, unde $a\\in\\mathbb{R}$.",
+   "statement": "Arătați că determinantul matricei sistemului este egal cu $3a^3+9a^2-3a-9$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Each row of the coefficient matrix sums to $3a+3$, so adding columns 2 and 3 to column 1 makes every entry of column 1 equal to $3a+3$. Factor $3a+3$ out, then subtract row 1 from rows 2 and 3: the matrix becomes $\\begin{pmatrix}1&a&2a+4\\\\0&0&-a-3\\\\0&a-1&-2a-1\\end{pmatrix}$. Expanding along column 1 gives $\\det A=(3a+3)(a+3)(a-1)=3a^3+9a^2-3a-9$.",
+   "barem": "2p: development of $\\det A$; 2p: factoring $(3a+3)$ from the first column; 1p: finalizare $\\det A=3a^3+9a^2-3a-9$",
+   "trap": "Sign errors when expanding the $3\\times3$ determinant, especially with the $2a+4$ entry"
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases}-x+ay+(2a+4)z=1\\\\(a+2)x+ay+(a+1)z=1\\\\(a+1)x+(2a-1)y+3z=2\\end{cases}$, unde $a\\in\\mathbb{R}$.",
+   "statement": "Determinați valorile reale ale lui $a$ pentru care sistemul este compatibil determinat.",
+   "kind": "answer",
+   "answer": "a\\in\\mathbb{R}\\setminus\\{-1,1,-3\\}",
+   "accepted": [
+    "R\\{-1,1,-3}",
+    "R-{-1,1,-3}"
+   ],
+   "solution": "A system with $3$ equations and $3$ unknowns is compatible determined iff $\\det A\\neq 0$. From part a), $\\det A=3(a+3)(a-1)(a+1)$, which vanishes exactly for $a\\in\\{-1,1,-3\\}$. So the system is compatible determined for $a\\in\\mathbb{R}\\setminus\\{-1,1,-3\\}$.",
+   "barem": "2p: sistemul compatibil determinat $\\Leftrightarrow \\det A\\neq 0$; 2p: $\\det A=0 \\Leftrightarrow a\\in\\{-1,1,-3\\}$; 1p: $a\\in\\mathbb{R}\\setminus\\{-1,1,-3\\}$",
+   "trap": "Forgetting one of the three roots $-3$, $-1$, $1$ of the determinant"
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră sistemul de ecuații $\\begin{cases}-x+ay+(2a+4)z=1\\\\(a+2)x+ay+(a+1)z=1\\\\(a+1)x+(2a-1)y+3z=2\\end{cases}$, unde $a\\in\\mathbb{R}$.",
+   "statement": "Pentru $a=-2$, rezolvați sistemul.",
+   "kind": "answer",
+   "answer": "x=-\\frac{1}{9},\\ y=-\\frac{4}{9},\\ z=-\\frac{1}{9}",
+   "accepted": [
+    "x=-1/9,y=-4/9,z=-1/9",
+    "-1/9,-4/9,-1/9",
+    "(-1/9,-4/9,-1/9)"
+   ],
+   "solution": "For $a=-2$ the system becomes $-x-2y=1$, $-2y-z=1$, $-x-5y+3z=2$. From the first equation $x=-1-2y$; from the second $z=-1-2y$. Substituting into the third: $-2-9y=2$, so $y=-\\frac{4}{9}$. Then $x=z=-\\frac{1}{9}$.",
+   "barem": "1p: sistemul pentru $a=-2$; 4p: soluția $x=-\\frac{1}{9},\\ y=-\\frac{4}{9},\\ z=-\\frac{1}{9}$",
+   "trap": "Arithmetic errors when substituting $x$ and $z$ into the third equation"
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^8+\\hat{4}X^4+\\hat{3}$, $f\\in\\mathbb{Z}_5[X]$.",
+   "statement": "Arătați că $a^5=a$, pentru orice $a\\in\\mathbb{Z}_5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Check all five classes: $\\hat{0}^5=\\hat{0}$, $\\hat{1}^5=\\hat{1}$, $\\hat{2}^5=\\hat{2}$ (since $\\hat{2}^4=\\hat{1}$ and so $\\hat{2}^5=\\hat{2}$), $\\hat{3}^5=\\hat{3}$, $\\hat{4}^5=\\hat{4}$. Hence $a^5=a$ for every $a\\in\\mathbb{Z}_5$.",
+   "barem": "5p: $\\hat{0}^5=\\hat{0}$, $\\hat{1}^5=\\hat{1}$, $\\hat{2}^5=\\hat{2}$, $\\hat{3}^5=\\hat{3}$, $\\hat{4}^5=\\hat{4}$",
+   "trap": "Checking only some classes instead of all five"
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^8+\\hat{4}X^4+\\hat{3}$, $f\\in\\mathbb{Z}_5[X]$.",
+   "statement": "Arătați că polinomul $f$ este reductibil peste $\\mathbb{Z}_5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $y=X^4$. Then $f=X^8+\\hat{4}X^4+\\hat{3}=(X^4+\\hat{1})(X^4+\\hat{3})$, since $\\hat{1}+\\hat{3}=\\hat{4}$ and $\\hat{1}\\cdot\\hat{3}=\\hat{3}$. Both factors have degree $4$, so $f$ is reducible over $\\mathbb{Z}_5$.",
+   "barem": "2p: $f=X^8+X^4+3X^4+3=X^4(X^4+1)+3(X^4+1)$; 3p: $f=(X^4+\\hat{1})(X^4+\\hat{3})$",
+   "trap": "Trying to factor over the integers instead of working with coefficients in $\\mathbb{Z}_5$"
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^8+\\hat{4}X^4+\\hat{3}$, $f\\in\\mathbb{Z}_5[X]$.",
+   "statement": "Arătați că polinomul $f$ nu are rădăcini în $\\mathbb{Z}_5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(\\hat{0})=\\hat{3}\\neq\\hat{0}$. For $a\\neq\\hat{0}$, $a^4=\\hat{1}$ by part a), so $f(a)=\\hat{1}+\\hat{4}+\\hat{3}=\\hat{3}\\neq\\hat{0}$. Hence $f$ has no roots in $\\mathbb{Z}_5$.",
+   "barem": "1p: $f(\\hat{0})=\\hat{3}$; 2p: $a\\neq\\hat{0} \\Rightarrow a^4=\\hat{1}$; 1p: $f(a)=\\hat{1}+\\hat{4}+\\hat{3}=\\hat{3}$ pentru orice $a\\neq\\hat{0}$; 1p: finalizare",
+   "trap": "Forgetting the case $a=\\hat{0}$ when checking roots"
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to(0,+\\infty)$, $f(x)=x+\\sqrt{x^2+1}$.",
+   "statement": "Calculați $\\lim_{x\\to0}\\frac{f(x)-1}{x}$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$f$ is differentiable with $f'(x)=1+\\frac{x}{\\sqrt{x^2+1}}$. Since $f(0)=1$, the limit is $\\lim_{x\\to0}\\frac{f(x)-f(0)}{x-0}=f'(0)=1+0=1$.",
+   "barem": "2p: $f'(x)=1+\\frac{x}{\\sqrt{x^2+1}}$; 3p: $\\lim_{x\\to0}\\frac{f(x)-f(0)}{x}=f'(0)=1$",
+   "trap": "Forgetting that $f(0)=1$, so the numerator is $f(x)-f(0)$"
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to(0,+\\infty)$, $f(x)=x+\\sqrt{x^2+1}$.",
+   "statement": "Determinați ecuația asimptotei oblice spre $+\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=2x",
+   "accepted": [
+    "y=2x"
+   ],
+   "solution": "$\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(1+\\sqrt{1+\\frac{1}{x^2}}\\right)=2$. Also $\\lim_{x\\to+\\infty}(f(x)-2x)=\\lim_{x\\to+\\infty}(\\sqrt{x^2+1}-x)=0$. So the oblique asymptote is $y=2x$.",
+   "barem": "2p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=2$; 2p: $\\lim_{x\\to+\\infty}(f(x)-2x)=0$; 1p: $y=2x$",
+   "trap": "Stopping after the slope limit and forgetting to compute the intercept"
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to(0,+\\infty)$, $f(x)=x+\\sqrt{x^2+1}$.",
+   "statement": "Demonstrați că, pentru orice număr real $m>0$, ecuația $f(x)=m$ are o soluție unică în $\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f$ is continuous with $f'(x)>0$ for all $x$ (since $|x|<\\sqrt{x^2+1}$), so $f$ is strictly increasing and therefore injective. Also $\\lim_{x\\to-\\infty}f(x)=0$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$, and by continuity $f$ takes every value in $(0,+\\infty)$, so $f$ is surjective onto $(0,+\\infty)$. Hence $f(x)=m$ has exactly one solution.",
+   "barem": "2p: $f$ continuă, $\\lim_{x\\to-\\infty}f(x)=0$, $\\lim_{x\\to+\\infty}f(x)=+\\infty \\Rightarrow f$ surjectivă; 3p: $f'(x)>0 \\Rightarrow f$ strict crescătoare $\\Rightarrow$ injectivă, deci soluție unică",
+   "trap": "Proving only existence (surjectivity) and forgetting injectivity"
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $p$, se consideră numărul $I_p=\\int_0^1 x^p e^{x^2}\\,dx$.",
+   "statement": "Calculați $I_1$.",
+   "kind": "answer",
+   "answer": "\\frac{e-1}{2}",
+   "accepted": [
+    "(e-1)/2"
+   ],
+   "solution": "$I_1=\\int_0^1 x e^{x^2}\\,dx=\\left.\\frac{1}{2}e^{x^2}\\right|_0^1=\\frac{1}{2}(e-1)$.",
+   "barem": "3p: $I_1=\\int_0^1 x e^{x^2}\\,dx=\\left.\\frac{1}{2}e^{x^2}\\right|_0^1$; 2p: $=\\frac{e-1}{2}$",
+   "trap": "Dropping the factor $\\frac{1}{2}$ from the antiderivative of $xe^{x^2}$"
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $p$, se consideră numărul $I_p=\\int_0^1 x^p e^{x^2}\\,dx$.",
+   "statement": "Arătați că $2I_p+(p-1)I_{p-2}=e$, pentru orice $p\\geq3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $2x e^{x^2}=(e^{x^2})'$ and integrate by parts: $2I_p=\\int_0^1 x^{p-1}(e^{x^2})'\\,dx=\\left.x^{p-1}e^{x^2}\\right|_0^1-(p-1)\\int_0^1 x^{p-2}e^{x^2}\\,dx=e-(p-1)I_{p-2}$. Hence $2I_p+(p-1)I_{p-2}=e$.",
+   "barem": "3p: integrare prin părți $2I_p=\\left.x^{p-1}e^{x^2}\\right|_0^1-(p-1)I_{p-2}$; 2p: $2I_p=e-(p-1)I_{p-2}$, deci $2I_p+(p-1)I_{p-2}=e$",
+   "trap": "Using the wrong exponent $p-2$ versus $p-1$ in the integration by parts"
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $p$, se consideră numărul $I_p=\\int_0^1 x^p e^{x^2}\\,dx$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}\\frac{1}{n^2}\\left(e^{\\frac{1^2}{n^2}}+2e^{\\frac{2^2}{n^2}}+\\dots+ne^{\\frac{n^2}{n^2}}\\right)$.",
+   "kind": "answer",
+   "answer": "\\frac{e-1}{2}",
+   "accepted": [
+    "(e-1)/2"
+   ],
+   "solution": "The expression equals $\\frac{1}{n}\\sum_{k=1}^n \\frac{k}{n}e^{(k/n)^2}$, a Riemann sum for $f(x)=xe^{x^2}$ on $[0,1]$ with intermediate points $\\frac{k}{n}$. Its limit is $\\int_0^1 xe^{x^2}\\,dx=\\frac{e-1}{2}$.",
+   "barem": "1p: suma Riemann pentru $f(x)=xe^{x^2}$ pe $[0,1]$ cu puncte intermediare $\\frac{k}{n}$; 2p: $\\lim \\frac{1}{n}\\sum f\\left(\\frac{k}{n}\\right)=\\int_0^1 f(x)\\,dx$; 2p: $=\\frac{e-1}{2}$",
+   "trap": "Forgetting the extra factor $\\frac{k}{n}$ and so misidentifying the function being integrated"
+  }
+ }
+}

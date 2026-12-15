@@ -1,0 +1,217 @@
+{
+ "paper": "2019 June",
+ "no_barem": false,
+ "notes": "Subject is Varianta 6 (session S1, 2019). Barem and subject agree; no unreadable pages.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Arătați că numărul $n=\\left(3-i\\sqrt{2}\\right)\\left(3+i\\sqrt{2}\\right)$ este întreg, unde $i^2=-1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$n=3^2-\\left(i\\sqrt{2}\\right)^2=9-2i^2=9+2=11$, which is an integer.",
+   "barem": "2p: $n=3^2-\\left(i\\sqrt{2}\\right)^2$; 3p: $=9-2i^2=11\\in\\mathbb{Z}$",
+   "trap": "Using $(i\\sqrt{2})^2=2$ instead of $-2$, which gives $n=7$ and still an integer, so the check looks fine but the value is wrong."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați numărul real $a$, știind că punctul $A(a,3)$ aparține graficului funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x+a$.",
+   "kind": "answer",
+   "answer": "a=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$A\\in G_f$ means $f(a)=3$, so $2a+a=3$, giving $3a=3$ and $a=1$.",
+   "barem": "3p: $f(a)=3$, $2a+a=3$; 2p: $a=1$",
+   "trap": "Substituting the wrong coordinate, such as $f(3)=a$, which gives a different equation."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2019^x+2019^{-x}=2$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Let $t=2019^x>0$. Then $t+\\frac{1}{t}=2$, so $t^2-2t+1=0$, i.e. $(t-1)^2=0$. Hence $t=1$, so $2019^x=1$ and $x=0$.",
+   "barem": "3p: $2019^x+2019^{-x}-2=0\\Leftrightarrow\\left(2019^x-1\\right)^2=0$; 2p: $2019^x=1$, $x=0$",
+   "trap": "Treating $2019^x=1$ as having more solutions, or missing that the equation is a perfect square."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifra unităților impară.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}",
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
+   "solution": "There are $90$ two-digit numbers. For each of the $9$ choices of tens digit there are $5$ odd units digits ($1,3,5,7,9$), giving $45$ favourable cases. So $p=\\frac{45}{90}=\\frac{1}{2}$.",
+   "barem": "2p: $90$ possible cases; 2p: $45$ favourable cases; 1p: $p=\\frac{45}{90}=\\frac{1}{2}$",
+   "trap": "Counting 0 as an odd units digit, or using 10 tens digits for the favourable count."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,-3)$ și $B(2,-2)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este perpendiculară pe $AB$.",
+   "kind": "answer",
+   "answer": "y=x-6",
+   "accepted": [
+    "y=x-6",
+    "x-y-6=0"
+   ],
+   "solution": "The slope of $AB$ is $m_{AB}=\\frac{-2-(-3)}{2-3}=-1$, so the slope of $d$ is $m_d=1$. Through $A(3,-3)$: $y+3=x-3$, i.e. $y=x-6$.",
+   "barem": "2p: $m_{AB}=-1\\Rightarrow m_d=1$; 3p: $y-y_A=m_d(x-x_A)$, so $y=x-6$",
+   "trap": "Using the slope of $AB$ instead of its negative reciprocal."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin(a-b)\\sin(a+b)=(\\sin a-\\sin b)(\\sin a+\\sin b)$, pentru orice numere reale $a$ și $b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\sin(a-b)\\sin(a+b)=\\sin^2a\\cos^2b-\\sin^2b\\cos^2a=\\sin^2a(1-\\sin^2b)-\\sin^2b(1-\\sin^2a)=\\sin^2a-\\sin^2b=(\\sin a-\\sin b)(\\sin a+\\sin b)$.",
+   "barem": "2p: $\\sin^2a\\cos^2b-\\sin^2b\\cos^2a$ and substitution of $\\cos^2=1-\\sin^2$; 3p: $=\\sin^2a-\\sin^2b=(\\sin a-\\sin b)(\\sin a+\\sin b)$",
+   "trap": "Expanding $\\sin(a-b)\\sin(a+b)$ with a sign error in one of the cross terms."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 0 & -a \\\\ 0 & 2 & 0 \\\\ -a & 0 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det(A(a))=0$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Expanding along the middle row, $\\det A(a)=2\\cdot\\det\\begin{pmatrix} a & -a \\\\ -a & a \\end{pmatrix}=2(a^2-a^2)=0$.",
+   "barem": "2p: determinant written out; 3p: $=2a^2+0+0-2a^2-0-0=0$",
+   "trap": "Sign error in $(-a)(-a)$ or $a\\cdot a$ in the expansion."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 0 & -a \\\\ 0 & 2 & 0 \\\\ -a & 0 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că $A(a)A(b)=2A(ab)$, pentru orice numere reale $a$ și $b$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(a)A(b)=\\begin{pmatrix} 2ab & 0 & -2ab \\\\ 0 & 4 & 0 \\\\ -2ab & 0 & 2ab \\end{pmatrix}$, since $ab+ab=2ab$ on the diagonal and $-ab-ab=-2ab$ on the corners. This equals $2\\begin{pmatrix} ab & 0 & -ab \\\\ 0 & 2 & 0 \\\\ -ab & 0 & ab \\end{pmatrix}=2A(ab)$.",
+   "barem": "3p: $A(a)A(b)=\\begin{pmatrix} 2ab & 0 & -2ab \\\\ 0 & 4 & 0 \\\\ -2ab & 0 & 2ab \\end{pmatrix}$; 2p: $=2A(ab)$",
+   "trap": "Forgetting that the middle entry is $2\\cdot2=4$, not $2$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 0 & -a \\\\ 0 & 2 & 0 \\\\ -a & 0 & a \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că matricea $B=A(\\log_2 3)\\cdot A(\\log_3 4)\\cdot A(\\log_4 5)\\cdot\\ldots\\cdot A(\\log_{15}16)$ are toate elementele numere întregi.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By II.1b, $A(a)A(b)=2A(ab)$. The product has 14 factors, so $B=2^{13}A\\left(\\log_2 3\\cdot\\log_3 4\\cdots\\log_{15}16\\right)=2^{13}A(\\log_2 16)=2^{13}A(4)$. Every entry of $A(4)$ is an integer, so every entry of $B$ is an integer.",
+   "barem": "3p: $B=2^{13}A(\\log_2 3\\cdot\\log_3 4\\cdot\\log_4 5\\cdots\\log_{15}16)=2^{13}A(\\log_2 16)$; 2p: $=2^{13}A(4)$, all entries integers",
+   "trap": "Miscounting the factors: there are 14 factors, so the power of 2 is $2^{13}$, not $2^{14}$."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2+mX+n$, unde $m$ și $n$ sunt numere reale.",
+   "statement": "Arătați că $f(-1)-2f(0)+f(1)=2$, pentru orice numere reale $m$ și $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(-1)=-m+n$, $f(0)=n$, $f(1)=2+m+n$. So $f(-1)-2f(0)+f(1)=-m+n-2n+2+m+n=2$.",
+   "barem": "2p: $f(-1)=-m+n$, $f(0)=n$, $f(1)=2+m+n$; 3p: $f(-1)-2f(0)+f(1)=2$",
+   "trap": "Dropping the $X^2$ term when evaluating $f(-1)$ or $f(1)$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2+mX+n$, unde $m$ și $n$ sunt numere reale.",
+   "statement": "Determinați numerele reale $m$ și $n$, știind că polinomul $f$ este divizibil cu polinomul $X^2-1$.",
+   "kind": "answer",
+   "answer": "m=-1,\\ n=-1",
+   "accepted": [
+    "-1,-1"
+   ],
+   "solution": "$X^2-1=(X-1)(X+1)$ divides $f$ exactly when $f(1)=0$ and $f(-1)=0$. This gives $2+m+n=0$ and $-m+n=0$, so $m=n$ and $2+2m=0$. Hence $m=n=-1$.",
+   "barem": "3p: $f(-1)=0$ and $f(1)=0$; 2p: $m=-1$, $n=-1$",
+   "trap": "Using only one of the two root conditions, which leaves a one-parameter family."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+X^2+mX+n$, unde $m$ și $n$ sunt numere reale.",
+   "statement": "Demonstrați că $3(x_1x_2+x_1x_3+x_2x_3+x_1x_2x_3)-(x_1^3+x_2^3+x_3^3)=1$, pentru orice numere reale $m$ și $n$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Vieta: $x_1+x_2+x_3=-1$, $x_1x_2+x_1x_3+x_2x_3=m$, $x_1x_2x_3=-n$. Then $x_1^3+x_2^3+x_3^3=-1+3m-3n$. So the left side is $3(m-n)-(-1+3m-3n)=1$.",
+   "barem": "3p: Vieta relations and $x_1^3+x_2^3+x_3^3=-1+3m-3n$; 2p: $3(m-n)-(-1+3m-3n)=1$",
+   "trap": "Using the wrong sign for $x_1x_2x_3=-n$ in Vieta's formulas."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2e^{-x}$.",
+   "statement": "Arătați că $f'(x)=x(2-x)e^{-x}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=2xe^{-x}-x^2e^{-x}=(2x-x^2)e^{-x}=x(2-x)e^{-x}$.",
+   "barem": "3p: $f'(x)=2xe^{-x}-x^2e^{-x}$; 2p: $=x(2-x)e^{-x}$",
+   "trap": "Forgetting the $-x^2e^{-x}$ term from the derivative of $e^{-x}$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2e^{-x}$.",
+   "statement": "Determinați intervalele de monotonie a funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ descrescătoare pe } (-\\infty,0] \\text{ și pe } [2,+\\infty),\\ f \\text{ crescătoare pe } [0,2]",
+   "accepted": [],
+   "solution": "$f'(x)=x(2-x)e^{-x}$ vanishes at $x=0$ and $x=2$. Since $e^{-x}>0$, $f'\\le0$ on $(-\\infty,0]$ and on $[2,+\\infty)$, and $f'\\ge0$ on $[0,2]$. So $f$ decreases on $(-\\infty,0]$ and $[2,+\\infty)$ and increases on $[0,2]$.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=0$ sau $x=2$; 3p: sign analysis and the monotonicity intervals",
+   "trap": "Listing the intervals with the wrong direction, such as increasing on $(-\\infty,0]$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2e^{-x}$.",
+   "statement": "Demonstrați că, pentru orice $a\\in\\left(0,4e^{-2}\\right)$, ecuația $f(x)=a$ are exact trei soluții reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(0)=0<a$, $f(2)=4e^{-2}>a$, and $\\lim_{x\\to+\\infty}f(x)=0<a$, while $\\lim_{x\\to-\\infty}f(x)=+\\infty$. $f$ is continuous and strictly monotone on $(-\\infty,0)$, on $(0,2)$ and on $(2,+\\infty)$. Thus $f(x)=a$ has exactly one solution in each of these intervals, so exactly three real solutions.",
+   "barem": "3p: $f(0)=0<a$, $f(2)=4e^{-2}>a$, $\\lim_{x\\to+\\infty}f(x)=0<a$; 2p: continuity and strict monotonicity on the intervals give exactly three solutions",
+   "trap": "Forgetting the limit at $-\\infty$ and the sign of $f(0)$, which are needed to place the solutions in the three intervals."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^2+\\ln x$.",
+   "statement": "Arătați că $\\int_1^2\\bigl(f(x)-\\ln x\\bigr)\\,dx=\\frac{7}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-\\ln x=x^2$, so $\\int_1^2x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_1^2=\\frac{8}{3}-\\frac{1}{3}=\\frac{7}{3}$.",
+   "barem": "3p: $\\int_1^2x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_1^2$; 2p: $=\\frac{8}{3}-\\frac{1}{3}=\\frac{7}{3}$",
+   "trap": "Not simplifying $f(x)-\\ln x$ to $x^2$ before integrating."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^2+\\ln x$, și funcția $g:(0,+\\infty)\\to\\mathbb{R}$, $g(x)=2x-x^2+f(x)$.",
+   "statement": "Demonstrați că suprafața plană delimitată de graficul funcției $g$, axa $Ox$ și dreptele de ecuații $x=1$ și $x=e$ are aria egală cu $e^2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$g(x)=2x+\\ln x>0$ on $[1,e]$, so the area is $\\int_1^e(2x+\\ln x)\\,dx$. Using $\\int\\ln x\\,dx=x\\ln x-x$, this is $\\left.\\left(x^2+x\\ln x-x\\right)\\right|_1^e=(e^2+e-e)-(1+0-1)=e^2$.",
+   "barem": "3p: $\\mathcal{A}=\\int_1^e|g(x)|\\,dx=\\int_1^e(2x+\\ln x)\\,dx=\\left.x^2\\right|_1^e+\\left.x\\ln x\\right|_1^e-\\int_1^e\\,dx$; 2p: $=e^2-1+e-0-(e-1)=e^2$",
+   "trap": "Integrating $\\ln x$ by parts incorrectly, which changes the constant term."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=x^2+\\ln x$.",
+   "statement": "Demonstrați că $\\lim_{n\\to+\\infty}\\int_{e^{-1}}^{1}x^n\\bigl(f(x)-x^2\\bigr)\\,dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-x^2=\\ln x$. Integrate by parts: $\\int_{e^{-1}}^1x^n\\ln x\\,dx=\\left.\\left(\\frac{x^{n+1}}{n+1}\\ln x-\\frac{x^{n+1}}{(n+1)^2}\\right)\\right|_{e^{-1}}^1=-\\frac{1}{(n+1)^2}+\\frac{1}{(n+1)e^{n+1}}+\\frac{1}{(n+1)^2e^{n+1}}$. Each term tends to $0$ as $n\\to+\\infty$, so the limit is $0$.",
+   "barem": "3p: primitive $\\frac{x^{n+1}}{n+1}\\ln x-\\frac{x^{n+1}}{(n+1)^2}$ evaluated on $[e^{-1},1]$; 2p: the expression tends to $0$",
+   "trap": "Evaluating the primitive at $e^{-1}$ with the wrong sign for $\\ln e^{-1}=-1$."
+  }
+ }
+}

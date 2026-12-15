@@ -1,0 +1,95 @@
+{
+ "paper": "2012 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Se folosește $\\log_2 a+\\log_2 b=\\log_2(ab)$ pentru a obține $\\log_2\\left[(\\sqrt{7}+\\sqrt{3})(\\sqrt{7}-\\sqrt{3})\\right]$. Produsul este $7-3=4$. Apoi $\\log_2 4=2$.",
+   "trap_ro": "Omiterea pasului în care se calculează produsul sau calcularea greșită a lui $(\\sqrt{7})^2-(\\sqrt{3})^2$ ca fiind altceva decât 4.",
+   "barem_ro": "3p: $\\log_2(\\sqrt{7}+\\sqrt{3})(\\sqrt{7}-\\sqrt{3})$ după suma logaritmilor; 2p: finalizare, produsul este 4 și $\\log_2 4=2$"
+  },
+  "I.2": {
+   "solution_ro": "Intersecția cu $Ox$ înseamnă $f(x)=0$, deci $x^2+5x+4=0$, de unde $x=-1$ sau $x=-4$. Punctele sunt $(-1,0)$ și $(-4,0)$. Distanța dintre ele este $|-1-(-4)|=3$.",
+   "trap_ro": "Considerarea rădăcinilor ca fiind $1$ și $4$ (eroare de semn) sau adunarea $|x_1|+|x_2|$ în loc de scădere.",
+   "barem_ro": "3p: $f(x)=0 \\Leftrightarrow x=-1$ sau $x=-4$; 2p: distanța este egală cu 3"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $3^{x+1}=3\\cdot 3^x$, deci ecuația devine $4\\cdot 3^x=4$. Notăm $t=3^x>0$: $t+3t=4$ dă $t=1$, deci $3^x=1$ și $x=0$.",
+   "trap_ro": "Scrierea lui $3^{x+1}$ ca $3^x+1$ în loc de $3\\cdot 3^x$.",
+   "barem_ro": "3p: notăm $3^x=t$ și obținem $t+3t=4$; 2p: $t=1 \\Leftrightarrow x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Termenul general este $T_{k+1}=C_{20}^k x^{20-k}\\left(\\frac{1}{\\sqrt{x}}\\right)^k=C_{20}^k x^{20-k-\\frac{k}{2}}$. Din $20-k-\\frac{k}{2}=14$ rezultă $k=4$. Termenul este $T_5$, deci rangul său este $5$.",
+   "trap_ro": "Răspunsul $k=4$ în loc de rangul $k+1=5$.",
+   "barem_ro": "2p: $T_{k+1}=C_{20}^k x^{20-k-\\frac{k}{2}}$; 2p: $20-k-\\frac{k}{2}=14 \\Leftrightarrow k=4$; 1p: rangul termenului este 5"
+  },
+  "I.5": {
+   "solution_ro": "Dreapta $d$ are panta $m_d=-\\frac{3}{2}$, deci dreapta paralelă are aceeași pantă. Prin $A(3,3)$: $y-3=-\\frac{3}{2}(x-3)$, de unde $y=-\\frac{3}{2}x+\\frac{15}{2}$.",
+   "trap_ro": "Folosirea pantei $+\\frac{3}{2}$ (eroare de semn la citirea dreptei $3x+2y-1=0$).",
+   "barem_ro": "2p: $m_d=-\\frac{3}{2}$; 3p: $y-y_A=-\\frac{3}{2}(x-x_A)$ adică $y=-\\frac{3}{2}x+\\frac{15}{2}$"
+  },
+  "I.6": {
+   "solution_ro": "Conform teoremei sinusurilor, $\\frac{BC}{\\sin A}=\\frac{AB}{\\sin C}$, deci $\\frac{2}{\\frac{\\sqrt{2}}{2}}=\\frac{\\sqrt{2}}{\\sin C}$, de unde $\\sin C=\\frac{1}{2}$. Deoarece $AB<BC$ avem $m(\\widehat{C})<m(\\widehat{A})=45^{\\circ}$, deci $m(\\widehat{C})=30^{\\circ}$.",
+   "trap_ro": "Indicarea lui $150^{\\circ}$ ca a doua soluție a lui $\\sin C=\\frac{1}{2}$ fără a o respinge (unghiul A este deja $45^{\\circ}$).",
+   "barem_ro": "3p: $\\frac{BC}{\\sin A}=\\frac{AB}{\\sin C} \\Rightarrow \\sin C=\\frac{1}{2}$; 2p: $m(\\widehat{C})=30^{\\circ}$, deoarece $m(\\widehat{A})>m(\\widehat{C})$"
+  },
+  "II.1a": {
+   "solution_ro": "Suma elementelor fiecărui rând al matricei sistemului este $3a+3$, deci adunând coloanele 2 și 3 la coloana 1, toate elementele coloanei 1 devin egale cu $3a+3$. Scoatem $3a+3$ factor comun, apoi scădem linia 1 din liniile 2 și 3: matricea devine $\\begin{pmatrix}1&a&2a+4\\\\0&0&-a-3\\\\0&a-1&-2a-1\\end{pmatrix}$. Dezvoltând după coloana 1 rezultă $\\det A=(3a+3)(a+3)(a-1)=3a^3+9a^2-3a-9$.",
+   "trap_ro": "Erori de semn la dezvoltarea determinantului $3\\times3$, mai ales cu elementul $2a+4$.",
+   "barem_ro": "2p: dezvoltarea lui $\\det A$; 2p: factorizarea lui $(3a+3)$ din prima coloană; 1p: finalizare $\\det A=3a^3+9a^2-3a-9$"
+  },
+  "II.1b": {
+   "solution_ro": "Un sistem cu $3$ ecuații și $3$ necunoscute este compatibil determinat dacă și numai dacă $\\det A\\neq 0$. Din punctul a), $\\det A=3(a+3)(a-1)(a+1)$, care se anulează exact pentru $a\\in\\{-1,1,-3\\}$. Deci sistemul este compatibil determinat pentru $a\\in\\mathbb{R}\\setminus\\{-1,1,-3\\}$.",
+   "trap_ro": "Uitarea uneia dintre cele trei rădăcini $-3$, $-1$, $1$ ale determinantului.",
+   "barem_ro": "2p: sistemul compatibil determinat $\\Leftrightarrow \\det A\\neq 0$; 2p: $\\det A=0 \\Leftrightarrow a\\in\\{-1,1,-3\\}$; 1p: $a\\in\\mathbb{R}\\setminus\\{-1,1,-3\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a=-2$ sistemul devine $-x-2y=1$, $-2y-z=1$, $-x-5y+3z=2$. Din prima ecuație $x=-1-2y$; din a doua $z=-1-2y$. Înlocuind în a treia: $-2-9y=2$, deci $y=-\\frac{4}{9}$. Apoi $x=z=-\\frac{1}{9}$.",
+   "trap_ro": "Erori de calcul la înlocuirea lui $x$ și $z$ în a treia ecuație.",
+   "barem_ro": "1p: sistemul pentru $a=-2$; 4p: soluția $x=-\\frac{1}{9},\\ y=-\\frac{4}{9},\\ z=-\\frac{1}{9}$"
+  },
+  "II.2a": {
+   "solution_ro": "Verificăm toate cele cinci clase: $\\hat{0}^5=\\hat{0}$, $\\hat{1}^5=\\hat{1}$, $\\hat{2}^5=\\hat{2}$ (deoarece $\\hat{2}^4=\\hat{1}$ și deci $\\hat{2}^5=\\hat{2}$), $\\hat{3}^5=\\hat{3}$, $\\hat{4}^5=\\hat{4}$. Prin urmare $a^5=a$ pentru orice $a\\in\\mathbb{Z}_5$.",
+   "trap_ro": "Verificarea doar a unor clase în loc de toate cele cinci.",
+   "barem_ro": "5p: $\\hat{0}^5=\\hat{0}$, $\\hat{1}^5=\\hat{1}$, $\\hat{2}^5=\\hat{2}$, $\\hat{3}^5=\\hat{3}$, $\\hat{4}^5=\\hat{4}$"
+  },
+  "II.2b": {
+   "solution_ro": "Notăm $y=X^4$. Atunci $f=X^8+\\hat{4}X^4+\\hat{3}=(X^4+\\hat{1})(X^4+\\hat{3})$, deoarece $\\hat{1}+\\hat{3}=\\hat{4}$ și $\\hat{1}\\cdot\\hat{3}=\\hat{3}$. Ambii factori au gradul $4$, deci $f$ este reductibil peste $\\mathbb{Z}_5$.",
+   "trap_ro": "Încercarea de a descompune peste numere întregi în loc de a lucra cu coeficienții din $\\mathbb{Z}_5$.",
+   "barem_ro": "2p: $f=X^8+X^4+3X^4+3=X^4(X^4+1)+3(X^4+1)$; 3p: $f=(X^4+\\hat{1})(X^4+\\hat{3})$"
+  },
+  "II.2c": {
+   "solution_ro": "$f(\\hat{0})=\\hat{3}\\neq\\hat{0}$. Pentru $a\\neq\\hat{0}$, $a^4=\\hat{1}$ conform punctului a), deci $f(a)=\\hat{1}+\\hat{4}+\\hat{3}=\\hat{3}\\neq\\hat{0}$. Prin urmare $f$ nu are rădăcini în $\\mathbb{Z}_5$.",
+   "trap_ro": "Uitarea cazului $a=\\hat{0}$ la verificarea rădăcinilor.",
+   "barem_ro": "1p: $f(\\hat{0})=\\hat{3}$; 2p: $a\\neq\\hat{0} \\Rightarrow a^4=\\hat{1}$; 1p: $f(a)=\\hat{1}+\\hat{4}+\\hat{3}=\\hat{3}$ pentru orice $a\\neq\\hat{0}$; 1p: finalizare"
+  },
+  "III.1a": {
+   "solution_ro": "$f$ este derivabilă, cu $f'(x)=1+\\frac{x}{\\sqrt{x^2+1}}$. Deoarece $f(0)=1$, limita este $\\lim_{x\\to0}\\frac{f(x)-f(0)}{x-0}=f'(0)=1+0=1$.",
+   "trap_ro": "Uitarea faptului că $f(0)=1$, deci numărătorul este $f(x)-f(0)$.",
+   "barem_ro": "2p: $f'(x)=1+\\frac{x}{\\sqrt{x^2+1}}$; 3p: $\\lim_{x\\to0}\\frac{f(x)-f(0)}{x}=f'(0)=1$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(1+\\sqrt{1+\\frac{1}{x^2}}\\right)=2$. De asemenea, $\\lim_{x\\to+\\infty}(f(x)-2x)=\\lim_{x\\to+\\infty}(\\sqrt{x^2+1}-x)=0$. Deci asimptota oblică este $y=2x$.",
+   "trap_ro": "Oprirea după calculul limitei pantei și uitarea calculului ordonatei la origine.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=2$; 2p: $\\lim_{x\\to+\\infty}(f(x)-2x)=0$; 1p: $y=2x$"
+  },
+  "III.1c": {
+   "solution_ro": "$f$ este continuă, cu $f'(x)>0$ pentru orice $x$ (deoarece $|x|<\\sqrt{x^2+1}$), deci $f$ este strict crescătoare și prin urmare injectivă. De asemenea, $\\lim_{x\\to-\\infty}f(x)=0$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$, iar din continuitate $f$ ia orice valoare din $(0,+\\infty)$, deci $f$ este surjectivă pe $(0,+\\infty)$. Prin urmare $f(x)=m$ are exact o soluție.",
+   "trap_ro": "Demonstrarea doar a existenței (surjectivitatea) și uitarea injectivității.",
+   "barem_ro": "2p: $f$ continuă, $\\lim_{x\\to-\\infty}f(x)=0$, $\\lim_{x\\to+\\infty}f(x)=+\\infty \\Rightarrow f$ surjectivă; 3p: $f'(x)>0 \\Rightarrow f$ strict crescătoare $\\Rightarrow$ injectivă, deci soluție unică"
+  },
+  "III.2a": {
+   "solution_ro": "$I_1=\\int_0^1 x e^{x^2}\\,dx=\\left.\\frac{1}{2}e^{x^2}\\right|_0^1=\\frac{1}{2}(e-1)$.",
+   "trap_ro": "Omiterea factorului $\\frac{1}{2}$ din primitiva lui $xe^{x^2}$.",
+   "barem_ro": "3p: $I_1=\\int_0^1 x e^{x^2}\\,dx=\\left.\\frac{1}{2}e^{x^2}\\right|_0^1$; 2p: $=\\frac{e-1}{2}$"
+  },
+  "III.2b": {
+   "solution_ro": "Scriem $2x e^{x^2}=(e^{x^2})'$ și integrăm prin părți: $2I_p=\\int_0^1 x^{p-1}(e^{x^2})'\\,dx=\\left.x^{p-1}e^{x^2}\\right|_0^1-(p-1)\\int_0^1 x^{p-2}e^{x^2}\\,dx=e-(p-1)I_{p-2}$. Deci $2I_p+(p-1)I_{p-2}=e$.",
+   "trap_ro": "Folosirea exponentului greșit $p-2$ în loc de $p-1$ la integrarea prin părți.",
+   "barem_ro": "3p: integrare prin părți $2I_p=\\left.x^{p-1}e^{x^2}\\right|_0^1-(p-1)I_{p-2}$; 2p: $2I_p=e-(p-1)I_{p-2}$, deci $2I_p+(p-1)I_{p-2}=e$"
+  },
+  "III.2c": {
+   "solution_ro": "Expresia este egală cu $\\frac{1}{n}\\sum_{k=1}^n \\frac{k}{n}e^{(k/n)^2}$, o sumă Riemann pentru $f(x)=xe^{x^2}$ pe $[0,1]$ cu puncte intermediare $\\frac{k}{n}$. Limita sa este $\\int_0^1 xe^{x^2}\\,dx=\\frac{e-1}{2}$.",
+   "trap_ro": "Uitarea factorului suplimentar $\\frac{k}{n}$ și identificarea greșită a funcției integrate.",
+   "barem_ro": "1p: suma Riemann pentru $f(x)=xe^{x^2}$ pe $[0,1]$ cu puncte intermediare $\\frac{k}{n}$; 2p: $\\lim \\frac{1}{n}\\sum f\\left(\\frac{k}{n}\\right)=\\int_0^1 f(x)\\,dx$; 2p: $=\\frac{e-1}{2}$"
+  }
+ }
+}

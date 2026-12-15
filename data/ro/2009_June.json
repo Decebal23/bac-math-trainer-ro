@@ -1,0 +1,95 @@
+{
+ "paper": "2009 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "Scriem $\\sqrt{3}+i=2\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)$. Conform formulei lui Moivre, $\\left(\\sqrt{3}+i\\right)^6=2^6\\left(\\cos\\pi+i\\sin\\pi\\right)=-64$. Deci partea reală este $-64$.",
+   "trap_ro": "Folosirea unui modul sau unui argument greșit (de exemplu $\\frac{\\pi}{3}$ în loc de $\\frac{\\pi}{6}$).",
+   "barem_ro": "2p: forma trigonometrică $z=2\\left(\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\right)$; 3p: $z^6=2^6(\\cos\\pi+i\\sin\\pi)$, $\\operatorname{Re}z^6=-64$"
+  },
+  "I.2": {
+   "solution_ro": "$f(512)=\\frac{1}{\\sqrt[3]{512}}=\\frac{1}{8}$. Apoi $(f\\circ f)(512)=f\\left(\\frac{1}{8}\\right)=\\frac{1}{\\sqrt[3]{1/8}}=\\frac{1}{1/2}=2$.",
+   "trap_ro": "Calculul lui $\\sqrt{512}$ în loc de radicalul de ordinul trei sau inversarea incorectă a lui $f$.",
+   "barem_ro": "2p: $f(512)=\\frac{1}{8}$; 3p: $(f\\circ f)(512)=f\\left(\\frac{1}{8}\\right)=2$"
+  },
+  "I.3": {
+   "solution_ro": "Folosim $\\cos 2x=1-2\\sin^2x$: ecuația devine $2\\sin^2x-\\sin x-1=0$, deci $\\sin x=-\\frac{1}{2}$ sau $\\sin x=1$. Din $\\sin x=1$: $x=\\frac{\\pi}{2}+2k\\pi$. Din $\\sin x=-\\frac{1}{2}$: $x=(-1)^{k+1}\\frac{\\pi}{6}+k\\pi$, $k\\in\\mathbb{Z}$.",
+   "trap_ro": "Uitarea uneia dintre cele două familii de soluții sau o schemă greșită de semne $(-1)^{k+1}$.",
+   "barem_ro": "3p: ecuația $2\\sin^2x-\\sin x-1=0$ cu soluțiile $\\sin x=-\\frac{1}{2}$ și $\\sin x=1$; 2p: $x=\\frac{\\pi}{2}+2k\\pi$ și $x=(-1)^{k+1}\\frac{\\pi}{6}+k\\pi$, $k\\in\\mathbb{Z}$"
+  },
+  "I.4": {
+   "solution_ro": "Triplete strict crescătoare se determină alegând 3 elemente distincte ale lui $M$, care are 6 elemente. Deci numărul este $\\binom{6}{3}=20$.",
+   "trap_ro": "Numărarea tripletelor ordonate ($6\\cdot5\\cdot4=120$) în loc de cele strict crescătoare sau includerea inegalităților nestrikte.",
+   "barem_ro": "3p: tripletul este determinat de o submulțime cu 3 elemente a lui $M$; 2p: $\\binom{6}{3}=20$"
+  },
+  "I.5": {
+   "solution_ro": "Luăm $A(0,3)$ pe dreapta $x+2y-6=0$. Atunci $d(A,\\,2x+4y-11=0)=\\frac{|2\\cdot0+4\\cdot3-11|}{\\sqrt{2^2+4^2}}=\\frac{1}{\\sqrt{20}}=\\frac{\\sqrt{5}}{10}$.",
+   "trap_ro": "Folosirea formulei cu ecuația greșită a dreptei (de exemplu $|-11|$ în loc de $|12-11|$ după normalizare).",
+   "barem_ro": "2p: $A(0,3)$ se află pe prima dreaptă; 3p: $d=\\frac{|2\\cdot0+4\\cdot3-11|}{\\sqrt{20}}=\\frac{\\sqrt{5}}{10}$"
+  },
+  "I.6": {
+   "solution_ro": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$, deci $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+|\\overrightarrow{AD}|^2$. Aici $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=1\\cdot2\\cos60^\\circ=1$ și $|\\overrightarrow{AD}|^2=4$. Prin urmare produsul este $5$.",
+   "trap_ro": "Folosirea lungimii $|AB|$ pentru lungimea lui $AD$ (AD = BC = 2) sau luarea unghiului de $120^\\circ$.",
+   "barem_ro": "3p: $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}=(\\overrightarrow{AB}+\\overrightarrow{AD})\\cdot\\overrightarrow{AD}$; 1p: $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=1$; 1p: rezultatul $=1+2^2=5$"
+  },
+  "II.1a": {
+   "solution_ro": "$\\Delta=\\begin{vmatrix}a&b&c\\\\ c&a&b\\\\ b&c&a\\end{vmatrix}$. Adunăm coloanele 2 și 3 la coloana 1 și obținem $(a+b+c)$ în fiecare element al coloanei 1. Scoatem factorul comun, apoi scădem liniile: determinantul rămas este $\\begin{vmatrix}1&b&c\\\\ 1&a&b\\\\ 1&c&a\\end{vmatrix}=a^2+b^2+c^2-ab-ac-bc$.",
+   "trap_ro": "Erori de semn la operațiile pe coloane sau uitarea factorului $(a+b+c)$.",
+   "barem_ro": "3p: $\\Delta=(a+b+c)\\begin{vmatrix}1&b&c\\\\ 1&a&b\\\\ 1&c&a\\end{vmatrix}$; 2p: evaluarea care dă $a^2+b^2+c^2-ab-ac-bc$"
+  },
+  "II.1b": {
+   "solution_ro": "Sistemul este de tip Cramer (compatibil determinat) când $\\Delta\\neq 0$. Verificăm că $x=0$, $y=1$, $z=0$ satisface toate cele trei ecuații: $by=b$, $ay=a$, $cy=c$. Deoarece soluția este unică în acest caz, ea este soluția.",
+   "trap_ro": "Încercarea de a rezolva prin regula lui Cramer cu determinanți complicați în loc de verificarea soluției evidente sau lipsa argumentului de unicitate.",
+   "barem_ro": "3p: $x=0,\\ y=1,\\ z=0$ verifică sistemul; 2p: soluția este unică (compatibil determinat), deci este răspunsul"
+  },
+  "II.1c": {
+   "solution_ro": "$a^2+b^2+c^2-ab-ac-bc=0$ este echivalent cu $(a-b)^2+(a-c)^2+(b-c)^2=0$, deci $a=b=c$. Atunci fiecare ecuație devine $a(x+y+z)=a$, adică $z=1-x-y$. Fie $x=\\alpha$, $y=\\beta$, $z=1-\\alpha-\\beta$. Condiția $x^2+y^2=z-1$ devine $\\alpha^2+\\beta^2+\\alpha+\\beta=0$, adică $\\beta=\\frac{1}{2}\\left(-1\\pm\\sqrt{1-4\\alpha^2-4\\alpha}\\right)$, care este reală ori de câte ori $4\\alpha^2+4\\alpha-1\\leq 0$. Deci există o infinitate de soluții.",
+   "trap_ro": "Nededucerea lui $a=b=c$ din suma pătratelor sau uitarea faptului că $\\beta$ trebuie să fie real (condiția discriminantului).",
+   "barem_ro": "2p: $a=b=c$; 2p: soluții de forma $x=\\alpha$, $y=\\beta$, $z=1-\\alpha-\\beta$; 1p: $\\beta=\\frac{1}{2}(-1+\\sqrt{1-4\\alpha^2-4\\alpha})$ cu $4\\alpha^2+4\\alpha-1\\leq 0$"
+  },
+  "II.2a": {
+   "solution_ro": "Fiecare dintre $a,b,c$ ia una dintre cele 4 valori din $\\mathbb{Z}_4$, independent, deci există $4^3=64$ de matrice în $G$.",
+   "trap_ro": "Folosirea lui $\\mathbb{Z}_4$ ca și cum ar avea 3 elemente nenule sau uitarea faptului că $b$ este liber.",
+   "barem_ro": "3p: $a,b,c$ iau fiecare 4 valori; 2p: $4^3=64$ de matrice"
+  },
+  "II.2b": {
+   "solution_ro": "Luăm $A=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat2\\end{pmatrix}\\in G$. Atunci $\\det A=\\hat1\\cdot\\hat2=\\hat2\\neq\\hat0$, iar $A^2=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat4\\end{pmatrix}=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat0\\end{pmatrix}$, deci $\\det A^2=\\hat0$.",
+   "trap_ro": "Alegerea lui $A$ cu $\\det A=\\hat{0}$ sau cu $\\det(A^2)\\neq\\hat{0}$; verificați ambele condiții (condiția este asupra lui $\\det A^2$, nu asupra faptului că $A^2$ este nulă).",
+   "barem_ro": "3p: $A=\\begin{pmatrix}\\hat1&\\hat0\\\\\\hat0&\\hat2\\end{pmatrix}$; 2p: $\\det A=\\hat2\\neq\\hat0$, $\\det(A^2)=\\hat0$"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru $X=\\begin{pmatrix}a&b\\\\0&c\\end{pmatrix}$, $X^2=\\begin{pmatrix}a^2&b(a+c)\\\\0&c^2\\end{pmatrix}$. Ecuația dă $a^2=\\hat1$, $b(a+c)=\\hat0$, $c^2=\\hat0$. Din $a^2=\\hat1$: $a\\in\\{\\hat1,\\hat3\\}$; din $c^2=\\hat0$: $c\\in\\{\\hat0,\\hat2\\}$. Atunci $a+c$ este impar, deci o unitate în $\\mathbb{Z}_4$, prin urmare $b=\\hat0$. Total: $2\\cdot2=4$ soluții.",
+   "trap_ro": "Uitarea faptului că $a+c$ este impar, deci $b$ trebuie să fie $\\hat0$, sau omiterea valorilor lui $a$ cu $a^2=\\hat1$.",
+   "barem_ro": "2p: $X^2=\\begin{pmatrix}a^2&b(a+c)\\\\0&c^2\\end{pmatrix}$; 1p: $a^2=\\hat1$, $b(a+c)=\\hat0$, $c^2=\\hat0$; 2p: $a\\in\\{\\hat1,\\hat3\\}$, $c\\in\\{\\hat0,\\hat2\\}$, $b=\\hat0$, deci 4 soluții"
+  },
+  "III.1a": {
+   "solution_ro": "$m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=1$. Apoi $f(x)-x=\\frac{1}{x+1}$, deci $n=\\lim_{x\\to+\\infty}(f(x)-x)=0$. Asimptota oblică este $y=x$.",
+   "trap_ro": "Uitarea calculului lui $n$ sau calcularea greșită a lui $m$ din termenul dominant.",
+   "barem_ro": "2p: $m=\\lim_{x\\to\\infty}\\frac{f(x)}{x}=1$; 3p: $\\lim_{x\\to\\infty}(f(x)-x)=0$, deci $y=x$"
+  },
+  "III.1b": {
+   "solution_ro": "Conform regulii câtului, $f'(x)=\\frac{(2x+1)(x+1)-(x^2+x+1)}{(x+1)^2}$. Dezvoltând numărătorul: $2x^2+3x+1-x^2-x-1=x^2+2x$. Deci $f'(x)=\\frac{x^2+2x}{(x+1)^2}$.",
+   "trap_ro": "Greșeală de calcul la dezvoltarea numărătorului.",
+   "barem_ro": "3p: regula câtului $f'(x)=\\frac{(2x+1)(x+1)-(x^2+x+1)}{(x+1)^2}$; 2p: $f'(x)=\\frac{x^2+2x}{(x+1)^2}$"
+  },
+  "III.1c": {
+   "solution_ro": "$f''(x)=\\frac{2}{(x+1)^3}$. Pentru $x<-1$, $(x+1)^3<0$, deci $f''(x)<0$ pe $(-\\infty,-1)$. Prin urmare $f$ este concavă acolo.",
+   "trap_ro": "Eroare de semn în $(x+1)^3$ pentru $x$ negativ.",
+   "barem_ro": "3p: $f''(x)=\\frac{2}{(x+1)^3}$; 2p: $f''(x)<0$ pentru $x\\in(-\\infty,-1)$, deci $f$ este concavă"
+  },
+  "III.2a": {
+   "solution_ro": "$f_2(x)=|\\sin 2x|$. Împărțim în $\\frac{\\pi}{2}$, unde $\\sin 2x$ își schimbă semnul: $\\int_0^\\pi|\\sin 2x|\\,dx=\\int_0^{\\pi/2}\\sin 2x\\,dx-\\int_{\\pi/2}^{\\pi}\\sin 2x\\,dx=1+1=2$.",
+   "trap_ro": "Uitarea modulului și integrarea lui $\\sin 2x$ pe $[0,\\pi]$ (ceea ce dă 0).",
+   "barem_ro": "2p: $\\int_0^\\pi|\\sin 2x|\\,dx=\\int_0^{\\pi/2}\\sin 2x\\,dx-\\int_{\\pi/2}^\\pi\\sin 2x\\,dx$; 2p: primitiva $-\\frac{\\cos 2x}{2}$ evaluată; 1p: $I=2$"
+  },
+  "III.2b": {
+   "solution_ro": "Deoarece $0\\leq f_n(x)\\leq 1$ și $\\frac{1}{x}>0$ pe $[\\pi,2\\pi]$, avem $I_n\\leq\\int_\\pi^{2\\pi}\\frac{1}{x}\\,dx=\\ln x\\Big|_\\pi^{2\\pi}=\\ln 2$.",
+   "trap_ro": "Folosirea unei margini pentru $f_n$ care nu este $\\leq 1$ sau calculul integralei cu limite greșite.",
+   "barem_ro": "3p: $I_n\\leq\\int_\\pi^{2\\pi}\\frac{1}{x}\\,dx$ folosind $|\\sin nx|\\leq 1$; 2p: $\\int_\\pi^{2\\pi}\\frac{1}{x}\\,dx=\\ln 2$"
+  },
+  "III.2c": {
+   "solution_ro": "Substituim $t=nx$: $I_n=\\int_{n\\pi}^{2n\\pi}\\frac{|\\sin t|}{t}\\,dt$. Împărțim $[n\\pi,2n\\pi]$ în cele $n$ intervale $[(n+j)\\pi,(n+j+1)\\pi]$, $j=0,\\dots,n-1$. Pe al $j$-lea interval, $\\frac{1}{t}\\geq\\frac{1}{(n+j+1)\\pi}$, iar $\\int_{k\\pi}^{(k+1)\\pi}|\\sin t|\\,dt=2$. Însumând, obținem $I_n\\geq\\frac{2}{\\pi}\\sum_{m=n+1}^{2n}\\frac{1}{m}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{\\pi}$ sau folosirea unei margini greșite pentru $\\frac{1}{t}$ pe fiecare interval.",
+   "barem_ro": "1p: $I_n=\\int_{n\\pi}^{2n\\pi}\\frac{|\\sin t|}{t}\\,dt$; 2p: împărțirea în intervale de lungime $\\pi$; 1p: margini inferioare $\\frac{1}{\\pi(n+1)}\\int\\ldots$, $\\frac{1}{\\pi(n+2)}\\int\\ldots$ etc.; 1p: $\\int_{k\\pi}^{(k+1)\\pi}|\\sin t|\\,dt=2$, care dă concluzia"
+  }
+ }
+}

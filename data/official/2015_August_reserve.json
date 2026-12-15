@@ -1,0 +1,222 @@
+{
+ "paper": "2015 August reserve",
+ "no_barem": false,
+ "notes": "Variant 3, Proba E. c) M_mate-info, subject and barem read in full (barem pages 1-2). Subject III.2 continues on page 2 of the subject sheet as in the original layout; all items read.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Calculați rația progresiei aritmetice $(a_n)_{n\\geq 1}$, știind că $a_1=1$ și $a_2=2015$.",
+   "kind": "answer",
+   "answer": "r=2014",
+   "accepted": [
+    "2014"
+   ],
+   "solution": "Rația este $r=a_2-a_1$. Substituind $a_2=2015$ și $a_1=1$ obținem $r=2015-1=2014$.",
+   "barem": "3p: $r=a_2-a_1=2015-1$; 2p: $r=2014$",
+   "trap": "Confuzia dintre rație și al doilea termen, sau scăderea în ordinea greșită."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați valoarea maximă a funcției $f:[1,4]\\to\\mathbb{R}$, $f(x)=x+1$.",
+   "kind": "answer",
+   "answer": "5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "Funcția $f(x)=x+1$ este strict crescătoare, deci maximul pe $[1,4]$ se atinge în $x=4$. Avem $f(4)=4+1=5$.",
+   "barem": "3p: valoarea maximă este $f(4)$; 2p: $f(4)=4+1=5$",
+   "trap": "Calculul lui $f(1)$ sau $f(4)$ fără justificarea monotoniei; alegerea capătului greșit."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(x^2-8x\\right)=\\log_3 9$.",
+   "kind": "answer",
+   "answer": "S=\\{-1,9\\}",
+   "accepted": [
+    "-1,9"
+   ],
+   "solution": "Ecuația echivalentă este $x^2-8x=9$, adică $x^2-8x-9=0$. Rădăcinile sunt $x_1=-1$ și $x_2=9$. Ambele verifică condiția $x^2-8x>0$, deci sunt soluții.",
+   "barem": "3p: $x^2-8x=9 \\Leftrightarrow x^2-8x-9=0$; 2p: $x_1=-1$, $x_2=9$ care verifică ecuația",
+   "trap": "Uitarea verificării condiției de existență a logaritmului (domeniul $x^2-8x>0$)."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale de trei cifre distincte se pot forma cu elementele mulțimii $A=\\{1,2,3,4\\}$.",
+   "kind": "answer",
+   "answer": "24",
+   "accepted": [
+    "24"
+   ],
+   "solution": "Prima cifră are 4 alegeri, a doua are 3 (diferită de prima), a treia are 2. Total $4\\cdot 3\\cdot 2=24$ de numere.",
+   "barem": "2p: prima cifră are 4 moduri, a doua are 3; 3p: a treia are 2 moduri, deci $4\\cdot 3\\cdot 2=24$",
+   "trap": "Contarea cu repetiție ($4^3=64$) sau formula combinărilor $C_4^3$ fără ordine."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,3)$, $B(6,3)$ și $C(4,0)$. Determinați coordonatele punctului $D$, știind că $ABCD$ este paralelogram.",
+   "kind": "answer",
+   "answer": "D(1,0)",
+   "accepted": [
+    "(1,0)",
+    "1,0"
+   ],
+   "solution": "În paralelogramul $ABCD$ diagonalele se înjumătățesc, deci $x_A+x_C=x_B+x_D$ și $y_A+y_C=y_B+y_D$. Avem $3+4=6+x_D$, deci $x_D=1$, și $3+0=3+y_D$, deci $y_D=0$.",
+   "barem": "3p: $x_A+x_C=x_B+x_D \\Rightarrow x_D=1$; 2p: $y_A+y_C=y_B+y_D \\Rightarrow y_D=0$",
+   "trap": "Folosirea condiției $\\overrightarrow{AB}=\\overrightarrow{DC}$ cu ordinea vârfurilor inversată."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați lungimea laturii $BC$ a triunghiului $ABC$ în care $AB=1$, $B=\\frac{\\pi}{3}$ și $C=\\frac{\\pi}{6}$.",
+   "kind": "answer",
+   "answer": "BC=2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Din $A=\\pi-B-C=\\frac{\\pi}{2}$ rezultă $\\sin A=1$. Teorema sinusurilor: $\\frac{BC}{\\sin A}=\\frac{AB}{\\sin C}$, deci $BC=\\frac{1}{1/2}=2$.",
+   "barem": "2p: $A=\\frac{\\pi}{2}$; 3p: $BC=2$ (teorema sinusurilor)",
+   "trap": "Aplicarea teoremei sinusurilor cu unghiul greșit la numărător (de exemplu $\\sin B$ în loc de $\\sin A$)."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $O_3=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 1 & a & a+1 \\\\ 0 & 1 & a+2 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(1)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Pentru $a=1$ matricea $A(1)=\\begin{pmatrix} 1 & 1 & 2 \\\\ 0 & 1 & 3 \\\\ 0 & 0 & 1 \\end{pmatrix}$ este triunghiulară superior. Determinantul este produsul elementelor de pe diagonală: $1\\cdot 1\\cdot 1=1$.",
+   "barem": "2p: dezvoltarea determinantului $A(1)$; 3p: $=1+0+0-0-0-0=1$",
+   "trap": "Înlocuirea greșită a lui $a=1$ în a doua coloană sau în elementul $a+1$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $O_3=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 1 & a & a+1 \\\\ 0 & 1 & a+2 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Determinați numerele reale $a$, știind că $A^2(a)-2A(a)+I_3=O_3$, unde $A^2(a)=A(a)A(a)$.",
+   "kind": "answer",
+   "answer": "S=\\{-2,0\\}",
+   "accepted": [
+    "-2,0"
+   ],
+   "solution": "Calculând $A^2(a)$ și $2A(a)$ și făcând combinația cerută se obține matricea $\\begin{pmatrix} 0 & 0 & a^2+2a \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. Ea este nulă dacă și numai dacă $a^2+2a=0$, adică $a\\in\\{-2,0\\}$.",
+   "barem": "2p: calculul $A^2(a)$ și $2A(a)$; 1p: matricea $A^2(a)-2A(a)+I_3$; 2p: $a^2+2a=0$, $a_1=-2$ și $a_2=0$",
+   "trap": "Pierderea uneia dintre cele două soluții sau erori la calculul elementului $(1,3)$ din $A^2(a)$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$, $O_3=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ și $A(a)=\\begin{pmatrix} 1 & a & a+1 \\\\ 0 & 1 & a+2 \\\\ 0 & 0 & 1 \\end{pmatrix}$, unde $a$ este număr real.",
+   "statement": "Arătați că $A(2)+A(4)+A(6)+\\dots+A(100)=50A(51)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Entrile lui $A(a)$ sunt liniare în $a$, deci $A(x)+A(y)=2A\\left(\\frac{x+y}{2}\\right)$. Grupăm termenii: $A(2)+A(100)=2A(51)$, $A(4)+A(98)=2A(51)$, ..., $A(50)+A(52)=2A(51)$. Sunt 25 de perechi, deci suma este $25\\cdot 2A(51)=50A(51)$.",
+   "barem": "3p: gruparea $A(2)+A(100)=2A(51)$, $A(4)+A(98)=2A(51)$, ...; 2p: suma $25\\cdot 2A(51)=50A(51)$",
+   "trap": "Numărarea greșită a perechilor (sunt 25, nu 50)."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-4X^2+mX+2$, unde $m$ este număr real.",
+   "statement": "Arătați că $f(0)=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Înlocuim $X=0$ în $f$: $f(0)=0^3-4\\cdot 0^2+m\\cdot 0+2=2$.",
+   "barem": "3p: $f(0)=0^3-4\\cdot 0^2+m\\cdot 0+2$; 2p: $=2$",
+   "trap": "Confuzie între $f(0)$ și termenul liber sau erori de semn."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-4X^2+mX+2$, unde $m$ este număr real.",
+   "statement": "Determinați numărul real $m$ pentru care $x_1=x_2+x_3$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "m=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Din relațiile lui Viète, $x_1+x_2+x_3=4$. Cu $x_1=x_2+x_3$ rezultă $x_1=2$. Atunci $f(2)=0$, adică $8-16+2m+2=0$, deci $m=3$.",
+   "barem": "2p: $x_1+x_2+x_3=4$ și $x_1=2$; 3p: $f(2)=0 \\Leftrightarrow 2m-6=0 \\Rightarrow m=3$",
+   "trap": "Folosirea relației $x_1=x_2+x_3$ fără a calcula $x_1$ prin suma rădăcinilor."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3-4X^2+mX+2$, unde $m$ este număr real.",
+   "statement": "Pentru $m=8$, arătați că polinomul $f$ nu are toate rădăcinile reale.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Pentru $m=8$, Viète dă $x_1+x_2+x_3=4$ și $x_1x_2+x_1x_3+x_2x_3=8$. Atunci $x_1^2+x_2^2+x_3^2=16-16=0$. Dacă toate rădăcinile ar fi reale, ar rezulta $x_1=x_2=x_3=0$, ceea ce contrazice $f(0)=2$.",
+   "barem": "2p: relațiile lui Viète pentru $m=8$; 3p: $\\sum x_i^2=0$, deci $x_1=x_2=x_3=0$, contradicție cu $f(0)=2$",
+   "trap": "Presupunerea că toate rădăcinile sunt reale fără a folosi suma pătratelor, sau uitarea contradicției finale."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(x^2-6x+9\\right)$.",
+   "statement": "Arătați că $f'(x)=e^x\\left(x^2-4x+3\\right)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Derivata produsului: $f'(x)=e^x(x^2-6x+9)+e^x(2x-6)=e^x(x^2-6x+9+2x-6)=e^x(x^2-4x+3)$.",
+   "barem": "3p: $f'(x)=e^x(x^2-6x+9)+e^x(2x-6)$; 2p: $=e^x(x^2-4x+3)$",
+   "trap": "Uitarea termenului $e^x$ din derivata produsului sau eroare la derivata lui $x^2-6x+9$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(x^2-6x+9\\right)$.",
+   "statement": "Determinați intervalele de monotonie ale funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ crescătoare pe } (-\\infty,1] \\text{ și } [3,+\\infty), \\ f \\text{ descrescătoare pe } [1,3]",
+   "accepted": [],
+   "solution": "Din $f'(x)=e^x(x-1)(x-3)$ rezolvăm $f'(x)=0$ pentru $x_1=1$ și $x_2=3$. Semnul lui $f'$ este $+$ pe $(-\\infty,1]$, $-$ pe $[1,3]$ și $+$ pe $[3,+\\infty)$. Deci $f$ crește pe $(-\\infty,1]$ și pe $[3,+\\infty)$ și scade pe $[1,3]$.",
+   "barem": "2p: $f'(x)=0 \\Leftrightarrow x_1=1$ și $x_2=3$; 1p+1p+1p+1p: semnul lui $f'$ și concluziile de monotonie pe cele trei intervale",
+   "trap": "Scrierea semnului lui $f'$ fără factorul $e^x>0$ sau închiderea greșită a intervalelor."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=e^x\\left(x^2-6x+9\\right)$.",
+   "statement": "Demonstrați că $e^x\\left(x-3\\right)^2\\leq 4e$, pentru orice $x\\in(-\\infty,3]$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Observăm că $f(x)=e^x(x-3)^2$. Din monotonia de la punctul b), pe $(-\\infty,3]$ maximul este în $x=1$, deci $f(x)\\leq f(1)=e\\cdot 4=4e$ pentru orice $x\\in(-\\infty,3]$.",
+   "barem": "3p: $f(x)\\leq f(1)$ pentru orice $x\\in(-\\infty,3]$; 2p: $f(1)=4e$, deci $e^x(x-3)^2\\leq 4e$",
+   "trap": "Neindicarea că $x=1$ este punctul de maxim pe intervalul $(-\\infty,3]$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\left(1-x^3\\right)^n dx$.",
+   "statement": "Arătați că $I_1=\\frac{3}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$I_1=\\int_0^1(1-x^3)\\,dx=\\left(x-\\frac{x^4}{4}\\right)\\Big|_0^1=1-\\frac{1}{4}=\\frac{3}{4}$.",
+   "barem": "3p: primitiva $x-\\frac{x^4}{4}$ și evaluarea; 2p: $1-\\frac{1}{4}=\\frac{3}{4}$",
+   "trap": "Greșeală la primitiva lui $x^3$ (trebuie $\\frac{x^4}{4}$)."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\left(1-x^3\\right)^n dx$.",
+   "statement": "Arătați că $I_{n+1}\\leq I_n$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Scriem $I_{n+1}-I_n=\\int_0^1(-x^3)(1-x^3)^n\\,dx$. Pe $[0,1]$ avem $-x^3\\leq 0$ și $(1-x^3)^n\\geq 0$, deci integrandul este negativ și $I_{n+1}-I_n\\leq 0$.",
+   "barem": "2p: $I_{n+1}-I_n=\\int_0^1(-x^3)(1-x^3)^n\\,dx$; 3p: semnul integrandului pe $[0,1]$ și concluzia",
+   "trap": "Lipsa justificării semnului integrandului pe $[0,1]$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$, se consideră numărul $I_n=\\int_0^1\\left(1-x^3\\right)^n dx$.",
+   "statement": "Demonstrați că $I_{n+1}=\\frac{3(n+1)}{3n+4}I_n$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrăm prin părți cu $u=(1-x^3)^{n+1}$ și $dv=dx$: $I_{n+1}=\\left.x(1-x^3)^{n+1}\\right|_0^1+3(n+1)\\int_0^1 x^3(1-x^3)^n\\,dx$. Scriind $x^3=1-(1-x^3)$ obținem $I_{n+1}=3(n+1)(I_n-I_{n+1})$, deci $I_{n+1}(3n+4)=3(n+1)I_n$.",
+   "barem": "2p: integrare prin părți; 3p: $I_{n+1}=3(n+1)(I_n-I_{n+1})$ și concluzia $I_{n+1}=\\frac{3(n+1)}{3n+4}I_n$",
+   "trap": "Semnul greșit în derivata lui $(1-x^3)^{n+1}$ sau uitarea termenului de bord."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2017 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Numerele întregi din intervalul $(-5,5)$ sunt $-4,-3,-2,-1,0,1,2,3,4$. Grupăm fiecare număr negativ cu opusul său: $(-4+4)+(-3+3)+(-2+2)+(-1+1)+0=0$.",
+   "trap_ro": "Includerea lui $-5$ sau $5$, care nu aparțin intervalului deschis.",
+   "barem_ro": "3p: lista numerelor întregi din interval / suma scrisă explicit; 2p: suma este egală cu 0"
+  },
+  "I.2": {
+   "solution_ro": "$f(1)=1^2-1=0$. Apoi $(f\\circ f)(1)=f(f(1))=f(0)=0^2-1=-1$.",
+   "trap_ro": "Calcularea lui $f(f(1))$ ca $f(1)^2-1$ fără substituția corectă, sau confundarea lui $f\\circ f$ cu $f^2$.",
+   "barem_ro": "2p: $f(1)=0$; 3p: $(f\\circ f)(1)=f(f(1))=f(0)=-1$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicăm la pătrat ambii membri: $x+3=x^2-6x+9$, deci $x^2-7x+6=0$, de unde $x=1$ sau $x=6$. Verificăm $x=1$: membrul drept este $-2<0$, deci este respins. Verificăm $x=6$: $\\sqrt{9}=3=6-3$, deci egalitatea are loc.",
+   "trap_ro": "Uitarea respingerii lui $x=1$, deoarece $x-3<0$ face ecuația imposibilă.",
+   "barem_ro": "3p: ridicarea la pătrat până la $x^2-7x+6=0$; 2p: $x=1$ respins, $x=6$ acceptat"
+  },
+  "I.4": {
+   "solution_ro": "Există $100$ de cazuri egal probabile. Multiplii lui 11 din $A$ sunt $11,22,\\ldots,99$, adică 9 numere. Deci $p=\\frac{9}{100}$.",
+   "trap_ro": "Considerarea lui $100$ ca multiplu al lui 11, ceea ce dă 10 cazuri favorabile.",
+   "barem_ro": "2p: 100 de cazuri posibile; 2p: 9 cazuri favorabile; 1p: $p=\\frac{9}{100}$"
+  },
+  "I.5": {
+   "solution_ro": "Deoarece $P\\in Ox$, scriem $P(x_P,0)$. Condiția $PM=PN$ dă $(2-x_P)^2+4=(4-x_P)^2+4$. Dezvoltând, $4-4x_P=16-8x_P$, deci $x_P=3$. Prin urmare $P(3,0)$.",
+   "trap_ro": "Uitarea faptului că $P$ se află pe $Ox$, deci $y_P=0$ trebuie folosit în ambele distanțe.",
+   "barem_ro": "2p: $y_P=0$ și ecuația distanțelor; 3p: $x_P=3$"
+  },
+  "I.6": {
+   "solution_ro": "Prin teorema sinusurilor extinsă, $\\frac{AB}{\\sin C}=2R$. Aici $\\sin\\frac{\\pi}{4}=\\frac{\\sqrt{2}}{2}$, deci $2R=\\frac{6\\sqrt{2}}{\\sqrt{2}/2}=12$, de unde $R=6$.",
+   "trap_ro": "Folosirea lui $R=\\frac{AB}{2}$ sau $R=\\frac{AB}{\\sin C}$, care pierd factorul 2.",
+   "barem_ro": "3p: $\\frac{AB}{\\sin C}=2R$ cu $R=\\frac{6\\sqrt{2}}{2\\cdot\\frac{\\sqrt{2}}{2}}$; 2p: $R=6$"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim $x=1$: $A(1)=\\begin{pmatrix}1&1&1\\\\1&2&4\\\\1&1&2\\end{pmatrix}$. Dezvoltăm determinantul: $1(4-4)-1(2-4)+1(1-2)=0+2-1=1$.",
+   "trap_ro": "Greșeli de semn în dezvoltarea după cofactori sau utilizarea greșită a lui $4^1$ și $2^1$.",
+   "barem_ro": "2p: $A(1)$ scrisă împreună cu determinantul; 3p: valoarea $4+1+4-2-4-2=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Scădem linia 1 din liniile 2 și 3: prima coloană devine $(1,0,0)^T$. Dezvoltarea dă determinantul de ordin $2\\times 2$ $\\begin{vmatrix}2^x-1&4^x-1\\\\x-1&2x-1\\end{vmatrix}$. Folosim $4^x-1=(2^x-1)(2^x+1)$ pentru a scoate factorul $2^x-1$, apoi simplificăm factorul rămas până la $2^x+x-x\\cdot 2^x$.",
+   "trap_ro": "Lăsarea lui $4^x-1$ nefactorizat, astfel încât factorul comun $2^x-1$ nu mai apare.",
+   "barem_ro": "3p: operații pe linii și determinantul de ordin $2\\times 2$; 2p: factorizarea la $(2^x-1)(2^x+x-x\\cdot 2^x)$"
+  },
+  "II.1c": {
+   "solution_ro": "Adunăm matricele element cu element. Elementul (1,1) este suma a 2017 termeni egali cu 1, iar elementul (1,2) este tot 2017. Elementul (2,2) este $\\sum_{k=1}^{2017}2^k=2(2^{2017}-1)$ conform sumei geometrice. Elementul (2,3) este $\\sum_{k=1}^{2017}4^k=\\frac{4}{3}(4^{2017}-1)$. Elementul (3,2) este $\\sum k=\\frac{2017\\cdot 2018}{2}=2017\\cdot 1009$, iar elementul (3,3) este $\\sum 2k=2017\\cdot 2018$.",
+   "trap_ro": "Numărarea greșită a termenilor sumei geometrice $2+2^2+\\ldots+2^{2017}$ sau alegerea unei rații greșite.",
+   "barem_ro": "3p: sumele element cu element scrise ca sume geometrice și aritmetice; 2p: simplificare până la matricea dată"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm $7(x+1)(y+1)-1=7(xy+x+y+1)-1=7xy+7x+7y+6$, ceea ce este egal cu $x*y$ conform definiției.",
+   "trap_ro": "Eliminarea termenului liber: $7\\cdot 1-1=6$, nu $7$.",
+   "barem_ro": "2p: dezvoltarea lui $7(x+1)(y+1)-1$; 3p: identificarea cu $x*y$"
+  },
+  "II.2b": {
+   "solution_ro": "Folosind punctul a), $x*x*x=49(x+1)^3-1$. Egalând cu $x$ se obține $49(x+1)^3-1=x$, adică $(x+1)(49(x+1)^2-1)=0$ după rescrierea în funcție de $x+1$. Deci $x=-1$ sau $(x+1)^2=\\frac{1}{49}$, de unde $x=-\\frac{8}{7}$ sau $x=-\\frac{6}{7}$.",
+   "trap_ro": "Pierderea uneia dintre cele trei rădăcini, de obicei $x=-1$, la factorizare.",
+   "barem_ro": "2p: $x*x*x=7^2(x+1)^3-1$; 3p: factorizarea $(x+1)(7^2(x+1)^2-1)=0$ și cele trei soluții"
+  },
+  "II.2c": {
+   "solution_ro": "Conform punctului a), $a*b*c=49(a+1)(b+1)(c+1)-1$. Egalând cu 48 se obține $(a+1)(b+1)(c+1)=1$. Deoarece $a,b,c$ sunt numere naturale, fiecare factor $a+1,b+1,c+1$ este cel puțin 1, deci fiecare este egal cu 1, prin urmare $a=b=c=0$.",
+   "trap_ro": "Încercarea de a descompune 48 în factori întregi fără a folosi faptul că fiecare factor este cel puțin 1.",
+   "barem_ro": "2p: $49(a+1)(b+1)(c+1)=49$; 3p: $a+1=b+1=c+1=1$, deci $a=b=c$"
+  },
+  "III.1a": {
+   "solution_ro": "Aplicăm regula câtului: $f'(x)=\\frac{2x\\cdot e^x-(x^2-3)e^x}{(e^x)^2}$. Scoatem $e^x$ din numărător și obținem $\\frac{e^x(2x-x^2+3)}{e^{2x}}=\\frac{-x^2+2x+3}{e^x}$.",
+   "trap_ro": "Uitarea semnului minus al termenului $(x^2-3)e^x$ din numărător.",
+   "barem_ro": "3p: regula câtului cu numărătorul corect; 2p: simplificarea la $\\frac{-x^2+2x+3}{e^x}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(-1)=\\frac{1-3}{e^{-1}}=-2e$. Din punctul a), $f'(-1)=\\frac{-1-2+3}{e^{-1}}=0$. Tangenta are ecuația $y-f(-1)=f'(-1)(x+1)$, adică $y=-2e$.",
+   "trap_ro": "Calculul lui $f(-1)$ ca $2e$ din cauza semnului lui $e^{-1}$ de la numitor.",
+   "barem_ro": "2p: $f(-1)=-2e$ și $f'(-1)=0$; 3p: $y=-2e$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=\\frac{-(x+1)(x-3)}{e^x}$, $f$ este crescătoare pe $[-1,3]$ și descrescătoare pe $[3,+\\infty)$. Deci pe $[-1,+\\infty)$ minimul este $\\min\\{f(-1),\\lim_{x\\to\\infty}f(x)\\}=-2e$, iar maximul este $f(3)=\\frac{6}{e^3}$, folosind $\\lim_{x\\to+\\infty}f(x)=0$.",
+   "trap_ro": "Necalcularea limitei în $+\\infty$ atunci când se determină minimul.",
+   "barem_ro": "1p: $f'(x)=0$ pentru $x=-1$ și $x=3$; 2p: monotonia pe ambele intervale; 2p: $f(-1)=-2e$, $f(3)=\\frac{6}{e^3}$, limita 0"
+  },
+  "III.2a": {
+   "solution_ro": "Integrandul se simplifică: $\\frac{x+1}{\\sqrt{x}}\\cdot\\frac{\\sqrt{x}}{(x+1)^2}=\\frac{1}{x+1}$. Apoi $\\int_1^2\\frac{dx}{x+1}=\\ln(x+1)\\Big|_1^2=\\ln 3-\\ln 2=\\ln\\frac{3}{2}$.",
+   "trap_ro": "Necalcularea simplificării lui $\\sqrt{x}$ înainte de integrare.",
+   "barem_ro": "2p: simplificarea la $\\frac{1}{x+1}$; 3p: $\\ln 3-\\ln 2=\\ln\\frac{3}{2}$"
+  },
+  "III.2b": {
+   "solution_ro": "Fie $F$ o primitivă oarecare a lui $f$. Atunci $F'(x)=f(x)=\\frac{\\sqrt{x}}{(x+1)^2}>0$ pentru orice $x>0$, deoarece $\\sqrt{x}>0$. O funcție cu derivata strict pozitivă pe un interval este strict crescătoare pe acel interval.",
+   "trap_ro": "Verificarea doar a lui $f\\ge 0$ în loc de $f>0$, ceea ce ar da monotonie nestrictă.",
+   "barem_ro": "2p: $F'=f$; 3p: $F'(x)=\\frac{\\sqrt{x}}{(x+1)^2}>0$, deci strict crescătoare"
+  },
+  "III.2c": {
+   "solution_ro": "Aici $g(x)=\\frac{x}{x+1}>0$ pe $[1,2]$, deci aria este $\\int_1^2\\frac{x}{x+1}dx=\\left[x-\\ln(x+1)\\right]_1^2=1-\\ln\\frac{3}{2}$. Egalând $1-\\ln\\frac{m+1}{m}=1-\\ln\\frac{3}{2}$ se obține $\\frac{m+1}{m}=\\frac{3}{2}$, deci $m=2$.",
+   "trap_ro": "Folosirea lui $g(x)=\\frac{x}{x+1}$ fără verificarea pozitivității pe $[1,2]$ sau rezolvarea greșită a ecuației $\\frac{m+1}{m}=\\frac{3}{2}$.",
+   "barem_ro": "3p: aria $=\\int_1^2\\frac{x}{x+1}dx=1-\\ln\\frac{3}{2}$; 2p: $m=2$"
+  }
+ }
+}

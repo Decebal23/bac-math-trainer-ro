@@ -1,0 +1,225 @@
+{
+ "paper": "2021 Special session",
+ "no_barem": false,
+ "notes": "Paper is titled Varianta 7 (special session). II.2c barem shows log_3 x = 2 gives x=9 and log_3 x = -2 gives x=1/9, which is rejected since x must be in G=(1,+inf); the answer is x=9.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați modulul numărului complex $z=(2+3i)(2-3i)-(9-3i)$.",
+   "kind": "answer",
+   "answer": "|z|=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "$(2+3i)(2-3i)=4-9i^2=13$, so $z=13-(9-3i)=4+3i$. Then $|z|=\\sqrt{4^2+3^2}=5$.",
+   "barem": "3p: $z=2^2-(3i)^2-9+3i=4+3i$; 2p: $|z|=\\sqrt{4^2+3^2}=5$",
+   "trap": "Sign error when expanding $(2+3i)(2-3i)$, e.g. getting $-5$ or $4-9i$ instead of $13$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcțiile $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-2$ și $g:\\mathbb{R}\\to\\mathbb{R}$, $g(x)=5x+20$. Calculați $(g\\circ f)(2)$.",
+   "kind": "answer",
+   "answer": "(g\\circ f)(2)=20",
+   "accepted": [
+    "20"
+   ],
+   "solution": "$f(2)=2-2=0$, so $(g\\circ f)(2)=g(f(2))=g(0)=5\\cdot 0+20=20$.",
+   "barem": "2p: $f(2)=0$; 3p: $(g\\circ f)(2)=g(f(2))=5\\cdot 0+20=20$",
+   "trap": "Computing $f(g(2))$ instead of $g(f(2))$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $4^{x-5}=\\frac{1}{16}$.",
+   "kind": "answer",
+   "answer": "x=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Write $\\frac{1}{16}=4^{-2}$, so $4^{x-5}=4^{-2}$. Since the base is injective, $x-5=-2$, giving $x=3$.",
+   "barem": "3p: $4^{x-5}=4^{-2}\\Leftrightarrow x-5=-2$; 2p: $x=3$",
+   "trap": "Writing $\\frac{1}{16}$ as $2^{-4}$ and then mixing bases incorrectly."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă produsul cifrelor egal cu 8.",
+   "kind": "answer",
+   "answer": "\\frac{1}{90}",
+   "accepted": [
+    "1/90"
+   ],
+   "solution": "There are $900$ three-digit numbers. The ones with digit product $8$ are $118,181,811,124,142,214,241,412,421,222$, which is $10$ numbers. So $p=\\frac{10}{900}=\\frac{1}{90}$.",
+   "barem": "2p: $900$ three-digit numbers; 2p: the $10$ favourable numbers $118,181,811,124,142,214,241,412,421,222$; 1p: $p=\\frac{10}{900}=\\frac{1}{90}$",
+   "trap": "Missing the numbers with repeated digits such as $222$ or $118$, or counting $0$ as a valid digit in the first position."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră paralelogramul $ABCD$ cu $AB=4$, $BC=6$ și măsura unghiului $ABC$ de $120^\\circ$. Determinați modulul vectorului $\\overrightarrow{AM}$, unde punctul $M$ este mijlocul segmentului $BD$.",
+   "kind": "answer",
+   "answer": "|\\overrightarrow{AM}|=\\sqrt{19}",
+   "accepted": [
+    "sqrt(19)"
+   ],
+   "solution": "$M$ is also the midpoint of $AC$, so $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AC}$. By the law of cosines, $AC^2=4^2+6^2-2\\cdot 4\\cdot 6\\cos 120^\\circ=16+36+24=76$, so $AC=2\\sqrt{19}$ and $AM=\\sqrt{19}$.",
+   "barem": "2p: $\\overrightarrow{AM}=\\frac{1}{2}\\overrightarrow{AC}$; 3p: $AC^2=76$, $AC=2\\sqrt{19}$, $AM=\\sqrt{19}$",
+   "trap": "Using $\\cos 60^\\circ$ instead of $\\cos 120^\\circ$ in the law of cosines, which gives the wrong sign on the $2AB\\cdot BC$ term."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$ cu $AB=12$, $AC=16$ și $BC=20$. Arătați că $\\frac{r}{R}=\\frac{2}{5}$, unde $r$ este raza cercului înscris în triunghiul $ABC$ și $R$ este raza cercului circumscris triunghiului $ABC$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $12^2+16^2=400=20^2$, the triangle is right-angled at $A$. Hence $R=\\frac{BC}{2}=10$. The perimeter is $P=48$ and the area is $\\mathcal{A}=\\frac{12\\cdot 16}{2}=96$, so $r=\\frac{2\\mathcal{A}}{P}=\\frac{96}{24}=4$. Then $\\frac{r}{R}=\\frac{4}{10}=\\frac{2}{5}$.",
+   "barem": "2p: $BC^2=AB^2+AC^2$, so the triangle is right-angled at $A$ and $R=10$; 3p: $P=48$, $\\mathcal{A}=96$, $r=4$, so $\\frac{r}{R}=\\frac{2}{5}$",
+   "trap": "Using the wrong formula for the inradius, e.g. $r=\\frac{\\mathcal{A}}{P}$ instead of $r=\\frac{2\\mathcal{A}}{P}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & -2 \\\\ 2 & 1 & 3 \\\\ 2a-1 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y-2z=2 \\\\ 2x+y+3z=1 \\\\ (2a-1)x+2y+z=a \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(4)\\right)=5$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=4$, $A(4)=\\begin{pmatrix} 4 & 1 & -2 \\\\ 2 & 1 & 3 \\\\ 7 & 2 & 1 \\end{pmatrix}$. Expanding gives $4+21-8-(-14)-2-24=5$.",
+   "barem": "2p: correct matrix $A(4)$; 3p: $4+21+(-8)-(-14)-2-24=5$",
+   "trap": "Sign errors with the negative entry $-2$ in the Sarrus expansion."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & -2 \\\\ 2 & 1 & 3 \\\\ 2a-1 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y-2z=2 \\\\ 2x+y+3z=1 \\\\ (2a-1)x+2y+z=a \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care matricea $A(a)$ **nu** este inversabilă.",
+   "kind": "answer",
+   "answer": "a=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Expanding, $\\det A(a)=5a-15$. A matrix is not invertible iff its determinant is $0$, so $5a-15=0$, giving $a=3$.",
+   "barem": "2p: $\\det A(a)=5a-15$; 3p: $A(a)$ is not invertible iff $\\det A(a)=0$, so $a=3$",
+   "trap": "Computing the determinant incorrectly in terms of $a$, since $a$ appears in two positions."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & -2 \\\\ 2 & 1 & 3 \\\\ 2a-1 & 2 & 1 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y-2z=2 \\\\ 2x+y+3z=1 \\\\ (2a-1)x+2y+z=a \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=3$, determinați soluțiile $(x_0,y_0,z_0)$ ale sistemului de ecuații pentru care $z_0^2=x_0+y_0$.",
+   "kind": "answer",
+   "answer": "(x_0,y_0,z_0)=(-39,103,-8)\\ \\text{sau}\\ (x_0,y_0,z_0)=(1,-1,0)",
+   "accepted": [
+    "(-39,103,-8),(1,-1,0)"
+   ],
+   "solution": "For $a=3$ the solutions of the system are $(1+5\\alpha,\\,-1-13\\alpha,\\,\\alpha)$, $\\alpha\\in\\mathbb{R}$. The condition $z_0^2=x_0+y_0$ gives $\\alpha^2=-8\\alpha$, so $\\alpha^2+8\\alpha=0$, i.e. $\\alpha=0$ or $\\alpha=-8$. These give $(1,-1,0)$ and $(-39,103,-8)$.",
+   "barem": "3p: solutions of the system are $(1+5\\alpha,-1-13\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$; 2p: $\\alpha^2+8\\alpha=0$, so $\\alpha=-8$ or $\\alpha=0$, giving $(-39,103,-8)$ or $(1,-1,0)$",
+   "trap": "Solving the system incorrectly and getting a different parametrization, or listing only one of the two solutions."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(1,+\\infty)$ se definește legea de compoziție asociativă $x*y=\\sqrt{x^{\\log_3 y}}$.",
+   "statement": "Arătați că $4*3=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$4*3=\\sqrt{4^{\\log_3 3}}=\\sqrt{4^1}=\\sqrt{4}=2$, since $\\log_3 3=1$.",
+   "barem": "3p: $4*3=\\sqrt{4^{\\log_3 3}}$; 2p: $=\\sqrt{4}=2$",
+   "trap": "Misreading the exponent $\\log_3 y$ as $\\log_y 3$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(1,+\\infty)$ se definește legea de compoziție asociativă $x*y=\\sqrt{x^{\\log_3 y}}$.",
+   "statement": "Arătați că $e=9$ este elementul neutru al legii de compoziție „*”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Check both sides: $x*9=\\sqrt{x^{\\log_3 9}}=\\sqrt{x^2}=x$ for all $x\\in G$. Also $9*x=\\sqrt{9^{\\log_3 x}}=\\sqrt{3^{2\\log_3 x}}=\\sqrt{x^2}=x$. So $e=9$ is the neutral element.",
+   "barem": "2p: $x*9=\\sqrt{x^{\\log_3 9}}=\\sqrt{x^2}=x$; 3p: $9*x=\\sqrt{3^{2\\log_3 x}}=\\sqrt{x^2}=x$, so $e=9$ is neutral",
+   "trap": "Verifying only one side of the neutral element property."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(1,+\\infty)$ se definește legea de compoziție asociativă $x*y=\\sqrt{x^{\\log_3 y}}$.",
+   "statement": "Determinați $x\\in G$, știind că este egal cu simetricul lui în raport cu legea de compoziție „*”.",
+   "kind": "answer",
+   "answer": "x=9",
+   "accepted": [
+    "9"
+   ],
+   "solution": "The neutral element is $e=9$. $x$ is its own symmetric iff $x*x=9$, i.e. $\\sqrt{x^{\\log_3 x}}=9$, so $x^{\\log_3 x}=81$. Taking $\\log_3$ gives $(\\log_3 x)^2=4$, so $\\log_3 x=2$ or $\\log_3 x=-2$. Since $x>1$, $\\log_3 x>0$, so $\\log_3 x=2$ and $x=9$.",
+   "barem": "3p: $x*x=9\\Rightarrow x^{\\log_3 x}=81\\Rightarrow (\\log_3 x)^2=4$; 2p: $\\log_3 x=-2$ gives $x=\\frac{1}{9}\\notin G$ and $\\log_3 x=2$ gives $x=9\\in G$",
+   "trap": "Keeping the root $x=\\frac{1}{9}$, which is not in $G=(1,+\\infty)$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x^2-9)(x^2-4)+3$.",
+   "statement": "Arătați că $f'(x)=2x\\left(2x^2-13\\right)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By the product rule, $f'(x)=2x(x^2-4)+(x^2-9)\\cdot 2x=2x(x^2-4+x^2-9)=2x(2x^2-13)$.",
+   "barem": "3p: $f'(x)=2x(x^2-4)+(x^2-9)\\cdot 2x$; 2p: $=2x(2x^2-13)$",
+   "trap": "Forgetting the derivative of the inner factor $x^2$, giving $2x$ for each term."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x^2-9)(x^2-4)+3$.",
+   "statement": "Arătați că $\\lim_{x\\to 3}\\frac{\\sin(x-3)}{f(x)-3}=\\frac{1}{30}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $f(3)=3$, write $\\frac{\\sin(x-3)}{f(x)-3}=\\frac{\\sin(x-3)}{x-3}\\cdot\\frac{x-3}{(x^2-9)(x^2-4)}=\\frac{\\sin(x-3)}{x-3}\\cdot\\frac{1}{(x+3)(x^2-4)}$. As $x\\to 3$, the first factor tends to $1$ and the second to $\\frac{1}{6\\cdot 5}=\\frac{1}{30}$.",
+   "barem": "2p: $\\lim_{x\\to 3}\\frac{\\sin(x-3)}{x-3}\\cdot\\frac{1}{(x+3)(x^2-4)}$; 3p: $=1\\cdot\\frac{1}{(3+3)(3^2-4)}=\\frac{1}{30}$",
+   "trap": "Factoring $f(x)-3=(x^2-9)(x^2-4)$ incorrectly, or missing the factor $x-3$ needed for the standard limit $\\frac{\\sin t}{t}\\to 1$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x^2-9)(x^2-4)+3$.",
+   "statement": "Determinați valorile reale ale lui $m$ pentru care ecuația $f(x)=m$ are exact patru soluții reale.",
+   "kind": "answer",
+   "answer": "m\\in\\left(-\\frac{13}{4},\\,39\\right)",
+   "accepted": [
+    "(-13/4,39)"
+   ],
+   "solution": "$f'(x)=0$ gives $x=0$ or $x=\\pm\\sqrt{\\frac{13}{2}}$. The sign pattern shows local maxima at $x=0$ with $f(0)=39$ and local minima at $x=\\pm\\sqrt{\\frac{13}{2}}$ with $f=-\\frac{13}{4}$. $f(x)=m$ has exactly four real solutions iff $m\\in\\left(-\\frac{13}{4},39\\right)$.",
+   "barem": "3p: $f'(x)=0$ at $x=-\\sqrt{\\frac{13}{2}}$, $x=0$, $x=\\sqrt{\\frac{13}{2}}$ with signs of $f'$; 2p: $f\\left(\\pm\\sqrt{\\frac{13}{2}}\\right)=-\\frac{13}{4}$, $f(0)=39$, so $m\\in\\left(-\\frac{13}{4},39\\right)$",
+   "trap": "Using a closed interval at the endpoints, which gives only three solutions there."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x\\operatorname{arctg}x$.",
+   "statement": "Arătați că $\\int_1^2\\frac{f(x)}{\\operatorname{arctg}x}\\,dx=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[1,2]$, $\\frac{f(x)}{\\operatorname{arctg}x}=2x$. So $\\int_1^2 2x\\,dx=x^2\\Big|_1^2=4-1=3$.",
+   "barem": "3p: $\\frac{f(x)}{\\operatorname{arctg}x}=2x$, $\\int_1^2 2x\\,dx=x^2\\Big|_1^2$; 2p: $=4-1=3$",
+   "trap": "Failing to simplify $\\frac{f(x)}{\\operatorname{arctg}x}$ to $2x$ before integrating."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x\\operatorname{arctg}x$.",
+   "statement": "Determinați numărul real nenul $a$ pentru care $\\int_0^{\\sqrt{3}}f(x)\\,dx=\\frac{\\pi}{a}-\\sqrt{3}$.",
+   "kind": "answer",
+   "answer": "a=\\frac{3}{4}",
+   "accepted": [
+    "3/4"
+   ],
+   "solution": "Integrate by parts with $\\left(x^2+1\\right)'=2x$: $\\int_0^{\\sqrt3}2x\\operatorname{arctg}x\\,dx=\\left(x^2+1\\right)\\operatorname{arctg}x\\Big|_0^{\\sqrt3}-\\int_0^{\\sqrt3}1\\,dx=4\\cdot\\frac{\\pi}{3}-\\sqrt{3}$. Comparing with $\\frac{\\pi}{a}-\\sqrt{3}$ gives $\\frac{\\pi}{a}=\\frac{4\\pi}{3}$, so $a=\\frac{3}{4}$.",
+   "barem": "3p: $\\int_0^{\\sqrt3}2x\\operatorname{arctg}x\\,dx=\\left(x^2+1\\right)\\operatorname{arctg}x\\Big|_0^{\\sqrt3}-\\int_0^{\\sqrt3}1\\,dx=\\frac{4\\pi}{3}-\\sqrt{3}$; 2p: $\\frac{\\pi}{a}=\\frac{4\\pi}{3}$, so $a=\\frac{3}{4}$",
+   "trap": "Forgetting to subtract $\\int_0^{\\sqrt3}1\\,dx=\\sqrt3$ after integration by parts, or misreading $\\frac{\\pi}{a}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=2x\\operatorname{arctg}x$.",
+   "statement": "Demonstrați că $\\int_{-1}^{1}x f(x)\\,dx=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x f(x)=2x^2\\operatorname{arctg}x$. Since $\\operatorname{arctg}$ is odd, $(-x)^2\\operatorname{arctg}(-x)=-x^2\\operatorname{arctg}x$, so $xf(x)$ is odd. The integral of an odd function over $[-1,1]$ is $0$.",
+   "barem": "3p: $\\int_{-1}^1 xf(x)\\,dx=2\\int_{-1}^1 x^2\\operatorname{arctg}x\\,dx=2\\int_1^{-1}(-x)^2\\operatorname{arctg}(-x)(-1)\\,dx=-2\\int_{-1}^1 x^2\\operatorname{arctg}x\\,dx=-\\int_{-1}^1 xf(x)\\,dx$; 2p: $2\\int_{-1}^1 xf(x)\\,dx=0$, deci $\\int_{-1}^1 xf(x)\\,dx=0$",
+   "trap": "Forgetting that $\\operatorname{arctg}$ is odd, so $x^2\\operatorname{arctg}x$ is odd and not even."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2017 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "1. Calculăm $\\overline{z}=2-i$. 2. $z+\\overline{z}=4$. 3. $z\\cdot\\overline{z}=(2+i)(2-i)=4-i^2=5$. 4. Suma: $4+5=9$. Deci identitatea este adevărată.",
+   "trap_ro": "Uitarea faptului că $i^2=-1$, deci $(2+i)(2-i)$ trebuie să fie 5, nu 3 sau 4.",
+   "barem_ro": "3p: $z+\\overline{z}+z\\overline{z}=2+i+2-i+(2+i)(2-i)$; 2p: $=4+4-i^2=9$"
+  },
+  "I.2": {
+   "solution_ro": "1. A aparține graficului, deci $f(1)=m$. 2. $f(1)=1+2-3=0$. 3. Prin urmare $m=0$.",
+   "trap_ro": "Înlocuirea lui $x$ cu $m$ în loc de $x=1$ (abscisa punctului A este 1).",
+   "barem_ro": "3p: $f(1)=m \\Rightarrow 1+2-3=m$; 2p: $m=0$"
+  },
+  "I.3": {
+   "solution_ro": "1. Domeniu: $x>0$. 2. Produsul este nul dacă și numai dacă $1-\\log_2 x=0$ sau $2-\\log_2 x=0$. 3. $\\log_2 x=1$ dă $x=2$; $\\log_2 x=2$ dă $x=4$. Ambele valori aparțin domeniului.",
+   "trap_ro": "Uitarea verificării domeniului $x>0$ sau pierderea unuia dintre cei doi factori.",
+   "barem_ro": "3p: $1-\\log_2 x=0$ sau $2-\\log_2 x=0$; 2p: $x=2$ sau $x=4$, ambele valide"
+  },
+  "I.4": {
+   "solution_ro": "1. Numere naturale de două cifre: 90 de cazuri posibile. 2. Cazuri favorabile: cifra zecilor $a\\in\\{1,\\dots,8\\}$ și cifra unităților $b>a$, $b\\le 9$; numărarea dă 36 de cazuri. 3. $p=\\frac{36}{90}=\\frac{2}{5}$.",
+   "trap_ro": "Numărare greșită a cazurilor favorabile (de exemplu folosirea lui $\\le$ în loc de strict $<$, ceea ce dă 45 și o probabilitate greșită).",
+   "barem_ro": "2p: 90 de cazuri posibile; 2p: 36 de cazuri favorabile; 1p: $p=\\frac{36}{90}=\\frac{2}{5}$"
+  },
+  "I.5": {
+   "solution_ro": "1. Mijlocul lui $AB$: $M\\left(\\frac{3+3}{2},\\frac{1+3}{2}\\right)=M(3,2)$. 2. $CM=\\sqrt{(3-0)^2+(2-2)^2}=\\sqrt{9}=3$.",
+   "trap_ro": "Folosirea greșită a mijlocului (de exemplu $(3,1)$ sau $(0,2)$ considerat mijloc) sau calculul distanței de la $A$ în loc de $C$.",
+   "barem_ro": "3p: $M(3,2)$, mijlocul lui $AB$; 2p: $CM=3$"
+  },
+  "I.6": {
+   "solution_ro": "1. Folosim $1+\\mathrm{tg}^2x=\\frac{1}{\\cos^2x}$ și $1+\\mathrm{ctg}^2x=\\frac{1}{\\sin^2x}$ (valabile deoarece $\\sin x,\\cos x\\neq 0$). 2. Atunci $\\left(1+\\mathrm{tg}^2x\\right)\\cos^2x=\\cos^2x+\\sin^2x$ și $\\left(1+\\mathrm{ctg}^2x\\right)\\sin^2x=\\sin^2x+\\cos^2x$. 3. Diferența: $(\\sin^2x+\\cos^2x)-(\\cos^2x+\\sin^2x)=0$.",
+   "trap_ro": "Uitarea faptului că $\\mathrm{tg}^2x=\\frac{\\sin^2x}{\\cos^2x}$ și $\\mathrm{ctg}^2x=\\frac{\\cos^2x}{\\sin^2x}$ la dezvoltarea parantezelor.",
+   "barem_ro": "3p: $\\left(1+\\mathrm{tg}^2x\\right)\\cos^2x=\\cos^2x+\\sin^2x$ și $\\left(1+\\mathrm{ctg}^2x\\right)\\sin^2x=\\sin^2x+\\cos^2x$; 2p: diferența este egală cu 0"
+  },
+  "II.1a": {
+   "solution_ro": "1. Înlocuim $a=9$: $A(9)=\\begin{pmatrix} 1 & 1 & 2 \\\\ 1 & 2 & 9 \\\\ -2 & -1 & 3 \\end{pmatrix}$. 2. Dezvoltăm după regula lui Sarrus: $6+(-2)+(-18)-(-8)-(-9)-3$. 3. Suma este $0$, deci $\\det A(9)=0$.",
+   "trap_ro": "Erori de semn în regula lui Sarrus, mai ales cu elementele negative de pe linia a treia.",
+   "barem_ro": "2p: $A(9)$ și determinantul scris explicit; 3p: dezvoltarea dă $6+(-2)+(-18)-(-8)-(-9)-3=0$"
+  },
+  "II.1b": {
+   "solution_ro": "1. Sistemul este omogen cu matricea $A(a)$, deci are soluție unică dacă și numai dacă $\\det A(a)\\neq 0$. 2. Dezvoltând, $\\det A(a)=9-a$. 3. $9-a\\neq 0$ dă $a\\in\\mathbb{R}\\setminus\\{9\\}$.",
+   "trap_ro": "Calculul greșit al determinantului sau excluderea unei valori greșite (de exemplu $a=-9$ în loc de $a=9$).",
+   "barem_ro": "3p: $\\det A(a)=9-a$; 2p: $\\det A(a)\\neq 0 \\Leftrightarrow a\\in\\mathbb{R}\\setminus\\{9\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "1. O soluție nenulă forțează $\\det A(a)=0$, deci $a=9$. 2. Rezolvăm sistemul cu $a=9$: din ecuații, soluțiile sunt $(5\\alpha,-7\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$. 3. Atunci $-x_0+y_0+z_0=-5\\alpha-7\\alpha+\\alpha=-11\\alpha$ și $x_0+y_0+z_0=5\\alpha-7\\alpha+\\alpha=-\\alpha$, deci $-x_0+y_0+z_0=11(x_0+y_0+z_0)$.",
+   "trap_ro": "Neutilizarea lui $a=9$ înainte, sau rezolvarea sistemului fără verificarea faptului că soluția este nenulă și parametrizată corect.",
+   "barem_ro": "3p: $a=9$ și soluția de forma $(5\\alpha,-7\\alpha,\\alpha)$; 2p: $-x_0+y_0+z_0=-5\\alpha-7\\alpha+\\alpha=-11\\alpha=11(5\\alpha-7\\alpha+\\alpha)=11(x_0+y_0+z_0)$"
+  },
+  "II.2a": {
+   "solution_ro": "1. Dezvoltăm: $(x+7)(y+7)-7=xy+7x+7y+49-7$. 2. Simplificăm: $xy+7x+7y+42=x\\circ y$. Deci identitatea este adevărată.",
+   "trap_ro": "Eliminarea constantei: $49-7=42$, nu $49$.",
+   "barem_ro": "2p: $x\\circ y=xy+7x+7y+49-7$; 3p: $=(x+7)(y+7)-7$"
+  },
+  "II.2b": {
+   "solution_ro": "1. $x\\circ x=(x+7)^2-7$, deci ecuația este $(x+7)^2-7=x$. 2. Dezvoltăm: $x^2+13x+42=0$, adică $(x+7)(x+6)=0$. 3. Soluțiile: $x=-7$ sau $x=-6$.",
+   "trap_ro": "Eroare de semn la trecerea lui $x$ în membrul stâng, ceea ce dă $(x+7)(x+8)$ sau ceva asemănător.",
+   "barem_ro": "2p: $x\\circ x=(x+7)^2-7$ și $(x+7)^2-7=x$; 3p: $(x+7)(x+6)=0 \\Leftrightarrow x=-7$ sau $x=-6$"
+  },
+  "II.2c": {
+   "solution_ro": "1. Din formula de la a): $2017^a\\circ(-6)=(2017^a+7)(-6+7)-7=2017^a$. 2. Punem $2017^a=1$, deci $a=0$.",
+   "trap_ro": "Neefectuarea corectă a calculului $(-6+7)=1$, ceea ce duce la o ecuație greșită pentru $a$.",
+   "barem_ro": "3p: $(2017^a+7)(-6+7)-7=1 \\Leftrightarrow 2017^a+7-7=1$; 2p: $2017^a=1 \\Leftrightarrow a=0$"
+  },
+  "III.1a": {
+   "solution_ro": "1. Regula câtului: $f'(x)=\\dfrac{\\frac{1}{x}(1-x)-\\ln x\\cdot(-1)}{(1-x)^2}$. 2. Înmulțim numărătorul și numitorul cu $x$: numărătorul devine $1-x+x\\ln x$. 3. Deci $f'(x)=\\dfrac{1-x+x\\ln x}{x(1-x)^2}$.",
+   "trap_ro": "Eroare de semn în $-\\ln x\\cdot(-1)$ sau uitarea înmulțirii cu $x$ la simplificare.",
+   "barem_ro": "3p: regula câtului cu $\\frac{1}{x}(1-x)-\\ln x\\cdot(-1)$ peste $(1-x)^2$; 2p: simplificarea până la $\\dfrac{1-x+x\\ln x}{x(1-x)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "1. $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{1-x}$. 2. Prin l'Hospital (sau pentru că $\\ln x$ crește mai lent decât $x$), aceasta este $\\lim_{x\\to+\\infty}\\dfrac{1/x}{-1}=0$. 3. Asimptota orizontală: $y=0$.",
+   "trap_ro": "Uitarea calculului limitei și enunțarea asimptotei fără a arăta că $\\lim f(x)=0$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{1-x}=\\lim_{x\\to+\\infty}\\dfrac{1/x}{-1}=0$; 2p: asimptota $y=0$"
+  },
+  "III.1c": {
+   "solution_ro": "1. Fie $g(x)=x\\ln x-x+1$ pe $(1,+\\infty)$. 2. $g'(x)=\\ln x>0$ pe $(1,+\\infty)$, deci $g$ este strict crescătoare. 3. $\\lim_{x\\to 1}g(x)=0$, deci $g(x)>0$ pentru $x>1$, adică $x\\ln x>x-1$.",
+   "trap_ro": "Concluzia $g>0$ fără a folosi limita în $x=1$, sau semnul greșit al lui $g'$.",
+   "barem_ro": "3p: $g'(x)=\\ln x>0$, deci $g$ strict crescătoare; 2p: $\\lim_{x\\to1}g(x)=0$, deci $g(x)>0$"
+  },
+  "III.2a": {
+   "solution_ro": "1. $f(x)-3x^2=e^x$. 2. $\\int_0^1 e^x\\,dx=e^x\\Big|_0^1=e-1$.",
+   "trap_ro": "Uitarea faptului că $f(x)-3x^2$ se simplifică la $e^x$ înainte de integrare.",
+   "barem_ro": "2p: $\\int_0^1\\left(e^x+3x^2-3x^2\\right)dx=\\int_0^1 e^x\\,dx$; 3p: $=e^x\\Big|_0^1=e-1$"
+  },
+  "III.2b": {
+   "solution_ro": "1. $\\int_0^1 x f(x)\\,dx=\\int_0^1\\left(xe^x+3x^3\\right)dx$. 2. Integrare prin părți: $\\int_0^1 xe^x\\,dx=(x-1)e^x\\Big|_0^1=1$. 3. $\\int_0^1 3x^3\\,dx=\\frac{3x^4}{4}\\Big|_0^1=\\frac{3}{4}$. 4. Suma: $1+\\frac{3}{4}=\\frac{7}{4}$.",
+   "trap_ro": "Primitiva greșită a lui $xe^x$ (este $(x-1)e^x$, nu $xe^x$) sau calculul greșit al lui $e^0$.",
+   "barem_ro": "3p: $\\int_0^1\\left(xe^x+3x^3\\right)dx=(x-1)e^x\\Big|_0^1+\\frac{3x^4}{4}\\Big|_0^1$; 2p: $=1\\cdot e^0+\\frac{3}{4}=\\frac{7}{4}$"
+  },
+  "III.2c": {
+   "solution_ro": "1. $g(x)=3x^2\\ge 0$, deci aria este $\\int_0^n 3x^2\\,dx=n^3$. 2. Rezolvăm $n^3=n^2-n+1$, adică $(n-1)(n^2+1)=0$. 3. Deoarece $n^2+1>0$, rezultă $n=1$ (singura soluție naturală nenulă).",
+   "trap_ro": "Uitarea faptului că $g(x)=3x^2$ este nenegativ sau dezvoltarea greșită a lui $(n-1)(n^2+1)$.",
+   "barem_ro": "3p: $\\mathcal{A}=\\int_0^n 3x^2\\,dx=n^3$; 2p: $n^3=n^2-n+1 \\Leftrightarrow (n-1)(n^2+1)=0 \\Leftrightarrow n=1$"
+  }
+ }
+}

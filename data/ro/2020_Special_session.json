@@ -1,0 +1,95 @@
+{
+ "paper": "2020 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "Raționalizăm: $\\frac{1}{3+2\\sqrt2}=\\frac{3-2\\sqrt2}{9-8}=3-2\\sqrt2$. Atunci $a=3+2\\sqrt2+3-2\\sqrt2=6$, care este un număr natural.",
+   "trap_ro": "Raționalizarea cu conjugatul greșit sau calculul greșit al lui $9-8$, ceea ce dă un rezultat care nu este număr natural.",
+   "barem_ro": "3p: $\\frac{1}{3+2\\sqrt2}=\\frac{3-2\\sqrt2}{9-8}$; 2p: $a=3+2\\sqrt2+3-2\\sqrt2=6$, număr natural"
+  },
+  "I.2": {
+   "solution_ro": "$f(1)=3$, deci $(f\\circ f)(1)=f(3)=7$. Pe de altă parte, $f(2)+2=5+2=7$. Prin urmare $(f\\circ f)(1)=f(2)+2$.",
+   "trap_ro": "Calculul lui $f(f(1))$ ca $f(1)^2$ sau calculul greșit al lui $f(2)$.",
+   "barem_ro": "3p: $(f\\circ f)(1)=f(f(1))=f(3)=7$; 2p: $f(2)=5$, deci $(f\\circ f)(1)=f(2)+2$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $9^{x^2}=3^{2x^2}$ și $3\\cdot3^x=3^{x+1}$. Bazele fiind egale, obținem $2x^2=x+1$, adică $2x^2-x-1=0$, cu rădăcinile $x=1$ și $x=-\\frac12$.",
+   "trap_ro": "Scrierea $9^{x^2}=3^{x^2}$ (uitarea factorului 2 din exponent).",
+   "barem_ro": "2p: $3^{2x^2}=3^{x+1}\\Leftrightarrow2x^2=x+1$; 3p: $2x^2-x-1=0$, deci $x=-\\frac12$ sau $x=1$"
+  },
+  "I.4": {
+   "solution_ro": "Numărul submulțimilor cu două elemente este $C_n^2=\\frac{n!}{2!(n-2)!}=\\frac{n(n-1)}{2}$. Egalând cu 10 obținem $n^2-n-20=0$, deci $n=5$ sau $n=-4$. Deoarece $n$ este număr natural, $n=5$.",
+   "trap_ro": "Păstrarea rădăcinii negative $n=-4$ sau numărarea greșită a submulțimilor cu două elemente ca $n$ în loc de $C_n^2$.",
+   "barem_ro": "2p: $C_n^2=\\frac{n!}{2!(n-2)!}=10$; 3p: $n^2-n-20=0$, iar $n$ natural dă $n=5$"
+  },
+  "I.5": {
+   "solution_ro": "$AM=AN$ dă $(a-1)^2+9=(a-7)^2+9$, deci $-2a+1=-14a+49$, de unde $a=4$. Atunci $A(4,3)$ și $AO=\\sqrt{4^2+3^2}=5$.",
+   "trap_ro": "O greșeală de calcul în $(a-1)^2=(a-7)^2$, ceea ce dă o valoare greșită a lui $a$.",
+   "barem_ro": "3p: $AM=AN\\Rightarrow a=4$; 2p: $A(4,3)$ și $AO=\\sqrt{3^2+4^2}=5$"
+  },
+  "I.6": {
+   "solution_ro": "Folosim $\\cos2x=2\\cos^2x-1$: $3\\cos x-2=4\\cos^2x-2$, deci $4\\cos^2x-3\\cos x=0$, adică $\\cos x(4\\cos x-3)=0$. Deoarece $x\\in\\left(0,\\frac{\\pi}{2}\\right)$, $\\cos x>0$, deci $\\cos x=\\frac34$.",
+   "trap_ro": "Împărțirea la $\\cos x$, care pierde soluția, sau neexcluderea lui $\\cos x=0$ și alegerea rădăcinii greșite.",
+   "barem_ro": "3p: $4\\cos^2x-3\\cos x=0\\Leftrightarrow\\cos x(4\\cos x-3)=0$; 2p: $\\cos x=\\frac34$ deoarece $\\cos x\\neq0$ pe $\\left(0,\\frac{\\pi}{2}\\right)$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix}1&2&0\\\\0&1&1\\\\0&-5&-2\\end{pmatrix}$. Dezvoltând după prima coloană: $\\det(A(0))=1\\cdot(1\\cdot(-2)-1\\cdot(-5))=-2+5=3$.",
+   "trap_ro": "Greșeală de semn la termenul $(-5)$ în dezvoltarea după prima coloană.",
+   "barem_ro": "2p: $A(0)=\\begin{pmatrix}1&2&0\\\\0&1&1\\\\0&-5&-2\\end{pmatrix}$ și determinantul scris; 3p: dezvoltarea dă $(-2)+0+0-0-(-5)-0=3$"
+  },
+  "II.1b": {
+   "solution_ro": "Înlocuim $L_2\\to L_2-aL_1$ și $L_3\\to L_3-aL_1$. Prima coloană devine $(1,0,0)^T$, iar liniile devin $(0,(a-1)^2,1-a^2)$ și $(0,a^2-5,a-2-a^2)$. Deci $\\det(A(a))=(a-1)^2(a-2-a^2)-(1-a^2)(a^2-5)=(a-1)(3a^2-8a-3)=(a-1)(a-3)(3a+1)$.",
+   "trap_ro": "Pierderea factorului $(a-1)$ la reducerea prin operații pe linii sau descompunerea greșită în factori a lui $3a^2-8a-3$.",
+   "barem_ro": "2p: operațiile pe linii $L_2\\to L_2-aL_1$, $L_3\\to L_3-aL_1$ dau un determinant de ordinul 2 cu factorul $(a-1)$; 3p: $=(a-1)(3a^2-8a-3)=(a-1)(a-3)(3a+1)$"
+  },
+  "II.1c": {
+   "solution_ro": "Soluție unică există dacă $\\det(A(a))\\neq0$, deci pentru $a$ natural trebuie $a\\notin\\{1,3\\}$. Din a doua ecuație, $ax_0+y_0+z_0=2-a$ cu $x_0,y_0,z_0\\in\\mathbb{N}$, deci $2-a\\in\\mathbb{N}$, ceea ce forțează $a\\in\\{0,1,2\\}$; cu $a\\notin\\{1,3\\}$ rezultă $a\\in\\{0,2\\}$. Pentru $a=2$ soluția nu se află în $\\mathbb{N}^3$, deci este respinsă. Pentru $a=0$ sistemul dă $(x_0,y_0,z_0)=(1,0,2)$, care este număr natural, deci $a=0$. Prin urmare $a=0$.",
+   "trap_ro": "Acceptarea lui $a=2$ fără verificarea faptului că soluția este formată din numere naturale sau uitarea excluderii lui $a=1$ și $a=3$.",
+   "barem_ro": "3p: soluție unică necesită $\\det(A(a))\\neq0$, deci $a\\in\\mathbb{N}\\setminus\\{1,3\\}$, iar $2-a\\in\\mathbb{N}$ dă $a\\in\\{0,2\\}$; 2p: $a=2$ nu convine, iar $a=0$ convine"
+  },
+  "II.2a": {
+   "solution_ro": "$0*0=\\log_2\\left(2^0+2^0\\right)=\\log_2(1+1)=\\log_22=1$.",
+   "trap_ro": "Calculul lui $2^0+2^0$ ca $2^0$ sau ca $4$ în loc de $2$.",
+   "barem_ro": "3p: $0*0=\\log_2\\left(2^0+2^0\\right)=\\log_2(1+1)$; 2p: $=\\log_22=1$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*y=\\log_2\\left(2^x+2^y\\right)=\\log_2\\left(2^y+2^x\\right)=y*x$ pentru orice numere reale $x$ și $y$, deoarece adunarea este comutativă.",
+   "trap_ro": "Scrierea concluziei fără a folosi comutativitatea adunării în argumentul logaritmului.",
+   "barem_ro": "3p: $x*y=\\log_2\\left(2^x+2^y\\right)=\\log_2\\left(2^y+2^x\\right)$; 2p: $=y*x$, deci legea este comutativă"
+  },
+  "II.2c": {
+   "solution_ro": "$x*x=\\log_2\\left(2^{x+1}\\right)=x+1$. Atunci $(x*x)*x=(x+1)*x=\\log_2\\left(2^{x+1}+2^x\\right)=\\log_2\\left(3\\cdot2^x\\right)=\\log_23+x$. Egalând cu $3+\\log_23$ obținem $x=3$.",
+   "trap_ro": "Calculul greșit al lui $x*x$ ca $\\log_2(2^x)$ în loc de $\\log_2(2^{x+1})=x+1$.",
+   "barem_ro": "3p: $(x*x)*x=\\log_2\\left(2^{x+1}\\right)*x=\\log_2\\left(2^{x}\\cdot3\\right)$; 2p: $\\log_2\\left(2^x\\cdot3\\right)=3+\\log_23$, deci $x=3$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=\\frac{4x^3-2x}{2\\sqrt{x^4-x^2+1}}=\\frac{2x(2x^2-1)}{2\\sqrt{x^4-x^2+1}}=\\frac{x(2x^2-1)}{\\sqrt{x^4-x^2+1}}$.",
+   "trap_ro": "Uitarea factorului 2 de la numitor, care provine din derivata radicalului.",
+   "barem_ro": "3p: $f'(x)=\\frac{4x^3-2x}{2\\sqrt{x^4-x^2+1}}$; 2p: $=\\frac{2x(2x^2-1)}{2\\sqrt{x^4-x^2+1}}=\\frac{x(2x^2-1)}{\\sqrt{x^4-x^2+1}}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(1)=\\sqrt{1-1+1}=1$ și $f'(1)=\\frac{1\\cdot(2-1)}{\\sqrt{1}}=1$. Tangenta este $y-f(1)=f'(1)(x-1)$, adică $y=x$.",
+   "trap_ro": "Folosirea lui $f'(x)$ cu semnul greșit al factorului $(2x^2-1)$ în $x=1$.",
+   "barem_ro": "2p: $f(1)=1$, $f'(1)=1$; 3p: $y-f(1)=f'(1)(x-1)$, adică $y=x$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=0$ în $x=-\\frac1{\\sqrt2}$, $x=0$, $x=\\frac1{\\sqrt2}$. Semnul lui $f'$ arată că $f$ este strict descrescătoare pe $\\left(-\\infty,-\\frac1{\\sqrt2}\\right)$ și pe $\\left(0,\\frac1{\\sqrt2}\\right)$ și strict crescătoare pe $\\left(-\\frac1{\\sqrt2},0\\right)$ și pe $\\left(\\frac1{\\sqrt2},+\\infty\\right)$. Valorile de minim local sunt $f\\left(\\pm\\frac1{\\sqrt2}\\right)=\\frac{\\sqrt3}{2}$, maximul local este $f(0)=1$, iar $\\lim_{x\\to\\pm\\infty}f(x)=+\\infty$. Pentru $m\\in\\left(\\frac{\\sqrt3}{2},1\\right)$, dreapta $y=m$ intersectează graficul exact de patru ori, câte două de fiecare parte a maximului local.",
+   "trap_ro": "Uitarea limitelor în $\\pm\\infty$ sau confundarea punctului critic de minim cu cel de maxim.",
+   "barem_ro": "3p: punctele critice $x=-\\frac1{\\sqrt2}$, $x=0$, $x=\\frac1{\\sqrt2}$ și intervalele de monotonie; 2p: $f\\left(\\pm\\frac1{\\sqrt2}\\right)=\\frac{\\sqrt3}{2}<m<1=f(0)$ și $\\lim_{x\\to\\pm\\infty}f=+\\infty$, deci exact patru soluții"
+  },
+  "III.2a": {
+   "solution_ro": "$\\frac{1}{f(x)}=\\frac{x^2+2x+5}{x}$, deci $x\\cdot\\frac{1}{f(x)}=x^2+2x+5$. Atunci $\\int_1^2\\left(x^2+2x+5\\right)dx=\\left.\\left(\\frac{x^3}{3}+x^2+5x\\right)\\right|_1^2=\\frac{31}{3}$.",
+   "trap_ro": "Omiterea simplificării lui $x$ sau o greșeală de calcul la valorile primitivei în 1 și 2.",
+   "barem_ro": "3p: $\\int_1^2\\left(x^2+2x+5\\right)dx=\\left.\\left(\\frac{x^3}{3}+x^2+5x\\right)\\right|_1^2$; 2p: $=\\frac83+4+10-\\frac13-1-5=\\frac{31}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "$g(x)=\\frac{x+1}{x^2+2x+5}=\\frac12\\cdot\\frac{\\left(x^2+2x+5\\right)'}{x^2+2x+5}$. Deci $\\int_0^1g(x)\\,dx=\\frac12\\left.\\ln\\left(x^2+2x+5\\right)\\right|_0^1=\\frac12\\left(\\ln8-\\ln5\\right)=\\frac12\\ln\\frac85$.",
+   "trap_ro": "Uitarea factorului $\\frac12$ din $(x^2+2x+5)'=2x+2$ sau evaluarea greșită a logaritmului în 0.",
+   "barem_ro": "3p: $g(x)=\\frac12\\cdot\\frac{\\left(x^2+2x+5\\right)'}{x^2+2x+5}$; 2p: $\\left.\\frac12\\ln\\left(x^2+2x+5\\right)\\right|_0^1=\\frac12\\ln\\frac85$"
+  },
+  "III.2c": {
+   "solution_ro": "$x^{2n-1}f(x)=\\frac{x^{2n}}{x^2+2x+5}$. Pentru $x\\in[-1,1]$, $x^{2n}\\ge0$ și $x^2+2x+5\\ge4$, deci $0\\le\\frac{x^{2n}}{x^2+2x+5}\\le\\frac{x^{2n}}{4}$. Integrând, $0\\le I_n\\le\\frac14\\int_{-1}^1x^{2n}\\,dx=\\frac{1}{2(2n+1)}$. Deoarece $\\lim_{n\\to+\\infty}\\frac{1}{2(2n+1)}=0$, criteriul cleștelui dă $\\lim_{n\\to+\\infty}I_n=0$.",
+   "trap_ro": "Uitarea faptului că $x^2+2x+5\\ge4$ pe $[-1,1]$ necesită $(x+1)^2+4\\ge4$, sau tratarea greșită a exponentului $2n-1$ din $x^{2n-1}f(x)$.",
+   "barem_ro": "2p: $0\\le\\frac{x^{2n}}{x^2+2x+5}\\le\\frac{x^{2n}}{4}$ pe $[-1,1]$; 3p: $0\\le I_n\\le\\frac14\\int_{-1}^1x^{2n}\\,dx=\\frac{1}{2(2n+1)}$, iar limita este 0"
+  }
+ }
+}

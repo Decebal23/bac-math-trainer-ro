@@ -1,0 +1,230 @@
+{
+ "paper": "2012 Special session",
+ "no_barem": false,
+ "notes": "Special session (SS), Varianta 7. Barem on 3 pages.",
+ "items": {
+  "I.1": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați numărul real $m$ știind că mulțimile $A=\\{2\\}$ și $B=\\{x\\in\\mathbb{R}\\,|\\,x^2+mx+4=0\\}$ sunt egale.",
+   "kind": "answer",
+   "answer": "m=-4",
+   "accepted": [
+    "-4"
+   ],
+   "solution": "$A=B$ requires $2$ to be a root: $4+2m+4=0$, so $m=-4$. Then $x^2-4x+4=(x-2)^2=0$ has the single root $2$, so $B=\\{2\\}=A$.",
+   "barem": "3p: $x=2$ este soluție $\\Rightarrow m=-4$; 2p: pentru $m=-4$ mulțimile sunt egale",
+   "trap": "Stopping at $m=-4$ without checking that $B$ has no other root"
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2-3x+2$.",
+   "kind": "answer",
+   "answer": "\\left(\\frac{3}{2},-\\frac{1}{4}\\right)",
+   "accepted": [
+    "(3/2,-1/4)",
+    "3/2,-1/4"
+   ],
+   "solution": "$x_V=-\\frac{b}{2a}=\\frac{3}{2}$. The discriminant is $\\Delta=9-8=1$, so $y_V=-\\frac{\\Delta}{4a}=-\\frac{1}{4}$.",
+   "barem": "2p: $x_V=\\frac{3}{2}$; 1p: $\\Delta=1$; 2p: $y_V=-\\frac{1}{4}$",
+   "trap": "Using $y_V=f(x_V)$ with an arithmetic slip, or forgetting the sign in $-\\frac{\\Delta}{4a}$"
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale inecuația $3^{\\log_3 x}<1$.",
+   "kind": "answer",
+   "answer": "(0,1)",
+   "accepted": [
+    "(0,1)"
+   ],
+   "solution": "The domain requires $x>0$. Then $3^{\\log_3 x}=x$, so the inequality is $x<1$. Intersecting with $x>0$ gives $x\\in(0,1)$.",
+   "barem": "2p: condiția $x>0$; 2p: $3^{\\log_3 x}<3^0\\Leftrightarrow x<1$; 1p: $x\\in(0,1)$",
+   "trap": "Forgetting the domain condition $x>0$"
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând la întâmplare unul dintre numerele naturale de $2$ cifre, acesta să fie format doar din cifre impare.",
+   "kind": "answer",
+   "answer": "\\frac{5}{18}",
+   "accepted": [
+    "5/18"
+   ],
+   "solution": "Two-digit numbers number $90$ in total. Those with both digits odd: the first digit has $5$ choices ($1,3,5,7,9$) and the second has $5$, giving $25$. So $p=\\frac{25}{90}=\\frac{5}{18}$.",
+   "barem": "1p: $p=\\frac{\\text{nr. cazuri favorabile}}{\\text{nr. cazuri posibile}}$; 2p: $25$ de cazuri favorabile; 1p: $90$ de cazuri posibile; 1p: $p=\\frac{5}{18}$",
+   "trap": "Using $99$ or $100$ as the total number of two-digit numbers"
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Determinați numărul real $a$ pentru care vectorii $\\vec{u}=3\\vec{i}+a\\vec{j}$ și $\\vec{v}=a\\vec{i}+(2a-3)\\vec{j}$ sunt coliniari.",
+   "kind": "answer",
+   "answer": "a=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Collinearity means $\\frac{3}{a}=\\frac{a}{2a-3}$, i.e. $3(2a-3)=a^2$, so $a^2-6a+9=0$. Hence $(a-3)^2=0$ and $a=3$. Check: $\\vec{u}=\\vec{v}=3\\vec{i}+3\\vec{j}$.",
+   "barem": "2p: condiția $\\frac{3}{a}=\\frac{a}{2a-3}$; 2p: $a^2-6a+9=0$; 1p: $a=3$",
+   "trap": "Dividing by $a$ without considering the case where the coordinate is zero"
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Calculați raza cercului circumscris triunghiului $ABC$, știind că $AB=AC=5$ și $BC=6$.",
+   "kind": "answer",
+   "answer": "\\frac{25}{8}",
+   "accepted": [
+    "25/8"
+   ],
+   "solution": "The height from $A$ is $\\sqrt{25-9}=4$, so the area is $S_{ABC}=\\frac{6\\cdot4}{2}=12$. The circumradius is $R=\\frac{abc}{4S}=\\frac{5\\cdot5\\cdot6}{4\\cdot12}=\\frac{25}{8}$.",
+   "barem": "2p: $S_{ABC}=12$; 2p: $R=\\frac{abc}{4S}$; 1p: $R=\\frac{25}{8}$",
+   "trap": "Using the height from the wrong vertex, or the formula $R=\\frac{abc}{S}$ without the factor $4$"
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "În $\\mathcal{M}_3(\\mathbb{C})$ se consideră matricele $I_3=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ și $A(x)=\\begin{pmatrix}\\cos x&0&i\\sin x\\\\0&1&0\\\\i\\sin x&0&\\cos x\\end{pmatrix}$, unde $x\\in\\mathbb{R}$.",
+   "statement": "Calculați $\\det\\left(A(\\pi)\\right)$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$A(\\pi)=\\begin{pmatrix}-1&0&0\\\\0&1&0\\\\0&0&-1\\end{pmatrix}$, since $\\cos\\pi=-1$ and $\\sin\\pi=0$. Its determinant is $(-1)(1)(-1)=1$.",
+   "barem": "3p: $A(\\pi)=\\begin{pmatrix}-1&0&0\\\\0&1&0\\\\0&0&-1\\end{pmatrix}$; 2p: $\\det A(\\pi)=1$",
+   "trap": "Using $\\cos\\pi=1$ instead of $-1$"
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "În $\\mathcal{M}_3(\\mathbb{C})$ se consideră matricele $I_3=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ și $A(x)=\\begin{pmatrix}\\cos x&0&i\\sin x\\\\0&1&0\\\\i\\sin x&0&\\cos x\\end{pmatrix}$, unde $x\\in\\mathbb{R}$.",
+   "statement": "Arătați că $A(x)\\cdot A(y)=A(x+y)$ pentru orice $x,y\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiply the matrices. The $(1,1)$ entry is $\\cos x\\cos y-\\sin x\\sin y=\\cos(x+y)$, and the $(1,3)$ entry is $i(\\cos x\\sin y+\\sin x\\cos y)=i\\sin(x+y)$. The $(3,1)$ entry is $i(\\sin x\\cos y+\\cos x\\sin y)=i\\sin(x+y)$, and the $(3,3)$ entry is $\\cos(x+y)$. The middle row and column give $1$ and $0$. So $A(x)A(y)=A(x+y)$.",
+   "barem": "3p: calculul produsului $A(x)\\cdot A(y)$ cu cele patru intrări nenule; 1p: $A(x+y)$; 1p: finalizare",
+   "trap": "Sign error in $\\cos x\\cos y-\\sin x\\sin y$"
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "În $\\mathcal{M}_3(\\mathbb{C})$ se consideră matricele $I_3=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix}$ și $A(x)=\\begin{pmatrix}\\cos x&0&i\\sin x\\\\0&1&0\\\\i\\sin x&0&\\cos x\\end{pmatrix}$, unde $x\\in\\mathbb{R}$.",
+   "statement": "Determinați numerele reale $x$ pentru care $\\left(A(x)\\right)^{2012}=I_3$.",
+   "kind": "answer",
+   "answer": "x=\\frac{k\\pi}{1006},\\ k\\in\\mathbb{Z}",
+   "accepted": [
+    "k*pi/1006",
+    "kpi/1006",
+    "k*pi/1006, k in Z"
+   ],
+   "solution": "By part b), $A(x)^{2012}=A(2012x)$. So $A(2012x)=I_3$ iff $\\cos(2012x)=1$ and $\\sin(2012x)=0$, i.e. $2012x=2k\\pi$. Hence $x=\\frac{k\\pi}{1006}$ with $k\\in\\mathbb{Z}$.",
+   "barem": "2p: $A^{2012}(x)=A(2012x)$; 1p: $A(2012x)=I_3\\Leftrightarrow\\cos(2012x)=1$ și $\\sin(2012x)=0$; 2p: $x=\\frac{k\\pi}{1006}$, $k\\in\\mathbb{Z}$",
+   "trap": "Writing $x=\\frac{k\\pi}{2012}$ or $\\frac{2k\\pi}{2012}$ incorrectly"
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(0,1)$ se definește legea de compoziție asociativă $x\\circ y=\\frac{xy}{2xy-x-y+1}$.",
+   "statement": "Arătați că $e=\\frac{1}{2}$ este elementul neutru al legii de compoziție „$\\circ$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x\\circ\\frac{1}{2}=\\frac{x/2}{2x\\cdot\\frac{1}{2}-x-\\frac{1}{2}+1}=\\frac{x/2}{\\frac{1}{2}}=x$. By commutativity, $\\frac{1}{2}\\circ x=x$ as well. So $e=\\frac{1}{2}$ is the neutral element.",
+   "barem": "2p: $x\\circ\\frac{1}{2}=x$, pentru orice $x\\in G$; 2p: $\\frac{1}{2}\\circ x=x$, pentru orice $x\\in G$; 1p: finalizare",
+   "trap": "Simplifying the denominator incorrectly, e.g. $2x\\cdot\\frac{1}{2}=2x$"
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(0,1)$ se definește legea de compoziție asociativă $x\\circ y=\\frac{xy}{2xy-x-y+1}$.",
+   "statement": "Arătați că orice element din mulțimea $G$ este simetrizabil în raport cu legea de compoziție „$\\circ$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in G$ take $x'=1-x\\in(0,1)$. Then $x\\circ x'=\\frac{x(1-x)}{2x(1-x)-x-(1-x)+1}=\\frac{x(1-x)}{2x(1-x)}=\\frac{1}{2}=e$. Since $\\circ$ is commutative, $x'$ is also the inverse from the other side. So every element is symmetrizable.",
+   "barem": "1p: $x\\circ x'=\\frac{1}{2}\\Rightarrow x'=1-x$; 3p: verificarea $x\\circ x'=x'\\circ x=\\frac{1}{2}$; 1p: $x'\\in(0,1)$",
+   "trap": "Forgetting to check that $x'=1-x$ lies in $G=(0,1)$"
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $G=(0,1)$ se definește legea de compoziție asociativă $x\\circ y=\\frac{xy}{2xy-x-y+1}$.",
+   "statement": "Demonstrați că $f:G\\to\\mathbb{R}_+^*$, $f(x)=\\frac{1}{x}-1$ este un izomorfism de la grupul $(G,\\circ)$ la grupul $(\\mathbb{R}_+^*,\\cdot)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f$ is bijective: for $t>0$, $f(x)=t$ gives $x=\\frac{1}{1+t}\\in(0,1)$, unique. Also $f(x\\circ y)=\\frac{1}{x\\circ y}-1=\\frac{(x-1)(y-1)}{xy}$, and $f(x)f(y)=\\left(\\frac{1}{x}-1\\right)\\left(\\frac{1}{y}-1\\right)=\\frac{(x-1)(y-1)}{xy}$. So $f(x\\circ y)=f(x)f(y)$ and $f$ is an isomorphism.",
+   "barem": "2p: $f$ bijectivă; 2p: $f(x\\circ y)=\\frac{1}{x\\circ y}-1=\\frac{(x-1)(y-1)}{xy}$; 1p: $f(x)f(y)=\\frac{(x-1)(y-1)}{xy}$",
+   "trap": "Checking the homomorphism property but not the bijectivity"
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{e^x+e^{-x}}{2}$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{x}{f(x)}$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "$\\frac{x}{f(x)}=\\frac{2x}{e^x+e^{-x}}$, which has the form $\\frac{\\infty}{\\infty}$. By l'Hôpital, $\\lim\\frac{2}{e^x-e^{-x}}=0$.",
+   "barem": "3p: l'Hôpital: $\\lim_{x\\to+\\infty}\\frac{2x}{e^x+e^{-x}}=\\lim_{x\\to+\\infty}\\frac{2}{e^x-e^{-x}}$; 2p: limita este $0$",
+   "trap": "Forgetting to differentiate the denominator $e^{-x}$ correctly as $-e^{-x}$"
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{e^x+e^{-x}}{2}$.",
+   "statement": "Demonstrați că funcția $f$ este convexă pe $\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{e^x-e^{-x}}{2}$ and $f''(x)=\\frac{e^x+e^{-x}}{2}>0$ for all real $x$. A function with positive second derivative is convex on $\\mathbb{R}$.",
+   "barem": "1p: $f'(x)=\\frac{e^x-e^{-x}}{2}$; 2p: $f''(x)=\\frac{e^x+e^{-x}}{2}$; 2p: $f''(x)>0$ pentru orice $x$, deci $f$ este convexă",
+   "trap": "Wrong sign when differentiating $e^{-x}$ twice"
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{e^x+e^{-x}}{2}$.",
+   "statement": "Arătați că funcția $g:(0,+\\infty)\\to\\mathbb{R}$, $g(x)=f(\\sqrt{x})$ este strict crescătoare pe $(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$g(x)=\\frac{e^{\\sqrt{x}}+e^{-\\sqrt{x}}}{2}$, so $g'(x)=\\frac{e^{\\sqrt{x}}-e^{-\\sqrt{x}}}{4\\sqrt{x}}$ for $x>0$. For $x>0$, $\\sqrt{x}>0$ so $e^{\\sqrt{x}}>e^{-\\sqrt{x}}$, hence $g'(x)>0$ and $g$ is strictly increasing.",
+   "barem": "2p: $g'(x)=\\frac{e^{\\sqrt{x}}-e^{-\\sqrt{x}}}{4\\sqrt{x}}$; 2p: $\\sqrt{x}>0\\Rightarrow e^{\\sqrt{x}}>e^{-\\sqrt{x}}$; 1p: $g'(x)>0\\Rightarrow g$ strict crescătoare",
+   "trap": "Forgetting the chain rule factor $\\frac{1}{2\\sqrt{x}}$ when differentiating $\\sqrt{x}$"
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numerele $I_n=\\int_0^1x^n\\cdot\\sqrt{1-x^2}\\,dx$ și $J_n=\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx$.",
+   "statement": "Calculați $J_1$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "$J_1=\\int_0^{\\pi/2}\\sin t\\,dt=\\left.-\\cos t\\right|_0^{\\pi/2}=-\\cos\\frac{\\pi}{2}+\\cos0=0+1=1$.",
+   "barem": "1p: $J_1=\\int_0^{\\frac{\\pi}{2}}\\sin t\\,dt$; 2p: $J_1=-\\cos t\\big|_0^{\\frac{\\pi}{2}}$; 2p: $J_1=1$",
+   "trap": "Using $\\cos\\frac{\\pi}{2}$ with the wrong sign, giving $-1$"
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numerele $I_n=\\int_0^1x^n\\cdot\\sqrt{1-x^2}\\,dx$ și $J_n=\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx$.",
+   "statement": "Calculați $I_1$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{3}",
+   "accepted": [
+    "1/3"
+   ],
+   "solution": "$I_1=\\int_0^1 x\\sqrt{1-x^2}\\,dx=\\left.-\\frac{1}{3}\\sqrt{(1-x^2)^3}\\right|_0^1=0-\\left(-\\frac{1}{3}\\right)=\\frac{1}{3}$.",
+   "barem": "1p: $I_1=\\int_0^1x\\sqrt{1-x^2}\\,dx$; 3p: $I_1=\\left.-\\frac{1}{3}\\sqrt{(1-x^2)^3}\\right|_0^1$; 1p: $I_1=\\frac{1}{3}$",
+   "trap": "Dropping the minus sign from the antiderivative $-\\frac{1}{3}\\sqrt{(1-x^2)^3}$"
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Pentru fiecare număr natural nenul $n$ se consideră numerele $I_n=\\int_0^1x^n\\cdot\\sqrt{1-x^2}\\,dx$ și $J_n=\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx$.",
+   "statement": "Demonstrați că $J_{2n}-J_{2n+2}=I_{2n}$ pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$J_{2n}-J_{2n+2}=\\int_0^{\\pi/2}\\sin^{2n}x\\,(1-\\sin^2x)\\,dx=\\int_0^{\\pi/2}\\sin^{2n}x\\cos^2x\\,dx$. Substitute $t=\\sin x$, so $dt=\\cos x\\,dx$ and $\\cos x=\\sqrt{1-t^2}$. The limits become $0$ and $1$, giving $\\int_0^1t^{2n}\\sqrt{1-t^2}\\,dt=I_{2n}$.",
+   "barem": "2p: $J_{2n}-J_{2n+2}=\\int_0^{\\frac{\\pi}{2}}\\sin^{2n}x\\cos^2x\\,dx$; 3p: schimbarea de variabilă $\\sin x=t$ dă $\\int_0^1t^{2n}\\sqrt{1-t^2}\\,dt=I_{2n}$",
+   "trap": "Forgetting to transform the limits of integration when substituting $t=\\sin x$"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2021 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "Într-o progresie geometrică $b_4^2=b_2\\cdot b_6$, deci $4^2=2b_6$. Rezultă $b_6=\\frac{16}{2}=8$.",
+   "trap_ro": "Folosirea relației $b_6=b_4\\cdot q^2$ cu o rație greșită, sau scrierea $b_4=b_2\\cdot b_6$ în loc de $b_4^2=b_2 b_6$.",
+   "barem_ro": "3p: $b_4^2=b_2\\cdot b_6\\Rightarrow 4^2=2b_6$; 2p: $b_6=8$"
+  },
+  "I.2": {
+   "solution_ro": "Vârful parabolei asociate lui $f$ este $V(x_V,y_V)$, cu $x_V=1$ și $y_V=f(1)=1-2+m=m-1$. Vârful se află pe dreapta $y=3x$ dacă și numai dacă $y_V=3x_V$, adică $m-1=3$, deci $m=4$.",
+   "trap_ro": "Folosirea lui $y_V=f(x_V)$ cu o greșeală de semn, de exemplu $y_V=-(m-1)$, sau confundarea vârfului cu axa de simetrie.",
+   "barem_ro": "2p: $x_V=1$, $y_V=m-1$; 3p: $y_V=3x_V\\Leftrightarrow m-1=3$, deci $m=4$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $4^x=(2^x)^2$ și $2^{x+1}=2\\cdot 2^x$, obținând $(2^x)^2-2\\cdot 2^x-3=0$, adică $(2^x+1)(2^x-3)=0$. Deoarece $2^x>0$, avem $2^x+1\\neq 0$, deci $2^x=3$, de unde $x=\\log_2 3$.",
+   "trap_ro": "Uitarea faptului că $2^x=-1$ nu are soluții reale sau scrierea incorectă a lui $4^x=2^{2x}$.",
+   "barem_ro": "3p: $(2^x+1)(2^x-3)=0$; 2p: $2^x>0$ dă $x=\\log_2 3$"
+  },
+  "I.4": {
+   "solution_ro": "Astfel de numere au forma $\\overline{aab}$, $\\overline{aba}$ sau $\\overline{baa}$, cu $a\\neq b$. Fiecare formă dă $9\\cdot 9=81$ de numere (deoarece $a\\in\\{1,\\dots,9\\}$, $b\\in\\{0,\\dots,9\\}\\setminus\\{a\\}$), deci totalul este $3\\cdot 81=243$.",
+   "trap_ro": "Luarea în calcul a lui 0 ca cifră de la început, sau numărarea șabloanelor $\\overline{aaa}$ uitând una dintre cele trei poziții ale cifrei diferite.",
+   "barem_ro": "2p: formele $\\overline{aab}$, $\\overline{aba}$, $\\overline{baa}$ cu $a\\neq b$; 3p: $9\\cdot 9=81$ pentru fiecare formă, total $81\\cdot 3=243$"
+  },
+  "I.5": {
+   "solution_ro": "Fie $M$ mijlocul comun, deci $\\overrightarrow{AM}=\\overrightarrow{MB}$ și $\\overrightarrow{A'M}=\\overrightarrow{MB'}$. Atunci $\\overrightarrow{AB'}+\\overrightarrow{BA'}=\\overrightarrow{AM}+\\overrightarrow{MB'}+\\overrightarrow{BM}+\\overrightarrow{MA'}=(\\overrightarrow{AM}+\\overrightarrow{BM})+(\\overrightarrow{MB'}+\\overrightarrow{MA'})$. Deoarece $\\overrightarrow{BM}=-\\overrightarrow{AM}$ și $\\overrightarrow{MA'}=-\\overrightarrow{MB'}$, suma este $\\vec{0}$.",
+   "trap_ro": "Scrierea relației dintre vectori cu capete greșite sau uitarea faptului că mijlocul comun dă vectori opuși.",
+   "barem_ro": "2p: $\\overrightarrow{AM}=\\overrightarrow{MB}$ și $\\overrightarrow{A'M}=\\overrightarrow{MB'}$; 3p: $\\overrightarrow{AB'}+\\overrightarrow{BA'}=\\overrightarrow{AM}+\\overrightarrow{MB'}+\\overrightarrow{BM}+\\overrightarrow{MA'}=\\vec{0}+\\vec{0}=\\vec{0}$"
+  },
+  "I.6": {
+   "solution_ro": "Conform teoremei sinusurilor extinse, $\\frac{BC}{\\sin A}=\\frac{AC}{\\sin B}=\\frac{AB}{\\sin C}=2R$. Deci $BC=2R\\sin A$, $AC=2R\\sin B$, $AB=2R\\sin C$. Adunând cele trei egalități, obținem $AB+AC+BC=2R(\\sin A+\\sin B+\\sin C)$.",
+   "trap_ro": "Folosirea teoremei sinusurilor cu perechi greșite latură-unghi sau omiterea factorului $2R$.",
+   "barem_ro": "2p: $2R=\\frac{BC}{\\sin A}=\\frac{AC}{\\sin B}=\\frac{AB}{\\sin C}$; 3p: $BC=2R\\sin A$, $AC=2R\\sin B$, $AB=2R\\sin C$, prin adunare se obține relația"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim $a=0$, $b=1$ și obținem $X(0,1)=\\begin{pmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 0 & 1 & 1 \\end{pmatrix}$. Dezvoltând, obținem $0+2+0-0-0-1=1$.",
+   "trap_ro": "Greșeli de semn la dezvoltarea determinantului $3\\times 3$, mai ales la termenii cu elemente nule.",
+   "barem_ro": "2p: matricea corectă $X(0,1)$ și determinantul scris corect; 3p: $0+2+0-0-0-1=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculăm $\\det X(a,b)=b-a$ (prin operații pe coloane sau dezvoltare). Pentru $a\\neq b$ acesta este nenul, deci matricea coeficienților este inversabilă și, conform regulii lui Cramer, sistemul are soluție unică.",
+   "trap_ro": "Enunțarea determinantului fără a-l calcula sau concluzia unicității fără a folosi $\\det\\neq 0$.",
+   "barem_ro": "3p: $\\det X(a,b)=b-a$; 2p: $a\\neq b$ dă $\\det X(a,b)\\neq 0$, deci sistemul are soluție unică"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a\\neq b$, soluția unică este $(0,2,-1)$, deci $y_0^2-z_0^2-2ax_0=4-1-0=3$. Pentru $a=b$, sistemul are soluțiile $(\\alpha,\\,2+a\\alpha,\\,-1-a\\alpha)$, cu $\\alpha\\in\\mathbb{R}$. Atunci $y_0^2-z_0^2-2ax_0=(2+a\\alpha)^2-(1+a\\alpha)^2-2a\\alpha=4+4a\\alpha+a^2\\alpha^2-1-2a\\alpha-a^2\\alpha^2-2a\\alpha=3$.",
+   "trap_ro": "Verificarea doar a cazului cu soluție unică și uitarea familiei cu un parametru atunci când $a=b$.",
+   "barem_ro": "2p: pentru $a\\neq b$, soluția $(0,2,-1)$ și $y_0^2-z_0^2-2ax_0=3$; 3p: pentru $a=b$, soluțiile $(\\alpha,2+a\\alpha,-1-a\\alpha)$ și expresia este egală cu $3$"
+  },
+  "II.2a": {
+   "solution_ro": "$5*10=(5-1)^{\\log_3(10-1)}+1=4^{\\log_3 9}+1=4^2+1=17$, deoarece $\\log_3 9=2$.",
+   "trap_ro": "Calcularea incorectă a lui $\\log_3 9$ ca fiind $3$ sau $\\frac{9}{3}$.",
+   "barem_ro": "3p: $5*10=(5-1)^{\\log_3(10-1)}+1=4^{\\log_3 9}+1$; 2p: $=4^2+1=17$"
+  },
+  "II.2b": {
+   "solution_ro": "Fie $e\\in M$ elementul neutru: $x*e=x$ pentru orice $x\\in M$. Atunci $(x-1)^{\\log_3(e-1)}+1=x$, adică $(x-1)^{\\log_3(e-1)}=x-1$ pentru orice $x$, deci $\\log_3(e-1)=1$, de unde $e=4$. Verificare: $x*4=(x-1)^{\\log_3 3}+1=x$.",
+   "trap_ro": "Neverificarea faptului că $e$ este neutru pe ambele părți sau necontrolarea faptului că $e=4$ aparține lui $M$.",
+   "barem_ro": "3p: $x*e=x\\Leftrightarrow (x-1)^{\\log_3(e-1)}=x-1$, deci $\\log_3(e-1)=1$ și $e=4\\in M$; 2p: verificarea $4*x=x$ pentru orice $x\\in M$"
+  },
+  "II.2c": {
+   "solution_ro": "$x*x=(x-1)^{\\log_3(x-1)}+1$ și $x*x*x=(x-1)^{\\log_3^2(x-1)}+1$. Ecuația dă $(x-1)^{\\log_3(x-1)}=(x-1)^{\\log_3^2(x-1)}$, deci $\\log_3(x-1)=\\log_3^2(x-1)$, adică $\\log_3(x-1)=0$ sau $\\log_3(x-1)=1$. Deoarece $x>2$, avem $x-1>1$, deci $\\log_3(x-1)>0$, ceea ce exclude valoarea $0$; prin urmare $x-1=3$ și $x=4$.",
+   "trap_ro": "Păstrarea rădăcinii $\\log_3(x-1)=0$, adică $x=2$, care nu aparține lui $M$.",
+   "barem_ro": "2p: $x*x=(x-1)^{\\log_3(x-1)}+1$ și $x*x*x=(x-1)^{\\log_3^2(x-1)}+1$; 3p: $\\log_3(x-1)=\\log_3^2(x-1)$, deci $\\log_3(x-1)=0$ sau $1$, iar deoarece $x>2$, $x=4$"
+  },
+  "III.1a": {
+   "solution_ro": "Derivăm prin regula lanțului: $f'(x)=\\frac{(e^{2x}+x^4+2)'}{2\\sqrt{e^{2x}+x^4+2}}=\\frac{2e^{2x}+4x^3}{2\\sqrt{e^{2x}+x^4+2}}$. Împărțind numărătorul și numitorul la 2, obținem $\\frac{e^{2x}+2x^3}{\\sqrt{e^{2x}+x^4+2}}$.",
+   "trap_ro": "Uitarea factorului 2 din regula lanțului pentru $e^{2x}$ sau $x^4$, ori eliminarea lui $\\frac{1}{2}$ de la radical.",
+   "barem_ro": "3p: $f'(x)=\\frac{2e^{2x}+4x^3}{2\\sqrt{e^{2x}+x^4+2}}$; 2p: simplificarea la $\\frac{e^{2x}+2x^3}{\\sqrt{e^{2x}+x^4+2}}$"
+  },
+  "III.1b": {
+   "solution_ro": "Panta tangentei în $x=0$ este $f'(0)=\\frac{e^0+0}{\\sqrt{e^0+0+2}}=\\frac{1}{\\sqrt{3}}$. Dreapta $x-\\sqrt{3}y=0$ are panta $\\frac{1}{\\sqrt{3}}$, deci cele două drepte sunt paralele.",
+   "trap_ro": "Calcularea incorectă a lui $\\sqrt{e^0+0+2}$ sau citirea pantei dreptei $x-\\sqrt{3}y=0$ ca fiind $\\sqrt{3}$.",
+   "barem_ro": "2p: panta tangentei $f'(0)=\\frac{1}{\\sqrt{3}}$; 3p: dreapta $x-\\sqrt{3}y=0$ are panta $\\frac{1}{\\sqrt{3}}$, deci tangenta este paralelă cu ea"
+  },
+  "III.1c": {
+   "solution_ro": "Fie $g(x)=e^{2x}+2x^3$, deci $f'(x)$ are semnul lui $g(x)$. Deoarece $g'(x)=2e^{2x}+6x^2>0$, $g$ este strict crescătoare și continuă, cu $\\lim_{x\\to-\\infty}g(x)=-\\infty$ și $\\lim_{x\\to+\\infty}g(x)=+\\infty$, deci există un unic $c$ cu $g(c)=0$. Atunci $f'<0$ pe $(-\\infty,c)$ și $f'>0$ pe $(c,+\\infty)$, deci $f$ are exact un punct de extrem, un minim în $c$.",
+   "trap_ro": "Nejustificarea existenței zeroului $c$ prin limite sau presupunerea că $g$ are un zero fără a arăta unicitatea acestuia.",
+   "barem_ro": "2p: $g(x)=e^{2x}+2x^3$ cu $g'(x)=2e^{2x}+6x^2>0$, deci $g$ este strict crescătoare și are un unic zero $c$; 3p: semnul lui $f'$ pe $(-\\infty,c)$ și $(c,+\\infty)$, deci $f$ are un unic punct de extrem"
+  },
+  "III.2a": {
+   "solution_ro": "Deoarece $2f(x)=\\frac{1}{x^2+1}-\\frac{1}{x^2+3}$, obținem $2f(x)+\\frac{1}{x^2+3}=\\frac{1}{x^2+1}$. Deci integrala este egală cu $\\int_0^1\\frac{dx}{x^2+1}=\\arctan x\\Big|_0^1=\\arctan 1-\\arctan 0=\\frac{\\pi}{4}$.",
+   "trap_ro": "Uitarea combinării lui $2f(x)$ cu $\\frac{1}{x^2+3}$, care anulează al doilea termen.",
+   "barem_ro": "3p: $\\int_0^1\\frac{1}{x^2+1}\\,dx=\\arctan x\\Big|_0^1$; 2p: $=\\arctan 1-\\arctan 0=\\frac{\\pi}{4}$"
+  },
+  "III.2b": {
+   "solution_ro": "Pentru orice primitivă $F$, $F'(x)=f(x)=\\frac{1}{2}\\cdot\\frac{(x^2+3)-(x^2+1)}{(x^2+1)(x^2+3)}=\\frac{1}{(x^2+1)(x^2+3)}>0$ pentru orice $x$ real. Deci $F'>0$ pe $\\mathbb{R}$, iar $F$ este strict crescătoare.",
+   "trap_ro": "Greșeală de calcul la combinarea fracțiilor, de exemplu obținerea numărătorului $x^2+1-(x^2+3)$.",
+   "barem_ro": "3p: $F'(x)=f(x)=\\frac{1}{2}\\cdot\\frac{2}{(x^2+1)(x^2+3)}=\\frac{1}{(x^2+1)(x^2+3)}$; 2p: $>0$ pentru orice $x$, deci $F$ este strict crescătoare"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $f(x)F^2(x)=\\frac{1}{3}\\left(F^3(x)\\right)'$, avem $\\int_a^b f(x)F^2(x)\\,dx=\\frac{1}{3}\\left(F^3(b)-F^3(a)\\right)$. Cum $F$ este strict crescătoare (de la punctul b) și $a<b$, avem $F(a)<F(b)$, deci $F^3(a)<F^3(b)$, iar integrala este pozitivă.",
+   "trap_ro": "Folosirea lui $f(x)F^2(x)=\\frac{1}{3}(F^3)'$ fără a observa că $F'=f$, sau uitarea faptului că $F^3$ este strict crescătoare, deoarece funcția cub este crescătoare.",
+   "barem_ro": "3p: $\\int_a^b f(x)F^2(x)\\,dx=\\int_a^b F^2(x)F'(x)\\,dx=\\frac{1}{3}F^3(x)\\Big|_a^b=\\frac{1}{3}\\left(F^3(b)-F^3(a)\\right)$; 2p: $F$ strict crescătoare dă $F(a)<F(b)$, deci integrala este $>0$"
+  }
+ }
+}

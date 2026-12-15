@@ -1,0 +1,232 @@
+{
+ "paper": "2015 Simulation XII",
+ "no_barem": false,
+ "notes": "Simulare, Clasa a XII-a, M_mate-info. Subject (1 page) and barem (2 pages) read in full.",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați partea reală a numărului complex $z=\\frac{3+2i}{2-3i}$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Înmulțim numărătorul și numitorul cu conjugata $2+3i$: $z=\\frac{(3+2i)(2+3i)}{4+9}=\\frac{6+9i+4i-6}{13}=\\frac{13i}{13}=i$. Partea reală este $0$.",
+   "barem": "3p: $z=\\frac{(2+3i)(3+2i)}{4+9}=\\frac{13i}{13}=i$; 2p: partea reală este $0$",
+   "trap": "Eroare la conjugată sau la calculul produsului $(3+2i)(2+3i)$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați numărul real $a$, știind că funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+x-a$ are graficul tangent axei $Ox$.",
+   "kind": "answer",
+   "answer": "a=-\\frac{1}{4}",
+   "accepted": [
+    "-1/4",
+    "-0.25"
+   ],
+   "solution": "Graficul este tangent axei $Ox$ dacă și numai dacă discriminantul este zero: $\\Delta=1+4a=0$, deci $a=-\\frac{1}{4}$.",
+   "barem": "2p: $\\Delta=1+4a$; 3p: $1+4a=0$, deci $a=-\\frac{1}{4}$",
+   "trap": "Confuzie între condiția de tangență (discriminant nul) și condiția de intersecție (discriminant nenegativ)."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{2x}+3\\cdot 4^x-16=0$.",
+   "kind": "answer",
+   "answer": "S=\\{1\\}",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Cum $2^{2x}=4^x$, ecuația devine $4\\cdot 4^x=16$, deci $4^x=4$ și $x=1$.",
+   "barem": "3p: $4^x+3\\cdot 4^x-16=0 \\Leftrightarrow 4\\cdot 4^x=16$; 2p: $x=1$",
+   "trap": "Neobservarea că $2^{2x}=4^x$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Calculați probabilitatea ca, alegând una dintre submulțimile cu două elemente ale mulțimii $A=\\{1,2,3,4,5,6,7\\}$, aceasta să aibă un singur element număr par.",
+   "kind": "answer",
+   "answer": "\\frac{4}{7}",
+   "accepted": [
+    "4/7"
+   ],
+   "solution": "Cazuri favorabile: un element par din $\\{2,4,6\\}$ și unul impar din $\\{1,3,5,7\\}$, deci $C_3^1\\cdot C_4^1=12$. Cazuri posibile: $C_7^2=21$. Deci $p=\\frac{12}{21}=\\frac{4}{7}$.",
+   "barem": "2p: $C_3^1\\cdot C_4^1=12$ cazuri favorabile; 1p: $C_7^2=21$ cazuri posibile; 2p: $p=\\frac{4}{7}$",
+   "trap": "Includerea submulțimilor cu două elemente pare sau impare (care nu au exact un element par)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $M(2,3)$ și $N(4,1)$. Determinați ecuația mediatoarei segmentului $MN$.",
+   "kind": "answer",
+   "answer": "y=x-1",
+   "accepted": [
+    "y=x-1"
+   ],
+   "solution": "Mijlocul lui $MN$ este $P(3,2)$. Panta lui $MN$ este $m_{MN}=\\frac{1-3}{4-2}=-1$, deci panta mediatoarei este $m_d=1$. Ecuația: $y-2=x-3$, adică $y=x-1$.",
+   "barem": "2p: mijlocul $P(3,2)$ al segmentului $MN$; 1p: $m_d=1$; 2p: $y=x-1$",
+   "trap": "Folosirea pantei lui $MN$ în loc de perpendicularei sau alegerea greșită a mijlocului."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\left(\\sin x+\\sin(\\pi-x)\\right)^2+\\left(\\cos x+\\cos(2\\pi-x)\\right)^2=4$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Avem $\\sin(\\pi-x)=\\sin x$ și $\\cos(2\\pi-x)=\\cos x$. Expresia devine $(2\\sin x)^2+(2\\cos x)^2=4(\\sin^2 x+\\cos^2 x)=4$.",
+   "barem": "2p: $\\sin(\\pi-x)=\\sin x$, $\\cos(2\\pi-x)=\\cos x$; 3p: $4(\\sin^2 x+\\cos^2 x)=4$",
+   "trap": "Greșeală la $\\cos(2\\pi-x)$, care este $\\cos x$ și nu $-\\cos x$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 0 & 0 & -1 \\\\ x & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(1)+A(-1)=2A(0)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(1)+A(-1)=\\begin{pmatrix} 0 & 0 & -2 \\\\ 0 & 0 & 0 \\\\ 0 & -2 & 0 \\end{pmatrix}$, iar $2A(0)=\\begin{pmatrix} 0 & 0 & -2 \\\\ 0 & 0 & 0 \\\\ 0 & -2 & 0 \\end{pmatrix}$. Cele două matrice sunt egale.",
+   "barem": "3p: $A(1)+A(-1)=\\begin{pmatrix} 0 & 0 & -2 \\\\ 0 & 0 & 0 \\\\ 0 & -2 & 0 \\end{pmatrix}$; 2p: $=2A(0)$",
+   "trap": "Greșeli de semn la elementele $-1$ din $A(x)$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 0 & 0 & -1 \\\\ x & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\det\\left(A(x)+I_3\\right)=0$.",
+   "kind": "answer",
+   "answer": "x=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$A(x)+I_3=\\begin{pmatrix} 1 & 0 & -1 \\\\ x & 1 & 0 \\\\ 0 & -1 & 1 \\end{pmatrix}$. Determinantul este $1\\cdot(1-0)-0+(-1)\\cdot(-x-0)=1+x$. Deci $1+x=0$, adică $x=-1$.",
+   "barem": "3p: $\\det\\left(A(x)+I_3\\right)=1+x$; 2p: $1+x=0$, deci $x=-1$",
+   "trap": "Eroare de semn la dezvoltarea determinantului după linia întâi."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 0 & 0 & -1 \\\\ x & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(aI_3-bA(-1)+cA(-1)\\cdot A(-1)\\right)\\geq 0$, pentru orice numere reale pozitive $a$, $b$ și $c$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Pentru $x=-1$: $A(-1)=\\begin{pmatrix} 0 & 0 & -1 \\\\ -1 & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$ și $A(-1)^2=\\begin{pmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 1 & 0 & 0 \\end{pmatrix}$. Matricea din determinant este $\\begin{pmatrix} a & c & b \\\\ b & a & c \\\\ c & b & a \\end{pmatrix}$, cu determinantul $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=\\frac{1}{2}(a+b+c)\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\geq 0$ pentru $a,b,c>0$.",
+   "barem": "2p: matricea din determinant; 1p: $\\det=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$; 2p: $=\\frac{1}{2}(a+b+c)\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\geq 0$",
+   "trap": "Calculul greșit al lui $A(-1)\\cdot A(-1)$ sau uitarea factorizării sumei pătratelor."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor întregi se definește legea de compoziție asociativă și cu element neutru $x*y=xy-5x-5y+30$.",
+   "statement": "Arătați că $x*y=(x-5)(y-5)+5$, pentru orice numere întregi $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(x-5)(y-5)+5=xy-5x-5y+25+5=xy-5x-5y+30=x*y$.",
+   "barem": "2p: $x*y=xy-5x-5y+25+5$; 3p: $=(x-5)(y-5)+5$",
+   "trap": "Uitarea termenului $+25$ din dezvoltarea lui $(x-5)(y-5)$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor întregi se definește legea de compoziție asociativă și cu element neutru $x*y=xy-5x-5y+30$.",
+   "statement": "Determinați simetrizabilele elementelor mulțimii în raport cu legea de compoziție „*”.",
+   "kind": "answer",
+   "answer": "\\{4,6\\}",
+   "accepted": [
+    "4,6"
+   ],
+   "solution": "Elementul neutru este $e=6$, deoarece $x*6=(x-5)(1)+5=x$. Un element $x$ este simetrizabil dacă există $x'\\in\\mathbb{Z}$ cu $x*x'=x'*x=6$. Din $(x-5)(x'-5)+5=6$ rezultă $x'-5=\\frac{1}{x-5}$, deci $x-5\\in\\{-1,1\\}$, adică $x\\in\\{4,6\\}$.",
+   "barem": "1p: elementul neutru este $6$; 2p: $x'=5+\\frac{1}{x-5}$; 2p: $x=4$ sau $x=6$",
+   "trap": "Uitarea că $x'$ trebuie să fie întreg, deci $x-5$ trebuie să dividă $1$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor întregi se definește legea de compoziție asociativă și cu element neutru $x*y=xy-5x-5y+30$.",
+   "statement": "Calculați $d_1*d_2*\\dots*d_8$, unde $d_1,d_2,\\dots,d_8$ sunt divizorii naturali ai lui $2015$.",
+   "kind": "answer",
+   "answer": "5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "$2015=5\\cdot 13\\cdot 31$ are $8$ divizori naturali. Folosind $x*y=(x-5)(y-5)+5$, observăm că $5*x=5$ pentru orice întreg $x$, iar $5$ este divizor al lui $2015$. Legea fiind asociativă și $5$ fiind absorbant, produsul este $5$.",
+   "barem": "2p: $x*5=5$ și $5*y=5$; 1p: $5$ este divizor al lui $2015$; 2p: $d_1*d_2*\\dots*d_8=5$",
+   "trap": "Calculul produsului fără a observa că $5$ este element absorbant."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=x-\\ln(x+1)$.",
+   "statement": "Calculați $f'(x)$, $x\\in(-1,+\\infty)$.",
+   "kind": "answer",
+   "answer": "f'(x)=\\frac{x}{x+1}",
+   "accepted": [
+    "x/(x+1)"
+   ],
+   "solution": "$f'(x)=1-\\frac{1}{x+1}=\\frac{x+1-1}{x+1}=\\frac{x}{x+1}$.",
+   "barem": "2p: $f'(x)=1-\\frac{1}{x+1}$; 3p: $f'(x)=\\frac{x}{x+1}$",
+   "trap": "Derivarea greșită a lui $\\ln(x+1)$ (uitarea factorului $\\frac{1}{x+1}$ sau a semnului minus)."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=x-\\ln(x+1)$.",
+   "statement": "Calculați $\\lim_{x\\to 1}\\frac{x-f(x)-\\ln 2}{x-1}$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}",
+   "accepted": [
+    "1/2"
+   ],
+   "solution": "Avem $x-f(x)=\\ln(x+1)$, deci limita este $\\lim_{x\\to 1}\\frac{\\ln(x+1)-\\ln 2}{x-1}$. Aceasta este derivata lui $\\ln(x+1)$ în $x=1$, adică $\\frac{1}{x+1}\\Big|_{x=1}=\\frac{1}{2}$.",
+   "barem": "2p: $\\lim_{x\\to 1}\\frac{\\ln(x+1)-\\ln 2}{x-1}$; 3p: $=\\frac{1}{2}$",
+   "trap": "Neobservarea simplificării $x-f(x)=\\ln(x+1)$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=x-\\ln(x+1)$.",
+   "statement": "Demonstrați că $\\ln(x+1)\\leq x$, pentru orice $x\\in(-1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Avem $f'(x)=\\frac{x}{x+1}$, deci $f'(x)<0$ pe $(-1,0)$ și $f'(x)>0$ pe $(0,+\\infty)$. Atunci $f$ are minim în $x=0$, unde $f(0)=0$. Deci $f(x)\\geq 0$, adică $x-\\ln(x+1)\\geq 0$, ceea ce este echivalent cu $\\ln(x+1)\\leq x$.",
+   "barem": "3p: $f'(0)=0$, $f'(x)<0$ pe $(-1,0)$, $f'(x)>0$ pe $(0,+\\infty)$; 2p: $f(x)\\geq f(0)$, deci $\\ln(x+1)\\leq x$",
+   "trap": "Lipsa calculului $f(0)=0$ sau a studiului semnului pe ambele intervale."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+1}$.",
+   "statement": "Calculați $\\int_0^1 f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}\\ln 2",
+   "accepted": [
+    "ln(2)/2",
+    "1/2*ln(2)",
+    "0.5*ln(2)"
+   ],
+   "solution": "Primitiva lui $\\frac{x}{x^2+1}$ este $\\frac{1}{2}\\ln(x^2+1)$. Deci $\\int_0^1 f(x)\\,dx=\\frac{1}{2}\\ln 2-\\frac{1}{2}\\ln 1=\\frac{1}{2}\\ln 2$.",
+   "barem": "3p: $\\frac{1}{2}\\ln(x^2+1)\\Big|_0^1$; 2p: $=\\frac{1}{2}\\ln 2$",
+   "trap": "Uitarea factorului $\\frac{1}{2}$ în primitivă."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+1}$.",
+   "statement": "Arătați că $\\int_0^1\\frac{f(x)+x^2f(x)}{x^4+1}\\,dx=\\frac{\\pi}{8}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Avem $f(x)+x^2f(x)=f(x)(1+x^2)=x$. Deci integrala devine $\\int_0^1\\frac{x}{x^4+1}\\,dx$. Substituind $u=x^2$, $du=2x\\,dx$, obținem $\\frac{1}{2}\\int_0^1\\frac{du}{u^2+1}=\\frac{1}{2}\\operatorname{arctg}(x^2)\\Big|_0^1=\\frac{\\pi}{8}$.",
+   "barem": "2p: $\\int_0^1\\frac{x}{x^4+1}\\,dx$; 3p: $=\\frac{1}{2}\\operatorname{arctg}(x^2)\\Big|_0^1=\\frac{\\pi}{8}$",
+   "trap": "Eroare la substituție: uitarea factorului $\\frac{1}{2}$ sau a lui $2x$ din $du$."
+  },
+  "III.2c": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x}{x^2+1}$.",
+   "statement": "Calculați $\\lim_{x\\to 1}\\frac{1}{x-1}\\int_1^x f(t)\\,dt$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}",
+   "accepted": [
+    "1/2"
+   ],
+   "solution": "Limita are forma $\\frac{0}{0}$. Aplicând regula lui l'Hospital, limita este $\\lim_{x\\to 1}\\frac{\\left(\\int_1^x f(t)\\,dt\\right)'}{(x-1)'}=\\lim_{x\\to 1}f(x)=f(1)=\\frac{1}{2}$.",
+   "barem": "3p: regula lui l'Hospital, limita devine $\\lim_{x\\to 1}f(x)$; 2p: $=\\frac{1}{2}$",
+   "trap": "Calculul limitei fără a verifica forma nedeterminată $\\frac{0}{0}$ sau derivarea greșită a integralei cu limită variabilă."
+  }
+ }
+}

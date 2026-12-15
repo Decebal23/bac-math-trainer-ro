@@ -1,0 +1,95 @@
+{
+ "paper": "2015 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "Dezvoltăm pătratele: $(\\sqrt{5}+1)^2=6+2\\sqrt{5}$ și $(\\sqrt{5}-1)^2=6-2\\sqrt{5}$. Adunând, obținem $12$.",
+   "trap_ro": "Greșeală de semn în dezvoltarea lui $(\\sqrt{5}-1)^2$ (termenul dublu produs este $-2\\sqrt{5}$).",
+   "barem_ro": "2p: $(\\sqrt{5}+1)^2=6+2\\sqrt{5}$; 3p: suma $=12$"
+  },
+  "I.2": {
+   "solution_ro": "Avem $f(3)=3-3=0$, deci produsul $f(1)f(2)f(3)f(4)$ este zero.",
+   "trap_ro": "Calculul fiecărui factor fără a observa că $f(3)=0$ anulează produsul.",
+   "barem_ro": "3p: $f(3)=0$; 2p: produsul $f(1)f(2)f(3)f(4)=0$"
+  },
+  "I.3": {
+   "solution_ro": "Ecuația devine $x^2-4x+4=2^0=1$, adică $x^2-4x+3=0$. Rădăcinile sunt $x_1=1$ și $x_2=3$, care verifică ecuația.",
+   "trap_ro": "Scrierea $\\log_2 (\\cdot)=0$ ca $x^2-4x+4=0$ în loc de $=1$.",
+   "barem_ro": "2p: $x^2-4x+4=1 \\Leftrightarrow x^2-4x+3=0$; 3p: $x_1=1$ și $x_2=3$ care verifică ecuația"
+  },
+  "I.4": {
+   "solution_ro": "Numărul trebuie să se termine în $3$, deci ultima cifră este fixată. Primele două cifre se ordonează din $\\{2,4\\}$ în $2$ moduri. Avem $2$ numere: $243$ și $423$.",
+   "trap_ro": "Uitarea că numărul trebuie să fie impar (ultima cifră trebuie să fie $3$).",
+   "barem_ro": "2p: ultima cifră este $3$; 3p: cifra unităților este $3$ și se obțin $243$, $423$"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $AB$ este $m_{AB}=\\frac{3-2}{2-1}=1$. Din perpendicularitate, $m_d\\cdot m_{AB}=-1$, deci $m_d=-1$. Dreapta $d$ trece prin $A(1,2)$: $y-2=-(x-1)$, adică $y=-x+3$.",
+   "trap_ro": "Folosirea pantei $m_{AB}$ în loc de $-\\frac{1}{m_{AB}}$, sau eroare la calculul pantei.",
+   "barem_ro": "3p: $m_{AB}=1$ și $m_d=-1$; 2p: ecuația dreptei $d$ este $y=-x+3$"
+  },
+  "I.6": {
+   "solution_ro": "Avem $\\sin(\\pi-x)=\\sin x$ și $\\sin(\\pi+x)=-\\sin x$. Suma este $\\sin x-\\sin x=0$.",
+   "trap_ro": "Greșeală de semn la $\\sin(\\pi+x)$.",
+   "barem_ro": "2p: $\\sin(\\pi-x)=\\sin x$; 3p: $\\sin(\\pi+x)=-\\sin x$ și suma este $0$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $x=0$, $B(0)=I_3$, deci $\\det B(0)=1$. Direct: dezvoltând după a doua linie, determinantul este $1\\cdot(1\\cdot 1-0)=1$.",
+   "trap_ro": "Greșeli la regula lui Sarrus, în special la termenii cu $3x$.",
+   "barem_ro": "2p: $\\det B(0)$ dezvoltat; 3p: $=1+0+0-0-0-0=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Adunând matricele: $B(x)+B(y)=\\begin{pmatrix} 2 & 0 & x+y \\\\ 0 & 2 & 0 \\\\ 3x+3y & 0 & 2 \\end{pmatrix}$. Pe de altă parte $2B\\left(\\frac{x+y}{2}\\right)$ are aceeași formă, cu $x+y$ în locul lui $2\\cdot\\frac{x+y}{2}$ și $3\\cdot\\frac{x+y}{2}\\cdot 2=3(x+y)$. Egalitatea este verificată element cu element.",
+   "trap_ro": "Uitarea factorului $2$ din fața matricei $B$ sau a factorului $3$ în elementul $(3,1)$.",
+   "barem_ro": "3p: suma $B(x)+B(y)=\\begin{pmatrix} 2 & 0 & x+y \\\\ 0 & 2 & 0 \\\\ 3x+3y & 0 & 2 \\end{pmatrix}$; 2p: egalitatea cu $2B\\left(\\frac{x+y}{2}\\right)$"
+  },
+  "II.1c": {
+   "solution_ro": "Calculând produsul, elementul $(1,1)$ este $1+3x(x^2+1)=3x^3+3x+1$, iar elementul $(1,1)$ din membrul drept este $1$. Deci $3x^3+3x=0$, adică $x(x^2+1)=0$. Singura soluție reală este $x=0$. Elementul $(1,3)$ este $x^2+x+1$ în ambii membri, deci nu adaugă restricții.",
+   "trap_ro": "Ignorarea soluțiilor complexe $x^2=-1$ (nu sunt reale), sau eroare la elementul $(1,1)$ al produsului.",
+   "barem_ro": "3p: calculul produsului și al matricelor; 2p: $3x^3+3x+1=1 \\Leftrightarrow x=0$"
+  },
+  "II.2a": {
+   "solution_ro": "$(-3)\\circ 3=\\frac{1}{2}(-3-3)(3-3)+3=\\frac{1}{2}\\cdot(-6)\\cdot 0+3=0+3=3$.",
+   "trap_ro": "Eroare de calcul în $(-3-3)$.",
+   "barem_ro": "3p: $\\frac{1}{2}(-3-3)(3-3)+3$; 2p: $=0+3=3$"
+  },
+  "II.2b": {
+   "solution_ro": "$n\\circ n=\\frac{1}{2}(n-3)^2+3=11$ dă $(n-3)^2=16$, deci $n-3=\\pm 4$. Soluțiile sunt $n=7$ și $n=-1$. Doar $n=7$ este număr natural.",
+   "trap_ro": "Includerea lui $n=-1$, care nu este număr natural.",
+   "barem_ro": "2p: $n\\circ n=\\frac{1}{2}(n-3)^2+3$; 3p: $(n-3)^2=16$, $n_1=-1$ (nu convine) și $n_2=7$ (convine)"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru orice $x$ avem $x\\circ 3=3$ și $3\\circ y=3$, deci $3$ este element absorbant. Legea fiind asociativă, grupăm $4\\circ 5\\circ\\dots\\circ 2015$ și obținem $3\\circ(\\dots)=3$, deci $1\\circ 2\\circ 3\\circ\\dots\\circ 2015=(1\\circ 2)\\circ 3\\circ(4\\circ\\dots)=3$.",
+   "trap_ro": "Calculul expresiei fără a observa că $3$ este absorbant.",
+   "barem_ro": "2p: $x\\circ 3=3$ și $3\\circ y=3$; 3p: $1\\circ 2\\circ 3\\circ\\dots\\circ 2015=3$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula câtului: $f'(x)=\\frac{1\\cdot(x-1)-(x+2)\\cdot 1}{(x-1)^2}=\\frac{-3}{(x-1)^2}$.",
+   "trap_ro": "Eroare de semn la scăderea numărătorului.",
+   "barem_ro": "3p: $f'(x)=\\frac{1\\cdot(x-1)-(x+2)\\cdot 1}{(x-1)^2}$; 2p: $=-\\frac{3}{(x-1)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "Derivata a doua este $f''(x)=\\frac{6}{(x-1)^3}$. Pe $(1,+\\infty)$ avem $(x-1)^3>0$, deci $f''(x)>0$ și funcția este convexă pe $(1,+\\infty)$.",
+   "trap_ro": "Lipsa justificării semnului lui $(x-1)^3$ pe intervalul dat.",
+   "barem_ro": "3p: $f''(x)=\\frac{6}{(x-1)^3}$; 2p: $f''(x)>0$ pe $(1,+\\infty)$, deci convexă"
+  },
+  "III.1c": {
+   "solution_ro": "Paralelismul cu $y=-3x$ cere $f'(x)=-3$. Din $-\\frac{3}{(x-1)^2}=-3$ rezultă $(x-1)^2=1$, deci $x=2$ (singura soluție din $(1,+\\infty)$). Atunci $f(2)=\\frac{4}{1}=4$.",
+   "trap_ro": "Pierderea soluției $x=0$ care nu aparține intervalului, sau calculul greșit al lui $f(2)$.",
+   "barem_ro": "3p: $f'(x)=-3 \\Leftrightarrow (x-1)^2=1$; 2p: $x=2$ și $y=4$"
+  },
+  "III.2a": {
+   "solution_ro": "Pe $[1,2]$, $\\frac{1}{x}f(x)=e^x$. Atunci $\\int_1^2 e^x\\,dx=e^2-e=e(e-1)$.",
+   "trap_ro": "Neobservarea simplificării $\\frac{1}{x}\\cdot xe^x=e^x$.",
+   "barem_ro": "3p: $\\int_1^2 e^x\\,dx=e^x\\Big|_1^2$; 2p: $=e^2-e=e(e-1)$"
+  },
+  "III.2b": {
+   "solution_ro": "Integrând prin părți, $\\int xe^x\\,dx=(x-1)e^x+c$. Din $F(1)=0$ rezultă $c=0$, deci $F(x)=(x-1)e^x$.",
+   "trap_ro": "Eroare la integrarea prin părți (uitarea derivatei lui $x$ sau a semnului).",
+   "barem_ro": "3p: $F(x)=(x-1)e^x+c$; 2p: $F(1)=0 \\Rightarrow c=0$"
+  },
+  "III.2c": {
+   "solution_ro": "Integrăm prin părți: $I_n=\\int_0^1 x^{n+1}e^x\\,dx=\\left.x^{n+1}e^x\\right|_0^1-(n+1)\\int_0^1 x^ne^x\\,dx=e-(n+1)I_{n-1}$. Deci $I_n+(n+1)I_{n-1}=e$.",
+   "trap_ro": "Greșeală în exponentul lui $x$ după integrarea prin părți (trebuie $x^n$ în integrala $I_{n-1}$).",
+   "barem_ro": "3p: integrare prin părți $I_n=e-(n+1)I_{n-1}$; 2p: concluzia $I_n+(n+1)I_{n-1}=e$"
+  }
+ }
+}

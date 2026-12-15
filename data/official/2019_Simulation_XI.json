@@ -1,0 +1,332 @@
+{
+ "paper": "2019 Simulation XI",
+ "no_barem": false,
+ "notes": "Subiectul I is multiple choice (answer letter). The barem for II.1c states the parity argument as m^2 este impar, 4n^2 este par, 5mn este impar, but omits the term m in D(m,n)=m^2+m+4n^2-5mn; the conclusion still holds because m^2+m is even for any integer m.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Suma primilor trei termeni ai unei progresii aritmetice $\\left(a_n\\right)_{n\\ge 1}$ este egală cu $333$. Al doilea termen al acestei progresii este egal cu:",
+   "kind": "mcq",
+   "answer": "B",
+   "accepted": [],
+   "solution": "In an arithmetic progression the sum of three consecutive terms is $3a_2$ (since $a_1+a_3=2a_2$). So $3a_2=333$, giving $a_2=111$.",
+   "barem": "5p: raspuns corect B",
+   "trap": "Choosing $333$ (the sum) instead of the middle term, which is one third of the sum.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "$30$"
+    },
+    {
+     "letter": "B",
+     "text": "$111$"
+    },
+    {
+     "letter": "C",
+     "text": "$222$"
+    },
+    {
+     "letter": "D",
+     "text": "$333$"
+    }
+   ],
+   "correct": "B"
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=3x-5$. Numărul $(f\\circ f)\\left(\\frac{10}{9}\\right)$ este egal cu:",
+   "kind": "mcq",
+   "answer": "A",
+   "accepted": [],
+   "solution": "$f\\left(\\frac{10}{9}\\right)=\\frac{10}{3}-5=-\\frac{5}{3}$. Then $f\\left(-\\frac{5}{3}\\right)=-5-5=-10$.",
+   "barem": "5p: raspuns corect A",
+   "trap": "Computing $f(f(x))$ incorrectly as $f(x)^2$ or applying $f$ only once.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "$-10$"
+    },
+    {
+     "letter": "B",
+     "text": "$-\\frac{5}{3}$"
+    },
+    {
+     "letter": "C",
+     "text": "$0$"
+    },
+    {
+     "letter": "D",
+     "text": "$\\frac{10}{9}$"
+    }
+   ],
+   "correct": "A"
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Mulțimea soluțiilor ecuației $2\\log_2(x+1)-\\log_2(x+2)=\\log_{\\frac{1}{3}}3$ este:",
+   "kind": "mcq",
+   "answer": "C",
+   "accepted": [],
+   "solution": "$\\log_{\\frac{1}{3}}3=-1$. The domain requires $x>-1$. The equation becomes $\\log_2\\frac{(x+1)^2}{x+2}=-1$, so $2(x+1)^2=x+2$, i.e. $2x^2+3x=0$, giving $x\\in\\{0,-\\frac{3}{2}\\}$. Since $x>-1$, only $x=0$ is valid.",
+   "barem": "5p: raspuns corect C",
+   "trap": "Keeping $x=-\\frac{3}{2}$ without checking the domain $x>-1$.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "$\\left\\{-\\frac{3}{2},0\\right\\}$"
+    },
+    {
+     "letter": "B",
+     "text": "$\\left\\{-\\frac{3}{2}\\right\\}$"
+    },
+    {
+     "letter": "C",
+     "text": "$\\{0\\}$"
+    },
+    {
+     "letter": "D",
+     "text": "$\\left\\{0,\\frac{3}{2}\\right\\}$"
+    }
+   ],
+   "correct": "C"
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cel puțin o cifră pară este egală cu:",
+   "kind": "mcq",
+   "answer": "D",
+   "accepted": [],
+   "solution": "There are $90$ two-digit numbers. Numbers with both digits odd: $5\\cdot5=25$. So favorable cases are $90-25=65$, and $p=\\frac{65}{90}=\\frac{13}{18}$.",
+   "barem": "5p: raspuns corect D",
+   "trap": "Counting numbers with an even digit directly and missing the even tens digits or the even units digits.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "$\\frac{5}{18}$"
+    },
+    {
+     "letter": "B",
+     "text": "$\\frac{4}{9}$"
+    },
+    {
+     "letter": "C",
+     "text": "$\\frac{5}{9}$"
+    },
+    {
+     "letter": "D",
+     "text": "$\\frac{13}{18}$"
+    }
+   ],
+   "correct": "D"
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră triunghiul ale cărui laturi se află pe dreptele de ecuații $d_1:y=-2x$, $d_2:y=2x$ și $d_3:x=2$. Perimetrul acestui triunghi este egal cu:",
+   "kind": "mcq",
+   "answer": "A",
+   "accepted": [],
+   "solution": "Vertices: $d_1\\cap d_2=O(0,0)$, $d_2\\cap d_3=(2,4)$, $d_1\\cap d_3=(2,-4)$. Side lengths: $\\sqrt{4+16}=2\\sqrt{5}$, $2\\sqrt{5}$ and $8$. Perimeter $=4\\sqrt{5}+8=4\\left(2+\\sqrt{5}\\right)$.",
+   "barem": "5p: raspuns corect A",
+   "trap": "Using the wrong vertex coordinates, e.g. thinking $d_1$ and $d_2$ meet at a point other than the origin.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "$4\\left(2+\\sqrt{5}\\right)$"
+    },
+    {
+     "letter": "B",
+     "text": "$24$"
+    },
+    {
+     "letter": "C",
+     "text": "$6\\sqrt{5}$"
+    },
+    {
+     "letter": "D",
+     "text": "$4\\left(3+\\sqrt{5}\\right)$"
+    }
+   ],
+   "correct": "A"
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră expresia $E(x)=\\sin x-\\cos x+\\sin\\left(x+\\frac{\\pi}{2}\\right)-\\cos\\left(x+\\frac{3\\pi}{2}\\right)$, unde $x$ este număr real. Pentru orice număr real $x$, expresia $E(x)$ este egală cu:",
+   "kind": "mcq",
+   "answer": "A",
+   "accepted": [],
+   "solution": "$\\sin\\left(x+\\frac{\\pi}{2}\\right)=\\cos x$ and $\\cos\\left(x+\\frac{3\\pi}{2}\\right)=\\sin x$. So $E(x)=\\sin x-\\cos x+\\cos x-\\sin x=0$.",
+   "barem": "5p: raspuns corect A",
+   "trap": "Getting the sign of $\\cos\\left(x+\\frac{3\\pi}{2}\\right)=\\sin x$ wrong.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "$0$"
+    },
+    {
+     "letter": "B",
+     "text": "$2\\cos x$"
+    },
+    {
+     "letter": "C",
+     "text": "$2\\sin x$"
+    },
+    {
+     "letter": "D",
+     "text": "$1$"
+    }
+   ],
+   "correct": "A"
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(a,b)=\\begin{vmatrix} a & 2b & 1 \\\\ a & a & b \\\\ 2 & 3 & 1 \\end{vmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Calculați $D(0,1)$.",
+   "kind": "answer",
+   "answer": "4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "$D(0,1)=\\begin{vmatrix} 0 & 2 & 1 \\\\ 0 & 0 & 1 \\\\ 2 & 3 & 1 \\end{vmatrix}=0+0+4-0-0-0=4$ (expanding along the first column: $-2\\cdot(0\\cdot1-1\\cdot2)=4$).",
+   "barem": "2p: $D(0,1)=\\begin{vmatrix} 0 & 2 & 1 \\\\ 0 & 0 & 1 \\\\ 2 & 3 & 1 \\end{vmatrix}$; 3p: $=0+0+4-0-0-0=4$",
+   "trap": "Sign error in the determinant expansion, especially with the zero entries in the first column."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(a,b)=\\begin{vmatrix} a & 2b & 1 \\\\ a & a & b \\\\ 2 & 3 & 1 \\end{vmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Arătați că $D(a,1)\\geq 0$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$D(a,1)=\\begin{vmatrix} a & 2 & 1 \\\\ a & a & 1 \\\\ 2 & 3 & 1 \\end{vmatrix}=a^2-4a+4=(a-2)^2\\geq 0$ for every real $a$.",
+   "barem": "3p: $D(a,1)=a^2-4a+4$; 2p: $=(a-2)^2\\geq 0$, pentru orice număr real $a$",
+   "trap": "Arithmetic errors in $a^2-4a+4$, leading to a non-square expression that is not obviously nonnegative."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră determinantul $D(a,b)=\\begin{vmatrix} a & 2b & 1 \\\\ a & a & b \\\\ 2 & 3 & 1 \\end{vmatrix}$, unde $a$ și $b$ sunt numere reale.",
+   "statement": "Demonstrați că, dacă numerele $m$ și $n$ sunt întregi impare, atunci $D(m,n)\\neq 0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$D(m,n)=m^2+m+4n^2-5mn$. For odd integers $m,n$: $m^2+m=m(m+1)$ is even, $4n^2$ is even and $5mn$ is odd. So $D(m,n)$ is odd, hence $D(m,n)\\neq 0$.",
+   "barem": "2p: $D(m,n)=m^2+m+4n^2-5mn$; 3p: $m,n$ odd, so $m^2$ is odd, $4n^2$ is even and $5mn$ is odd, hence $D(m,n)$ is odd and $D(m,n)\\neq 0$",
+   "trap": "Parity argument that forgets the term $m$ in $D(m,n)$."
+  },
+  "II.2a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x & 1 & -x \\\\ 1 & 0 & 1 \\\\ -x & 1 & x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $A(-x)+A(x)=2A(0)$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(-x)=\\begin{pmatrix} -x & 1 & x \\\\ 1 & 0 & 1 \\\\ x & 1 & -x \\end{pmatrix}$. Adding $A(x)$ gives $\\begin{pmatrix} 0 & 2 & 0 \\\\ 2 & 0 & 2 \\\\ 0 & 2 & 0 \\end{pmatrix}=2\\begin{pmatrix} 0 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 0 \\end{pmatrix}=2A(0)$.",
+   "barem": "3p: $A(-x)+A(x)=\\begin{pmatrix} 0 & 2 & 0 \\\\ 2 & 0 & 2 \\\\ 0 & 2 & 0 \\end{pmatrix}$; 2p: $=2A(0)$, pentru orice număr real $x$",
+   "trap": "Sign error in the entries $-x$ and $x$ of $A(-x)$."
+  },
+  "II.2b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x & 1 & -x \\\\ 1 & 0 & 1 \\\\ -x & 1 & x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(x)A(y)-A(2xy)\\right)=0$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Multiplying gives $A(x)A(y)=\\begin{pmatrix} 2xy+1 & 0 & 1-2xy \\\\ 0 & 2 & 0 \\\\ 1-2xy & 0 & 2xy+1 \\end{pmatrix}$ and $A(2xy)=\\begin{pmatrix} 2xy & 1 & -2xy \\\\ 1 & 0 & 1 \\\\ -2xy & 1 & 2xy \\end{pmatrix}$. The difference is $\\begin{pmatrix} 1 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 1 \\end{pmatrix}$, whose first and third rows are equal, so its determinant is $0$.",
+   "barem": "2p: $A(x)A(y)$ and $A(2xy)$ computed; 3p: $A(x)A(y)-A(2xy)=\\begin{pmatrix} 1 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 1 \\end{pmatrix}$, so $\\det=0$",
+   "trap": "Multiplying matrices in the wrong order or making a sign error in the $-2xy$ entries."
+  },
+  "II.2c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} x & 1 & -x \\\\ 1 & 0 & 1 \\\\ -x & 1 & x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul real $m$, știind că $A(1)A\\left(\\frac{1}{2}\\right)+A(2)A\\left(\\frac{1}{4}\\right)+\\ldots+A(2019)A\\left(\\frac{1}{4038}\\right)=mI_3$.",
+   "kind": "answer",
+   "answer": "m=4038",
+   "accepted": [
+    "4038"
+   ],
+   "solution": "For $x\\neq 0$, $A(x)A\\left(\\frac{1}{2x}\\right)=2I_3$ (the product depends only on $xy$, and $xy=\\frac{1}{2}$ gives $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$). The sum has $2019$ terms, each equal to $2I_3$, so the total is $4038I_3$, giving $m=4038$.",
+   "barem": "3p: $A(x)A\\left(\\frac{1}{2x}\\right)=2I_3$ for every real $x\\neq 0$; 2p: $2I_3+2I_3+\\ldots+2I_3=4038I_3$, deci $m=4038$",
+   "trap": "Counting the number of terms incorrectly (there are 2019, not 2018 or 4038)."
+  },
+  "III.1a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x+1}{x+2}$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}f(x)$.",
+   "kind": "answer",
+   "answer": "1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Divide numerator and denominator by $x$: $f(x)=\\frac{1+\\frac{1}{x}}{1+\\frac{2}{x}}$. As $x\\to+\\infty$ the fractions tend to $0$, so the limit is $1$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}\\frac{x\\left(1+\\frac{1}{x}\\right)}{x\\left(1+\\frac{2}{x}\\right)}$; 2p: $=\\lim_{x\\to+\\infty}\\frac{1+\\frac{1}{x}}{1+\\frac{2}{x}}=1$",
+   "trap": "Dividing by the wrong power of $x$ or forgetting that $\\frac{1}{x}\\to 0$."
+  },
+  "III.1b": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x+1}{x+2}$.",
+   "statement": "Se consideră șirul $\\left(a_n\\right)_{n\\ge 1}$ cu $a_n=f(n)$. Demonstrați că șirul $\\left(a_n\\right)_{n\\ge 1}$ este mărginit.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$a_n=\\frac{n+1}{n+2}>0$ for all $n\\ge 1$. Also $a_n=1-\\frac{1}{n+2}<1$. So $0<a_n<1$ for all $n\\ge 1$, and the sequence is bounded.",
+   "barem": "2p: $a_n=\\frac{n+1}{n+2}>0$ for all natural $n\\ge 1$; 3p: $a_n=1-\\frac{1}{n+2}<1$, so the sequence is bounded",
+   "trap": "Showing only an upper bound and forgetting the lower bound (or vice versa)."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:(-2,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x+1}{x+2}$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}n\\left(\\sqrt{f(n)}-1\\right)$.",
+   "kind": "answer",
+   "answer": "-\\frac{1}{2}",
+   "accepted": [
+    "-1/2"
+   ],
+   "solution": "$f(n)-1=-\\frac{1}{n+2}$. Multiply by $\\frac{\\sqrt{f(n)}+1}{\\sqrt{f(n)}+1}$: $n\\left(\\sqrt{f(n)}-1\\right)=\\frac{n(f(n)-1)}{\\sqrt{f(n)}+1}=\\frac{-n}{(n+2)\\left(\\sqrt{f(n)}+1\\right)}$. As $n\\to\\infty$ this tends to $-\\frac{1}{2}$.",
+   "barem": "2p: $\\lim_{n\\to+\\infty}\\frac{n(f(n)-1)}{\\sqrt{f(n)}+1}$ with $f(n)-1=-\\frac{1}{n+2}$; 3p: $=\\lim_{n\\to+\\infty}\\frac{-n}{(n+2)\\left(\\sqrt{f(n)}+1\\right)}=-\\frac{1}{2}$",
+   "trap": "Forgetting to rationalize, or simplifying $f(n)-1$ incorrectly to $\\frac{1}{n+2}$ (sign error)."
+  },
+  "III.2a": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} a+\\frac{\\sin x}{x}, & x\\in(-\\infty,0) \\\\ \\sqrt{x^2+2x}, & x\\in[0,+\\infty) \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care funcția $f$ este continuă pe $\\mathbb{R}$.",
+   "kind": "answer",
+   "answer": "a=-1",
+   "accepted": [
+    "-1"
+   ],
+   "solution": "$f$ is continuous on $(-\\infty,0)$ and on $(0,+\\infty)$. $\\lim_{x\\to0,\\,x<0}f(x)=a+1$, while $\\lim_{x\\to0,\\,x>0}f(x)=\\sqrt{0}=0=f(0)$. Continuity at $0$ requires $a+1=0$, so $a=-1$.",
+   "barem": "2p: $\\lim_{x\\to0,\\,x<0}f(x)=a+1$, $\\lim_{x\\to0,\\,x>0}f(x)=0$ and $f(0)=0$; 3p: $f$ continuous on $\\mathbb{R}\\Leftrightarrow a=-1$",
+   "trap": "Using $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$ but forgetting that $f(0)$ is defined by the second branch, which gives $a+1=0$."
+  },
+  "III.2b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} a+\\frac{\\sin x}{x}, & x\\in(-\\infty,0) \\\\ \\sqrt{x^2+2x}, & x\\in[0,+\\infty) \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=1$, determinați ecuația asimptotei orizontale spre $-\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=1",
+   "accepted": [
+    "y=1",
+    "1"
+   ],
+   "solution": "For $a=1$ and $x<0$: $f(x)=1+\\frac{\\sin x}{x}$. Since $\\left|\\frac{\\sin x}{x}\\right|\\le\\frac{1}{|x|}\\to 0$ as $x\\to-\\infty$, we get $\\lim_{x\\to-\\infty}f(x)=1$. The horizontal asymptote toward $-\\infty$ is $y=1$.",
+   "barem": "1p: $f(x)=1+\\frac{\\sin x}{x}$, $x\\in(-\\infty,0)$; 2p: $\\left|\\frac{\\sin x}{x}\\right|\\le\\frac{1}{|x|}$ and $\\lim_{x\\to-\\infty}\\frac{1}{|x|}=0$; 2p: $\\lim_{x\\to-\\infty}f(x)=1$, so $y=1$ is the asymptote",
+   "trap": "Using $\\lim_{x\\to-\\infty}\\frac{\\sin x}{x}=1$ incorrectly, or writing the asymptote as $y=0$."
+  },
+  "III.2c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\begin{cases} a+\\frac{\\sin x}{x}, & x\\in(-\\infty,0) \\\\ \\sqrt{x^2+2x}, & x\\in[0,+\\infty) \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că, pentru orice număr real $a$, ecuația $f(x)=|a|$ are cel puțin o soluție.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "On $[0,+\\infty)$, $f(x)=\\sqrt{x^2+2x}$ is continuous with $f(0)=0$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$. So $f([0,+\\infty))$ contains $[0,+\\infty)$ by the intermediate value theorem. Since $|a|\\in[0,+\\infty)$, there is $x\\ge 0$ with $f(x)=|a|$, for every real $a$.",
+   "barem": "3p: $f(0)=0$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$ and $f$ continuous on $[0,+\\infty)$, so the range contains $[0,+\\infty)$; 2p: $|a|\\in[0,+\\infty)$, so $f(x)=|a|$ has at least one solution",
+   "trap": "Looking for the solution in $(-\\infty,0)$ only, or not using continuity to justify that every value in $[0,+\\infty)$ is attained."
+  }
+ }
+}

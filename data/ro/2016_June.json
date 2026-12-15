@@ -1,0 +1,95 @@
+{
+ "paper": "2016 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$\\left(\\sqrt2-3\\right)^2=2-6\\sqrt2+9=11-6\\sqrt2$ și $\\left(\\sqrt2+3\\right)^2=11+6\\sqrt2$. Adunând obținem $22$.",
+   "trap_ro": "Eliminarea termenului dublu $\\pm6\\sqrt2$ sau dezvoltarea greșită a lui $(\\sqrt2\\pm3)^2$.",
+   "barem_ro": "2p: (√2-3)^2=11-6√2; 3p: suma este egală cu 22"
+  },
+  "I.2": {
+   "solution_ro": "$f(-1)=0$, deci produsul $f(-1)f(0)f(1)$ este $0$ indiferent de celelalte valori.",
+   "trap_ro": "Calcularea lui $f(0)=2$ și $f(1)=4$ și oprirea acolo, fără a observa că $f(-1)=0$ anulează produsul.",
+   "barem_ro": "3p: f(-1)=0; 2p: f(-1)f(0)f(1)=0"
+  },
+  "I.3": {
+   "solution_ro": "Deoarece $\\log_3 1=0$ și logaritmul este injectiv, $x^2-6x+6=1$, adică $x^2-6x+5=0$. Deci $x=1$ sau $x=5$, iar ambele dau un argument pozitiv.",
+   "trap_ro": "Uitarea condiției de existență a logaritmului sau rezolvarea lui $x^2-6x+6=0$ în loc de $=1$.",
+   "barem_ro": "2p: x^2-6x+6=1 <=> x^2-6x+5=0; 3p: x=1 sau x=5, verificate"
+  },
+  "I.4": {
+   "solution_ro": "Numărul este par, deci cifra unităților trebuie să fie $8$. Cifrele zecilor și sutelor se aleg din $\\{5,7,9\\}$, distincte: $3\\cdot2=6$ moduri.",
+   "trap_ro": "Admiterea unei alte cifre pare în poziția unităților, lucru imposibil cu cifrele date.",
+   "barem_ro": "2p: cifra unităților 8; 3p: 3·2·1=6 numere"
+  },
+  "I.5": {
+   "solution_ro": "Panta lui $AB$ este $\\frac{2-0}{1-(-1)}=1$. O dreaptă prin $O(0,0)$ cu panta $1$ este $y=x$.",
+   "trap_ro": "Folosirea lui $A$ în loc de $O$ ca punct prin care trece $d$.",
+   "barem_ro": "3p: m_AB=1 și m_d=m_AB=1; 2p: d: y=x"
+  },
+  "I.6": {
+   "solution_ro": "Ambii termeni sunt egali cu $-\\cos x$: $\\sin\\left(\\frac{3\\pi}{2}+x\\right)=-\\cos x$ și $\\sin\\left(\\frac{3\\pi}{2}-x\\right)=-\\cos x$. Prin urmare diferența este $-\\cos x-(-\\cos x)=0$ pentru orice număr real $x$.",
+   "trap_ro": "Greșeli de semn în formulele de reducere cu $\\frac{3\\pi}{2}$.",
+   "barem_ro": "3p: sin(3π/2-x)=sin(π-(3π/2+x))=sin(3π/2+x); 2p: diferența este egală cu 0"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & 1 & 2 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ este triunghiulară superior, deci determinantul este produsul elementelor de pe diagonală, $1\\cdot1\\cdot1=1$.",
+   "trap_ro": "Greșeală de semn sau aritmetică, prin neobservarea faptului că matricea este triunghiulară.",
+   "barem_ro": "2p: det A(1) scris cu elementele; 3p: =1+0+0-0-0-0=1"
+  },
+  "II.1b": {
+   "solution_ro": "Înmulțim matricele: elementul $(1,2)$ este $x+y$, elementul $(1,3)$ este $y^2+y+2xy+x^2+x=(x+y)^2+(x+y)$, iar elementul $(2,3)$ este $2y+2x$. Acestea sunt exact elementele lui $A(x+y)$.",
+   "trap_ro": "Dezvoltarea greșită a lui $(x+y)^2$ în elementul $(1,3)$.",
+   "barem_ro": "3p: produsul matricelor calculat cu elementele y+x, y^2+y+2xy+x^2+x, 2y+2x; 2p: egal cu A(x+y)"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului b), produsul este egal cu $A(s)$, unde $s=\\sum_{k=1}^{2016}\\frac{1}{k(k+1)}$. Suma se reduce telescopic la $1-\\frac{1}{2017}=\\frac{2016}{2017}$. Deci $\\frac{a}{a+1}=\\frac{2016}{2017}$, ceea ce dă $a=2016$.",
+   "trap_ro": "Oprirea sumei telescopice la $\\frac{1}{2016}$ sau la $\\frac{2017}{2016}$ în loc de $\\frac{2016}{2017}$.",
+   "barem_ro": "3p: produsul = A(suma 1/(k(k+1))) redusă telescopic la A(2016/2017); 2p: A(2016/2017)=A(a/(a+1)) <=> a=2016"
+  },
+  "II.2a": {
+   "solution_ro": "$f(1)=1^4+m\\cdot1^2+2=3+m=0$, deci $m=-3$.",
+   "trap_ro": "Greșeală de calcul prin scrierea $1+m+2=0$, sau obținerea lui $m=3$ dintr-o greșeală de semn.",
+   "barem_ro": "2p: f(1)=0 <=> 1^4+m·1^2+2=0; 3p: m=-3"
+  },
+  "II.2b": {
+   "solution_ro": "Expresia este egală cu $(x_1+x_2+x_3+x_4)^2$. Deoarece $f=X^4+mX^2+2$ nu are termen în $X^3$, relațiile lui Viète dau $x_1+x_2+x_3+x_4=0$. Prin urmare expresia este $0$ pentru orice număr real $m$.",
+   "trap_ro": "Încercarea de a calcula explicit rădăcinile în loc să se folosească lipsa termenului în $X^3$ din relațiile lui Viète.",
+   "barem_ro": "2p: x1+x2+x3+x4=0; 3p: expresia este egală cu (x1+x2+x3+x4)^2=0"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru $m=3$, $f=X^4+3X^2+2$. Factorizăm prin grupare: $X^4+3X^2+2=(X^2+1)(X^2+2)$. Atât $X^2+1$, cât și $X^2+2$ au coeficienți reali, grad $2$ și nu au rădăcini reale, deci sunt ireductibili în $\\mathbb{R}[X]$.",
+   "trap_ro": "Oprirea la descompunere fără a justifica faptul că fiecare factor este ireductibil peste $\\mathbb{R}$.",
+   "barem_ro": "3p: f=(X^2+1)(X^2+2); 2p: ambii factori au coeficienți reali, grad 2 și nu au rădăcini reale, deci sunt ireductibili"
+  },
+  "III.1a": {
+   "solution_ro": "Conform regulii câtului, $f'(x)=\\frac{\\sqrt{x^2+1}-x\\cdot\\frac{2x}{2\\sqrt{x^2+1}}}{x^2+1}=\\frac{x^2+1-x^2}{(x^2+1)\\sqrt{x^2+1}}=\\frac{1}{(x^2+1)\\sqrt{x^2+1}}$.",
+   "trap_ro": "Uitarea factorului $2x$ din derivarea lui $\\sqrt{x^2+1}$.",
+   "barem_ro": "3p: regula câtului cu derivata lui sqrt(x^2+1) scrisă explicit; 2p: simplificarea la 1/((x^2+1)sqrt(x^2+1))"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=0$ și $f'(0)=\\frac{1}{1\\cdot1}=1$. Tangenta este $y-0=1\\cdot(x-0)$, deci $y=x$.",
+   "trap_ro": "Folosirea lui $f'(0)=0$ pentru că $f(0)=0$, sau alegerea unui punct greșit.",
+   "barem_ro": "2p: f(0)=0, f'(0)=1; 3p: y=x"
+  },
+  "III.1c": {
+   "solution_ro": "Din punctul a), $f'(x)>0$ pentru orice număr real $x$, deci $f$ este strict crescătoare pe $\\mathbb{R}$. De asemenea $\\lim_{x\\to-\\infty}f(x)=-1$ și $\\lim_{x\\to+\\infty}f(x)=1$. Deoarece $f$ este continuă și strict crescătoare, ia fiecare valoare din $(-1,1)$ exact o dată, deci $f(x)=a$ are soluție unică.",
+   "trap_ro": "Demonstrarea doar a existenței cu teorema valorii intermediare și uitarea monotoniei pentru unicitate.",
+   "barem_ro": "2p: f'(x)>0 deci f strict crescătoare; 3p: limitele -1 și 1 la ∓∞, continuitate, deci pentru a în (-1,1) ecuația are soluție unică"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)e^{-x}=(x-1)e^xe^{-x}=x-1$. Deci $\\int_0^2(x-1)\\,dx=\\left.\\left(\\frac{x^2}{2}-x\\right)\\right|_0^2=2-2=0$.",
+   "trap_ro": "Necancelarea lui $e^x e^{-x}$ și încercarea de a integra direct un produs.",
+   "barem_ro": "3p: integrandul se simplifică la x-1, primitiva x^2/2-x evaluată pe [0,2]; 2p: =4/2-2=0"
+  },
+  "III.2b": {
+   "solution_ro": "Pe $[1,2]$ avem $f(x)=e^x(x-1)\\ge0$, deci aria este $\\int_1^2 e^x(x-1)\\,dx$. Integrăm prin părți: $\\left.(x-2)e^x\\right|_1^2=0-(-1)e=e$.",
+   "trap_ro": "Uitarea valorii absolute; aici $f$ este nenegativă pe $[1,2]$, deci nu este nevoie de împărțire în subintervale.",
+   "barem_ro": "3p: A=∫_1^2 |f(x)|dx=∫_1^2(x-1)e^x dx=(x-2)e^x|_1^2; 2p: =0-(-1)e=e"
+  },
+  "III.2c": {
+   "solution_ro": "$f(x)+e^x=xe^x$, iar $\\int_{-n}^1 xe^x\\,dx=\\left.(x-1)e^x\\right|_{-n}^1=-(-n-1)e^{-n}=(n+1)e^{-n}$. Deoarece $\\lim_{n\\to\\infty}\\frac{n+1}{e^n}=0$, limita este $0$.",
+   "trap_ro": "Greșeală de semn la limita inferioară $x=-n$ în evaluarea lui $(x-1)e^x$.",
+   "barem_ro": "3p: ∫_{-n}^1 xe^x dx=(x-1)e^x|_{-n}^1=(n+1)e^{-n}; 2p: lim (n+1)/e^n=0"
+  }
+ }
+}

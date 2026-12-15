@@ -1,0 +1,95 @@
+{
+ "paper": "2016 June reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "Într-o progresie aritmetică termenul din mijloc este media aritmetică a vecinilor: $2\\cdot1020=24+a$. Deci $a=2040-24=2016$.",
+   "trap_ro": "Folosirea lui $1020=\\frac{24+a}{1}$ sau medierea greșită, care dă o altă valoare decât $2016$.",
+   "barem_ro": "3p: 24+a=2·1020; 2p: a=2016"
+  },
+  "I.2": {
+   "solution_ro": "Tangența la $Ox$ înseamnă că trinomul are o rădăcină dublă, deci $\\Delta=16-4m=0$. Deci $m=4$.",
+   "trap_ro": "Folosirea lui $\\Delta>0$ sau $\\Delta<0$ în loc de $\\Delta=0$ pentru tangență.",
+   "barem_ro": "3p: Δ=16-4m; 2p: 16-4m=0 dă m=4"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $\\left(\\frac{1}{3}\\right)^{2x-3}=3^{-(2x-3)}=3^{3-2x}$ și $27=3^3$. Deci $3-2x=3$, de unde $x=0$.",
+   "trap_ro": "Uitarea semnului minus la scrierea $(3^{-1})^{2x-3}=3^{3-2x}$.",
+   "barem_ro": "3p: (3^{-1})^{2x-3}=3^3 <=> -2x+3=3; 2p: x=0"
+  },
+  "I.4": {
+   "solution_ro": "$A$ are $25$ de elemente. Cele raționale sunt $\\sqrt1,\\sqrt4,\\sqrt9,\\sqrt{16},\\sqrt{25}$, adică $5$ elemente. Deci $p=\\frac{5}{25}=\\frac{1}{5}$.",
+   "trap_ro": "Numărarea lui $\\sqrt{0}$ sau numărarea greșită a pătratelor perfecte până la $25$.",
+   "barem_ro": "1p: 25 de cazuri posibile; 2p: 5 cazuri favorabile (√1, √4, √9, √16, √25); 2p: p=5/25=1/5"
+  },
+  "I.5": {
+   "solution_ro": "Panta lui $BC$ este $\\frac{3-(-1)}{2-(-2)}=1$. O dreaptă perpendiculară are panta $-1$. Prin $A(0,1)$: $y-1=-1\\cdot(x-0)$, deci $y=-x+1$.",
+   "trap_ro": "Folosirea pantei lui $BC$ în loc de inversul ei opus.",
+   "barem_ro": "2p: m_d·m_BC=-1 cu m_BC=1, deci m_d=-1; 3p: y-y_A=m_d(x-x_A), adică y=-x+1"
+  },
+  "I.6": {
+   "solution_ro": "Conform teoremei sinusurilor extinse, $\\frac{BC}{\\sin A}=2R$. Deci $R=\\frac{2\\sqrt2}{2\\cdot\\frac{\\sqrt2}{2}}=2$.",
+   "trap_ro": "Folosirea lui $BC=2R$ (teorema sinusurilor fără factorul sinus), ceea ce dă $R=\\sqrt2$.",
+   "barem_ro": "3p: BC/sin A=2R, R=(2√2)/(2·√2/2); 2p: R=2"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Dezvoltând după prima linie, $\\det A(0)=1\\cdot\\left((-1)\\cdot0-1\\cdot1\\right)=-1$.",
+   "trap_ro": "Greșeală de semn la cofactorul $\\begin{vmatrix}-1&1\\\\1&0\\end{vmatrix}$.",
+   "barem_ro": "2p: det A(0) scris cu elementele; 3p: =0+0+0-0-1-0=-1"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând, $\\det A(a)=3a^2+2a-1=(3a-1)(a+1)$. Pentru $a\\neq-1$ și $a\\neq\\frac{1}{3}$ aceasta este nenulă, deci $A(a)$ este inversabilă.",
+   "trap_ro": "Greșeală la termenul cofactorului cu $a^2$, care schimbă factorizarea.",
+   "barem_ro": "2p: det A(a)=(3a-1)(a+1); 3p: det A(a)≠0 pentru a≠-1 și a≠1/3, deci A(a) este inversabilă"
+  },
+  "II.1c": {
+   "solution_ro": "Sistemul are soluție unică pentru $a\\neq-1$ și $a\\neq\\frac{1}{3}$, cu $x_0=\\frac{-4a}{(3a-1)(a+1)}$ și $y_0=\\frac{2(2-3a)}{3a-1}$. Impunând $x_0=y_0$ obținem $3a^2-a-2=0$, adică $(3a+2)(a-1)=0$. Deci $a=-\\frac{2}{3}$ sau $a=1$, ambele admisibile.",
+   "trap_ro": "Uitarea excluderii lui $a=-1$ și $a=\\frac{1}{3}$ înainte de rezolvare, sau o greșeală aritmetică în $y_0$.",
+   "barem_ro": "2p: soluție unică pentru a≠-1, a≠1/3 cu x0=-4a/((3a-1)(a+1)) și y0=2(2-3a)/(3a-1); 3p: x0=y0 <=> 3a^2-a-2=0, a=-2/3 sau a=1"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm: $2-(x-2)(y-2)=2-(xy-2x-2y+4)=-xy+2x+2y-2=x*y$.",
+   "trap_ro": "Greșeală la termenul liber: $-4+2=-2$, nu $-4$ și nu $2$.",
+   "barem_ro": "2p: x*y=-xy+2x+2y-4+2; 3p: =2-(x-2)(y-2)"
+  },
+  "II.2b": {
+   "solution_ro": "$x*x=2-(x-2)^2=1$ dă $(x-2)^2=1$, deci $x-2=\\pm1$. Prin urmare $x=1$ sau $x=3$.",
+   "trap_ro": "Omiterea uneia dintre cele două soluții la extragerea rădăcinii pătrate.",
+   "barem_ro": "2p: x*x=2-(x-2)^2; 3p: (x-2)^2=1 <=> x=1 sau x=3"
+  },
+  "II.2c": {
+   "solution_ro": "Folosind punctul a), $m*n*p=2+(m-2)(n-2)(p-2)$. Deci $m*n*p=2$ dă $(m-2)(n-2)(p-2)=0$. Prin urmare unul dintre $m$, $n$, $p$ este egal cu $2$, deci produsul $mnp$ este divizibil cu $2$.",
+   "trap_ro": "Concluzia dintr-un factor egal cu $0$ fără a observa că aceasta forțează $m$, $n$ sau $p$ să fie egal cu $2$.",
+   "barem_ro": "2p: m*n*p=2+(m-2)(n-2)(p-2), deci (m-2)(n-2)(p-2)=0; 3p: m=2 sau n=2 sau p=2, deci produsul este divizibil cu 2"
+  },
+  "III.1a": {
+   "solution_ro": "Derivăm termen cu termen: $(e^x)'=e^x$, $(\\ln x)'=\\frac{1}{x}$, iar constanta $1$ are derivata $0$. Deci $f'(x)=e^x+\\frac{1}{x}$.",
+   "trap_ro": "Scrierea lui $(\\ln x)'=\\ln x$ sau eliminarea termenului $\\frac{1}{x}$.",
+   "barem_ro": "2p: (e^x)'+(ln x)'+1'; 3p: =e^x+1/x"
+  },
+  "III.1b": {
+   "solution_ro": "$f(1)=e+1$ și $f'(1)=e+1$. Tangenta este $y-(e+1)=(e+1)(x-1)$, adică $y=(e+1)x$.",
+   "trap_ro": "Folosirea lui $f'(1)=e$ și uitarea termenului $\\frac{1}{x}$, sau confundarea punctului $f(1)$.",
+   "barem_ro": "2p: f(1)=e+1, f'(1)=e+1; 3p: y-f(1)=f'(1)(x-1), adică y=(e+1)x"
+  },
+  "III.1c": {
+   "solution_ro": "Deoarece $f'(x)=e^x+\\frac{1}{x}>0$ pe $(0,+\\infty)$, $f$ este strict crescătoare. De asemenea $\\lim_{x\\to0,x>0}f(x)=-\\infty$ și $f(1)=e+1>0$. Prin continuitate și monotonie, $f(x)=0$ are exact o soluție în $(0,1)$.",
+   "trap_ro": "Folosirea greșită a limitei în $0$ sau demonstrarea doar a existenței, fără monotonie.",
+   "barem_ro": "2p: f'(x)>0 deci f strict crescătoare pe (0,+inf); 3p: lim_{x→0,x>0} f(x)=-inf și f(1)>0, f continuă, deci ecuația are soluție unică în (0,1)"
+  },
+  "III.2a": {
+   "solution_ro": "Pentru $n=0$: $\\frac{x}{x+3}=1-\\frac{3}{x+3}$. Deci $I_0=\\left.\\left(x-3\\ln(x+3)\\right)\\right|_0^1=1-3\\ln4+3\\ln3=1+3\\ln\\frac{3}{4}$.",
+   "trap_ro": "Împărțirea greșită a lui $x$ la $x+3$; rescrierea corectă este $1-\\frac{3}{x+3}$.",
+   "barem_ro": "3p: I_0=∫_0^1(1-3/(x+3))dx=(x-3ln(x+3))|_0^1; 2p: =1-3ln4+3ln3=1+3ln(3/4)"
+  },
+  "III.2b": {
+   "solution_ro": "$I_{n+1}+3I_n=\\int_0^1\\frac{x^{n+2}+3x^{n+1}}{x+3}\\,dx=\\int_0^1\\frac{x^{n+1}(x+3)}{x+3}\\,dx=\\int_0^1x^{n+1}\\,dx=\\left.\\frac{x^{n+2}}{n+2}\\right|_0^1=\\frac{1}{n+2}$.",
+   "trap_ro": "Nefactorizarea lui $x^{n+1}$ din $x^{n+2}+3x^{n+1}$ înainte de simplificarea cu $x+3$.",
+   "barem_ro": "3p: I_{n+1}+3I_n=∫_0^1 x^{n+1}(x+3)/(x+3) dx=∫_0^1 x^{n+1}dx; 2p: =x^{n+2}/(n+2)|_0^1=1/(n+2)"
+  },
+  "III.2c": {
+   "solution_ro": "Scriem $nI_n=\\int_0^1(x^n)'\\cdot\\frac{x^2}{x+3}\\,dx$ și integrăm prin părți: $nI_n=\\left.\\frac{x^{n+2}}{x+3}\\right|_0^1-\\int_0^1x^n\\cdot\\frac{x^2+6x}{(x+3)^2}\\,dx=\\frac14-\\int_0^1x^n\\left(1-\\frac{9}{(x+3)^2}\\right)dx$. Pe $[0,1]$ expresia din paranteză se află în $[0,\\frac{7}{16}]$, deci integrala rămasă este între $0$ și $\\frac{7}{16(n+1)}$, care tinde la $0$. Prin urmare $\\lim_{n\\to\\infty}nI_n=\\frac14$.",
+   "trap_ro": "Eliminarea restului integral din integrarea prin părți, adică termenul care tinde la $0$.",
+   "barem_ro": "2p: nI_n=1/4-∫_0^1 x^n(1-9/(x+3)^2)dx prin integrare prin părți; 3p: 0≤∫_0^1 x^n(1-9/(x+3)^2)dx≤1/(n+1), deci limita este 1/4"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2024 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$2\\lg100=2\\cdot2=4$, iar $\\lg2+\\lg5=\\lg10=1$. Deci suma este $4+1=5$.",
+   "trap_ro": "Scrierea lui $\\lg100=100$ sau $\\lg100=1$ în loc de $2$.",
+   "barem_ro": "3p: $2\\lg100+\\lg2+\\lg5=2\\cdot2+\\lg10$; 2p: $=4+1=5$"
+  },
+  "I.2": {
+   "solution_ro": "$f(a)=a-6$ și $f(3a)=3a-6$. Deci $a-6+3a-6=0$, adică $4a=12$, de unde $a=3$.",
+   "trap_ro": "Calculul lui $f(3a)$ ca $3(a-6)$ în loc de $3a-6$.",
+   "barem_ro": "3p: $f(a)=a-6$ și $f(3a)=3a-6$, deci $a-6+3a-6=0$; 2p: $a=3$"
+  },
+  "I.3": {
+   "solution_ro": "Membrul stâng este $5^{3x+2}$. Deoarece funcția exponențială este injectivă, $3x+2=x$, deci $2x=-2$ și $x=-1$.",
+   "trap_ro": "Adunarea greșită a exponenților, de exemplu ca $3x\\cdot2$.",
+   "barem_ro": "3p: $5^{3x+2}=5^x$, deci $3x+2=x$; 2p: $x=-1$"
+  },
+  "I.4": {
+   "solution_ro": "Elementele pare ale lui $A$ sunt $2,4,6,8$, adică patru. Submulțimile cu două elemente, ambele pare, sunt $\\binom{4}{2}=6$.",
+   "trap_ro": "Numărarea a $5$ numere pare prin includerea lui $9$, sau numărarea perechilor ordonate.",
+   "barem_ro": "2p: $A$ are $4$ numere pare; 3p: $C_4^2=\\frac{4!}{2!\\cdot2!}=6$ submulțimi"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{OB}=3\\vec{i}$. Scriind $C(x_C,y_C)$, $\\overrightarrow{AC}=(x_C-3)\\vec{i}+(y_C-1)\\vec{j}$. Egalând coeficienții, $x_C-3=3$ și $y_C-1=0$, deci $C(6,1)$.",
+   "trap_ro": "Folosirea lui $\\overrightarrow{AC}=\\overrightarrow{CA}$ sau luarea lui $\\overrightarrow{OB}$ ca $(3,0)$ cu o greșeală de semn.",
+   "barem_ro": "3p: $\\overrightarrow{AC}=(x_C-3)\\vec{i}+(y_C-1)\\vec{j}$ și $\\overrightarrow{OB}=3\\vec{i}$; 2p: $x_C=6$ și $y_C=1$"
+  },
+  "I.6": {
+   "solution_ro": "Deoarece $\\hat{B}=\\frac{\\pi}{4}$ și unghiul în $A$ este drept, rezultă că și $\\hat{C}=\\frac{\\pi}{4}$, deci $AB=AC$. Aria este $\\frac{AB\\cdot AC}{2}=\\frac{AB^2}{2}=18$. Deci $AB^2=36$ și $AB=6$.",
+   "trap_ro": "Uitarea că triunghiul este isoscel, deci $AC$ trebuie să fie egal cu $AB$.",
+   "barem_ro": "2p: $AB=AC$ din $\\hat{B}=\\hat{C}=\\frac{\\pi}{4}$; 3p: $\\frac{AB\\cdot AB}{2}=18$, deci $AB^2=36$ și $AB=6$"
+  },
+  "II.1a": {
+   "solution_ro": "$M(1)=\\begin{pmatrix}1&0&0\\\\0&3&1\\\\0&2&3\\end{pmatrix}$, deci $\\det M(1)=1\\cdot(3\\cdot3-1\\cdot2)=9-2=7$.",
+   "trap_ro": "Uitarea elementului $2$ din termenul $2x$ din poziția $(3,2)$ la calculul lui $M(1)$.",
+   "barem_ro": "2p: $\\det(M(1))=\\begin{vmatrix}1&0&0\\\\0&3&1\\\\0&2&3\\end{vmatrix}$; 3p: $=9+0+0-0-0-2=7$"
+  },
+  "II.1b": {
+   "solution_ro": "$M(2)=\\begin{pmatrix}2&0&0\\\\0&4&2\\\\0&4&4\\end{pmatrix}$ și $M(x)M(2)=\\begin{pmatrix}2x&0&0\\\\0&8x+8&6x+4\\\\0&12x+8&8x+8\\end{pmatrix}$. Comparând cu $M(x-1)=\\begin{pmatrix}x-1&0&0\\\\0&x+1&x-1\\\\0&2x-2&x+1\\end{pmatrix}$ rezultă $2x=x-1$, deci $x=-1$. Pentru $x=-1$ toate celelalte elemente se potrivesc și ele.",
+   "trap_ro": "Compararea doar a unor elemente, fără verificarea că $x=-1$ satisface toate.",
+   "barem_ro": "3p: $M(x)\\cdot M(2)=\\begin{pmatrix}2x&0&0\\\\0&8x+8&6x+4\\\\0&12x+8&8x+8\\end{pmatrix}$; 2p: compararea elementelor dă $x=-1$"
+  },
+  "II.1c": {
+   "solution_ro": "$\\det M(x)=x\\left[(x+2)^2-2x^2\\right]=x\\left(-x^2+4x+4\\right)$. Deci $\\det M(n)=n(-n^2+4n+4)$ și $\\det M(2n)=2n(-4n^2+8n+4)$. Inegalitatea $2n(-n^2+4n+4)\\leq2n(-4n^2+8n+4)$ devine $2n^2(3n-4)\\leq0$. Pentru $n$ natural, aceasta are loc doar pentru $n=0$ și $n=1$.",
+   "trap_ro": "Eliminarea factorului $n$ din determinant sau ratarea lui $n=0$ la verificarea inegalității.",
+   "barem_ro": "2p: $\\det M(n)=n(-n^2+4n+4)$ și $\\det M(2n)=2n(-4n^2+8n+4)$; 3p: $n^2(3n-4)\\leq0$, deci $n=0$ și $n=1$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(2)=2^3-2\\cdot2^2-2a+2a=8-8-2a+2a=0$, iar parametrul $a$ se reduce.",
+   "trap_ro": "Greșeală de semn la termenul $-aX$ pentru $X=2$.",
+   "barem_ro": "3p: $f(2)=2^3-2\\cdot2^2-a\\cdot2+2a$; 2p: $=8-8-2a+2a=0$ pentru orice număr real $a$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $a=1$, $f=X^3-2X^2-X+2$. Apoi $f(-1)=(-1)^3-2(-1)^2-(-1)+2=-1-2+1+2=0$, deci, conform teoremei restului, $g=X+1$ divide $f$.",
+   "trap_ro": "Greșeală de semn la termenul $-(-1)$ când se calculează $f(-1)$.",
+   "barem_ro": "3p: $f(-1)=(-1)^3-2(-1)^2-(-1)+2$; 2p: $=-1-2+1+2=0$, deci $f$ este divizibil cu $g=X+1$"
+  },
+  "II.2c": {
+   "solution_ro": "Deoarece $f(2)=0$, factorizăm $f=(X-2)(X^2-a)$. Rădăcinile sunt $x_1=2$ și $x_{2,3}=\\pm\\sqrt{a}$. Atunci $|x_1|+|x_2|+|x_3|=2+2\\sqrt{a}=8$, deci $\\sqrt{a}=3$ și $a=9$.",
+   "trap_ro": "Uitarea că $|x_2|+|x_3|=2\\sqrt{a}$, folosind $\\sqrt{a}$ o singură dată în loc de două ori.",
+   "barem_ro": "3p: $f=(X-2)(X^2-a)$, deci $x_1=2$ și $|x_2|=|x_3|=\\sqrt{a}$; 2p: $2+2\\sqrt{a}=8$, deci $a=9$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=e^x(2x-4)+2e^x+2x-2=e^x(2x-2)+2(x-1)=2(x-1)(e^x+1)$.",
+   "trap_ro": "Uitarea termenului $2e^x$ la derivarea lui $e^x(2x-4)$.",
+   "barem_ro": "3p: $f'(x)=e^x(2x-4)+2e^x+2x-2$; 2p: $=e^x(2x-2)+2(x-1)=2(x-1)(e^x+1)$"
+  },
+  "III.1b": {
+   "solution_ro": "Deoarece $f(0)=0$, limita are forma $\\frac{0}{0}$. Prin regula lui l'Hospital ea este egală cu $\\lim_{x\\to0}\\frac{f'(x)}{-e^x}=\\lim_{x\\to0}\\frac{2(x-1)(e^x+1)}{-e^x}=\\frac{2(-1)(2)}{-1}=4$.",
+   "trap_ro": "Nerealizarea verificării lui $f(0)=0$ înainte de regula lui l'Hospital, sau folosirea semnului greșit pentru derivata lui $1-e^x$.",
+   "barem_ro": "3p: $\\lim_{x\\to0}\\frac{f(x)}{1-e^x}=\\lim_{x\\to0}\\frac{f'(x)}{-e^x}$ (deoarece $f(x)\\to0$); 2p: $=\\lim_{x\\to0}\\frac{2(x-1)(e^x+1)}{-e^x}=4$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=2(x-1)(e^x+1)$, $f$ este strict descrescătoare pe $(-\\infty,1)$ și strict crescătoare pe $(1,+\\infty)$. Deoarece $\\lim_{x\\to\\pm\\infty}f(x)=+\\infty$ și $f(1)=3-2e<0$, graficul taie axa o dată pe fiecare porțiune monotonă. Deci $f(x)=0$ are exact două soluții; una dintre ele este $x=0$, deoarece $f(0)=0$.",
+   "trap_ro": "Ratarea uneia dintre cele două rădăcini, pentru că nu s-a verificat limita în $-\\infty$.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=1$, $f$ descrescătoare pe $(-\\infty,1)$ și crescătoare pe $(1,+\\infty)$; 3p: $\\lim_{x\\to-\\infty}f(x)=\\lim_{x\\to+\\infty}f(x)=+\\infty$ și $f(1)=3-2e<0$, deci $f(x)=0$ are exact două soluții"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)(3x^2+1)=4x$, deci $\\int_3^4 4x\\,dx=\\left.2x^2\\right|_3^4=32-18=14$.",
+   "trap_ro": "Folosirea lui $\\int 4x\\,dx=4x^2$ în loc de $2x^2$.",
+   "barem_ro": "3p: $\\int_3^4 4x\\,dx=\\left.2x^2\\right|_3^4$; 2p: $=32-18=14$"
+  },
+  "III.2b": {
+   "solution_ro": "Scriem $f(x)=\\frac{2}{3}\\cdot\\frac{(3x^2+1)'}{3x^2+1}$. Apoi $\\int_0^1 f(x)\\,dx=\\left.\\frac{2}{3}\\ln(3x^2+1)\\right|_0^1=\\frac{2}{3}\\ln4-\\frac{2}{3}\\ln1=\\frac{4}{3}\\ln2$.",
+   "trap_ro": "Uitarea factorului $\\frac{2}{3}$ din primitivă sau neobservarea că $\\ln4=2\\ln2$.",
+   "barem_ro": "3p: $\\int_0^1\\frac{4x}{3x^2+1}\\,dx=\\left.\\frac{2}{3}\\ln(3x^2+1)\\right|_0^1$; 2p: $=\\frac{2}{3}\\ln4-\\frac{2}{3}\\ln1=\\frac{4}{3}\\ln2$"
+  },
+  "III.2c": {
+   "solution_ro": "$g(x)=\\frac{(3x^2+1)\\ln x}{x}=\\left(3x+\\frac{1}{x}\\right)\\ln x\\geq0$ pe $[1,e]$, deci aria este $\\int_1^e\\left(3x+\\frac{1}{x}\\right)\\ln x\\,dx=\\int_1^e\\left(\\frac{3x^2}{2}\\right)'\\ln x\\,dx+\\left.\\frac{\\ln^2x}{2}\\right|_1^e$. Integrând prin părți rezultă $\\left.3\\left(\\frac{x^2\\ln x}{2}-\\frac{x^2}{4}\\right)\\right|_1^e+\\frac{1}{2}=\\frac{3e^2}{4}+\\frac{3}{4}+\\frac{1}{2}=\\frac{3e^2+5}{4}$.",
+   "trap_ro": "Eliminarea termenului $\\frac{1}{x}$ la simplificarea lui $g(x)$, sau o greșeală de semn la integrarea prin părți.",
+   "barem_ro": "3p: $g(x)=\\left(3x+\\frac{1}{x}\\right)\\ln x$, iar $\\mathcal{A}=\\int_1^e\\left(3x+\\frac{1}{x}\\right)\\ln x\\,dx$ descompusă prin părți; 2p: $=3\\left(\\frac{x^2\\ln x}{2}-\\frac{x^2}{4}\\right)\\Big|_1^e+\\frac{1}{2}=\\frac{3e^2+5}{4}$"
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "paper": "2010 August",
+ "no_barem": false,
+ "notes": "Header reads 'Proba E c) Varianta 6', Matematica, filiera real. Subject III.2 'Se consideră șirul' is shared text. II.1c barem gives det(B_n)=a^n(a-1)^2 and answer a in R\\{0,1}.",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Care dintre numerele $2\\sqrt[3]{6}$ și $3\\sqrt[3]{3}$ este mai mare?",
+   "kind": "answer",
+   "answer": "3\\sqrt[3]{3}",
+   "accepted": [
+    "3*3^(1/3)"
+   ],
+   "solution": "Write both as cube roots: $2\\sqrt[3]{6}=\\sqrt[3]{8\\cdot6}=\\sqrt[3]{48}$ and $3\\sqrt[3]{3}=\\sqrt[3]{27\\cdot3}=\\sqrt[3]{81}$. Since $48<81$, we get $2\\sqrt[3]{6}<3\\sqrt[3]{3}$. So $3\\sqrt[3]{3}$ is larger.",
+   "barem": "2p: $2\\sqrt[3]{6}=\\sqrt[3]{48}$; 2p: $3\\sqrt[3]{3}=\\sqrt[3]{81}$; 1p: $2\\sqrt[3]{6}<3\\sqrt[3]{3}$",
+   "trap": "Comparing $6$ with $3$ directly without bringing both numbers under the same radical."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Determinați mulțimea valorilor funcției $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=|x|$.",
+   "kind": "answer",
+   "answer": "\\operatorname{Im} f=[0,+\\infty)",
+   "accepted": [
+    "[0,inf)"
+   ],
+   "solution": "$|x|\\geq 0$ for all $x$, so $\\operatorname{Im} f\\subset[0,+\\infty)$. Conversely, for $y\\geq 0$, $x=y$ gives $f(y)=y$, so $[0,+\\infty)\\subset\\operatorname{Im} f$. Hence $\\operatorname{Im} f=[0,+\\infty)$.",
+   "barem": "2p: $|x|\\geq 0$, so $\\operatorname{Im} f\\subset[0,+\\infty)$; 2p: for $x\\geq 0$, $f(x)=x$, so $[0,+\\infty)\\subset\\operatorname{Im} f$; 1p: $\\operatorname{Im} f=[0,+\\infty)$",
+   "trap": "Writing the open interval $(0,+\\infty)$ and forgetting that $0$ is attained."
+  },
+  "I.3": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați $m\\in\\mathbb{R}$ pentru care ecuația $x^2-x+m^2=0$ are două soluții reale egale.",
+   "kind": "answer",
+   "answer": "m=\\pm\\frac{1}{2}",
+   "accepted": [
+    "1/2,-1/2",
+    "+-1/2"
+   ],
+   "solution": "Two equal real roots means $\\Delta=0$. Here $\\Delta=1-4m^2$, so $1-4m^2=0$, i.e. $m^2=\\frac14$, giving $m=\\pm\\frac{1}{2}$.",
+   "barem": "2p: $\\Delta=1-4m^2$; 1p: $\\Delta=0$ for equal solutions; 2p: $m=\\pm\\frac{1}{2}$",
+   "trap": "Using $\\Delta\\geq 0$ (two distinct roots) instead of $\\Delta=0$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul termenilor raționali din dezvoltarea $\\left(1+\\sqrt[4]{2}\\right)^{41}$.",
+   "kind": "answer",
+   "answer": "11",
+   "accepted": [
+    "11"
+   ],
+   "solution": "The general term is $T_{k+1}=\\binom{41}{k}\\left(\\sqrt[4]{2}\\right)^k=\\binom{41}{k}2^{k/4}$, for $k=0,\\dots,41$. It is rational iff $4\\mid k$. The values $k=0,4,8,\\dots,40$ give $11$ values, so there are $11$ rational terms.",
+   "barem": "2p: general term $T_{k+1}=\\binom{41}{k}\\,2^{k/4}$; 1p: $T_{k+1}\\in\\mathbb{Q}\\Leftrightarrow 4\\mid k$; 2p: $11$ rational terms",
+   "trap": "Miscounting the multiples of 4 in $\\{0,\\dots,41\\}$ (there are 11, including $k=0$ and $k=40$)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În sistemul de coordonate $xOy$ se consideră punctele $A(2,1)$, $B(-2,3)$, $C(1,-3)$ și $D(4,a)$, unde $a\\in\\mathbb{R}$. Determinați $a\\in\\mathbb{R}$ astfel încât dreptele $AB$ și $CD$ să fie paralele.",
+   "kind": "answer",
+   "answer": "a=-\\frac{9}{2}",
+   "accepted": [
+    "-9/2"
+   ],
+   "solution": "Slope of $AB$: $m_{AB}=\\frac{3-1}{-2-2}=-\\frac{1}{2}$. Slope of $CD$: $m_{CD}=\\frac{a+3}{4-1}=\\frac{a+3}{3}$. Parallel means $m_{AB}=m_{CD}$, so $\\frac{a+3}{3}=-\\frac{1}{2}$, giving $a+3=-\\frac{3}{2}$ and $a=-\\frac{9}{2}$.",
+   "barem": "1p: $m_{AB}=m_{CD}$; 2p: $m_{AB}=-\\frac{1}{2}$ and $m_{CD}=\\frac{a+3}{3}$; 2p: $a=-\\frac{9}{2}$",
+   "trap": "Sign error in $m_{AB}$ (the slope is negative) or using $\\Delta x$ and $\\Delta y$ in the wrong order."
+  },
+  "I.6": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Fie mulțimea $A=\\left\\{0;\\frac{\\pi}{6};\\frac{\\pi}{2};\\pi;\\frac{3\\pi}{2}\\right\\}$. Care este probabilitatea ca, alegând un element din mulțimea $A$, acesta să fie soluție a ecuației $\\sin^3x+\\cos^3x=1$?",
+   "kind": "answer",
+   "answer": "\\frac{2}{5}",
+   "accepted": [
+    "2/5"
+   ],
+   "solution": "Check each element of $A$: $x=0$ gives $0+1=1$ (solution); $x=\\frac{\\pi}{2}$ gives $1+0=1$ (solution); $x=\\frac{\\pi}{6}$ gives $\\frac{1}{8}+\\frac{3\\sqrt{3}}{8}\\neq 1$; $x=\\pi$ gives $-1$; $x=\\frac{3\\pi}{2}$ gives $-1$. So 2 of the 5 elements are solutions, and $P=\\frac{2}{5}$.",
+   "barem": "3p: the solutions in $A$ are $x=0$ and $x=\\frac{\\pi}{2}$; 2p: $P=\\frac{2}{5}$",
+   "trap": "Counting $\\frac{\\pi}{6}$ as a solution, or counting $x=\\pi$ and $x=\\frac{3\\pi}{2}$ (where the sum is $-1$)."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Fie matricea $A=\\begin{pmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ a & 0 & 0 \\end{pmatrix}\\in\\mathcal{M}_3(\\mathbb{R})$. Pentru $n\\in\\mathbb{N}^*$, notăm $B_n=A^n+A^{n+1}+A^{n+2}$.",
+   "statement": "Arătați că $A^{2010}=a^{670}\\cdot I_3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $A^2=\\begin{pmatrix}0&0&1\\\\ a&0&0\\\\ 0&a&0\\end{pmatrix}$ and $A^3=aI_3$. Since $2010=3\\cdot670$, $A^{2010}=(A^3)^{670}=a^{670}I_3$.",
+   "barem": "1p: $A^2=\\begin{pmatrix}0&0&1\\\\ a&0&0\\\\ 0&a&0\\end{pmatrix}$; 2p: $A^3=aI_3$; 2p: $A^{2010}=(A^3)^{670}=a^{670}I_3$",
+   "trap": "Miscalculating $A^2$ or $A^3$ (the entry $a$ moves position), or using $2010\\neq 3\\cdot 670$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Fie matricea $A=\\begin{pmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ a & 0 & 0 \\end{pmatrix}\\in\\mathcal{M}_3(\\mathbb{R})$. Pentru $n\\in\\mathbb{N}^*$, notăm $B_n=A^n+A^{n+1}+A^{n+2}$.",
+   "statement": "Determinați $a\\in\\mathbb{R}$ pentru care $\\det(B_1)=0$.",
+   "kind": "answer",
+   "answer": "a\\in\\{0,1\\}",
+   "accepted": [
+    "0,1"
+   ],
+   "solution": "$B_1=A+A^2+A^3=\\begin{pmatrix}a&1&1\\\\ a&a&1\\\\ a&a&a\\end{pmatrix}$, and $\\det(B_1)=a(a-1)^2$. So $\\det(B_1)=0$ iff $a=0$ or $a=1$.",
+   "barem": "2p: $B_1=\\begin{pmatrix}a&1&1\\\\ a&a&1\\\\ a&a&a\\end{pmatrix}$; 2p: $\\det(B_1)=a(a-1)^2$; 1p: $a=0$ or $a=1$",
+   "trap": "Errors in $A^2$ or $A^3$ when adding them to $A$, or an incorrect factorization of the determinant."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Fie matricea $A=\\begin{pmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ a & 0 & 0 \\end{pmatrix}\\in\\mathcal{M}_3(\\mathbb{R})$. Pentru $n\\in\\mathbb{N}^*$, notăm $B_n=A^n+A^{n+1}+A^{n+2}$.",
+   "statement": "Determinați $a\\in\\mathbb{R}$ pentru care toate matricele $B_n$, $n\\in\\mathbb{N}^*$ sunt inversabile.",
+   "kind": "answer",
+   "answer": "a\\in\\mathbb{R}\\setminus\\{0,1\\}",
+   "accepted": [
+    "(-inf,0)U(0,1)U(1,inf)",
+    "R-{0,1}",
+    "R\\{0,1}"
+   ],
+   "solution": "$B_n=A^{n-1}B_1$, so $\\det(B_n)=\\det(A)^{n-1}\\det(B_1)$, and $\\det(A)=a$ gives $\\det(B_n)=a^{n}(a-1)^2$. $B_n$ is invertible iff $\\det(B_n)\\neq 0$ for all $n$, which holds iff $a\\neq 0$ and $a\\neq 1$.",
+   "barem": "1p: $B_n=A^{n-1}B_1$; 1p: $B_n$ invertible iff $\\det(B_n)\\neq 0$; 2p: $\\det(B_n)=a^n(a-1)^2$; 1p: $a\\in\\mathbb{R}\\setminus\\{0,1\\}$",
+   "trap": "Forgetting that $\\det(B_n)$ must be nonzero for every $n$, not just for $n=1$, or using $\\det(A)=a$ incorrectly as $\\det(A)=1$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{R}$ se definește legea $x*y=2xy-3x-3y+m$, $m\\in\\mathbb{R}$. Fie mulțimea $M=\\mathbb{R}\\setminus\\left\\{\\frac{3}{2}\\right\\}$.",
+   "statement": "Determinați $m\\in\\mathbb{R}$ astfel încât $x*y\\in M$, pentru orice $x,y\\in M$.",
+   "kind": "answer",
+   "answer": "m=6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "Rewrite $x*y=2\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)+m-\\frac{9}{2}$. For $m=6$, $x*y=\\frac{3}{2}$ would need $2\\left(x-\\frac{3}{2}\\right)\\left(y-\\frac{3}{2}\\right)=0$, impossible for $x,y\\in M$, so $x*y\\in M$. For $m\\neq 6$, $0*\\frac{2m-3}{6}=\\frac{3}{2}\\notin M$ with $\\frac{2m-3}{6}\\in M$, so the condition fails.",
+   "barem": "1p: rewriting $x*y=2(x-\\frac{3}{2})(y-\\frac{3}{2})+m-\\frac{9}{2}$; 2p: $m=6$ gives $x*y\\neq\\frac{3}{2}$; 1p: for $m\\neq 6$, $0*\\frac{2m-3}{6}=\\frac{3}{2}\\notin M$; 1p: conclusion $m=6$",
+   "trap": "Forgetting to check the counterexample $0*\\frac{2m-3}{6}$ for $m\\neq 6$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{R}$ se definește legea $x*y=2xy-3x-3y+m$, $m\\in\\mathbb{R}$. Fie mulțimea $M=\\mathbb{R}\\setminus\\left\\{\\frac{3}{2}\\right\\}$.",
+   "statement": "Pentru $m=6$ arătați că $(M,*)$ este grup.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "With $m=6$, $x*y=2xy-3x-3y+6$, which is commutative. Associativity: $2(x*y)-3=(2x-3)(2y-3)$, so with $f(x)=2x-3$ we get $f(x*y)=f(x)f(y)$; then $f((x*y)*z)=f(x)f(y)f(z)=f(x*(y*z))$ and injectivity of $f$ gives associativity. The neutral element is $e=2$: $x*2=4x-3x-6+6=x$. For $x\\in M$, the inverse $x'=\\frac{3x-4}{2x-3}$ satisfies $x*x'=2$ (and $x'*x=2$ by commutativity), and $x'\\in M$ since $x'=\\frac{3}{2}$ has no solution. Hence $(M,*)$ is a group.",
+   "barem": "1p: associativity; 2p: $e=2$ is neutral in $M$; 2p: for $x\\in M$, $x'=\\frac{3x-4}{2x-3}\\in M$ with $x*x'=x'*x=2$",
+   "trap": "Checking the inverse only on one side, or forgetting to check that $x'\\in M$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{R}$ se definește legea $x*y=2xy-3x-3y+m$, $m\\in\\mathbb{R}$. Fie mulțimea $M=\\mathbb{R}\\setminus\\left\\{\\frac{3}{2}\\right\\}$.",
+   "statement": "Pentru $m=6$, demonstrați că funcția $f:M\\to\\mathbb{R}^*$, $f(x)=2x-3$ este un izomorfism între grupurile $(M,*)$ și $(\\mathbb{R}^*,\\cdot)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x*y)=2(2xy-3x-3y+6)-3=(2x-3)(2y-3)=f(x)f(y)$, so $f$ is a homomorphism. $f(x)\\neq0$ for $x\\in M$, so $f$ maps into $\\mathbb{R}^*$. $f$ is injective since it is strictly monotone. For $t\\in\\mathbb{R}^*$, $x=\\frac{t+3}{2}\\in M$ and $f(x)=t$, so $f$ is surjective. Hence $f$ is an isomorphism.",
+   "barem": "3p: $f(x*y)=f(x)\\cdot f(y)$ for all $x,y\\in M$; 2p: $f$ is bijective (injective and surjective onto $\\mathbb{R}^*$)",
+   "trap": "Forgetting to show that $f$ maps $M$ into $\\mathbb{R}^*$ (i.e. $2x-3\\neq 0$ for $x\\in M$) or to check surjectivity."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt[3]{2x-1}-\\sqrt[3]{2x+1}$.",
+   "statement": "Scrieți ecuația tangentei la graficul funcției $f$ în punctul de abscisă $x=0$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=-2",
+   "accepted": [
+    "y=-2",
+    "y+2=0"
+   ],
+   "solution": "$f(0)=\\sqrt[3]{-1}-\\sqrt[3]{1}=-2$. $f'(x)=\\frac{2}{3\\sqrt[3]{(2x-1)^2}}-\\frac{2}{3\\sqrt[3]{(2x+1)^2}}$, so $f'(0)=\\frac{2}{3}-\\frac{2}{3}=0$. The tangent at $x=0$ is $y=f(0)+f'(0)(x-0)=-2$, i.e. $y+2=0$.",
+   "barem": "2p: $f'(x)=\\frac{2}{3\\sqrt[3]{(2x-1)^2}}-\\frac{2}{3\\sqrt[3]{(2x+1)^2}}$; 2p: $f(0)=-2$ and $f'(0)=0$; 1p: $y+2=0$",
+   "trap": "Using $\\sqrt[3]{-1}=1$ (wrong sign for odd roots), which gives $f(0)=0$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt[3]{2x-1}-\\sqrt[3]{2x+1}$.",
+   "statement": "Determinați ecuația asimptotei orizontale la graficul funcției $f$ spre $+\\infty$.",
+   "kind": "answer",
+   "answer": "y=0",
+   "accepted": [
+    "y=0"
+   ],
+   "solution": "Use $\\sqrt[3]{u}-\\sqrt[3]{v}=\\frac{u-v}{\\sqrt[3]{u^2}+\\sqrt[3]{uv}+\\sqrt[3]{v^2}}$ with $u=2x-1$, $v=2x+1$: the numerator is $-2$, the denominator tends to $+\\infty$, so $\\lim_{x\\to+\\infty}f(x)=0$. The horizontal asymptote is $y=0$.",
+   "barem": "3p: $\\lim_{x\\to+\\infty}f(x)=0$; 2p: $y=0$ is the horizontal asymptote",
+   "trap": "Concluding the limit without justifying it (e.g. by a conjugate or algebraic manipulation of the cube roots)."
+  },
+  "III.1c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt[3]{2x-1}-\\sqrt[3]{2x+1}$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}\\left(\\frac{f(1)+f(2)+\\dots+f(n)}{-\\sqrt[3]{2n+1}}\\right)^{\\sqrt[3]{2n}}$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{e}",
+   "accepted": [
+    "1/e",
+    "e^(-1)"
+   ],
+   "solution": "The sum telescopes: $f(1)+\\dots+f(n)=\\sqrt[3]{1}-\\sqrt[3]{2n+1}=1-\\sqrt[3]{2n+1}$. So the base is $\\frac{1-\\sqrt[3]{2n+1}}{-\\sqrt[3]{2n+1}}=1-\\frac{1}{\\sqrt[3]{2n+1}}$. The exponent $\\sqrt[3]{2n}$ satisfies $\\sqrt[3]{2n}\\cdot\\frac{1}{\\sqrt[3]{2n+1}}\\to 1$, so the limit is $e^{-1}=\\frac{1}{e}$.",
+   "barem": "2p: $f(1)+\\dots+f(n)=1-\\sqrt[3]{2n+1}$; 1p: the expression $\\left(1-\\frac{1}{\\sqrt[3]{2n+1}}\\right)^{\\sqrt[3]{2n}}$; 1p: $\\lim\\left(-\\frac{\\sqrt[3]{2n}}{\\sqrt[3]{2n+1}}\\right)=-1$; 1p: result $e^{-1}=\\frac{1}{e}$",
+   "trap": "Forgetting that the exponent $\\sqrt[3]{2n}$ tends to infinity, so the standard limit $e^{\\lim(\\text{exponent})\\cdot(\\text{base}-1)}$ must be applied, not the base limit alone."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră șirul $(I_n)_{n\\geq 1}$, $I_n=\\int_0^1\\frac{x^n}{x^2+x+1}\\,dx$.",
+   "statement": "Calculați $I_1+I_2+I_3$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}",
+   "accepted": [
+    "1/2"
+   ],
+   "solution": "$I_1+I_2+I_3=\\int_0^1\\frac{x+x^2+x^3}{x^2+x+1}\\,dx=\\int_0^1\\frac{x(x^2+x+1)}{x^2+x+1}\\,dx=\\int_0^1 x\\,dx=\\frac{1}{2}$.",
+   "barem": "2p: $I_1+I_2+I_3=\\int_0^1\\frac{x^3+x^2+x}{x^2+x+1}\\,dx$; 3p: $=\\int_0^1 x\\,dx=\\frac{1}{2}$",
+   "trap": "Not factoring $x^3+x^2+x=x(x^2+x+1)$ and trying to integrate each term separately."
+  },
+  "III.2b": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră șirul $(I_n)_{n\\geq 1}$, $I_n=\\int_0^1\\frac{x^n}{x^2+x+1}\\,dx$.",
+   "statement": "Arătați că șirul $(I_n)_{n\\geq 1}$ este descrescător.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,1]$, $x^n\\geq x^{n+1}$ and $x^2+x+1>0$, so $\\frac{x^n}{x^2+x+1}\\geq\\frac{x^{n+1}}{x^2+x+1}$. Integrating over $[0,1]$ gives $I_n\\geq I_{n+1}$ for all $n\\geq 1$, so the sequence is decreasing.",
+   "barem": "1p: $0\\leq x\\leq 1\\Rightarrow x^n\\geq x^{n+1}$; 2p: $x^2+x+1>0$ for all $x\\in\\mathbb{R}$; 2p: $\\frac{x^n}{x^2+x+1}\\geq\\frac{x^{n+1}}{x^2+x+1}$ on $[0,1]$ and $I_n\\geq I_{n+1}$",
+   "trap": "Comparing $x^n$ and $x^{n+1}$ on $[0,1]$ with the wrong inequality direction."
+  },
+  "III.2c": {
+   "category": "Sequences and their limits",
+   "stem": "Se consideră șirul $(I_n)_{n\\geq 1}$, $I_n=\\int_0^1\\frac{x^n}{x^2+x+1}\\,dx$.",
+   "statement": "Calculați $\\lim_{n\\to+\\infty}I_n$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Since $x^2+x+1\\geq 1$ for $x\\geq 0$, we have $0\\leq\\frac{x^n}{x^2+x+1}\\leq x^n$ on $[0,1]$. So $0\\leq I_n\\leq\\int_0^1 x^n\\,dx=\\frac{1}{n+1}$, and by squeeze $\\lim_{n\\to\\infty}I_n=0$.",
+   "barem": "2p: $0\\leq\\frac{x^n}{x^2+x+1}\\leq x^n$ on $[0,1]$; 2p: $0\\leq I_n\\leq\\frac{1}{n+1}$; 1p: $\\lim_{n\\to\\infty}I_n=0$",
+   "trap": "Trying to compute $I_n$ explicitly instead of bounding it."
+  }
+ }
+}

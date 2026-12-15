@@ -1,0 +1,95 @@
+{
+ "paper": "2015 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "Înmulțim numărătorul și numitorul cu conjugata $2+3i$: $z=\\frac{(3+2i)(2+3i)}{4+9}=\\frac{6+9i+4i-6}{13}=\\frac{13i}{13}=i$. Partea reală este $0$.",
+   "trap_ro": "Eroare la conjugată sau la calculul produsului $(3+2i)(2+3i)$.",
+   "barem_ro": "3p: $z=\\frac{(2+3i)(3+2i)}{4+9}=\\frac{13i}{13}=i$; 2p: partea reală este $0$"
+  },
+  "I.2": {
+   "solution_ro": "Graficul este tangent axei $Ox$ dacă și numai dacă discriminantul este zero: $\\Delta=1+4a=0$, deci $a=-\\frac{1}{4}$.",
+   "trap_ro": "Confuzie între condiția de tangență (discriminant nul) și condiția de intersecție (discriminant nenegativ).",
+   "barem_ro": "2p: $\\Delta=1+4a$; 3p: $1+4a=0$, deci $a=-\\frac{1}{4}$"
+  },
+  "I.3": {
+   "solution_ro": "Cum $2^{2x}=4^x$, ecuația devine $4\\cdot 4^x=16$, deci $4^x=4$ și $x=1$.",
+   "trap_ro": "Neobservarea că $2^{2x}=4^x$.",
+   "barem_ro": "3p: $4^x+3\\cdot 4^x-16=0 \\Leftrightarrow 4\\cdot 4^x=16$; 2p: $x=1$"
+  },
+  "I.4": {
+   "solution_ro": "Cazuri favorabile: un element par din $\\{2,4,6\\}$ și unul impar din $\\{1,3,5,7\\}$, deci $C_3^1\\cdot C_4^1=12$. Cazuri posibile: $C_7^2=21$. Deci $p=\\frac{12}{21}=\\frac{4}{7}$.",
+   "trap_ro": "Includerea submulțimilor cu două elemente pare sau impare (care nu au exact un element par).",
+   "barem_ro": "2p: $C_3^1\\cdot C_4^1=12$ cazuri favorabile; 1p: $C_7^2=21$ cazuri posibile; 2p: $p=\\frac{4}{7}$"
+  },
+  "I.5": {
+   "solution_ro": "Mijlocul lui $MN$ este $P(3,2)$. Panta lui $MN$ este $m_{MN}=\\frac{1-3}{4-2}=-1$, deci panta mediatoarei este $m_d=1$. Ecuația: $y-2=x-3$, adică $y=x-1$.",
+   "trap_ro": "Folosirea pantei lui $MN$ în loc de perpendicularei sau alegerea greșită a mijlocului.",
+   "barem_ro": "2p: mijlocul $P(3,2)$ al segmentului $MN$; 1p: $m_d=1$; 2p: $y=x-1$"
+  },
+  "I.6": {
+   "solution_ro": "Avem $\\sin(\\pi-x)=\\sin x$ și $\\cos(2\\pi-x)=\\cos x$. Expresia devine $(2\\sin x)^2+(2\\cos x)^2=4(\\sin^2 x+\\cos^2 x)=4$.",
+   "trap_ro": "Greșeală la $\\cos(2\\pi-x)$, care este $\\cos x$ și nu $-\\cos x$.",
+   "barem_ro": "2p: $\\sin(\\pi-x)=\\sin x$, $\\cos(2\\pi-x)=\\cos x$; 3p: $4(\\sin^2 x+\\cos^2 x)=4$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)+A(-1)=\\begin{pmatrix} 0 & 0 & -2 \\\\ 0 & 0 & 0 \\\\ 0 & -2 & 0 \\end{pmatrix}$, iar $2A(0)=\\begin{pmatrix} 0 & 0 & -2 \\\\ 0 & 0 & 0 \\\\ 0 & -2 & 0 \\end{pmatrix}$. Cele două matrice sunt egale.",
+   "trap_ro": "Greșeli de semn la elementele $-1$ din $A(x)$.",
+   "barem_ro": "3p: $A(1)+A(-1)=\\begin{pmatrix} 0 & 0 & -2 \\\\ 0 & 0 & 0 \\\\ 0 & -2 & 0 \\end{pmatrix}$; 2p: $=2A(0)$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(x)+I_3=\\begin{pmatrix} 1 & 0 & -1 \\\\ x & 1 & 0 \\\\ 0 & -1 & 1 \\end{pmatrix}$. Determinantul este $1\\cdot(1-0)-0+(-1)\\cdot(-x-0)=1+x$. Deci $1+x=0$, adică $x=-1$.",
+   "trap_ro": "Eroare de semn la dezvoltarea determinantului după linia întâi.",
+   "barem_ro": "3p: $\\det\\left(A(x)+I_3\\right)=1+x$; 2p: $1+x=0$, deci $x=-1$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $x=-1$: $A(-1)=\\begin{pmatrix} 0 & 0 & -1 \\\\ -1 & 0 & 0 \\\\ 0 & -1 & 0 \\end{pmatrix}$ și $A(-1)^2=\\begin{pmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 1 & 0 & 0 \\end{pmatrix}$. Matricea din determinant este $\\begin{pmatrix} a & c & b \\\\ b & a & c \\\\ c & b & a \\end{pmatrix}$, cu determinantul $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=\\frac{1}{2}(a+b+c)\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\geq 0$ pentru $a,b,c>0$.",
+   "trap_ro": "Calculul greșit al lui $A(-1)\\cdot A(-1)$ sau uitarea factorizării sumei pătratelor.",
+   "barem_ro": "2p: matricea din determinant; 1p: $\\det=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$; 2p: $=\\frac{1}{2}(a+b+c)\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\geq 0$"
+  },
+  "II.2a": {
+   "solution_ro": "$(x-5)(y-5)+5=xy-5x-5y+25+5=xy-5x-5y+30=x*y$.",
+   "trap_ro": "Uitarea termenului $+25$ din dezvoltarea lui $(x-5)(y-5)$.",
+   "barem_ro": "2p: $x*y=xy-5x-5y+25+5$; 3p: $=(x-5)(y-5)+5$"
+  },
+  "II.2b": {
+   "solution_ro": "Elementul neutru este $e=6$, deoarece $x*6=(x-5)(1)+5=x$. Un element $x$ este simetrizabil dacă există $x'\\in\\mathbb{Z}$ cu $x*x'=x'*x=6$. Din $(x-5)(x'-5)+5=6$ rezultă $x'-5=\\frac{1}{x-5}$, deci $x-5\\in\\{-1,1\\}$, adică $x\\in\\{4,6\\}$.",
+   "trap_ro": "Uitarea că $x'$ trebuie să fie întreg, deci $x-5$ trebuie să dividă $1$.",
+   "barem_ro": "1p: elementul neutru este $6$; 2p: $x'=5+\\frac{1}{x-5}$; 2p: $x=4$ sau $x=6$"
+  },
+  "II.2c": {
+   "solution_ro": "$2015=5\\cdot 13\\cdot 31$ are $8$ divizori naturali. Folosind $x*y=(x-5)(y-5)+5$, observăm că $5*x=5$ pentru orice întreg $x$, iar $5$ este divizor al lui $2015$. Legea fiind asociativă și $5$ fiind absorbant, produsul este $5$.",
+   "trap_ro": "Calculul produsului fără a observa că $5$ este element absorbant.",
+   "barem_ro": "2p: $x*5=5$ și $5*y=5$; 1p: $5$ este divizor al lui $2015$; 2p: $d_1*d_2*\\dots*d_8=5$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=1-\\frac{1}{x+1}=\\frac{x+1-1}{x+1}=\\frac{x}{x+1}$.",
+   "trap_ro": "Derivarea greșită a lui $\\ln(x+1)$ (uitarea factorului $\\frac{1}{x+1}$ sau a semnului minus).",
+   "barem_ro": "2p: $f'(x)=1-\\frac{1}{x+1}$; 3p: $f'(x)=\\frac{x}{x+1}$"
+  },
+  "III.1b": {
+   "solution_ro": "Avem $x-f(x)=\\ln(x+1)$, deci limita este $\\lim_{x\\to 1}\\frac{\\ln(x+1)-\\ln 2}{x-1}$. Aceasta este derivata lui $\\ln(x+1)$ în $x=1$, adică $\\frac{1}{x+1}\\Big|_{x=1}=\\frac{1}{2}$.",
+   "trap_ro": "Neobservarea simplificării $x-f(x)=\\ln(x+1)$.",
+   "barem_ro": "2p: $\\lim_{x\\to 1}\\frac{\\ln(x+1)-\\ln 2}{x-1}$; 3p: $=\\frac{1}{2}$"
+  },
+  "III.1c": {
+   "solution_ro": "Avem $f'(x)=\\frac{x}{x+1}$, deci $f'(x)<0$ pe $(-1,0)$ și $f'(x)>0$ pe $(0,+\\infty)$. Atunci $f$ are minim în $x=0$, unde $f(0)=0$. Deci $f(x)\\geq 0$, adică $x-\\ln(x+1)\\geq 0$, ceea ce este echivalent cu $\\ln(x+1)\\leq x$.",
+   "trap_ro": "Lipsa calculului $f(0)=0$ sau a studiului semnului pe ambele intervale.",
+   "barem_ro": "3p: $f'(0)=0$, $f'(x)<0$ pe $(-1,0)$, $f'(x)>0$ pe $(0,+\\infty)$; 2p: $f(x)\\geq f(0)$, deci $\\ln(x+1)\\leq x$"
+  },
+  "III.2a": {
+   "solution_ro": "Primitiva lui $\\frac{x}{x^2+1}$ este $\\frac{1}{2}\\ln(x^2+1)$. Deci $\\int_0^1 f(x)\\,dx=\\frac{1}{2}\\ln 2-\\frac{1}{2}\\ln 1=\\frac{1}{2}\\ln 2$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ în primitivă.",
+   "barem_ro": "3p: $\\frac{1}{2}\\ln(x^2+1)\\Big|_0^1$; 2p: $=\\frac{1}{2}\\ln 2$"
+  },
+  "III.2b": {
+   "solution_ro": "Avem $f(x)+x^2f(x)=f(x)(1+x^2)=x$. Deci integrala devine $\\int_0^1\\frac{x}{x^4+1}\\,dx$. Substituind $u=x^2$, $du=2x\\,dx$, obținem $\\frac{1}{2}\\int_0^1\\frac{du}{u^2+1}=\\frac{1}{2}\\operatorname{arctg}(x^2)\\Big|_0^1=\\frac{\\pi}{8}$.",
+   "trap_ro": "Eroare la substituție: uitarea factorului $\\frac{1}{2}$ sau a lui $2x$ din $du$.",
+   "barem_ro": "2p: $\\int_0^1\\frac{x}{x^4+1}\\,dx$; 3p: $=\\frac{1}{2}\\operatorname{arctg}(x^2)\\Big|_0^1=\\frac{\\pi}{8}$"
+  },
+  "III.2c": {
+   "solution_ro": "Limita are forma $\\frac{0}{0}$. Aplicând regula lui l'Hospital, limita este $\\lim_{x\\to 1}\\frac{\\left(\\int_1^x f(t)\\,dt\\right)'}{(x-1)'}=\\lim_{x\\to 1}f(x)=f(1)=\\frac{1}{2}$.",
+   "trap_ro": "Calculul limitei fără a verifica forma nedeterminată $\\frac{0}{0}$ sau derivarea greșită a integralei cu limită variabilă.",
+   "barem_ro": "3p: regula lui l'Hospital, limita devine $\\lim_{x\\to 1}f(x)$; 2p: $=\\frac{1}{2}$"
+  }
+ }
+}

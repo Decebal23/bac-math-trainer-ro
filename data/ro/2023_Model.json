@@ -1,0 +1,95 @@
+{
+ "paper": "2023 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Desfacem: $(a+bi)(1+i)=a+ai+bi+bi^2=(a-b)+(a+b)i$. Deoarece $i^2=-1$, produsul este egal cu $4$ exact când $a-b=4$ și $a+b=0$. Adunând, $2a=4$, deci $a=2$, iar apoi $b=-2$.",
+   "trap_ro": "Pierderea semnului la dezvoltare, unde $bi^2=-b$, ceea ce dă $a+b=4$ în loc de $a-b=4$.",
+   "barem_ro": "3p: a-b=4 și a+b=0 (partea reală și partea imaginară); 2p: a=2 și b=-2"
+  },
+  "I.2": {
+   "solution_ro": "Calculăm $f(m-x)-f(m+x)=m\\left[(m-x)^2-(m+x)^2\\right]-2\\left[(m-x)-(m+x)\\right]=-4x(m^2-1)$. Aceasta este nulă pentru orice număr real $x$ doar dacă $m^2-1=0$, deci $m=-1$ sau $m=1$. Ambele sunt nenule, deci ambele sunt valide.",
+   "trap_ro": "Dezvoltarea incorectă a lui $(m-x)^2$ și $(m+x)^2$ sau uitarea verificării că $m\\neq 0$.",
+   "barem_ro": "3p: identitatea se reduce la $x(m^2-1)=0$ pentru orice $x$; 2p: $m^2-1=0$, deci $m=-1$ sau $m=1$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniu: $x>0$. Rescriem $2\\log_2(2x)-1=\\log_2(4x^2)-\\log_2 2=\\log_2(2x^2)$. Deci $2x^2=x^2+x+2$, adică $x^2-x-2=0$, cu rădăcinile $x=-1$ și $x=2$. Doar $x=2$ satisface $x>0$.",
+   "trap_ro": "Uitarea condiției de existență $x>0$ și păstrarea lui $x=-1$.",
+   "barem_ro": "3p: $\\log_2(2x^2)=\\log_2(x^2+x+2)$, deci $x^2-x-2=0$; 2p: $x=-1$ se respinge, $x=2$ se acceptă"
+  },
+  "I.4": {
+   "solution_ro": "$|F|=4^4=256$. Pentru fiecare $n\\in A$, $f(n)$ poate fi ales în $n$ moduri (valorile $1,\\dots,n$), rezultând $1\\cdot2\\cdot3\\cdot4=24$ de funcții favorabile. Deci $p=\\frac{24}{256}=\\frac{3}{32}$.",
+   "trap_ro": "Numărarea și a cazurilor favorabile ca $4^4$, sau folosirea lui $4!$ în loc de produsul $1\\cdot2\\cdot3\\cdot4$ corect.",
+   "barem_ro": "2p: $|F|=4^4=256$ cazuri posibile; 3p: $1\\cdot2\\cdot3\\cdot4=24$ cazuri favorabile și $p=\\frac{24}{256}=\\frac{3}{32}$"
+  },
+  "I.5": {
+   "solution_ro": "Condiția spune că $\\overrightarrow{CA}+\\overrightarrow{CB}=2\\overrightarrow{CM}$, unde $M$ este mijlocul lui $AB$, deci $\\overrightarrow{CM}=\\overrightarrow{OC}$ și $C$ este mijlocul lui $OM$. Aici $M=\\left(\\frac{5-1}{2},\\frac{3+5}{2}\\right)=(2,4)$, deci $C=\\left(\\frac{0+2}{2},\\frac{0+4}{2}\\right)=(1,2)$.",
+   "trap_ro": "Luarea lui $C$ ca mijlocul lui $AB$ în loc de mijlocul lui $OM$.",
+   "barem_ro": "3p: $\\overrightarrow{CM}=\\overrightarrow{OC}$, deci $C$ este mijlocul lui $OM$; 2p: $x_M=2$, $y_M=4$, rezultând $x_C=1$, $y_C=2$"
+  },
+  "I.6": {
+   "solution_ro": "Din teorema sinusurilor, $\\frac{AB}{\\sin C}=2R$, deci $R=\\frac{8}{2\\sin30^\\circ}=8$. Triunghiul $OAB$ are $OA=OB=AB=8$, deci este echilateral. Distanța de la $O$ la $AB$ este înălțimea $\\frac{8\\sqrt{3}}{2}=4\\sqrt{3}$.",
+   "trap_ro": "Folosirea lui $OM=R\\cos C$ sau uitarea că $OAB$ este echilateral, deci $OM$ este înălțimea unui triunghi echilateral de latură $8$.",
+   "barem_ro": "2p: $\\frac{AB}{\\sin C}=2R$ dă $R=8$; 3p: triunghiul $OAB$ este echilateral și $OM=4\\sqrt{3}$, unde $M$ este mijlocul lui $AB$"
+  },
+  "II.1a": {
+   "solution_ro": "Luăm $a=0$: $A(0)=\\begin{pmatrix}3&0&-2\\\\1&1&-1\\\\2&-2&1\\end{pmatrix}$. Dezvoltăm după prima linie: $\\det A(0)=3\\cdot(1\\cdot1-(-1)(-2))-0+(-2)\\cdot(1\\cdot(-2)-1\\cdot2)=3(-1)+(-2)(-4)=-3+8=5$.",
+   "trap_ro": "Greșeli de semn la dezvoltarea după cofactori, mai ales cu elementele $-2$.",
+   "barem_ro": "2p: scrierea lui $\\det(A(0))$ și dezvoltarea; 3p: valoarea $3+4+0+4-6-0=5$"
+  },
+  "II.1b": {
+   "solution_ro": "Calculăm $\\det A(a)=5(1+a)(1-a)$ pentru orice $a$ real. Matricea este inversabilă exact când acest determinant este nenul, adică pentru $a\\neq-1$ și $a\\neq1$.",
+   "trap_ro": "Indicarea doar a valorilor unde determinantul este nul sau uitarea excluderii ambelor valori $a=-1$ și $a=1$.",
+   "barem_ro": "2p: $\\det(A(a))=5(1+a)(1-a)$; 3p: $\\det(A(a))=0$ dacă și numai dacă $a=-1$ sau $a=1$, deci $A(a)$ este inversabilă dacă și numai dacă $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $a\\in\\mathbb{R}\\setminus\\{-1,1\\}$ matricea este inversabilă, deci sistemul are soluție unică și este compatibil pentru orice $b,c$. Compatibilitatea trebuie să aibă loc și pentru $a=-1$ sau $a=1$, deci determinanții matricei extinse trebuie să se anuleze pentru aceste valori. Folosind minorii de tip Cramer, condiția dă $5c-5=0$ și $1+3c-2b=0$, deci $c=1$ și $b=2$.",
+   "trap_ro": "Verificarea compatibilității doar pentru $a$ generic și uitarea valorilor speciale $a=\\pm1$.",
+   "barem_ro": "3p: condițiile de rang se reduc la determinanții nuli $\\begin{vmatrix}-1&-2&b\\\\2&-1&c\\\\-2&1&-1\\end{vmatrix}=0$ și $\\begin{vmatrix}1&-2&b\\\\0&-1&c\\\\-2&1&-1\\end{vmatrix}=0$; 2p: $b=2$ și $c=1$"
+  },
+  "II.2a": {
+   "solution_ro": "Substituim $X=-1$: $f(-1)=1-a+a-8-8=-15$. Coeficienții $a$ se reduc, deci rezultatul este valabil pentru orice număr real $a$.",
+   "trap_ro": "Greșeli de semn la termenii $aX^3$ și $aX^2$ pentru $X=-1$.",
+   "barem_ro": "3p: $f(-1)=1-a+a-8-8$; 2p: $=-15$ pentru orice număr real $a$"
+  },
+  "II.2b": {
+   "solution_ro": "Deoarece $X^2\\equiv1 \\pmod{g}$, avem $X^4\\equiv1$, $X^3\\equiv X$ și $X^2\\equiv1$. Deci $f\\equiv1+aX+a+8X-8=(a+8)X+a-7$. Egalând cu $15X$ rezultă $a+8=15$ și $a-7=0$, deci $a=7$.",
+   "trap_ro": "Împărțirea incorectă a lui $f$ la $g$; folosirea lui $X^4\\equiv X^2$ în loc de $X^4\\equiv1$.",
+   "barem_ro": "3p: restul este $(a+8)X+a-7$; 2p: $(a+8)X+a-7=15X$ dă $a=7$"
+  },
+  "II.2c": {
+   "solution_ro": "Presupunem că toate rădăcinile $x_1,\\dots,x_4$ sunt întregi. Relațiile lui Viète dau $x_1+x_2+x_3+x_4=-a$ și $x_1x_2x_3x_4=-8$, deci $|x_1||x_2||x_3||x_4|=8$ și cel puțin o rădăcină are modulul $1$. Deoarece $f(-1)\\neq0$ pentru orice $a$, această rădăcină este $1$, deci $f(1)=0$, ceea ce dă $2a+1=0$ și $a=-\\frac{1}{2}$. Dar suma rădăcinilor este $-a=\\frac{1}{2}$, care nu este întreagă, o contradicție.",
+   "trap_ro": "Uitarea că suma rădăcinilor întregi este întreagă, deci $a$ trebuie să fie întreg.",
+   "barem_ro": "2p: din relațiile lui Viète, $|x_1x_2x_3x_4|=8$, deci o rădăcină are modulul $1$; 3p: $f(1)=0$ dă $a=-\\frac{1}{2}$, care nu este întreg, contrazicând $a=-(x_1+x_2+x_3+x_4)\\in\\mathbb{Z}$"
+  },
+  "III.1a": {
+   "solution_ro": "Derivăm: $f'(x)=-1-4x^3\\operatorname{arctg}x-\\left(x^4-1\\right)\\cdot\\frac{1}{x^2+1}$. Combinăm ultimii doi termeni fără arctg: $-1-\\frac{x^4-1}{x^2+1}=\\frac{-x^2-1-x^4+1}{x^2+1}=-x^2$. Deci $f'(x)=-x^2-4x^3\\operatorname{arctg}x=-x^2(4x\\operatorname{arctg}x+1)$.",
+   "trap_ro": "Uitarea derivatei lui $\\operatorname{arctg}x$ sau tratarea greșită a termenului $-(x^4-1)$ la derivarea produsului.",
+   "barem_ro": "3p: $f'(x)=-1-4x^3\\operatorname{arctg}x-(x^4-1)\\cdot\\frac{1}{x^2+1}$; 2p: $=-x^2(4x\\operatorname{arctg}x+1)$"
+  },
+  "III.1b": {
+   "solution_ro": "O tangentă este paralelă cu $Ox$ când $f'(x_0)=0$, adică $-x_0^2(4x_0\\operatorname{arctg}x_0+1)=0$. Deoarece $x_0\\operatorname{arctg}x_0\\geq0$ pentru orice $x_0$ real, factorul $4x_0\\operatorname{arctg}x_0+1\\geq1$ nu se anulează niciodată, deci $x_0=0$. Atunci $f(0)=1$ și $f'(0)=0$, deci tangenta este $y=1$.",
+   "trap_ro": "Scrierea lui $y=0$ în loc de $y=f(0)=1$, sau ratarea rădăcinii $x_0=0$ a factorului $x_0^2$.",
+   "barem_ro": "2p: $f'(x_0)=0$ dă $-x_0^2(4x_0\\operatorname{arctg}x_0+1)=0$; 3p: $x_0=0$, deci tangenta este $y-f(0)=f'(0)(x-0)$, adică $y=1$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=-x^2(4x\\operatorname{arctg}x+1)\\leq0$, $f$ este descrescătoare pe $\\mathbb{R}$. Deoarece $f(0)=1$ și $f(1)=0$, pentru $x\\in[0,1]$ obținem $0\\leq f(x)\\leq1$. Fie $g(x)=\\operatorname{tg}x-x$ pe $[0,1]$; atunci $g'(x)=\\frac{1}{\\cos^2x}-1\\geq0$, deci $g$ este crescătoare și $g(x)\\geq g(0)=0$, adică $\\operatorname{tg}x\\geq x$. Deoarece $f$ este descrescătoare, $f(\\operatorname{tg}x)\\leq f(x)$. Aplicând $\\operatorname{tg}t\\geq t$ pentru $t=f(x)\\in[0,1]$ rezultă $\\operatorname{tg}(f(x))\\geq f(x)$.",
+   "trap_ro": "Folosirea greșită a lui $f(\\operatorname{tg}x)\\geq f(x)$, uitând că $f$ este descrescătoare.",
+   "barem_ro": "2p: $f'\\leq0$, deci $f$ este descrescătoare și $0\\leq f(x)\\leq1$ pe $[0,1]$; 3p: $g(x)=\\operatorname{tg}x-x$ este crescătoare cu $g\\geq0$ pe $[0,1]$, deci $\\operatorname{tg}(f(x))\\geq f(x)\\geq f(\\operatorname{tg}x)$"
+  },
+  "III.2a": {
+   "solution_ro": "Deoarece $(1+e^{-x})f(x)=x^2+e^x$, integrala devine $\\int_0^3(x^2+e^x)\\,dx=\\left.\\left(\\frac{x^3}{3}+e^x\\right)\\right|_0^3=\\frac{27}{3}+e^3-0-1=8+e^3$.",
+   "trap_ro": "Uitarea că $e^0=1$ în limita inferioară, ceea ce dă $e^3+9$ în loc de $8+e^3$.",
+   "barem_ro": "3p: $(1+e^{-x})f(x)=x^2+e^x$ și $\\int_0^3(x^2+e^x)\\,dx=\\left.\\left(\\frac{x^3}{3}+e^x\\right)\\right|_0^3$; 2p: $=\\frac{27}{3}+e^3-1=8+e^3$"
+  },
+  "III.2b": {
+   "solution_ro": "Scriem $\\frac{f(x)}{x^2+e^x}=\\frac{1}{1+e^{-x}}=\\frac{e^x}{e^x+1}$. Atunci $\\int_{-m}^{m}\\frac{e^x}{e^x+1}\\,dx=\\left.\\ln(e^x+1)\\right|_{-m}^{m}=\\ln(1+e^m)-\\ln\\frac{1+e^m}{e^m}=\\ln e^m=m$.",
+   "trap_ro": "Eroare de semn la $\\ln\\frac{1+e^m}{e^m}$ când scădem valoarea în $-m$.",
+   "barem_ro": "3p: $\\frac{f(x)}{x^2+e^x}=\\frac{e^x}{e^x+1}$ cu primitiva $\\ln(1+e^x)$ pe $[-m,m]$; 2p: $\\ln(1+e^m)-\\ln\\frac{1+e^m}{e^m}=\\ln e^m=m$"
+  },
+  "III.2c": {
+   "solution_ro": "Limita are forma $\\frac{0}{0}$, deci aplicăm regula lui l'Hospital: derivata lui $\\int_0^xf(t)\\,dt$ este $f(x)$, iar derivata lui $e^{ax}-1$ este $ae^{ax}$. Limita devine $\\lim_{x\\to0}\\frac{f(x)}{ae^{ax}}=\\frac{f(0)}{a}=\\frac{1}{2a}$, deoarece $f(0)=\\frac{1}{2}$. Impunând $\\frac{1}{2a}=1$ rezultă $a=\\frac{1}{2}$.",
+   "trap_ro": "Calculul greșit al lui $f(0)$; $f(0)=\\frac{0+1}{1+1}=\\frac{1}{2}$.",
+   "barem_ro": "2p: l'Hospital dă $\\lim_{x\\to0}\\frac{f(x)}{ae^{ax}}$; 3p: $=\\frac{1}{2a}=1$, deci $a=\\frac{1}{2}$"
+  }
+ }
+}

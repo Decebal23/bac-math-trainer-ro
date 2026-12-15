@@ -1,0 +1,95 @@
+{
+ "paper": "2019 Simulation XII",
+ "items": {
+  "I.1": {
+   "solution_ro": "$(2-i)(3+2i)=6+4i-3i-2i^2=8+i$. Deci $z=8+i-4-4i=4-3i$, iar $|z|=\\sqrt{4^2+(-3)^2}=5$.",
+   "trap_ro": "Eroare de semn la utilizarea lui $i^2=-1$ în produsul $(2-i)(3+2i)$.",
+   "barem_ro": "3p: $z=6-3i+4i-2i^2-4-4i=4-3i$; 2p: $|z|=\\sqrt{4^2+(-3)^2}=5$"
+  },
+  "I.2": {
+   "solution_ro": "Un trinom cu coeficientul dominant pozitiv este nenegativ pentru orice $x$ dacă și numai dacă $\\Delta\\leq 0$. Aici $\\Delta=(2m+1)^2-4m(m-1)=8m+1$. Deci $8m+1\\leq 0$, adică $m\\leq -\\frac{1}{8}$.",
+   "trap_ro": "Scrierea condiției ca $\\Delta\\geq 0$ în loc de $\\Delta\\leq 0$.",
+   "barem_ro": "2p: $\\Delta=(2m+1)^2-4m(m-1)=8m+1$; 3p: $\\Delta\\leq 0$, deci $m\\in\\left(-\\infty,-\\frac{1}{8}\\right]$"
+  },
+  "I.3": {
+   "solution_ro": "Notăm $t=\\log_2 x$ (deci $x>0$, $x\\neq 1$). Atunci $\\log_x 2=\\frac{1}{t}$, iar ecuația devine $2t-\\frac{1}{t}=1$, adică $2t^2-t-1=0$, deci $(2t+1)(t-1)=0$. Astfel $t=1$ dă $x=2$, iar $t=-\\frac{1}{2}$ dă $x=\\frac{1}{\\sqrt{2}}$. Ambele sunt valide.",
+   "trap_ro": "Uitarea schimbării de bază $\\log_x 2=\\frac{1}{\\log_2 x}$ sau pierderea uneia dintre cele două soluții.",
+   "barem_ro": "3p: $\\left(2\\log_2 x+1\\right)\\left(\\log_2 x-1\\right)=0$; 2p: $x=\\frac{1}{\\sqrt{2}}$ sau $x=2$, care convin"
+  },
+  "I.4": {
+   "solution_ro": "Dacă $A$ are $n$ elemente, submulțimile cu cel mult două elemente sunt în număr de $C_n^0+C_n^1+C_n^2=1+n+\\frac{n(n-1)}{2}$. Egalând cu $16$ se obține $n^2+n-30=0$, deci $n=5$ (deoarece $n$ este natural).",
+   "trap_ro": "Uitarea mulțimii vide în numărare, ceea ce dă $n(n+1)/2=16$, fără soluție întreagă.",
+   "barem_ro": "3p: $C_n^0+C_n^1+C_n^2$ cu $1+n+\\frac{n(n-1)}{2}=16$; 2p: $n=5$"
+  },
+  "I.5": {
+   "solution_ro": "Deoarece $M$ este mijlocul lui $BC$, $\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{MN}$. Deoarece $N$ este mijlocul lui $AM$, $\\overrightarrow{MN}=\\overrightarrow{NA}$, deci $\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{NA}=-2\\overrightarrow{AN}$. Prin urmare $2\\overrightarrow{AN}+\\overrightarrow{BN}+\\overrightarrow{CN}=\\vec{0}$.",
+   "trap_ro": "Greșeli de semn la trecerea de la $\\overrightarrow{NA}$ la $\\overrightarrow{AN}$.",
+   "barem_ro": "2p: $\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{MN}$; 3p: $\\overrightarrow{MN}=\\overrightarrow{NA}$, deci $2\\overrightarrow{AN}+\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{AN}+2\\overrightarrow{NA}=\\vec{0}$"
+  },
+  "I.6": {
+   "solution_ro": "Folosind $\\cos 2x=2\\cos^2 x-1$: $2\\cos^2x-3\\cos x-2=0$, adică $(\\cos x-2)(2\\cos x+1)=0$. Deoarece $\\cos x\\neq 2$, $\\cos x=-\\frac{1}{2}$. Pe $\\left(\\frac{\\pi}{2},\\pi\\right)$ aceasta dă $x=\\frac{2\\pi}{3}$.",
+   "trap_ro": "Uitarea faptului că $\\cos x=2$ este imposibil sau alegerea lui $x=\\frac{4\\pi}{3}$, care este în afara intervalului.",
+   "barem_ro": "3p: $2\\cos^2x-3\\cos x-2=0\\Leftrightarrow(\\cos x-2)(2\\cos x+1)=0$; 2p: $\\cos x=-\\frac{1}{2}$ și $x=\\frac{2\\pi}{3}$"
+  },
+  "II.1a": {
+   "solution_ro": "$\\det A(a)=1(8-a^2)-1(4-2a)+1(a-4)=8-a^2-4+2a+a-4=-a^2+3a=a(3-a)$, pentru orice $a$ real.",
+   "trap_ro": "Erori de semn la dezvoltarea după cofactori, mai ales la termenul din mijloc $-(4-2a)$.",
+   "barem_ro": "3p: $\\det A(a)=8+a+2a-4-a^2-4$; 2p: $=-a^2+3a=a(3-a)$, pentru orice număr real $a$"
+  },
+  "II.1b": {
+   "solution_ro": "Pentru $a=0$, $\\det A(0)=0$ (din partea a)), iar minorul principal $\\begin{vmatrix} 1 & 1 \\\\ 1 & 2 \\end{vmatrix}=1\\neq 0$, deci $\\operatorname{rang}A(0)=2$. Minorul caracteristic este $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 2 \\\\ 2 & 0 & 3 \\end{vmatrix}=3\\neq 0$, deci rangul matricei extinse este $3>2$. Conform teoremei lui Kronecker-Capelli, sistemul este incompatibil.",
+   "trap_ro": "Concluzia din $\\det A(0)=0$ singură că sistemul este incompatibil sau nedeterminat, fără verificarea minorului caracteristic.",
+   "barem_ro": "2p: $\\det A(0)=0$ și un minor principal $\\begin{vmatrix} 1 & 1 \\\\ 1 & 2 \\end{vmatrix}\\neq 0$; 3p: minorul caracteristic $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 2 \\\\ 2 & 0 & 3 \\end{vmatrix}=3\\neq 0$, deci sistemul este incompatibil"
+  },
+  "II.1c": {
+   "solution_ro": "Soluția unică cere $\\det A(a)\\neq 0$, adică $a\\in\\mathbb{Z}\\setminus\\{0,3\\}$. Soluția este $(x_0,y_0,z_0)=\\left(1-\\frac{2}{a},\\frac{1}{a},\\frac{1}{a}\\right)$, care poate fi verificată în toate cele trei ecuații. Toate cele trei componente sunt întregi dacă și numai dacă $\\frac{1}{a}\\in\\mathbb{Z}$, adică $a\\in\\{-1,1\\}$. Ambele valori satisfac $a\\neq 0,3$.",
+   "trap_ro": "Uitarea verificării faptului că $1-\\frac{2}{a}$ este și el întreg sau includerea lui $a=3$ sau $a=0$.",
+   "barem_ro": "3p: $a\\in\\mathbb{Z}\\setminus\\{0,3\\}$ și soluția $\\left(1-\\frac{2}{a},\\frac{1}{a},\\frac{1}{a}\\right)$; 2p: $\\frac{1}{a}\\in\\mathbb{Z}$, deci $a=-1$ sau $a=1$, care convin"
+  },
+  "II.2a": {
+   "solution_ro": "$\\left(x^2+1\\right)\\left(y^2+1\\right)-1=x^2y^2+x^2+y^2+1-1=x^2y^2+x^2+y^2$. Luând radicalul se obține $x\\circ y$.",
+   "trap_ro": "Eliminarea termenilor $+1$ și $-1$ sau o eroare la factorizarea lui $x^2y^2+x^2+y^2+1$.",
+   "barem_ro": "2p: $x\\circ y=\\sqrt{x^2y^2+x^2+y^2+1-1}$; 3p: $=\\sqrt{x^2\\left(y^2+1\\right)+\\left(y^2+1\\right)-1}=\\sqrt{\\left(x^2+1\\right)\\left(y^2+1\\right)-1}$"
+  },
+  "II.2b": {
+   "solution_ro": "Conform părții a), $a\\circ b=1$ dă $\\sqrt{(a^2+1)(b^2+1)-1}=1$, deci $(a^2+1)(b^2+1)=2$. Deoarece $a^2+1\\geq 1$ și $b^2+1\\geq 1$ sunt numere întregi al căror produs este $2$, unul dintre ele este egal cu $1$, iar celălalt cu $2$. Se obțin $(a,b)=(0,1)$ sau $(1,0)$.",
+   "trap_ro": "Uitarea perechii cu $a=0$ (considerând că $0$ nu este natural) sau pierderea uneia dintre cele două perechi.",
+   "barem_ro": "2p: $(a^2+1)(b^2+1)-1=1\\Leftrightarrow(a^2+1)(b^2+1)=2$; 3p: $a=1$, $b=0$ sau $a=0$, $b=1$"
+  },
+  "II.2c": {
+   "solution_ro": "Prin inducție (folosind partea a)), $1\\circ 1\\circ\\ldots\\circ 1=\\sqrt{2^n-1}$ pentru $n\\geq 2$. Presupunem că $\\sqrt{2^n-1}=k\\in\\mathbb{N}$. Atunci $2^n-1=k^2$ este impar, deci $k$ este impar, $k=2m+1$, iar $2^n-1=4m^2+4m+1$, adică $2^{n-1}=2m^2+2m+1$. Membrul drept este impar, dar $2^{n-1}$ este par pentru $n\\geq 2$. Contradicție.",
+   "trap_ro": "Demonstrarea faptului că $\\sqrt{2^n-1}$ nu este întreg doar pentru valori mici ale lui $n$, în loc să se folosească un argument de paritate pentru orice $n\\geq 2$.",
+   "barem_ro": "2p: $1\\circ 1\\circ\\ldots\\circ 1=\\sqrt{2^n-1}$; 3p: dacă $\\sqrt{2^n-1}=k\\in\\mathbb{N}$, atunci $k$ este impar, $k=2m+1$, $2^{n-1}=2m^2+2m+1$, ceea ce este imposibil pentru $n\\geq 2$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=\\frac{2x+2}{2\\sqrt{x^2+2x+2}}-1=\\frac{x+1}{\\sqrt{x^2+2x+2}}-1=\\frac{x+1-\\sqrt{x^2+2x+2}}{\\sqrt{x^2+2x+2}}$, pentru orice $x$ real.",
+   "trap_ro": "Uitarea factorului $2$ din derivata radicalului sau a termenului $-1$ provenit din $-x$.",
+   "barem_ro": "3p: $f'(x)=\\frac{2x+2}{2\\sqrt{x^2+2x+2}}-1$; 2p: $=\\frac{x+1}{\\sqrt{x^2+2x+2}}-1=\\frac{x+1-\\sqrt{x^2+2x+2}}{\\sqrt{x^2+2x+2}}$, $x\\in\\mathbb{R}$"
+  },
+  "III.1b": {
+   "solution_ro": "Pentru $x\\to-\\infty$, $\\sqrt{x^2+2x+2}\\sim -x$, deci $\\lim_{x\\to-\\infty}\\frac{f(x)}{x}=-1-1=-2$. De asemenea, $\\lim_{x\\to-\\infty}\\left(f(x)+2x\\right)=\\lim_{x\\to-\\infty}\\left(\\sqrt{x^2+2x+2}+x+1\\right)=0$. Deci asimptota oblică spre $-\\infty$ este $y=-2x$.",
+   "trap_ro": "Considerarea lui $\\sqrt{x^2}$ ca fiind $x$ pentru $x$ negativ, ceea ce schimbă semnul pantei.",
+   "barem_ro": "2p: $\\lim_{x\\to-\\infty}\\frac{f(x)}{x}=-2$; 3p: $\\lim_{x\\to-\\infty}\\left(f(x)+2x\\right)=0$, deci dreapta $y=-2x$ este asimptotă oblică spre $-\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "$\\sqrt{x^2+2x+2}>x+1$ pentru orice $x$ real (deoarece $x^2+2x+2>(x+1)^2$), deci $f'(x)<0$ și $f$ este strict descrescătoare pe $\\mathbb{R}$. $f$ este continuă, cu $\\lim_{x\\to-\\infty}f(x)=+\\infty$ și $\\lim_{x\\to+\\infty}f(x)=2$, valoare care nu este atinsă. Deci $\\operatorname{Im}f=(2,+\\infty)$.",
+   "trap_ro": "Scrierea imaginii ca $[2,+\\infty)$ și includerea valorii $2$, care este doar o limită și nu este atinsă niciodată.",
+   "barem_ro": "2p: $\\sqrt{x^2+2x+2}>x+1\\Rightarrow f'(x)<0$, deci $f$ este strict descrescătoare pe $\\mathbb{R}$; 3p: $\\lim_{x\\to-\\infty}f(x)=+\\infty$, $\\lim_{x\\to+\\infty}f(x)=2$, deci $\\operatorname{Im}f=(2,+\\infty)$"
+  },
+  "III.2a": {
+   "solution_ro": "Pe $[1,2]$, $\\ln(x+1)\\neq 0$, deci $\\frac{f(x)}{\\ln(x+1)}=x$. Integrala este $\\int_1^2(3x^2-2x)\\,dx=\\left[x^3-x^2\\right]_1^2=(8-4)-(1-1)=4$.",
+   "trap_ro": "Eroare aritmetică la evaluarea lui $\\left[x^3-x^2\\right]_1^2$ sau neanularea factorului $\\ln(x+1)$ înainte de calcul.",
+   "barem_ro": "3p: $\\int_1^2\\left(3x^2-2x\\right)dx=\\left.\\left(x^3-x^2\\right)\\right|_1^2$; 2p: $=8-4-1+1=4$"
+  },
+  "III.2b": {
+   "solution_ro": "Integrare prin părți cu $u=\\ln(x+1)$, $dv=x\\,dx$, $v=\\frac{x^2-1}{2}$: $\\int_0^1 x\\ln(x+1)\\,dx=\\left.\\frac{x^2-1}{2}\\ln(x+1)\\right|_0^1-\\frac{1}{2}\\int_0^1(x-1)\\,dx$. Termenul de frontieră este $0$, iar $-\\frac{1}{2}\\int_0^1(x-1)\\,dx=-\\frac{1}{2}\\left(\\frac{1}{2}-1\\right)=\\frac{1}{4}$.",
+   "trap_ro": "Alegerea unei primitive greșite a lui $x$ (folosind $\\frac{x^2}{2}$ în loc de $\\frac{x^2-1}{2}$), ceea ce dă un termen de frontieră nenul în $x=0$.",
+   "barem_ro": "3p: integrare prin părți $\\int_0^1 x\\ln(x+1)\\,dx=\\left.\\frac{x^2-1}{2}\\ln(x+1)\\right|_0^1-\\frac{1}{2}\\int_0^1(x-1)\\,dx$; 2p: $=-\\frac{1}{2}\\left(\\frac{x^2}{2}-x\\right)\\Big|_0^1=\\frac{1}{4}$"
+  },
+  "III.2c": {
+   "solution_ro": "Folosind regula lui L'Hospital (forma este $\\frac{0}{0}$), limita este egală cu $\\lim_{t\\to0}\\frac{f(t)}{3t^2}=\\lim_{t\\to0}\\frac{t\\ln(t+1)}{3t^2}=\\lim_{t\\to0}\\frac{\\ln(t+1)}{3t}=\\frac{1}{3}$.",
+   "trap_ro": "Aplicarea regulii lui L'Hospital fără verificarea formei $\\frac{0}{0}$ sau derivarea greșită a lui $t^3$ ca $3t$.",
+   "barem_ro": "3p: $\\lim_{t\\to0}\\frac{f(t)}{3t^2}$ (regula lui L'Hospital); 2p: $=\\lim_{t\\to0}\\frac{\\ln(t+1)}{3t}=\\frac{1}{3}$"
+  }
+ }
+}

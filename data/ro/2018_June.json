@@ -1,0 +1,95 @@
+{
+ "paper": "2018 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "Fie $z=a+bi$, deci $\\bar{z}=a-bi$. Atunci $2\\bar{z}-z=2a-2bi-a-bi=a-3bi$. Identificând $a-3bi=1-3i$ se obține $a=1$ și $b=1$, deci $z=1+i$.",
+   "trap_ro": "Tratarea lui $\\bar{z}$ ca $z$ sau greșirea semnului părții imaginare.",
+   "barem_ro": "3p: $2\\bar{z}-z=a-3bi$; 2p: $a=1$, $b=1$, $z=1+i$"
+  },
+  "I.2": {
+   "solution_ro": "Vârful parabolei se află pe $Ox$ exact când ordonata sa este 0, adică $y_V=-\\frac{\\Delta}{4}=0$, deci $\\Delta=0$. Aici $\\Delta=m^2-4$, deci $m^2=4$, de unde $m=\\pm 2$.",
+   "trap_ro": "Folosirea lui $x_V=0$ în loc de $y_V=0$.",
+   "barem_ro": "3p: $y_V=0 \\Leftrightarrow \\Delta=0$ și $\\Delta=m^2-4$; 2p: $m=-2$ sau $m=2$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul impune $x>0$ și $x+2>0$ cu $\\lg(x+2)\\neq 0$, deci $x>0$ și $x\\neq -1$. Înmulțind în cruce se obține $2\\lg x=\\lg(x+2)$, adică $x^2=x+2$, deci $x^2-x-2=0$, de unde $x=-1$ sau $x=2$. Doar $x=2$ se află în domeniu.",
+   "trap_ro": "Păstrarea lui $x=-1$ fără verificarea faptului că $\\lg x$ este definit doar pentru $x>0$.",
+   "barem_ro": "3p: $\\lg x^2=\\lg(x+2)$ de unde $x^2-x-2=0$; 2p: $x=-1$ respins, $x=2$ acceptat"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere de două cifre, toate egal probabile. Numerele favorabile au două cifre impare distincte: cifra zecilor are 5 alegeri, iar cifra unităților are 4 alegeri, dând $20$. Deci $p=\\frac{20}{90}=\\frac{2}{9}$.",
+   "trap_ro": "Numărarea lui 0 ca posibilă cifră a zecilor sau a unităților, sau uitarea faptului că cifrele trebuie să fie distincte.",
+   "barem_ro": "1p: 90 de cazuri posibile; 2p: 20 de cazuri favorabile; 2p: $p=\\frac{2}{9}$"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $d$ este $m_d=1$, deci o dreaptă perpendiculară pe $d$ are panta $-1$. Prin $A(-5,2)$: $y-2=-(x+5)$, ceea ce dă $y=-x-3$.",
+   "trap_ro": "Folosirea aceleiași pante $1$ în loc de inversul opus.",
+   "barem_ro": "3p: panta perpendicularei $m=-1$; 2p: $y=-x-3$"
+  },
+  "I.6": {
+   "solution_ro": "Dezvoltăm: $\\sin\\frac{\\pi}{4}\\cos x+\\cos\\frac{\\pi}{4}\\sin x-\\left(\\cos\\frac{\\pi}{4}\\cos x+\\sin\\frac{\\pi}{4}\\sin x\\right)$. Deoarece $\\sin\\frac{\\pi}{4}=\\cos\\frac{\\pi}{4}=\\frac{\\sqrt{2}}{2}$, expresia devine $\\frac{\\sqrt{2}}{2}(\\cos x+\\sin x-\\cos x-\\sin x)=0$.",
+   "trap_ro": "Folosirea lui $\\cos\\left(\\frac{\\pi}{4}-x\\right)=\\cos\\frac{\\pi}{4}\\cos x-\\sin\\frac{\\pi}{4}\\sin x$ cu semnul greșit la termenul în $\\sin x$.",
+   "barem_ro": "2p: dezvoltarea sinusului și cosinusului sumelor/diferențelor; 3p: $\\frac{\\sqrt{2}}{2}(\\cos x+\\sin x-\\cos x-\\sin x)=0$"
+  },
+  "II.1a": {
+   "solution_ro": "Pentru $m=0$, $M(0)=\\begin{pmatrix}0&1&1\\\\1&0&1\\\\1&1&0\\end{pmatrix}$. Dezvoltând: $0(0-1)-1(0-1)+1(1-0)=0+1+1=2$.",
+   "trap_ro": "Greșeală de semn în dezvoltarea după cofactori a celui de-al doilea termen.",
+   "barem_ro": "2p: $M(0)$ și determinantul scris; 3p: $0+1+1-0-0-0=2$"
+  },
+  "II.1b": {
+   "solution_ro": "Este o factorizare cunoscută: $\\det(M(m))=2(m+1)(2m-1)^2$. Egalând cu zero se obține $m=-1$ sau $m=\\frac{1}{2}$.",
+   "trap_ro": "Pierderea rădăcinii duble $m=\\frac{1}{2}$ sau scrierea lui $(2m-1)^2$ ca $(m-1)^2$.",
+   "barem_ro": "3p: $\\det(M(m))=2(m+1)(2m-1)^2$; 2p: $m=-1$ sau $m=\\frac{1}{2}$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru $m=-1$ sistemul este $-2x+y+z=-1$, $x-2y+z=0$, $x+y-2z=1$. Scăzând primele două ecuații se obține $-3a+3b=-1$, deci $a-b=\\frac{1}{3}$. Scăzând ultimele două, $b-c=\\frac{1}{3}$, deci $a-c=\\frac{2}{3}$. Aceste diferențe nu sunt întregi, deci nu pot fi două dintre numerele $a,b,c$ simultan întregi, deoarece diferența lor ar fi întreagă.",
+   "trap_ro": "Concluzia pe baza unei singure diferențe, în loc de verificarea tuturor celor trei perechi.",
+   "barem_ro": "3p: $a-b=\\frac{1}{3}$, $b-c=\\frac{1}{3}$, $a-c=\\frac{2}{3}$; 2p: diferențele nenule întregi implică cel mult un număr întreg"
+  },
+  "II.2a": {
+   "solution_ro": "Dezvoltăm: $4\\left(x+\\frac{3}{4}\\right)\\left(y+\\frac{3}{4}\\right)=4xy+3x+3y+\\frac{9}{4}$. Scăzând $\\frac{3}{4}$ se obține $4xy+3x+3y+\\frac{6}{4}=4xy+3x+3y+\\frac{3}{2}=x*y$.",
+   "trap_ro": "Uitarea constantei $\\frac{9}{16}\\cdot 4=\\frac{9}{4}$ la dezvoltare.",
+   "barem_ro": "2p: $\\frac{9}{4}-\\frac{3}{4}$ și rescrierea; 3p: $4\\left(x+\\frac{3}{4}\\right)\\left(y+\\frac{3}{4}\\right)-\\frac{3}{4}$"
+  },
+  "II.2b": {
+   "solution_ro": "Conform punctului a), $x*x*x=16\\left(x+\\frac{3}{4}\\right)^3-\\frac{3}{4}$. Egalând cu $-\\frac{1}{2}$ se obține $\\left(x+\\frac{3}{4}\\right)^3=\\frac{1}{64}$, deci $x+\\frac{3}{4}=\\frac{1}{4}$ și $x=-\\frac{1}{2}$.",
+   "trap_ro": "Calculul lui $x*x*x$ ca $(x*x)*x$ cu un pas intermediar greșit sau pierderea termenului $-\\frac{3}{4}$.",
+   "barem_ro": "2p: $x*x*x=16\\left(x+\\frac{3}{4}\\right)^3-\\frac{3}{4}$; 3p: $\\left(x+\\frac{3}{4}\\right)^3=\\frac{1}{64}$, deci $x=-\\frac{1}{2}$"
+  },
+  "II.2c": {
+   "solution_ro": "Conform punctului a), $f(x)*f(y)=4\\left(ae^x\\right)\\left(ae^y\\right)-\\frac{3}{4}=4a^2e^{x+y}-\\frac{3}{4}$. Membrul drept este $f(x+y)=ae^{x+y}-\\frac{3}{4}$. Comparând coeficienții lui $e^{x+y}$ se obține $4a^2=a$, deci $a=0$ sau $a=\\frac{1}{4}$.",
+   "trap_ro": "Uitarea cazului $a=0$, care este de asemenea soluție.",
+   "barem_ro": "2p: $f(x)*f(y)=4a^2e^{x+y}-\\frac{3}{4}$; 3p: $4a^2=a$, deci $a=0$ sau $a=\\frac{1}{4}$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=16x-\\frac{1}{x}=\\frac{16x^2-1}{x}=\\frac{(4x-1)(4x+1)}{x}$ pentru $x>0$.",
+   "trap_ro": "Scrierea derivatei lui $\\ln x$ ca $\\ln x$ sau ca $-\\frac{1}{x}$ în locul greșit.",
+   "barem_ro": "3p: $f'(x)=16x-\\frac{1}{x}$; 2p: $\\frac{16x^2-1}{x}=\\frac{(4x-1)(4x+1)}{x}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(1)=8$ și $f'(1)=15$. Tangenta în $x=1$ este $y-8=15(x-1)$, adică $y=15x-7$. Pentru $x=\\frac{2}{3}$: $15\\cdot\\frac{2}{3}-7=10-7=3$, deci $A$ se află pe tangentă.",
+   "trap_ro": "Folosirea lui $f(1)$ în loc de $f'(1)$ ca pantă a tangentei.",
+   "barem_ro": "3p: $y=15x-7$; 2p: $15\\cdot\\frac{2}{3}-7=3$, deci $A$ aparține tangentei"
+  },
+  "III.1c": {
+   "solution_ro": "Din punctul a), $f'(x)>0$ pentru $x>\\frac{1}{4}$, deci $f$ este strict crescătoare pe $\\left(\\frac{1}{4},+\\infty\\right)$. Deoarece $\\frac{1}{4}<\\frac{1}{3}<\\frac{1}{\\sqrt{7}}<\\frac{1}{2}$, urmează lanțul de inegalități.",
+   "trap_ro": "Necverificarea faptului că $\\frac{1}{3}$ și $\\frac{1}{\\sqrt{7}}$ se află la dreapta punctului critic $\\frac{1}{4}$.",
+   "barem_ro": "2p: $f'(x)>0$ pe $\\left(\\frac{1}{4},+\\infty\\right)$, deci $f$ strict crescătoare acolo; 3p: $\\frac{1}{4}<\\frac{1}{3}<\\frac{1}{\\sqrt{7}}<\\frac{1}{2}$"
+  },
+  "III.2a": {
+   "solution_ro": "$(x+3)f(x)=2x+3$, deci $\\int_0^1(2x+3)\\,dx=\\left[x^2+3x\\right]_0^1=1+3-0=4$.",
+   "trap_ro": "Uitarea simplificării cu $x+3$ înainte de integrare.",
+   "barem_ro": "3p: $\\int_0^1(2x+3)\\,dx=\\left(x^2+3x\\right)\\Big|_0^1$; 2p: $1+3-0=4$"
+  },
+  "III.2b": {
+   "solution_ro": "Scriem $f(x)=2-\\frac{3}{x+3}$. Atunci $\\int_0^1 f(x)\\,dx=\\left[2x-3\\ln(x+3)\\right]_0^1=2-3\\ln 4+3\\ln 3=2-3\\ln\\frac{4}{3}$.",
+   "trap_ro": "Scrierea lui $\\frac{2x+3}{x+3}=2+\\frac{3}{x+3}$, cu semnul greșit la al doilea termen.",
+   "barem_ro": "3p: $\\int_0^1\\left(2-\\frac{3}{x+3}\\right)dx=2x-3\\ln(x+3)\\Big|_0^1$; 2p: $2-3\\ln\\frac{4}{3}$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $(x+3)f(x)=2x+3$, integrandul este $e^x(2x+3)^n$. Integrăm prin părți cu $u=(2x+3)^n$, $dv=e^x\\,dx$: $I_n=\\left[e^x(2x+3)^n\\right]_0^1-2n\\int_0^1 e^x(2x+3)^{n-1}\\,dx=e\\cdot 5^n-3^n-2nI_{n-1}$. Prin urmare $I_n+2nI_{n-1}=e\\cdot 5^n-3^n$.",
+   "trap_ro": "Uitarea faptului că $(x+3)^n\\left(f(x)\\right)^n=(2x+3)^n$ și neefectuarea simplificării înainte de integrare.",
+   "barem_ro": "3p: integrarea prin părți cu termenul de frontieră $e\\cdot 5^n-3^n$; 2p: $I_n=e\\cdot 5^n-3^n-2nI_{n-1}$"
+  }
+ }
+}

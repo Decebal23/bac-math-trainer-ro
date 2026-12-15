@@ -1,0 +1,95 @@
+{
+ "paper": "2014 Special session",
+ "items": {
+  "I.1": {
+   "solution_ro": "$3(2+4i)+2(1-6i)=6+12i+2-12i=8$.",
+   "trap_ro": "Greșeală de semn la distributivitatea lui 2(1-6i).",
+   "barem_ro": "3p: 6+12i+2-12i; 2p: =8"
+  },
+  "I.2": {
+   "solution_ro": "Discriminantul este $\\Delta=4-4=0$, deci parabola are un singur punct comun cu $Ox$ (vârful $(-1,0)$), adică este tangentă la $Ox$.",
+   "trap_ro": "Calculul lui Delta cu semnul greșit al termenului 2x.",
+   "barem_ro": "3p: Delta=4-4=0; 2p: deci parabola este tangentă la Ox"
+  },
+  "I.3": {
+   "solution_ro": "Deoarece bazele sunt egale, $x^2+4=4x$, adică $(x-2)^2=0$, deci $x=2$.",
+   "trap_ro": "Scrierea greșită a ecuației de gradul al doilea și obținerea a două rădăcini distincte.",
+   "barem_ro": "3p: x^2+4=4x dacă și numai dacă x^2-4x+4=0; 2p: x=2"
+  },
+  "I.4": {
+   "solution_ro": "Cifra unităților poate fi aleasă în 4 moduri, iar cifra zecilor în 3 moduri (diferită de cifra unităților), deci $4\\cdot 3=12$ numere.",
+   "trap_ro": "Admiterea cifrelor repetate, ceea ce dă 16 în loc de 12.",
+   "barem_ro": "3p: 4 alegeri pentru cifra unităților; 2p: 4*3=12"
+  },
+  "I.5": {
+   "solution_ro": "Panta dreptei $BC$ este $m_{BC}=\\frac{2-(-2)}{4-(-4)}=\\frac12$, deci $m_d=-2$. Prin $A(-2,2)$: $y-2=-2(x+2)$, adică $y=-2x-2$.",
+   "trap_ro": "Folosirea pantei dreptei BC în locul inversului său cu semn schimbat.",
+   "barem_ro": "2p: m_BC=1/2, m_d=-2; 3p: d: y=-2x-2"
+  },
+  "I.6": {
+   "solution_ro": "$\\sin\\frac{\\pi}{4}=\\frac{\\sqrt2}{2}$ și $\\cos\\frac{3\\pi}{4}=-\\frac{\\sqrt2}{2}$, deci suma este $0$.",
+   "trap_ro": "Greșeală de semn pentru cos(3pi/4), care se află în cadranul al doilea.",
+   "barem_ro": "2p: sin(pi/4)=sqrt(2)/2; 3p: cos(3pi/4)=-sqrt(2)/2, suma 0"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=I_3$, deci $\\det(A(0))=1$.",
+   "trap_ro": "Neobservarea faptului că A(0) este matricea identitate.",
+   "barem_ro": "2p: A(0)=I_3 cu dezvoltarea determinantului; 3p: det A(0)=1"
+  },
+  "II.1b": {
+   "solution_ro": "$A(n)A(1)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 2^{n+1} & 0 \\\\ 0 & 2^{n+1}-1 & 1 \\end{pmatrix}$, iar $A(3)$ are $2^3=8$ pe poziția (2,2). Deci $2^{n+1}=8$, de unde $n=2$.",
+   "trap_ro": "Eroare de un pas în exponentul n+1 la compararea cu A(3).",
+   "barem_ro": "3p: A(n)A(1) calculată; 2p: A(3) se potrivește, deci n=2"
+  },
+  "II.1c": {
+   "solution_ro": "$A(p)A(q)=A(p+q)$ pentru orice numere naturale $p,q$. Deci $A(p+q)=A(pq)$ dă $p+q=pq$, adică $(p-1)(q-1)=1$. Pe mulțimea numerelor naturale aceasta dă $p=q=0$ sau $p=q=2$.",
+   "trap_ro": "Folosirea directă a relației A(p)A(q)=A(pq) în loc de A(p+q), ceea ce dă o condiție greșită.",
+   "barem_ro": "2p: A(p)A(q)=A(p+q); 1p: p+q=pq dacă și numai dacă (p-1)(q-1)=1; 2p: p=q=0 sau p=q=2"
+  },
+  "II.2a": {
+   "solution_ro": "$f(0)=0^3+0^2-3\\cdot 0+2=2$.",
+   "trap_ro": "Confundarea lui f(0) cu coeficientul lui X.",
+   "barem_ro": "3p: f(0)=0^3+0^2-3*0+2; 2p: =2"
+  },
+  "II.2b": {
+   "solution_ro": "$f=(X+1)(X^2-4)+(X+6)$, deoarece $(X+1)(X^2-4)=X^3+X^2-4X-4$ și $f-(X^3+X^2-4X-4)=X+6$. Deci câtul este $X+1$, iar restul $X+6$.",
+   "trap_ro": "Greșeală de semn în rest la scăderea lui -4X-4 din -3X+2.",
+   "barem_ro": "3p: câtul X+1; 2p: restul X+6"
+  },
+  "II.2c": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1+x_2+x_3=-1$ și $x_1x_2+x_2x_3+x_3x_1=-3$. Suma pătratelor diferențelor este egală cu $2(x_1+x_2+x_3)^2-6(x_1x_2+x_2x_3+x_3x_1)=2+18=20$.",
+   "trap_ro": "Greșeli de semn la relațiile lui Viète sau uitarea factorului 2 din identitate.",
+   "barem_ro": "2p: x1+x2+x3=-1, x1x2+x2x3+x3x1=-3; 3p: expresia rescrisă ca 2S^2-6P și egală cu 20"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=(3x)'+(e^x)'=3+e^x$.",
+   "trap_ro": "Scrierea derivatei lui e^x ca x e^(x-1) sau eliminarea lui 3.",
+   "barem_ro": "2p: (3x)'+(e^x)' calculată; 3p: f'(x)=3+e^x"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to-\\infty}\\frac{f(x)}{x}=\\lim_{x\\to-\\infty}\\frac{3x+e^x}{x}=3$ și $\\lim_{x\\to-\\infty}(f(x)-3x)=\\lim_{x\\to-\\infty}e^x=0$. Deci asimptota oblică este $y=3x$.",
+   "trap_ro": "Folosirea lui x->+infinit, unde e^x nu tinde la 0, deci nu există asimptota y=3x.",
+   "barem_ro": "2p: m=3; 3p: n=0 deoarece e^x -> 0, deci y=3x"
+  },
+  "III.1c": {
+   "solution_ro": "Fie $g(x)=f(x)-4x-1=e^x-x-1$. Atunci $g'(x)=e^x-1$, care este negativă pentru $x<0$ și pozitivă pentru $x>0$, deci $g$ are minimul $g(0)=0$. Rezultă $g(x)\\ge 0$, adică $f(x)\\ge 4x+1$.",
+   "trap_ro": "Uitarea de a arăta că minimul lui g se află în x=0 înainte de a trage concluzia inegalității.",
+   "barem_ro": "3p: g'(0)=0, g'<0 pe (-inf,0), g'>0 pe (0,inf); 2p: g(x)>=g(0)=0, deci f(x)>=4x+1"
+  },
+  "III.2a": {
+   "solution_ro": "$(x^2+x+1)f(x)=x^3$, deci integrala este egală cu $\\int_0^1 x^3\\,dx=\\left.\\frac{x^4}{4}\\right|_0^1=\\frac14$.",
+   "trap_ro": "Necancelarea factorului (x^2+x+1) înainte de integrare.",
+   "barem_ro": "2p: integrandul se simplifică la x^3; 3p: integrala este egală cu 1/4"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)-x+1=\\frac{x^3-(x-1)(x^2+x+1)}{x^2+x+1}=\\frac{1}{x^2+x+1}$. Scriind $x^2+x+1=\\left(x+\\frac12\\right)^2+\\frac34$, integrala este $\\left.\\frac{2}{\\sqrt3}\\arctan\\frac{2x+1}{\\sqrt3}\\right|_0^1=\\frac{2}{\\sqrt3}\\left(\\frac{\\pi}{3}-\\frac{\\pi}{6}\\right)=\\frac{\\pi}{3\\sqrt3}$.",
+   "trap_ro": "Constantă greșită în primitiva arctg, de exemplu 1/sqrt3 în loc de 2/sqrt3.",
+   "barem_ro": "3p: f(x)-x+1 = 1/(x^2+x+1) și primitiva (2/sqrt3) arctg((2x+1)/sqrt3); 2p: evaluarea dă pi/(3 sqrt 3)"
+  },
+  "III.2c": {
+   "solution_ro": "Conform regulii lui L'Hôpital (numărătorul și numitorul tind la 0), limita este egală cu $\\lim_{t\\to0}\\frac{f(t)}{4t^3}=\\lim_{t\\to0}\\frac{t^3}{4t^3(t^2+t+1)}=\\frac14$.",
+   "trap_ro": "Aplicarea regulii lui L'Hôpital fără verificarea formei 0/0 sau derivarea unei puteri greșite a lui t.",
+   "barem_ro": "3p: L'Hopital, limita devine lim f(t)/(4t^3); 2p: simplificarea dă 1/4"
+  }
+ }
+}

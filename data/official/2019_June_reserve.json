@@ -1,0 +1,223 @@
+{
+ "paper": "2019 June reserve",
+ "no_barem": false,
+ "notes": "Subject is Varianta 2 of the 2019 reserve session (S1R). Barem and subject agree; no unreadable pages. III.1 c) barem works with f(x)+ln4, i.e. sqrt(x)-ln(x/4) = f(x)+ln4, which is how the inequality is proved.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați suma primilor trei termeni ai progresiei geometrice $(b_n)_{n\\ge1}$, știind că $b_1=1$ și $b_2=3$.",
+   "kind": "answer",
+   "answer": "13",
+   "accepted": [
+    "13"
+   ],
+   "solution": "The ratio is $q=\\frac{b_2}{b_1}=3$, so $b_3=b_2\\cdot q=9$. The sum is $b_1+b_2+b_3=1+3+9=13$.",
+   "barem": "3p: $q=3$, $b_3=9$; 2p: $b_1+b_2+b_3=1+3+9=13$",
+   "trap": "Adding $b_1+b_2$ only, or using $q=2$ from the indices."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2+mx+7=0$, unde $m$ este număr real. Determinați numărul real $m$ pentru care $2x_1+2x_2+3x_1x_2=1$.",
+   "kind": "answer",
+   "answer": "m=10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "By Vieta, $x_1+x_2=-m$ and $x_1x_2=7$. Then $2x_1+2x_2+3x_1x_2=-2m+21=1$, so $m=10$.",
+   "barem": "2p: $x_1+x_2=-m$, $x_1x_2=7$; 3p: $-2m+21=1$, so $m=10$",
+   "trap": "Using $x_1x_2=-7$ or $x_1+x_2=m$ from the sign of the coefficient."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(x-2)+\\log_2(x+2)=5$.",
+   "kind": "answer",
+   "answer": "x=6",
+   "accepted": [
+    "6"
+   ],
+   "solution": "Domain: $x>2$. Then $\\log_2\\left((x-2)(x+2)\\right)=5$, so $x^2-4=32$, i.e. $x^2-36=0$. So $x=\\pm6$, and only $x=6$ satisfies $x>2$.",
+   "barem": "3p: $(x-2)(x+2)=2^5\\Rightarrow x^2-36=0$; 2p: $x=-6$ does not work, $x=6$ works",
+   "trap": "Keeping $x=-6$ without checking the domain $x>2$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale de trei cifre distincte se pot forma cu elementele mulțimii $\\{1,2,3,4,5\\}$.",
+   "kind": "answer",
+   "answer": "60",
+   "accepted": [
+    "60"
+   ],
+   "solution": "The first digit has 5 choices, the second has 4 and the third has 3, so there are $5\\cdot4\\cdot3=60$ numbers.",
+   "barem": "1p: first digit in 5 ways; 1p: second digit in 4 ways; 3p: $5\\cdot4\\cdot3=60$ numbers",
+   "trap": "Allowing repeated digits, which gives $125$ instead of $60$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,6)$ și $B(6,2)$. Determinați coordonatele punctului $M$, știind că $\\overrightarrow{AM}=\\overrightarrow{MB}$.",
+   "kind": "answer",
+   "answer": "M(4,4)",
+   "accepted": [
+    "4,4"
+   ],
+   "solution": "$\\overrightarrow{AM}=\\overrightarrow{MB}$ means $M$ is the midpoint of $AB$: $M=\\left(\\frac{2+6}{2},\\frac{6+2}{2}\\right)=(4,4)$.",
+   "barem": "3p: $M$ is the midpoint of $AB$; 2p: $x_M=4$, $y_M=4$",
+   "trap": "Computing the midpoint wrongly as $(3,3)$ by dividing the sum by 4."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$ cu $AB=3\\sqrt{3}$, $AC=4$ și $\\angle A=\\frac{2\\pi}{3}$. Arătați că aria triunghiului $ABC$ este egală cu $9$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\mathcal{A}_{ABC}=\\frac{AB\\cdot AC\\cdot\\sin A}{2}=\\frac{3\\sqrt{3}\\cdot4\\cdot\\frac{\\sqrt{3}}{2}}{2}=\\frac{36/2}{2}=9$, using $\\sin\\frac{2\\pi}{3}=\\frac{\\sqrt{3}}{2}$.",
+   "barem": "3p: $\\mathcal{A}_{ABC}=\\frac{AB\\cdot AC\\cdot\\sin\\frac{2\\pi}{3}}{2}=\\frac{3\\sqrt{3}\\cdot4\\cdot\\frac{\\sqrt{3}}{2}}{2}$; 2p: $=\\frac{12\\cdot3}{4}=9$",
+   "trap": "Using $\\sin\\frac{2\\pi}{3}=-\\frac{\\sqrt{3}}{2}$ with the wrong sign, which gives a negative area."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & -a & -1 \\\\ 1 & 1 & a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+z=1 \\\\ x-ay-z=1 \\\\ x+y+az=2 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det(A(0))=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & -1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Expanding along the first row, $\\det A(0)=0-1\\cdot(0+1)+1\\cdot(1-0)=-1+1=0$.",
+   "barem": "2p: $\\det A(0)$ written out; 3p: $=0+1+(-1)-0-0-0=0$",
+   "trap": "Sign error in the cofactor expansion, which gives $\\pm2$ instead of $0$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & -a & -1 \\\\ 1 & 1 & a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+z=1 \\\\ x-ay-z=1 \\\\ x+y+az=2 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Demonstrați că $\\det(A(a))=a(1-a)(1+a)$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\det A(a)=a(-a^2+1)-1\\cdot(a+1)+1\\cdot(1+a)=-a^3+a=a(1-a^2)=a(1-a)(1+a)$.",
+   "barem": "3p: $\\det A(a)=-a^3+a$; 2p: $=a(1-a^2)=a(1-a)(1+a)$",
+   "trap": "Losing the sign of one cofactor, which gives $a^3-a$ instead of $-a^3+a$."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} a & 1 & 1 \\\\ 1 & -a & -1 \\\\ 1 & 1 & a \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} ax+y+z=1 \\\\ x-ay-z=1 \\\\ x+y+az=2 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=0$, demonstrați că sistemul de ecuații are o infinitate de soluții de forma $(x_0,y_0,z_0)$ cu $x_0$, $y_0$ și $z_0$ numere întregi.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=0$ the system is $y+z=1$, $x-z=1$, $x+y=2$. From the second equation $x=1+z$, and from the first $y=1-z$; the third equation $x+y=2$ then holds identically. So the solutions are $(1+\\alpha,1-\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$. For $\\alpha\\in\\mathbb{Z}$ all three coordinates are integers, and there are infinitely many such $\\alpha$.",
+   "barem": "3p: the system is compatible undetermined with solutions $(1+\\alpha,1-\\alpha,\\alpha)$, $\\alpha\\in\\mathbb{R}$; 2p: for $\\alpha\\in\\mathbb{Z}$, $x_0=1+\\alpha$, $y_0=1-\\alpha$, $z_0=\\alpha$ are integers",
+   "trap": "Eliminating the wrong variable, which gives a parametrisation that is not integer-valued."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=(x-2019)(y-2019)+2019$.",
+   "statement": "Arătați că $x*2019=2019$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*2019=(x-2019)(2019-2019)+2019=(x-2019)\\cdot0+2019=2019$.",
+   "barem": "3p: $x*2019=(x-2019)(2019-2019)+2019$; 2p: $=0+2019=2019$",
+   "trap": "Expanding instead of noticing that the factor $2019-2019$ is zero."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=(x-2019)(y-2019)+2019$.",
+   "statement": "Determinați numerele reale $x$, știind că $(x*x)*x=x$.",
+   "kind": "answer",
+   "answer": "x\\in\\{2018,2019,2020\\}",
+   "accepted": [
+    "2018,2019,2020"
+   ],
+   "solution": "$x*x=(x-2019)^2+2019$, and $(x*x)*x=(x-2019)^3+2019$. The equation $(x-2019)^3+2019=x$ becomes $(x-2019)\\left((x-2019)^2-1\\right)=0$, so $x=2019$ or $x-2019=\\pm1$, i.e. $x\\in\\{2018,2019,2020\\}$.",
+   "barem": "2p: $x*x=(x-2019)^2+2019$ and $(x*x)*x=(x-2019)^3+2019$; 3p: $(x-2019)\\left((x-2019)^2-1\\right)=0$, so $x=2018$, $x=2019$ or $x=2020$",
+   "trap": "Missing one of the three roots, usually $x=2019$ from the factor $x-2019$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție $x*y=(x-2019)(y-2019)+2019$.",
+   "statement": "Determinați perechile de numere întregi $m$ și $n$ pentru care $m*n=2020$.",
+   "kind": "answer",
+   "answer": "(m,n)\\in\\{(2018,2018),(2020,2020)\\}",
+   "accepted": [
+    "(2018,2018),(2020,2020)",
+    "(2020,2020),(2018,2018)"
+   ],
+   "solution": "$m*n=2020$ gives $(m-2019)(n-2019)+2019=2020$, so $(m-2019)(n-2019)=1$. With $m,n$ integers, both factors are $1$ or both are $-1$. Hence $(m,n)=(2020,2020)$ or $(2018,2018)$.",
+   "barem": "2p: $(m-2019)(n-2019)=1$; 3p: integer solutions $m=n=2018$ or $m=n=2020$",
+   "trap": "Forgetting the pair with both factors equal to $-1$, which gives $(2018,2018)$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\sqrt{x}-\\ln x$.",
+   "statement": "Arătați că $f'(x)=\\frac{\\sqrt{x}-2}{2x}$, $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{1}{2\\sqrt{x}}-\\frac{1}{x}=\\frac{\\sqrt{x}}{2x}-\\frac{2}{2x}=\\frac{\\sqrt{x}-2}{2x}$.",
+   "barem": "3p: $f'(x)=\\frac{1}{2\\sqrt{x}}-\\frac{1}{x}$; 2p: $=\\frac{\\sqrt{x}-2}{2x}$",
+   "trap": "Writing $\\frac{1}{2\\sqrt{x}}$ as $\\frac{1}{2x}$ when putting over a common denominator."
+  },
+  "III.1b": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\sqrt{x}-\\ln x$.",
+   "statement": "Determinați ecuația tangentei la graficul funcției $f$, în punctul de abscisă $x=1$, situat pe graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=-\\frac{1}{2}x+\\frac{3}{2}",
+   "accepted": [
+    "y=-1/2x+3/2",
+    "y=-x/2+3/2"
+   ],
+   "solution": "$f(1)=1$ and $f'(1)=\\frac{1-2}{2}=-\\frac{1}{2}$. The tangent is $y-f(1)=f'(1)(x-1)$, i.e. $y-1=-\\frac{1}{2}(x-1)$, so $y=-\\frac{1}{2}x+\\frac{3}{2}$.",
+   "barem": "2p: $f(1)=1$, $f'(1)=-\\frac{1}{2}$; 3p: $y-f(1)=f'(1)(x-1)$, so $y=-\\frac{1}{2}x+\\frac{3}{2}$",
+   "trap": "Using $f'(1)=\\frac{1}{2}$ from the first term alone and forgetting the $-\\frac{1}{x}$ term."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=\\sqrt{x}-\\ln x$.",
+   "statement": "Demonstrați că $\\sqrt{x}-\\ln\\frac{x}{4}\\ge2$, pentru orice $x\\in(0,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\sqrt{x}-\\ln\\frac{x}{4}=f(x)+\\ln4$. From III.1a, $f'(x)\\le0$ on $(0,4]$ and $f'(x)\\ge0$ on $[4,+\\infty)$, so $f$ has minimum $f(4)=2-\\ln4$. Hence $f(x)+\\ln4\\ge2$ for all $x>0$.",
+   "barem": "1p: $f'(x)=0\\Leftrightarrow x=4$; 2p: $f$ decreasing on $(0,4]$ and increasing on $[4,+\\infty)$; 2p: $f(x)\\ge f(4)=2-\\ln4$, so $\\sqrt{x}-\\ln\\frac{x}{4}\\ge2$",
+   "trap": "Using $f$ directly and forgetting the constant $\\ln4$ that converts $\\ln x$ into $\\ln\\frac{x}{4}$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{x^2+9}$.",
+   "statement": "Arătați că $\\int_0^1\\left(x^2+9\\right)f(x)\\,dx=\\frac{1}{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(x^2+9)f(x)=x^2$, so $\\int_0^1x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_0^1=\\frac{1}{3}$.",
+   "barem": "3p: $\\int_0^1x^2\\,dx=\\left.\\frac{x^3}{3}\\right|_0^1$; 2p: $=\\frac{1}{3}-0=\\frac{1}{3}$",
+   "trap": "Not cancelling the factor $x^2+9$ before integrating."
+  },
+  "III.2b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{x^2+9}$.",
+   "statement": "Demonstrați că orice primitivă a funcției $f$ are un singur punct de inflexiune.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Let $F$ be a primitive of $f$. Then $F''=f'=\\frac{18x}{(x^2+9)^2}$. $F''(x)=0$ only at $x=0$, with $F''<0$ on $(-\\infty,0)$ and $F''>0$ on $(0,+\\infty)$. So $F$ has exactly one inflection point, at $x=0$.",
+   "barem": "2p: $F'=f$, $F''=f'=\\frac{18x}{(x^2+9)^2}$; 1p: $F''(x)=0\\Leftrightarrow x=0$; 2p: $F''$ changes sign at $0$, so one inflection point",
+   "trap": "Computing $f'$ with the quotient rule incorrectly and getting a numerator other than $18x$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x^2}{x^2+9}$.",
+   "statement": "Pentru fiecare număr natural nenul $n$, se consideră $I_n=\\int_0^1x^{2n}f(x)\\,dx$. Arătați că $\\lim_{n\\to+\\infty}I_n=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,1]$, $0\\le f(x)\\le1$, so $0\\le x^{2n}f(x)\\le x^{2n}$. Integrating, $0\\le I_n\\le\\int_0^1x^{2n}\\,dx=\\frac{1}{2n+1}$. Since $\\frac{1}{2n+1}\\to0$, we get $I_n\\to0$.",
+   "barem": "2p: $0\\le x^{2n}f(x)\\le x^{2n}$ on $[0,1]$; 3p: $0\\le I_n\\le\\frac{1}{2n+1}$, so $\\lim_{n\\to+\\infty}I_n=0$",
+   "trap": "Using $f(x)\\le1$ without checking that $f(x)\\ge0$ on $[0,1]$, which is needed for the lower bound."
+  }
+ }
+}

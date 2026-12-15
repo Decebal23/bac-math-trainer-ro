@@ -1,0 +1,228 @@
+{
+ "paper": "2019 Simulation XII",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Complex numbers",
+   "stem": "",
+   "statement": "Calculați modulul numărului complex $z=\\left(2-i\\right)\\left(3+2i\\right)-4\\left(1+i\\right)$.",
+   "kind": "answer",
+   "answer": "5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "$(2-i)(3+2i)=6+4i-3i-2i^2=8+i$. So $z=8+i-4-4i=4-3i$, and $|z|=\\sqrt{4^2+(-3)^2}=5$.",
+   "barem": "3p: $z=6-3i+4i-2i^2-4-4i=4-3i$; 2p: $|z|=\\sqrt{4^2+(-3)^2}=5$",
+   "trap": "Sign error when using $i^2=-1$ in the product $(2-i)(3+2i)$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Determinați valorile reale ale lui $m$ pentru care $x^2-(2m+1)x+m(m-1)\\geq 0$, pentru orice număr real $x$.",
+   "kind": "answer",
+   "answer": "m\\in\\left(-\\infty,-\\frac{1}{8}\\right]",
+   "accepted": [
+    "(-inf,-1/8]"
+   ],
+   "solution": "A quadratic with positive leading coefficient is nonnegative for all $x$ iff $\\Delta\\leq 0$. Here $\\Delta=(2m+1)^2-4m(m-1)=8m+1$. So $8m+1\\leq 0$, i.e. $m\\leq -\\frac{1}{8}$.",
+   "barem": "2p: $\\Delta=(2m+1)^2-4m(m-1)=8m+1$; 3p: $\\Delta\\leq 0$, deci $m\\in\\left(-\\infty,-\\frac{1}{8}\\right]$",
+   "trap": "Writing the condition as $\\Delta\\geq 0$ instead of $\\Delta\\leq 0$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\log_2 x-\\log_x 2=1$.",
+   "kind": "answer",
+   "answer": "x\\in\\left\\{\\frac{1}{\\sqrt{2}},\\,2\\right\\}",
+   "accepted": [
+    "1/sqrt(2),2",
+    "sqrt(2)/2,2"
+   ],
+   "solution": "Let $t=\\log_2 x$ (so $x>0$, $x\\neq 1$). Then $\\log_x 2=\\frac{1}{t}$, and the equation is $2t-\\frac{1}{t}=1$, i.e. $2t^2-t-1=0$, so $(2t+1)(t-1)=0$. Thus $t=1$ gives $x=2$, and $t=-\\frac{1}{2}$ gives $x=\\frac{1}{\\sqrt{2}}$. Both are valid.",
+   "barem": "3p: $\\left(2\\log_2 x+1\\right)\\left(\\log_2 x-1\\right)=0$; 2p: $x=\\frac{1}{\\sqrt{2}}$ sau $x=2$, care convin",
+   "trap": "Forgetting the change of base $\\log_x 2=\\frac{1}{\\log_2 x}$ or losing one of the two solutions."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul de elemente ale unei mulțimi $A$, știind că mulțimea $A$ are exact $16$ submulțimi cu cel mult două elemente.",
+   "kind": "answer",
+   "answer": "n=5",
+   "accepted": [
+    "5"
+   ],
+   "solution": "If $A$ has $n$ elements, the subsets with at most two elements number $C_n^0+C_n^1+C_n^2=1+n+\\frac{n(n-1)}{2}$. Setting this equal to $16$ gives $n^2+n-30=0$, so $n=5$ (since $n$ is natural).",
+   "barem": "3p: $C_n^0+C_n^1+C_n^2$ with $1+n+\\frac{n(n-1)}{2}=16$; 2p: $n=5$",
+   "trap": "Forgetting the empty set in the count, which gives $n(n+1)/2=16$ and no integer solution."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, punctul $M$ mijlocul laturii $BC$ și punctul $N$ mijlocul segmentului $AM$. Demonstrați că $2\\overrightarrow{AN}+\\overrightarrow{BN}+\\overrightarrow{CN}=\\overrightarrow{0}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $M$ is the midpoint of $BC$, $\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{MN}$. Since $N$ is the midpoint of $AM$, $\\overrightarrow{MN}=\\overrightarrow{NA}$, so $\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{NA}=-2\\overrightarrow{AN}$. Hence $2\\overrightarrow{AN}+\\overrightarrow{BN}+\\overrightarrow{CN}=\\vec{0}$.",
+   "barem": "2p: $\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{MN}$; 3p: $\\overrightarrow{MN}=\\overrightarrow{NA}$, so $2\\overrightarrow{AN}+\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{AN}+2\\overrightarrow{NA}=\\vec{0}$",
+   "trap": "Sign mistakes when converting $\\overrightarrow{NA}$ to $\\overrightarrow{AN}$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați $x\\in\\left(\\frac{\\pi}{2},\\pi\\right)$, știind că $1+3\\cos x=\\cos 2x$.",
+   "kind": "answer",
+   "answer": "x=\\frac{2\\pi}{3}",
+   "accepted": [
+    "2pi/3"
+   ],
+   "solution": "Using $\\cos 2x=2\\cos^2 x-1$: $2\\cos^2x-3\\cos x-2=0$, i.e. $(\\cos x-2)(2\\cos x+1)=0$. Since $\\cos x\\neq 2$, $\\cos x=-\\frac{1}{2}$. On $\\left(\\frac{\\pi}{2},\\pi\\right)$ this gives $x=\\frac{2\\pi}{3}$.",
+   "barem": "3p: $2\\cos^2x-3\\cos x-2=0\\Leftrightarrow(\\cos x-2)(2\\cos x+1)=0$; 2p: $\\cos x=-\\frac{1}{2}$ and $x=\\frac{2\\pi}{3}$",
+   "trap": "Forgetting that $\\cos x=2$ is impossible, or choosing $x=\\frac{4\\pi}{3}$, which is outside the interval."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 2 & a \\\\ 2 & a & 4 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+y+z=1 \\\\ x+2y+az=2 \\\\ 2x+ay+4z=3 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(a)\\right)=a(3-a)$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\det A(a)=1(8-a^2)-1(4-2a)+1(a-4)=8-a^2-4+2a+a-4=-a^2+3a=a(3-a)$, for every real $a$.",
+   "barem": "3p: $\\det A(a)=8+a+2a-4-a^2-4$; 2p: $=-a^2+3a=a(3-a)$, pentru orice număr real $a$",
+   "trap": "Sign errors in the cofactor expansion, especially the middle term $-(4-2a)$."
+  },
+  "II.1b": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 2 & a \\\\ 2 & a & 4 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+y+z=1 \\\\ x+2y+az=2 \\\\ 2x+ay+4z=3 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Pentru $a=0$, demonstrați că sistemul de ecuații este incompatibil.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $a=0$, $\\det A(0)=0$ (from part a), and the principal minor $\\begin{vmatrix} 1 & 1 \\\\ 1 & 2 \\end{vmatrix}=1\\neq 0$, so $\\operatorname{rank}A(0)=2$. The characteristic minor is $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 2 \\\\ 2 & 0 & 3 \\end{vmatrix}=3\\neq 0$, so the rank of the augmented matrix is $3>2$. By Kronecker-Capelli the system is incompatible.",
+   "barem": "2p: $\\det A(0)=0$ and a minor principal $\\begin{vmatrix} 1 & 1 \\\\ 1 & 2 \\end{vmatrix}\\neq 0$; 3p: minorul caracteristic $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 2 \\\\ 2 & 0 & 3 \\end{vmatrix}=3\\neq 0$, deci sistemul este incompatibil",
+   "trap": "Concluding from $\\det A(0)=0$ alone that the system is incompatible or indeterminate, without checking the characteristic minor."
+  },
+  "II.1c": {
+   "category": "Systems of linear equations",
+   "stem": "Se consideră matricea $A(a)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 2 & a \\\\ 2 & a & 4 \\end{pmatrix}$ și sistemul de ecuații $\\begin{cases} x+y+z=1 \\\\ x+2y+az=2 \\\\ 2x+ay+4z=3 \\end{cases}$, unde $a$ este număr real.",
+   "statement": "Determinați numerele întregi $a$ pentru care sistemul de ecuații are soluție unică $(x_0,y_0,z_0)$ și $x_0$, $y_0$ și $z_0$ sunt numere întregi.",
+   "kind": "answer",
+   "answer": "a\\in\\{-1,1\\}",
+   "accepted": [
+    "-1,1"
+   ],
+   "solution": "Unique solution requires $\\det A(a)\\neq 0$, i.e. $a\\in\\mathbb{Z}\\setminus\\{0,3\\}$. The solution is $(x_0,y_0,z_0)=\\left(1-\\frac{2}{a},\\frac{1}{a},\\frac{1}{a}\\right)$, which can be checked in all three equations. All three components are integers iff $\\frac{1}{a}\\in\\mathbb{Z}$, i.e. $a\\in\\{-1,1\\}$. Both values satisfy $a\\neq 0,3$.",
+   "barem": "3p: $a\\in\\mathbb{Z}\\setminus\\{0,3\\}$ and the solution $\\left(1-\\frac{2}{a},\\frac{1}{a},\\frac{1}{a}\\right)$; 2p: $\\frac{1}{a}\\in\\mathbb{Z}$, deci $a=-1$ sau $a=1$, care convin",
+   "trap": "Forgetting to check that $1-\\frac{2}{a}$ is also an integer, or including $a=3$ or $a=0$."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=\\sqrt{x^2y^2+x^2+y^2}$.",
+   "statement": "Demonstrați că $x\\circ y=\\sqrt{\\left(x^2+1\\right)\\left(y^2+1\\right)-1}$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\left(x^2+1\\right)\\left(y^2+1\\right)-1=x^2y^2+x^2+y^2+1-1=x^2y^2+x^2+y^2$. Taking the square root gives $x\\circ y$.",
+   "barem": "2p: $x\\circ y=\\sqrt{x^2y^2+x^2+y^2+1-1}$; 3p: $=\\sqrt{x^2\\left(y^2+1\\right)+\\left(y^2+1\\right)-1}=\\sqrt{\\left(x^2+1\\right)\\left(y^2+1\\right)-1}$",
+   "trap": "Dropping the $+1$ and $-1$ or making an error in factoring $x^2y^2+x^2+y^2+1$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=\\sqrt{x^2y^2+x^2+y^2}$.",
+   "statement": "Determinați perechile de numere naturale $a$ și $b$, știind că $a\\circ b=1$.",
+   "kind": "answer",
+   "answer": "(a,b)\\in\\{(1,0),(0,1)\\}",
+   "accepted": [
+    "(1,0),(0,1)"
+   ],
+   "solution": "By part a), $a\\circ b=1$ gives $\\sqrt{(a^2+1)(b^2+1)-1}=1$, so $(a^2+1)(b^2+1)=2$. Since $a^2+1\\geq 1$ and $b^2+1\\geq 1$ are integers whose product is $2$, one of them equals $1$ and the other $2$. This gives $(a,b)=(0,1)$ or $(1,0)$.",
+   "barem": "2p: $(a^2+1)(b^2+1)-1=1\\Leftrightarrow(a^2+1)(b^2+1)=2$; 3p: $a=1$, $b=0$ sau $a=0$, $b=1$",
+   "trap": "Forgetting the pair with $a=0$ (treating 0 as not natural), or missing one of the two pairs."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=\\sqrt{x^2y^2+x^2+y^2}$.",
+   "statement": "Demonstrați că pentru orice număr natural $n$, $n\\geq 2$, numărul $\\underbrace{1\\circ 1\\circ\\ldots\\circ 1}_{n \\text{ de } 1}$ nu este natural.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "By induction (using part a)), $1\\circ 1\\circ\\ldots\\circ 1=\\sqrt{2^n-1}$ for $n\\geq 2$. Suppose $\\sqrt{2^n-1}=k\\in\\mathbb{N}$. Then $2^n-1=k^2$ is odd, so $k$ is odd, $k=2m+1$, and $2^n-1=4m^2+4m+1$, i.e. $2^{n-1}=2m^2+2m+1$. The right side is odd, but $2^{n-1}$ is even for $n\\geq 2$. Contradiction.",
+   "barem": "2p: $1\\circ 1\\circ\\ldots\\circ 1=\\sqrt{2^n-1}$; 3p: if $\\sqrt{2^n-1}=k\\in\\mathbb{N}$ then $k$ is odd, $k=2m+1$, $2^{n-1}=2m^2+2m+1$, which is impossible for $n\\geq 2$",
+   "trap": "Proving $\\sqrt{2^n-1}$ is not an integer only for small $n$ instead of using a parity argument for all $n\\geq 2$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+2x+2}-x+1$.",
+   "statement": "Arătați că $f'(x)=\\frac{x+1-\\sqrt{x^2+2x+2}}{\\sqrt{x^2+2x+2}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{2x+2}{2\\sqrt{x^2+2x+2}}-1=\\frac{x+1}{\\sqrt{x^2+2x+2}}-1=\\frac{x+1-\\sqrt{x^2+2x+2}}{\\sqrt{x^2+2x+2}}$, for all real $x$.",
+   "barem": "3p: $f'(x)=\\frac{2x+2}{2\\sqrt{x^2+2x+2}}-1$; 2p: $=\\frac{x+1}{\\sqrt{x^2+2x+2}}-1=\\frac{x+1-\\sqrt{x^2+2x+2}}{\\sqrt{x^2+2x+2}}$, $x\\in\\mathbb{R}$",
+   "trap": "Forgetting the factor $2$ in the derivative of the square root, or the $-1$ term from $-x$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+2x+2}-x+1$.",
+   "statement": "Determinați ecuația asimptotei oblice spre $-\\infty$ la graficul funcției $f$.",
+   "kind": "answer",
+   "answer": "y=-2x",
+   "accepted": [
+    "y=-2x"
+   ],
+   "solution": "For $x\\to-\\infty$, $\\sqrt{x^2+2x+2}\\sim -x$, so $\\lim_{x\\to-\\infty}\\frac{f(x)}{x}=-1-1=-2$. Also $\\lim_{x\\to-\\infty}\\left(f(x)+2x\\right)=\\lim_{x\\to-\\infty}\\left(\\sqrt{x^2+2x+2}+x+1\\right)=0$. So the oblique asymptote toward $-\\infty$ is $y=-2x$.",
+   "barem": "2p: $\\lim_{x\\to-\\infty}\\frac{f(x)}{x}=-2$; 3p: $\\lim_{x\\to-\\infty}\\left(f(x)+2x\\right)=0$, deci dreapta $y=-2x$ este asimptotă oblică spre $-\\infty$",
+   "trap": "Treating $\\sqrt{x^2}$ as $x$ for negative $x$, which flips the sign of the slope."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\sqrt{x^2+2x+2}-x+1$.",
+   "statement": "Determinați imaginea funcției $f$.",
+   "kind": "answer",
+   "answer": "\\operatorname{Im}f=(2,+\\infty)",
+   "accepted": [
+    "(2,inf)"
+   ],
+   "solution": "$\\sqrt{x^2+2x+2}>x+1$ for all real $x$ (since $x^2+2x+2>(x+1)^2$), so $f'(x)<0$ and $f$ is strictly decreasing on $\\mathbb{R}$. $f$ is continuous with $\\lim_{x\\to-\\infty}f(x)=+\\infty$ and $\\lim_{x\\to+\\infty}f(x)=2$, which is not attained. Hence $\\operatorname{Im}f=(2,+\\infty)$.",
+   "barem": "2p: $\\sqrt{x^2+2x+2}>x+1\\Rightarrow f'(x)<0$, so $f$ is strictly decreasing on $\\mathbb{R}$; 3p: $\\lim_{x\\to-\\infty}f(x)=+\\infty$, $\\lim_{x\\to+\\infty}f(x)=2$, deci $\\operatorname{Im}f=(2,+\\infty)$",
+   "trap": "Writing the image as $[2,+\\infty)$ and including the value $2$, which is only a limit and is never attained."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=x\\ln(x+1)$.",
+   "statement": "Calculați $\\int_1^2\\frac{(3x-2)f(x)}{\\ln(x+1)}\\,dx$.",
+   "kind": "answer",
+   "answer": "4",
+   "accepted": [
+    "4"
+   ],
+   "solution": "On $[1,2]$, $\\ln(x+1)\\neq 0$, so $\\frac{f(x)}{\\ln(x+1)}=x$. The integral is $\\int_1^2(3x^2-2x)\\,dx=\\left[x^3-x^2\\right]_1^2=(8-4)-(1-1)=4$.",
+   "barem": "3p: $\\int_1^2\\left(3x^2-2x\\right)dx=\\left.\\left(x^3-x^2\\right)\\right|_1^2$; 2p: $=8-4-1+1=4$",
+   "trap": "Arithmetic error when evaluating $\\left[x^3-x^2\\right]_1^2$, or failing to cancel the $\\ln(x+1)$ factor first."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=x\\ln(x+1)$.",
+   "statement": "Arătați că $\\int_0^1 f(x)\\,dx=\\frac{1}{4}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $u=\\ln(x+1)$, $dv=x\\,dx$, $v=\\frac{x^2-1}{2}$: $\\int_0^1 x\\ln(x+1)\\,dx=\\left.\\frac{x^2-1}{2}\\ln(x+1)\\right|_0^1-\\frac{1}{2}\\int_0^1(x-1)\\,dx$. The boundary term is $0$ and $-\\frac{1}{2}\\int_0^1(x-1)\\,dx=-\\frac{1}{2}\\left(\\frac{1}{2}-1\\right)=\\frac{1}{4}$.",
+   "barem": "3p: integration by parts $\\int_0^1 x\\ln(x+1)\\,dx=\\left.\\frac{x^2-1}{2}\\ln(x+1)\\right|_0^1-\\frac{1}{2}\\int_0^1(x-1)\\,dx$; 2p: $=-\\frac{1}{2}\\left(\\frac{x^2}{2}-x\\right)\\Big|_0^1=\\frac{1}{4}$",
+   "trap": "Choosing the wrong primitive of $x$ (using $\\frac{x^2}{2}$ instead of $\\frac{x^2-1}{2}$), which gives a nonzero boundary term at $x=0$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:(-1,+\\infty)\\to\\mathbb{R}$, $f(x)=x\\ln(x+1)$.",
+   "statement": "Calculați $\\lim_{t\\to 0}\\frac{1}{t^3}\\int_0^t f(x)\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{3}",
+   "accepted": [
+    "1/3"
+   ],
+   "solution": "By L'Hospital's rule (the form is $\\frac{0}{0}$), the limit equals $\\lim_{t\\to0}\\frac{f(t)}{3t^2}=\\lim_{t\\to0}\\frac{t\\ln(t+1)}{3t^2}=\\lim_{t\\to0}\\frac{\\ln(t+1)}{3t}=\\frac{1}{3}$.",
+   "barem": "3p: $\\lim_{t\\to0}\\frac{f(t)}{3t^2}$ (L'Hospital); 2p: $=\\lim_{t\\to0}\\frac{\\ln(t+1)}{3t}=\\frac{1}{3}$",
+   "trap": "Applying L'Hospital without checking the $\\frac{0}{0}$ form, or misdifferentiating $t^3$ as $3t$."
+  }
+ }
+}

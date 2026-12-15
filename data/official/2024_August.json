@@ -1,0 +1,228 @@
+{
+ "paper": "2024 August",
+ "no_barem": false,
+ "notes": "Paper is Varianta 3 of the 2024 national exam (the August session file, 2024_var_03 / bar_03). No unreadable parts.",
+ "items": {
+  "I.1": {
+   "category": "Progressions",
+   "stem": "",
+   "statement": "Determinați termenul $a_1$ al progresiei aritmetice $\\left(a_n\\right)_{n\\geq1}$, cu $a_2=14$ și $a_3=18$.",
+   "kind": "answer",
+   "answer": "a_1=10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "In an arithmetic progression $a_2=\\frac{a_1+a_3}{2}$, so $14=\\frac{a_1+18}{2}$. Hence $a_1+18=28$ and $a_1=10$.",
+   "barem": "3p: $a_2=\\frac{a_1+a_3}{2}\\Rightarrow14=\\frac{a_1+18}{2}$; 2p: $a_1=10$",
+   "trap": "Using $a_1=a_2-a_3$ or taking the common difference as $14$ instead of $4$."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+2$. Arătați că $\\left(f\\circ f\\right)(5)=9$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(5)=7$, so $(f\\circ f)(5)=f(f(5))=f(7)=9$.",
+   "barem": "2p: $f(5)=7$; 3p: $(f\\circ f)(5)=f(7)=9$",
+   "trap": "Computing $f(5)\\cdot2$ or adding $2$ only once."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt[3]{x^2+2x+1}=\\sqrt[3]{1-x}$.",
+   "kind": "answer",
+   "answer": "S=\\{-3,0\\}",
+   "accepted": [
+    "-3,0",
+    "0,-3"
+   ],
+   "solution": "Cube both sides, since the cube root is injective on $\\mathbb{R}$: $x^2+2x+1=1-x$, i.e. $x^2+3x=0$. So $x(x+3)=0$, giving $x=0$ or $x=-3$. Both satisfy the equation.",
+   "barem": "3p: $x^2+2x+1=1-x$, so $x^2+3x=0$; 2p: $x=-3$ or $x=0$",
+   "trap": "Cubing one side only, or losing the root $x=-3$ when factoring."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale impare, de două cifre distincte, se pot forma cu elementele mulțimii $A=\\{1,2,3,7,9\\}$.",
+   "kind": "answer",
+   "answer": "16",
+   "accepted": [
+    "16"
+   ],
+   "solution": "The units digit must be odd, so it has $4$ choices ($1,3,7,9$). The tens digit must differ from it, so it has $4$ choices from the remaining elements of $A$. This gives $4\\cdot4=16$ numbers.",
+   "barem": "2p: $4$ choices for the units digit; 3p: $4\\cdot4=16$ numbers",
+   "trap": "Counting the units digit as $5$ choices, which includes the even digit $2$."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctul $A(2,1)$. Determinați coordonatele punctului $B$ pentru care $\\overrightarrow{AB}=2\\overrightarrow{OA}$.",
+   "kind": "answer",
+   "answer": "B(6,3)",
+   "accepted": [
+    "(6,3)",
+    "6,3"
+   ],
+   "solution": "$\\overrightarrow{OA}=2\\vec{i}+\\vec{j}$, so $\\overrightarrow{AB}=4\\vec{i}+2\\vec{j}$. Writing $B(x_B,y_B)$, $\\overrightarrow{AB}=(x_B-2)\\vec{i}+(y_B-1)\\vec{j}$, so $x_B-2=4$ and $y_B-1=2$. Hence $B(6,3)$.",
+   "barem": "3p: $\\overrightarrow{OA}=2\\vec{i}+\\vec{j}$ and $\\overrightarrow{AB}=(x_B-2)\\vec{i}+(y_B-1)\\vec{j}$; 2p: $x_B=6$ and $y_B=3$",
+   "trap": "Using $\\overrightarrow{AB}=\\overrightarrow{OA}$ (dropping the factor $2$) or subtracting coordinates in the wrong order."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $BC=12$ și $AB=\\frac{BC}{2}$. Arătați că aria triunghiului $ABC$ este egală cu $18\\sqrt{3}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$AB=\\frac{12}{2}=6$. By the Pythagorean theorem $AC=\\sqrt{144-36}=\\sqrt{108}=6\\sqrt{3}$. So the area is $\\frac{AB\\cdot AC}{2}=\\frac{6\\cdot6\\sqrt{3}}{2}=18\\sqrt{3}$.",
+   "barem": "2p: $AB=6$, $AC=6\\sqrt{3}$; 3p: $\\mathcal{A}_{ABC}=\\frac{6\\cdot6\\sqrt{3}}{2}=18\\sqrt{3}$",
+   "trap": "Computing $AC$ as $\\sqrt{12^2+6^2}$ or using $\\sqrt{108}$ without simplifying to $6\\sqrt{3}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 2^x & 0 & 0 \\\\ 0 & 1 & x \\\\ 0 & x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det(B(1))=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$B(1)=\\begin{pmatrix}2&0&0\\\\0&1&1\\\\0&1&1\\end{pmatrix}$. Its first column and first row give $\\det B(1)=2\\cdot(1\\cdot1-1\\cdot1)=0$, since the last two rows are equal.",
+   "barem": "2p: $\\det(B(1))=\\begin{vmatrix}2&0&0\\\\0&1&1\\\\0&1&1\\end{vmatrix}$; 3p: $=2+0+0-0-2-0=0$",
+   "trap": "Writing $2^1$ as $1$ in the first entry, which gives a nonzero determinant."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 2^x & 0 & 0 \\\\ 0 & 1 & x \\\\ 0 & x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $B(x)\\cdot B(y)-B(x+y)=xyA$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The top-left entry gives $2^x2^y-2^{x+y}=0$. The lower $2\\times2$ block of $B(x)B(y)$ is $\\begin{pmatrix}1+xy&x+y\\\\x+y&1+xy\\end{pmatrix}$, and subtracting the block of $B(x+y)$, namely $\\begin{pmatrix}1&x+y\\\\x+y&1\\end{pmatrix}$, gives $xy\\,I_2$. This equals $xyA$ because the first row and column of $A$ are zero.",
+   "barem": "3p: $B(x)\\cdot B(y)-B(x+y)=\\begin{pmatrix}0&0&0\\\\0&xy&0\\\\0&0&xy\\end{pmatrix}$ after subtracting; 2p: $=xyA$ for all real $x$ and $y$",
+   "trap": "Forgetting that the $(1,1)$ entry is $2^x2^y=2^{x+y}$, or making a sign error in the $2\\times2$ block."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $A=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $B(x)=\\begin{pmatrix} 2^x & 0 & 0 \\\\ 0 & 1 & x \\\\ 0 & x & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$ pentru care $B(x)\\cdot B(x+1)-B(2x)\\cdot B(1)=xA$.",
+   "kind": "answer",
+   "answer": "x\\in\\{0,2\\}",
+   "accepted": [
+    "0,2",
+    "2,0"
+   ],
+   "solution": "By the identity from II.1b, $B(x)B(x+1)=B(2x+1)+x(x+1)A$ and $B(2x)B(1)=B(2x+1)+2xA$. Subtracting gives $(x^2+x-2x)A=xA$, i.e. $(x^2-x)A=xA$, so $x^2-2x=0$. Hence $x=0$ or $x=2$.",
+   "barem": "3p: $B(x)B(x+1)-B(2x)B(1)=(x^2-x)A$; 2p: $(x^2-x)A=xA$ gives $x=0$ or $x=2$",
+   "trap": "Dropping the term $x(x+1)A$ or $2xA$ when using the identity from II.1b."
+  },
+  "II.2a": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+aX^2+X+2-a$, unde $a$ este număr real.",
+   "statement": "Arătați că $f(1)=4$, pentru orice număr real $a$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(1)=1+a+1+2-a=4$, and the parameter $a$ cancels.",
+   "barem": "3p: $f(1)=1^3+a\\cdot1^2+1+2-a$; 2p: $=1+a+1+2-a=4$ for every real $a$",
+   "trap": "Sign error on the term $-a$ when substituting $X=1$."
+  },
+  "II.2b": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+aX^2+X+2-a$, unde $a$ este număr real.",
+   "statement": "Pentru $a=2$, determinați rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "x_1=x_2=-1,\\ x_3=0",
+   "accepted": [
+    "-1,-1,0",
+    "0,-1,-1"
+   ],
+   "solution": "For $a=2$, $f=X^3+2X^2+X=X(X^2+2X+1)=X(X+1)^2$. The roots are $x=0$ and $x=-1$, where $-1$ is a double root.",
+   "barem": "2p: $f=X^3+2X^2+X=X(X^2+2X+1)$; 3p: $x_1=x_2=-1$ and $x_3=0$",
+   "trap": "Missing the double root $-1$ and listing only the distinct roots."
+  },
+  "II.2c": {
+   "category": "Polynomials",
+   "stem": "Se consideră polinomul $f=X^3+aX^2+X+2-a$, unde $a$ este număr real.",
+   "statement": "Determinați numărul real $a$ pentru care $\\left(x_1-x_1^2\\right)\\left(x_2-x_2^2\\right)\\left(x_3-x_3^2\\right)=4$, unde $x_1$, $x_2$ și $x_3$ sunt rădăcinile polinomului $f$.",
+   "kind": "answer",
+   "answer": "a=3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "We have $x_i-x_i^2=x_i(1-x_i)$, so the product is $x_1x_2x_3\\cdot(1-x_1)(1-x_2)(1-x_3)$. By Vieta, $x_1x_2x_3=-(2-a)=a-2$, and $(1-x_1)(1-x_2)(1-x_3)=f(1)=4$. So $(a-2)\\cdot4=4$, giving $a=3$.",
+   "barem": "3p: $x_1x_2x_3(1-x_1)(1-x_2)(1-x_3)=(-2+a)f(1)$; 2p: $4(-2+a)=4$, so $a=3$",
+   "trap": "Using the wrong sign for the product of roots, $x_1x_2x_3=2-a$ instead of $a-2$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\left(x^2-2\\right)e^{2x}$.",
+   "statement": "Arătați că $f'(x)=2e^{2x}\\left(x^2+x-2\\right)$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f'(x)=2x\\,e^{2x}+\\left(x^2-2\\right)\\cdot2e^{2x}=2e^{2x}\\left(x+x^2-2\\right)=2e^{2x}\\left(x^2+x-2\\right)$.",
+   "barem": "2p: $f'(x)=2xe^{2x}+(x^2-2)\\cdot2e^{2x}$; 3p: $=2e^{2x}(x^2+x-2)$",
+   "trap": "Forgetting the factor $2$ from the derivative of $e^{2x}$."
+  },
+  "III.1b": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\left(x^2-2\\right)e^{2x}$.",
+   "statement": "Calculați $\\lim_{x\\to+\\infty}\\frac{f(x)}{f'(x)}$.",
+   "kind": "answer",
+   "answer": "\\frac{1}{2}",
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
+   "solution": "The exponential factor cancels: $\\frac{f(x)}{f'(x)}=\\frac{x^2-2}{2\\left(x^2+x-2\\right)}$. Dividing numerator and denominator by $x^2$, the limit is $\\frac{1}{2}$.",
+   "barem": "3p: $\\frac{f(x)}{f'(x)}=\\frac{x^2-2}{2(x^2+x-2)}$; 2p: $=\\lim_{x\\to+\\infty}\\frac{1-\\frac{2}{x^2}}{2\\left(1+\\frac{1}{x}-\\frac{2}{x^2}\\right)}=\\frac{1}{2}$",
+   "trap": "Not cancelling $e^{2x}$, or dividing by $x$ instead of $x^2$ when computing the limit."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\left(x^2-2\\right)e^{2x}$.",
+   "statement": "Determinați imaginea funcției $f$.",
+   "kind": "answer",
+   "answer": "\\left[-e^2,+\\infty\\right)",
+   "accepted": [
+    "[-e^2,inf)"
+   ],
+   "solution": "From $f'(x)=2e^{2x}(x+2)(x-1)$: $f$ is increasing on $(-\\infty,-2]$, decreasing on $[-2,1]$ and increasing on $[1,+\\infty)$. The minimum is $f(1)=-e^2$, the limit at $+\\infty$ is $+\\infty$, and $f$ is continuous, so the image is $[-e^2,+\\infty)$.",
+   "barem": "3p: sign of $f'$ gives the monotonicity intervals with critical points $-2$ and $1$; 2p: $f(1)=-e^2$, $\\lim_{x\\to+\\infty}f(x)=+\\infty$, so the image is $[-e^2,+\\infty)$",
+   "trap": "Using $f(-2)$ as the minimum instead of $f(1)=-e^2$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^4+6x^2+1$.",
+   "statement": "Arătați că $\\int_{-1}^{1}\\left(f(x)-6x^2\\right)dx=\\frac{12}{5}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-6x^2=x^4+1$, so $\\int_{-1}^{1}(x^4+1)\\,dx=\\left.\\left(\\frac{x^5}{5}+x\\right)\\right|_{-1}^{1}=\\frac{1}{5}+1+\\frac{1}{5}+1=\\frac{12}{5}$.",
+   "barem": "3p: $\\int_{-1}^{1}(x^4+1)\\,dx=\\left.\\left(\\frac{x^5}{5}+x\\right)\\right|_{-1}^{1}$; 2p: $=\\frac{1}{5}+1+\\frac{1}{5}+1=\\frac{12}{5}$",
+   "trap": "Sign error when evaluating $\\frac{x^5}{5}$ at $x=-1$ (it equals $-\\frac{1}{5}$), which changes the total."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^4+6x^2+1$.",
+   "statement": "Arătați că $\\int_1^6\\frac{x^3}{f(x)-1}\\,dx=\\frac{\\ln6}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$f(x)-1=x^4+6x^2=x^2\\left(x^2+6\\right)$, so $\\frac{x^3}{f(x)-1}=\\frac{x}{x^2+6}=\\frac{1}{2}\\cdot\\frac{(x^2+6)'}{x^2+6}$. Then $\\int_1^6\\frac{x}{x^2+6}\\,dx=\\left.\\frac{1}{2}\\ln\\left(x^2+6\\right)\\right|_1^6=\\frac{1}{2}\\left(\\ln42-\\ln7\\right)=\\frac{\\ln6}{2}$.",
+   "barem": "3p: $\\int_1^6\\frac{x}{x^2+6}\\,dx=\\left.\\frac{1}{2}\\ln(x^2+6)\\right|_1^6$; 2p: $=\\frac{\\ln42}{2}-\\frac{\\ln7}{2}=\\frac{\\ln6}{2}$",
+   "trap": "Forgetting to factor $x^2$ out of $f(x)-1$, or missing the factor $\\frac{1}{2}$ in the primitive."
+  },
+  "III.2c": {
+   "category": "Limits of functions",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^4+6x^2+1$.",
+   "statement": "Arătați că $\\lim_{x\\to0}\\left(\\frac{1}{x^3}\\int_0^x\\left(f(2t)-f(t)\\right)dt\\right)=6$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "The limit has the form $\\frac{0}{0}$. By l'Hospital's rule it equals $\\lim_{x\\to0}\\frac{f(2x)-f(x)}{3x^2}$. Since $f(2x)-f(x)=15x^4+18x^2$, this is $\\lim_{x\\to0}\\left(5x^2+6\\right)=6$.",
+   "barem": "3p: $\\lim_{x\\to0}\\frac{f(2x)-f(x)}{3x^2}$ by l'Hospital; 2p: $=\\lim_{x\\to0}\\frac{15x^4+18x^2}{3x^2}=\\lim_{x\\to0}(5x^2+6)=6$",
+   "trap": "Computing $f(2x)$ incorrectly, for example as $2f(x)$, or forgetting that the constant $1$ cancels in $f(2x)-f(x)$."
+  }
+ }
+}

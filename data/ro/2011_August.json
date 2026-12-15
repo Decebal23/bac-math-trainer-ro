@@ -1,0 +1,95 @@
+{
+ "paper": "2011 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Fie $q$ rația. Atunci $b_3+b_4=q^2(b_1+b_2)=6q^2$, deci $6q^2=24$ și $q^2=4$. Deoarece termenii sunt pozitivi, $q=2$.",
+   "trap_ro": "Uitarea faptului că termenii sunt pozitivi, deci $q=-2$ trebuie respins.",
+   "barem_ro": "2p: $b_3=b_1q^2$, $b_4=b_1q^3$; 2p: $24=6q^2$; 1p: $q=2$"
+  },
+  "I.2": {
+   "solution_ro": "$f$ este constantă exact când panta sa este zero, adică $1-a^2=0$. Deci $a=1$ sau $a=-1$.",
+   "trap_ro": "Obținerea doar a lui $a=1$ și ratarea lui $a=-1$.",
+   "barem_ro": "3p: $1-a^2=0$; 2p: $a=1$ sau $a=-1$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $\\left(\\frac{2}{3}\\right)^x=\\left(\\frac{3}{2}\\right)^{-x}$. Deoarece $\\frac{3}{2}>1$, inegalitatea devine $x<-x$, care dă $x<0$. Deci $S=(-\\infty,0)$.",
+   "trap_ro": "Uitarea rescrierii lui $\\frac{2}{3}$ ca $\\frac{3}{2}^{-1}$, ceea ce face imposibilă compararea bazelor.",
+   "barem_ro": "1p: $\\left(\\frac{2}{3}\\right)^x=\\left(\\frac{3}{2}\\right)^{-x}$; 2p: deoarece $\\frac{3}{2}>1$, inegalitatea este $x<-x$; 2p: $S=(-\\infty,0)$"
+  },
+  "I.4": {
+   "solution_ro": "Termenul general este $T_{k+1}=C_{10}^k\\sqrt{2}^k$ pentru $k\\in\\{0,\\dots,10\\}$. Este rațional exact când $k$ este par, adică $k\\in\\{0,2,4,6,8,10\\}$. Deci există $6$ termeni raționali.",
+   "trap_ro": "Numărarea termenilor cu $k$ impar, care dau valori iraționale, sau uitarea lui $k=0$ și $k=10$.",
+   "barem_ro": "2p: $T_{k+1}=C_{10}^k\\sqrt{2}^k$; 2p: $T_{k+1}\\in\\mathbb{Q}\\Leftrightarrow k$ par; 1p: 6 termeni raționali"
+  },
+  "I.5": {
+   "solution_ro": "Dreapta $BC$ are ecuația $x+y-1=0$. Distanța de la $A(2,2)$ la ea este $\\frac{|2+2-1|}{\\sqrt{1^2+1^2}}=\\frac{3}{\\sqrt{2}}$.",
+   "trap_ro": "Folosirea lui $\\sqrt{2}$ în locul greșit, de exemplu $\\sqrt{1^2+1}$ fără ridicarea la pătrat a celui de-al doilea coeficient.",
+   "barem_ro": "2p: $BC: x+y-1=0$; 3p: $d=\\frac{|2+2-1|}{\\sqrt{2}}=\\frac{3}{\\sqrt{2}}$"
+  },
+  "I.6": {
+   "solution_ro": "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=AB\\cdot AC\\cdot\\cos A=4\\cdot5\\cdot\\cos60^\\circ=4\\cdot5\\cdot\\frac{1}{2}=10$.",
+   "trap_ro": "Folosirea lui $\\sin60^\\circ$ în locul lui $\\cos60^\\circ$.",
+   "barem_ro": "2p: $\\cos60^\\circ=\\frac{1}{2}$; 2p: $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=AB\\cdot AC\\cdot\\cos A$; 1p: rezultatul $10$"
+  },
+  "II.1a": {
+   "solution_ro": "Calculăm $\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}$. Deci matricea verifică $A^2=A$ și aparține lui $H$.",
+   "trap_ro": "Greșeală aritmetică în elementul $(1,2)$ al produsului.",
+   "barem_ro": "4p: produsul $\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}^2=\\begin{pmatrix}1&2\\\\0&0\\end{pmatrix}$; 1p: concluzia"
+  },
+  "II.1b": {
+   "solution_ro": "Pentru $A\\in H$, $(A^n)^2=A^{2n}=(A^2)^n=A^n$, deoarece $A^2=A$. Deci $A^n$ verifică $X^2=X$ și $A^n\\in H$.",
+   "trap_ro": "Folosirea directă a lui $A^{2n}=A^2$ fără scrierea lanțului de egalități.",
+   "barem_ro": "2p: $(A^n)^2=A^{2n}=(A^2)^n$; 3p: $(A^2)^n=A^n$, deci $A^n\\in H$"
+  },
+  "II.1c": {
+   "solution_ro": "Pentru orice $x\\in\\mathbb{R}$, $\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}^2=\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}$. Deci toate matricile $\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}$ aparțin lui $H$. Sunt infinite, deoarece $x$ parcurge $\\mathbb{R}$, deci $H$ este infinită.",
+   "trap_ro": "Nejustificarea faptului că matricile corespunzătoare unor valori diferite ale lui $x$ sunt distincte.",
+   "barem_ro": "4p: $\\begin{pmatrix}1&x\\\\0&0\\end{pmatrix}\\in H$ pentru orice $x\\in\\mathbb{R}$; 1p: finalizare (infinitate de matrice distincte)"
+  },
+  "II.2a": {
+   "solution_ro": "Conform teoremei restului, restul este $f(i)$. Avem $f(i)=(2i)^{10}+0^{10}=2^{10}i^{10}=-2^{10}=-1024$.",
+   "trap_ro": "Evaluarea lui $(i)^{10}$ ca $+1$ în locul lui $-1$.",
+   "barem_ro": "2p: restul este $f(i)$; 3p: $f(i)=(2i)^{10}=-2^{10}$"
+  },
+  "II.2b": {
+   "solution_ro": "Dezvoltăm: $f=\\sum_{k=0}^{10}C_{10}^k X^{10-k}\\left(i^k+(-i)^k\\right)=\\sum_{k=0}^{10}C_{10}^k X^{10-k}i^k\\left(1+(-1)^k\\right)$. Coeficienții de indice impar se anulează, deci $a_{2p+1}=0\\in\\mathbb{R}$. Coeficienții de indice par sunt $a_{2p}=2C_{10}^{2p}(-1)^p\\in\\mathbb{R}$. Deci toți coeficienții sunt reali.",
+   "trap_ro": "Uitarea faptului că $i^k$ cu $k$ impar se anulează cu $(-i)^k$ și lasă coeficienți nuli.",
+   "barem_ro": "2p: $f=\\sum_{k=0}^{10}C_{10}^kX^{10-k}i^k(1+(-1)^k)$; 1p: $a_{2p+1}=0\\in\\mathbb{R}$; 2p: $a_{2p}=2C_{10}^{2p}(-1)^p\\in\\mathbb{R}$"
+  },
+  "II.2c": {
+   "solution_ro": "Dacă $z$ este rădăcină, atunci $(z+i)^{10}=-(z-i)^{10}$, deci $|z+i|^{10}=|z-i|^{10}$, deci $|z+i|=|z-i|$. Deci $z$ este egal depărtat de $i$ și $-i$, ceea ce înseamnă că $z$ se află pe axa reală.",
+   "trap_ro": "Luarea modulului greșit la ambii membri, de exemplu eliminarea exponentului 10 din ecuația modulelor.",
+   "barem_ro": "3p: $(z+i)^{10}=-(z-i)^{10}$, deci $|z+i|=|z-i|$; 2p: punctul $z$ este egal depărtat de $\\pm i$, deci se află pe axa reală"
+  },
+  "III.1a": {
+   "solution_ro": "Limita este $f'(2)$, conform definiției derivatei. Deoarece $f'(x)=5x^4-5$, obținem $f'(2)=5\\cdot16-5=75$.",
+   "trap_ro": "Calcularea greșită a lui $f'(x)$, de exemplu $5x^4+5$.",
+   "barem_ro": "2p: limita $=f'(2)$; 2p: $f'(x)=5x^4-5$; 1p: $f'(2)=75$"
+  },
+  "III.1b": {
+   "solution_ro": "Avem $f''(x)=20x^3$, care se anulează în $x=0$. Deoarece $f''$ își schimbă semnul în $0$ (negativ pentru $x<0$, pozitiv pentru $x>0$), $0$ este punct de inflexiune al graficului.",
+   "trap_ro": "Afirmarea existenței unui punct de inflexiune fără verificarea schimbării de semn a lui $f''$ în acel punct.",
+   "barem_ro": "3p: $f''(x)=20x^3$ și se anulează în $0$; 2p: $f''$ are semne opuse de o parte și de alta a lui $0$, deci $0$ este punct de inflexiune"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=5(x^4-1)=0$ dă $x=\\pm1$. $f$ crește pe $(-\\infty,-1)$, descrește pe $(-1,1)$ și crește pe $(1,\\infty)$. Avem $f(-1)=8$ (maxim local) și $f(1)=0$ (minim local), cu $f\\to\\pm\\infty$ la capete. Pentru $m\\in(0,8)$, ecuația $f(x)=m$ are exact o soluție pe fiecare dintre cele trei intervale monotone, deci exact trei soluții reale distincte.",
+   "trap_ro": "Nerevizuirea semnelor lui $f(-1)=8$ și $f(1)=0$ pentru a confirma că $m\\in(0,8)$ dă trei soluții.",
+   "barem_ro": "1p: $f'(x)=0\\Rightarrow x^4-1=0\\Rightarrow x=\\pm1$; 2p: tabelul de variație al lui $f$; 2p: finalizare, $f(x)=m$ are exact 3 soluții reale pentru $m\\in(0,8)$"
+  },
+  "III.2a": {
+   "solution_ro": "$\\int_0^1e^{-x}\\,dx=-e^{-x}\\Big|_0^1=-e^{-1}+1=\\frac{e-1}{e}$.",
+   "trap_ro": "Uitarea semnului minus din primitiva lui $e^{-x}$.",
+   "barem_ro": "3p: $\\int_0^1e^{-x}\\,dx=-e^{-x}\\Big|_0^1$; 2p: $=\\frac{e-1}{e}$"
+  },
+  "III.2b": {
+   "solution_ro": "Substituim $x^3=t$, deci $3x^2\\,dx=dt$ și $x^5\\,dx=\\frac{t}{3}\\,dt$. Integrala devine $\\frac{1}{3}\\int_0^1 t e^{-t}\\,dt$. Integrăm prin părți: $\\frac{1}{3}\\left(-te^{-t}\\Big|_0^1+\\int_0^1e^{-t}\\,dt\\right)=\\frac{1}{3}\\left(-e^{-1}+(1-e^{-1})\\right)=\\frac{e-2}{3e}$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{3}$ care apare din $x^5\\,dx=\\frac{t}{3}\\,dt$ după substituție.",
+   "barem_ro": "2p: substituția $x^3=t$ dă $\\frac{1}{3}\\int_0^1t\\cdot e^{-t}\\,dt$; 3p: integrarea prin părți și rezultatul $\\frac{e-2}{3e}$"
+  },
+  "III.2c": {
+   "solution_ro": "Aici $I_{n+1}-I_n=\\int_n^{n+1}e^{-x^3}\\,dx\\ge0$, deci $(I_n)$ este crescător. Pentru $x\\ge1$, $e^{-x^3}\\le e^{-x}$, deci $0\\le I_n\\le\\int_1^ne^{-x}\\,dx=\\frac{1}{e}-\\frac{1}{e^n}<\\frac{1}{e}$. Deci $(I_n)$ este mărginit. Un șir monoton și mărginit este convergent.",
+   "trap_ro": "Demonstrarea mărginirii fără folosirea inegalității $e^{-x^3}\\le e^{-x}$ pentru $x\\ge1$.",
+   "barem_ro": "2p: $I_{n+1}-I_n=\\int_n^{n+1}e^{-x^3}\\,dx\\ge0$, deci șirul este crescător; 2p: $0\\le I_n\\le\\int_1^ne^{-x}\\,dx=\\frac{1}{e}-\\frac{1}{e^n}<\\frac{1}{e}$, deci este mărginit; 1p: un șir monoton și mărginit este convergent"
+  }
+ }
+}

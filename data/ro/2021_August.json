@@ -1,0 +1,95 @@
+{
+ "paper": "2021 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "$m_a=\\frac{a+b}{2}=\\frac{(2021-\\sqrt2)+(2021+\\sqrt2)}{2}=\\frac{2\\cdot2021}{2}=2021$.",
+   "trap_ro": "Adunarea celor două numere și uitarea împărțirii la 2, ceea ce dă 4042.",
+   "barem_ro": "3p: $m_a=\\frac{a+b}{2}=\\frac{2021-\\sqrt2+2021+\\sqrt2}{2}$; 2p: $=\\frac{2\\cdot2021}{2}=2021$"
+  },
+  "I.2": {
+   "solution_ro": "$A(1,m)$ aparține graficului dacă și numai dacă $f(1)=m$. Atunci $f(1)=1-3+1=-1$, deci $m=-1$.",
+   "trap_ro": "Calculul lui $f(1)$ cu o greșeală de semn, de exemplu $1+3+1=5$.",
+   "barem_ro": "3p: $f(1)=m\\Leftrightarrow1-3+1=m$; 2p: $m=-1$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniul de existență: $\\sqrt x>3$, adică $x>9$. Ecuația devine $\\log_3\\left(x-9\\right)=2$, deci $x-9=9$ și $x=18$, care verifică domeniul.",
+   "trap_ro": "Neverificarea domeniului $x>9$ sau ridicarea greșită la pătrat, care pierde condiția $\\sqrt{x}>3$.",
+   "barem_ro": "3p: $\\log_3\\left(\\left(\\sqrt x+3\\right)\\left(\\sqrt x-3\\right)\\right)=2$, deci $\\left(\\sqrt x\\right)^2-9=3^2$; 2p: $x-9=9$, deci $x=18$, care este valid"
+  },
+  "I.4": {
+   "solution_ro": "O mulțime cu $n$ elemente are $2^n$ submulțimi. Deci $2^n=16$, de unde $n=4$.",
+   "trap_ro": "Confundarea numărului de submulțimi $2^n$ cu $n$ sau cu $2n$.",
+   "barem_ro": "3p: o mulțime cu $n$ elemente are $2^n$ submulțimi; 2p: $2^n=16$, deci $n=4$"
+  },
+  "I.5": {
+   "solution_ro": "$MNQP$ este paralelogram, cu $\\overrightarrow{MN}=(5,3)$ și $\\overrightarrow{MP}=(3,3)$. Atunci $\\overrightarrow{MQ}=(8,6)$, deci $Q=M+(8,6)=(11,6)$.",
+   "trap_ro": "Calcularea vectorilor $\\overrightarrow{MN}$ și $\\overrightarrow{MP}$ cu scăderea inversată (de exemplu $M-N$), ceea ce dă punctul greșit.",
+   "barem_ro": "3p: $MNQP$ este paralelogram, deci $MQ$ și $PN$ au același mijloc; 2p: $x_Q=11$ și $y_Q=6$"
+  },
+  "I.6": {
+   "solution_ro": "$\\sin2A\\cos A=2\\sin A\\cos^2A=\\sin A$. Deoarece $\\sin A\\neq0$ într-un triunghi, $\\cos^2A=\\frac12$. Cum $A$ este ascuțit, $\\cos A=\\frac{\\sqrt2}{2}$, deci $A=\\frac{\\pi}{4}$.",
+   "trap_ro": "Împărțirea la $\\sin A$ fără a observa că este nenul sau uitarea faptului că $A$ este ascuțit și păstrarea lui $\\cos A=-\\frac{\\sqrt2}{2}$.",
+   "barem_ro": "3p: $2\\sin A\\cos A\\cos A=\\sin A$, deci $\\cos^2A=\\frac12$; 2p: $A$ ascuțit dă $\\cos A=\\frac{1}{\\sqrt2}$, deci $A=\\frac{\\pi}{4}$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\1&0&1\\end{pmatrix}$ este triunghiulară inferior, cu diagonala $1,1,1$, deci $\\det(A(1))=1$.",
+   "trap_ro": "Folosirea lui $\\log_2 1=1$ în loc de $0$ în elementul $1+\\log_2 a$, ceea ce dă o matrice greșită.",
+   "barem_ro": "2p: $A(1)=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\1&0&1\\end{pmatrix}$; 3p: dezvoltarea determinantului dă $1$"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând după prima linie, $\\det(A(a))=1\\cdot\\det\\begin{pmatrix}a&0\\\\0&1\\end{pmatrix}=a$. Deoarece $a>0$, $\\det(A(a))\\neq0$ pentru orice $a\\in(0,+\\infty)$, deci $A(a)$ este inversabilă.",
+   "trap_ro": "Calculul greșit al determinantului (de exemplu ca $a\\cdot(1+\\log_2a)$), ceea ce duce la o condiție care nu este mereu îndeplinită.",
+   "barem_ro": "3p: $\\det(A(a))=a$ pentru $a\\in(0,+\\infty)$; 2p: $\\det(A(a))\\neq0$, deci $A(a)$ este inversabilă"
+  },
+  "II.1c": {
+   "solution_ro": "$\\left(A(a)\\right)^{-1}=\\begin{pmatrix}1&0&0\\\\0&\\frac1a&0\\\\-(1+\\log_2a)&0&1\\end{pmatrix}$. Adunând-o la $A(a)$ se obține $\\begin{pmatrix}2&0&0\\\\0&a+\\frac1a&0\\\\0&0&2\\end{pmatrix}$, deci $\\det=4\\left(a+\\frac1a\\right)$. Deoarece $a+\\frac1a\\ge2$ pentru $a>0$, determinantul este cel puțin $8$.",
+   "trap_ro": "Scrierea elementului $(3,1)$ al inversei cu semnul sau valoarea greșită, astfel încât suma nu are zero pe acea poziție, iar formula determinantului devine greșită.",
+   "barem_ro": "2p: $\\left(A(a)\\right)^{-1}$ scrisă explicit; 3p: $A(a)+\\left(A(a)\\right)^{-1}=\\begin{pmatrix}2&0&0\\\\0&a+\\frac1a&0\\\\0&0&2\\end{pmatrix}$, deci $\\det=4\\left(a+\\frac1a\\right)\\ge8$ deoarece $a+\\frac1a\\ge2$"
+  },
+  "II.2a": {
+   "solution_ro": "Pentru $m=1$: $x\\circ y=xy-(x+y)+2$. Deci $2\\circ2=4-4+2=2$.",
+   "trap_ro": "Folosirea lui $m(m+1)=1$ în loc de $2$ când $m=1$.",
+   "barem_ro": "3p: $x\\circ y=xy-(x+y)+2$ pentru $m=1$; 2p: $2\\circ2=2\\cdot2-(2+2)+2=2$"
+  },
+  "II.2b": {
+   "solution_ro": "$2\\circ1=2-3m+m(m+1)=m^2-2m+2$. Egalând cu 5 obținem $m^2-2m-3=0$, deci $m=3$ (deoarece $m>0$). Atunci $2\\circ5=10-7m+m(m+1)=10-21+12=1$.",
+   "trap_ro": "Luarea lui $m=-1$ din $m^2-2m-3=0$, ceea ce nu este permis deoarece $m\\in(0,+\\infty)$.",
+   "barem_ro": "3p: $2\\circ1=5\\Leftrightarrow2\\cdot1-m(2+1)+m(m+1)=5\\Leftrightarrow m^2-2m-3=0$, iar $m>0$ dă $m=3$; 2p: $2\\circ5=10-21+12=1$"
+  },
+  "II.2c": {
+   "solution_ro": "$\\left(mx^3\\right)\\circ\\left(-mx^2\\right)=-m^2x^5-m\\left(mx^3-mx^2\\right)+m^2+m=m$. Împărțind la $m^2>0$ și simplificând se obține $x^5+x^3-x^2-1=0$, adică $\\left(x^2+1\\right)\\left(x^3-1\\right)=0$. Deoarece $x^2+1>0$, rezultă $x^3=1$, deci $x=1$.",
+   "trap_ro": "Eliminarea factorului $m^2$ sau a termenului $+m(m+1)$, ceea ce schimbă polinomul în $x$.",
+   "barem_ro": "2p: $-m^2x^5-m\\left(mx^3-mx^2\\right)+m^2+m=m\\Leftrightarrow m^2\\left(x^5+x^3-x^2-1\\right)=0$; 3p: $\\left(x^2+1\\right)\\left(x^3-1\\right)=0$, deci $x=1$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=4x^3-\\frac4x=\\frac{4x^4-4}{x}=\\frac{4\\left(x^4-1\\right)}{x}=\\frac{4\\left(x^2+1\\right)(x+1)(x-1)}{x}$, folosind $x^4-1=(x^2+1)(x^2-1)$.",
+   "trap_ro": "Descompunerea lui $x^4-1$ ca $(x^2-1)(x^2+1)$ și uitarea descompunerii suplimentare a lui $x^2-1$ în $(x+1)(x-1)$.",
+   "barem_ro": "3p: $f'(x)=4x^3-\\frac4x=\\frac{4x^4-4}{x}$; 2p: $=\\frac{4\\left(x^4-1\\right)}{x}=\\frac{4\\left(x^2+1\\right)(x+1)(x-1)}{x}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f'(x)=0$ dacă și numai dacă $x=1$ pe $(0,+\\infty)$. Pe $(0,1)$, $f'(x)<0$, deci $f$ este strict descrescătoare pe $(0,1]$. Pe $(1,+\\infty)$, $f'(x)>0$, deci $f$ este strict crescătoare pe $[1,+\\infty)$.",
+   "trap_ro": "Scrierea greșită a capetelor închise sau deschise ale intervalelor sau scrierea semnului lui $f'$ pe intervalul greșit.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=1$; 3p: $f'(x)\\le0$ pe $(0,1]$, deci $f$ este descrescătoare acolo, iar $f'(x)\\ge0$ pe $[1,+\\infty)$, deci $f$ este crescătoare acolo"
+  },
+  "III.1c": {
+   "solution_ro": "$\\lim_{x\\to0}f(x)=+\\infty$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Minimul lui $f$ este $f(1)=1-2-0=-1<0$. Deoarece $f$ este strict descrescătoare pe $(0,1]$ și strict crescătoare pe $[1,+\\infty)$, iar își schimbă semnul pe fiecare dintre aceste intervale, ecuația $f(x)=0$ are exact o soluție în $(0,1)$ și exact una în $(1,+\\infty)$.",
+   "trap_ro": "Uitarea uneia dintre cele două limite, ceea ce nu demonstrează că $f$ își schimbă semnul pe intervalul $(0,1]$.",
+   "barem_ro": "2p: $\\lim_{x\\to0}f(x)=+\\infty$ și $\\lim_{x\\to+\\infty}f(x)=+\\infty$; 3p: $f(1)=-1<0$ și monotonia strictă pe fiecare interval dau exact două soluții"
+  },
+  "III.2a": {
+   "solution_ro": "$\\left(x^4+1\\right)f(x)=x^4+1+2x$, deci $\\int_0^1\\left(x^4+2x+1\\right)dx=\\left.\\left(\\frac{x^5}{5}+x^2+x\\right)\\right|_0^1=\\frac15+1+1=\\frac{11}{5}$.",
+   "trap_ro": "Uitarea termenului $2x$ după înmulțirea lui $(x^4+1)f(x)$ sau eliminarea termenului constant $1$ din $f$.",
+   "barem_ro": "3p: $\\int_0^1\\left(x^4+1+2x\\right)dx=\\left.\\left(\\frac{x^5}{5}+x+x^2\\right)\\right|_0^1$; 2p: $=\\frac15+1+1=\\frac{11}{5}$"
+  },
+  "III.2b": {
+   "solution_ro": "Pentru o asimptotă oblică $y=mx+n$ spre $+\\infty$, $m=\\lim_{x\\to+\\infty}\\frac{F(x)}{x}$. Conform regulii lui L'Hospital, aceasta este egală cu $\\lim_{x\\to+\\infty}F'(x)=\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(1+\\frac{2x}{x^4+1}\\right)=1$.",
+   "trap_ro": "Luarea pantei ca $\\lim F(x)$ sau ca $\\lim f(x)$ fără pasul cu regula lui L'Hospital sau confundarea pantei cu ordonata la origine.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}\\frac{F(x)}{x}=\\lim_{x\\to+\\infty}\\frac{F'(x)}{x'}=\\lim_{x\\to+\\infty}f(x)=1$; 2p: panta asimptotei este 1"
+  },
+  "III.2c": {
+   "solution_ro": "$G(x)=\\int_0^x\\left(1+\\frac{2t}{t^4+1}\\right)dt=x+\\arctan\\left(x^2\\right)$, deoarece $G(0)=0$. Atunci $\\int_0^1xG(x)\\,dx=\\int_0^1\\left(x^2+x\\arctan x^2\\right)dx$. Prima parte este $\\frac13$. Pentru a doua, integrăm prin părți cu $u=\\arctan x^2$ și $dv=x\\,dx$: $\\left.\\frac{x^2}{2}\\arctan x^2\\right|_0^1-\\int_0^1\\frac{x^3}{x^4+1}\\,dx=\\frac{\\pi}{8}-\\frac14\\ln2$. Adunând rezultă $\\frac13+\\frac{\\pi}{8}-\\frac14\\ln2$.",
+   "trap_ro": "Uitarea semnului termenului $\\frac{x^2}{2}\\arctan x^2$ sau evaluarea lui $\\ln(x^4+1)$ în 1 ca $\\ln2$ cu omiterea factorului $\\frac14$.",
+   "barem_ro": "2p: $G(x)=x+\\arctan(x^2)$; 3p: $\\int_0^1xG(x)\\,dx=\\frac13+\\frac12\\cdot\\frac{\\pi}{4}-\\frac14\\ln(x^4+1)\\Big|_0^1=\\frac13+\\frac{\\pi}{8}-\\frac14\\ln2$ (integrare prin părți)"
+  }
+ }
+}

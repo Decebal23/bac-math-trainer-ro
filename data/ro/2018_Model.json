@@ -1,0 +1,95 @@
+{
+ "paper": "2018 Model",
+ "items": {
+  "I.1": {
+   "solution_ro": "Folosim $\\log_3 a+\\log_3 b=\\log_3(ab)$: $n=\\log_3\\left((\\sqrt{7}-2)(\\sqrt{7}+2)\\right)=\\log_3(7-4)=\\log_3 3=1\\in\\mathbb{N}$.",
+   "trap_ro": "Dezvoltarea greșită a produsului, de exemplu ca $(\\sqrt{7}+2)^2$.",
+   "barem_ro": "3p: $n=\\log_3(7-4)$; 2p: $\\log_3 3=1\\in\\mathbb{N}$"
+  },
+  "I.2": {
+   "solution_ro": "Într-un punct de intersecție $f(x)=g(x)$: $2x-1=x^2+6x+3$, adică $x^2+4x+4=0=(x+2)^2$. Deci $x=-2$ (rădăcină dublă), iar $y=f(-2)=-5$.",
+   "trap_ro": "Tratarea rădăcinii duble ca două puncte de intersecție distincte.",
+   "barem_ro": "2p: $x^2+4x+4=0$; 3p: $x=-2$ și $y=f(-2)=-5$"
+  },
+  "I.3": {
+   "solution_ro": "Deoarece $t\\mapsto t^3$ este injectivă pe $\\mathbb{R}$, $(x+2)^3=(2-x)^3$ dă $x+2=2-x$, deci $2x=0$ și $x=0$.",
+   "trap_ro": "Dezvoltarea inutilă a ambelor cuburi și greșeli de calcul aritmetic.",
+   "barem_ro": "3p: $x+2=2-x$; 2p: $x=0$"
+  },
+  "I.4": {
+   "solution_ro": "Cifra zecilor nu poate fi 0, deci are 4 alegeri (2, 4, 6, 8). Cifra unităților are apoi 4 alegeri (oricare dintre cifrele rămase, inclusiv 0). Deci $4\\cdot 4=16$ de numere.",
+   "trap_ro": "Admiterea lui 0 ca cifră a zecilor, ceea ce dă 20 în loc de 16.",
+   "barem_ro": "2p: 4 alegeri pentru cifra zecilor; 3p: $4\\cdot 4=16$"
+  },
+  "I.5": {
+   "solution_ro": "Din relație, $\\overrightarrow{NP}=-\\frac{2}{3}\\overrightarrow{MN}$. Apoi $\\overrightarrow{MP}=\\overrightarrow{MN}+\\overrightarrow{NP}=\\frac{1}{3}\\overrightarrow{MN}$, deci $MP=\\frac{1}{3}MN=1$.",
+   "trap_ro": "Folosirea lui $MP=MN+NP$ ca sumă de lungimi în loc de vectori, ceea ce dă $5$.",
+   "barem_ro": "2p: $NP=2$; 3p: $MP=MN-NP=1$"
+  },
+  "I.6": {
+   "solution_ro": "Folosim $\\sin(\\pi-x)=\\sin x$, $\\sin(\\pi+x)=-\\sin x$ și $\\sin(2\\pi-x)=-\\sin x$. Suma devine $\\sin x+\\sin x-\\sin x-\\sin x=0$.",
+   "trap_ro": "Folosirea lui $\\sin(\\pi+x)=\\sin x$ cu semnul greșit.",
+   "barem_ro": "3p: $\\sin(\\pi-x)=\\sin x$, $\\sin(\\pi+x)=-\\sin x$, $\\sin(2\\pi-x)=-\\sin x$; 2p: suma este egală cu $0$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(2,3)=\\begin{pmatrix}2&3&1\\\\1&2&3\\\\2&1&3\\end{pmatrix}$. Dezvoltând, $\\det=2(6-3)-3(3-6)+1(1-4)=6+9-3=12$.",
+   "trap_ro": "Greșeală de semn la termenul de dezvoltare $-3(3-6)$.",
+   "barem_ro": "2p: $A(2,3)$ și determinantul scris; 3p: $12+1+18-4-6-9=12$"
+  },
+  "II.1b": {
+   "solution_ro": "Substituim $x=n^2$, $y=n$. Folosind operații pe linii și coloane, determinantul se factorizează ca $(n^2+n+1)(n-1)^2(n+1)$. Fiecare factor este nenegativ pentru $n\\in\\mathbb{N}$, deci determinantul este $\\ge 0$.",
+   "trap_ro": "Pierderea factorului $(n-1)^2$, care asigură semnul nenegativ.",
+   "barem_ro": "3p: determinantul redus la $(n^2+n+1)\\cdot\\ldots$ prin operații elementare; 2p: $(n^2+n+1)(n-1)^2(n+1)\\ge 0$"
+  },
+  "II.1c": {
+   "solution_ro": "Inversa lui $B$ este egală cu $A(x,0)$ exact când $B\\cdot A(x,0)=A(x,0)\\cdot B=I_3$. Calculând produsele se obțin elemente polinomiale în $x$ care sunt egale cu $I_3$ doar pentru $x=0$.",
+   "trap_ro": "Verificarea doar a unuia dintre cele două produse $B\\cdot A(x,0)$ și $A(x,0)\\cdot B$.",
+   "barem_ro": "3p: $B\\cdot A(x,0)=A(x,0)\\cdot B$ calculate; 2p: $B\\cdot A(x,0)=I_3$, deci $x=0$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(1)=n\\cdot 1^n+1^2-n\\cdot 1-1=n+1-n-1=0$.",
+   "trap_ro": "Greșeală de semn la termenul $-nX$.",
+   "barem_ro": "3p: $f(1)=n+1-n-1$; 2p: $=0$"
+  },
+  "II.2b": {
+   "solution_ro": "Pentru $n$ impar, $f(-1)=n(-1)^n+(-1)^2-n(-1)-1=-n+1+n-1=0$. De asemenea, $f(1)=0$ din punctul a). Deoarece $X^2-1=(X-1)(X+1)$ și atât $X-1$, cât și $X+1$ divid $f$, iar acestea sunt prime între ele, $X^2-1$ divide $f$.",
+   "trap_ro": "Verificarea doar a lui $f(-1)=0$ și uitarea rădăcinii $x=1$.",
+   "barem_ro": "2p: $f(-1)=0$ pentru $n$ impar; 3p: $f(1)=0$, deci $f$ este divizibil cu $X-1$ și $X+1$, deci cu $X^2-1$"
+  },
+  "II.2c": {
+   "solution_ro": "Prin teorema rădăcinilor raționale, o rădăcină rațională are forma $\\alpha=\\pm\\frac{1}{d}$ cu $d\\in\\mathbb{Z}$, $|d|\\ge 2$ (deoarece $\\alpha\\notin\\mathbb{Z}$). Luăm $\\alpha=\\frac{1}{d}$, deoarece semnul poate fi absorbit în $d$. Atunci $f(1/d)=0$, iar înmulțind cu $d^n$ se obține $n=d^{n-2}(d^2+nd-1)$. Numărul întreg $d^2+nd-1$ este nenul, deci $|d|^{n-2}\\le n$. Dar $|d|^{n-2}\\ge 2^{n-2}>n$ pentru $n\\ge 5$, o contradicție.",
+   "trap_ro": "Uitarea verificării condiției $n\\ge 5$ în inegalitatea $2^{n-2}>n$, care nu are loc pentru $n=3,4$.",
+   "barem_ro": "1p: $\\alpha=\\frac{1}{d}$ cu $d\\in\\mathbb{Z}\\setminus\\{\\pm 1\\}$; 2p: $d^{n-2}(d^2+nd-1)=n$, deci $|d|^{n-2}\\le n$; 2p: $2^{n-2}>n$ pentru $n\\ge 5$, contradicție"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=\\frac{1}{x^2+1}-1=\\frac{1-x^2-1}{x^2+1}=-\\frac{x^2}{x^2+1}$.",
+   "trap_ro": "Eliminarea lui $-1$ din derivata lui $-x$.",
+   "barem_ro": "2p: $\\frac{1}{x^2+1}-1$; 3p: $\\frac{1-x^2-1}{x^2+1}=-\\frac{x^2}{x^2+1}$"
+  },
+  "III.1b": {
+   "solution_ro": "Mai întâi $m=\\lim_{x\\to+\\infty}\\frac{f(x)}{x}=\\lim_{x\\to+\\infty}\\left(\\frac{\\operatorname{arctg}x}{x}-1\\right)=-1$. Apoi $n=\\lim_{x\\to+\\infty}(f(x)+x)=\\lim_{x\\to+\\infty}\\operatorname{arctg}x=\\frac{\\pi}{2}$. Deci asimptota oblică este $y=-x+\\frac{\\pi}{2}$.",
+   "trap_ro": "Folosirea lui $\\operatorname{arctg}x\\to\\frac{\\pi}{2}$, dar uitarea lui $+x$ la calculul lui $n$.",
+   "barem_ro": "2p: $m=-1$; 3p: $n=\\frac{\\pi}{2}$ și $y=-x+\\frac{\\pi}{2}$"
+  },
+  "III.1c": {
+   "solution_ro": "Aici $f(x)+g(x)=\\left(\\operatorname{arctg}x-x\\right)+\\left(\\operatorname{arcctg}x+x\\right)=\\operatorname{arctg}x+\\operatorname{arcctg}x$. Derivata sa este $\\frac{1}{x^2+1}-\\frac{1}{x^2+1}=0$, deci funcția este constantă pe $\\mathbb{R}$. În $x=0$ valoarea este $\\operatorname{arctg}0+\\operatorname{arcctg}0=0+\\frac{\\pi}{2}=\\frac{\\pi}{2}$.",
+   "trap_ro": "Uitarea faptului că $\\operatorname{arcctg}$ înlocuiește $\\operatorname{arctg}$ în $g$, astfel încât reducerea nu mai are loc.",
+   "barem_ro": "3p: $\\left(f(x)+g(x)\\right)'=\\frac{1}{x^2+1}-\\frac{1}{x^2+1}=0$; 2p: $f(0)+g(0)=\\frac{\\pi}{2}$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(\\sqrt{x})=e^{-x}$, deci $\\int_0^1 e^{-x}\\,dx=\\left[-e^{-x}\\right]_0^1=-\\frac{1}{e}+1=\\frac{e-1}{e}$.",
+   "trap_ro": "Uitarea faptului că $f(\\sqrt{x})=e^{-x}$, nu $e^{-\\sqrt{x}}$.",
+   "barem_ro": "3p: $\\int_0^1 e^{-x}\\,dx=-e^{-x}\\Big|_0^1$; 2p: $\\frac{e-1}{e}$"
+  },
+  "III.2b": {
+   "solution_ro": "Fie $F$ o primitivă a lui $f$. Atunci $F'=f$ și $F''=f'=-2xe^{-x^2}$. Pentru $x>0$, $F''(x)<0$, deci $F$ este concavă pe $(0,+\\infty)$.",
+   "trap_ro": "Necalcularea corectă a lui $f'$, care este $-2xe^{-x^2}$.",
+   "barem_ro": "2p: $F'=f$; 3p: $F''(x)=-2xe^{-x^2}<0$ pe $(0,+\\infty)$, deci $F$ este concavă"
+  },
+  "III.2c": {
+   "solution_ro": "Monotonie: $I_{n+1}-I_n=\\int_{\\frac{1}{n+1}}^{\\frac{1}{n}}f(x)\\,dx\\ge 0$, deoarece $f\\ge 0$ și $\\frac{1}{n+1}<\\frac{1}{n}$. Deci $(I_n)$ este crescător. Mărginire: $0\\le I_n=\\int_{\\frac{1}{n}}^{1}e^{-x^2}\\,dx\\le\\int_{\\frac{1}{n}}^{1}1\\,dx=1-\\frac{1}{n}<1$. Un șir monoton și mărginit este convergent.",
+   "trap_ro": "Demonstrarea mărginirii printr-o inegalitate care ignoră limita inferioară $\\frac{1}{n}$.",
+   "barem_ro": "1p: $I_{n+1}-I_n\\ge 0$, deci crescător; 3p: $0\\le I_n\\le 1-\\frac{1}{n}<1$; 1p: un șir monoton și mărginit este convergent"
+  }
+ }
+}

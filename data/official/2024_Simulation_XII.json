@@ -1,0 +1,217 @@
+{
+ "paper": "2024 Simulation XII",
+ "no_barem": false,
+ "notes": "",
+ "items": {
+  "I.1": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Arătați că $\\left(3+\\lg\\frac{1}{10}\\right)\\cdot\\lg\\sqrt{10}=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$3+\\lg\\frac{1}{10}=3-1=2$, since $\\lg\\frac{1}{10}=-1$. Also $\\lg\\sqrt{10}=\\frac{1}{2}\\lg 10=\\frac{1}{2}$. So the product is $2\\cdot\\frac{1}{2}=1$.",
+   "barem": "3p: $\\left(3+\\lg\\frac{1}{10}\\right)\\cdot\\lg\\sqrt{10}=2\\lg\\sqrt{10}$; 2p: $=2\\cdot\\frac{1}{2}=1$",
+   "trap": "Sign error in $\\lg\\frac{1}{10}=-1$, or forgetting $\\lg\\sqrt{10}=\\frac{1}{2}$."
+  },
+  "I.2": {
+   "category": "Quadratic functions and equations",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2+ax-1$, unde $a$ este număr real. Determinați numerele reale $a$ pentru care $(f\\circ f)(1)=1$.",
+   "kind": "answer",
+   "answer": "a\\in\\{-1,1\\}",
+   "accepted": [
+    "-1,1",
+    "1,-1"
+   ],
+   "solution": "$f(1)=1+a-1=a$. Then $(f\\circ f)(1)=f(f(1))=f(a)=a^2+a^2-1=2a^2-1$. Setting $2a^2-1=1$ gives $a^2=1$, so $a=-1$ or $a=1$.",
+   "barem": "2p: $f(1)=a$, $(f\\circ f)(1)=2a^2-1$; 3p: $2a^2-1=1$, de unde $a=-1$ sau $a=1$",
+   "trap": "Computing $f(f(1))$ as $f(1)^2+a\\cdot 1-1$ instead of $f(a)$, or losing one root."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{x+1}\\cdot 8^x=32$.",
+   "kind": "answer",
+   "answer": "x=1",
+   "accepted": [
+    "1"
+   ],
+   "solution": "Write $8^x=2^{3x}$, so $2^{x+1}\\cdot 2^{3x}=2^{4x+1}=2^5$. Equal bases give $4x+1=5$, so $x=1$.",
+   "barem": "3p: $2^{x+1}\\cdot 2^{3x}=2^5$, deci $2^{4x+1}=2^5$, de unde $4x+1=5$; 2p: $x=1$",
+   "trap": "Forgetting to rewrite $8=2^3$, or solving $4x+1=5$ incorrectly."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $\\sqrt{n+100}$ să fie natural.",
+   "kind": "answer",
+   "answer": "\\frac{2}{45}",
+   "accepted": [
+    "2/45"
+   ],
+   "solution": "There are $90$ two-digit numbers, so $90$ equally likely outcomes. For $n\\in[10,99]$ we have $110\\le n+100\\le 199$. The perfect squares in this range are $121,144,169,196$, giving $n=21,44,69,96$. So $p=\\frac{4}{90}=\\frac{2}{45}$.",
+   "barem": "2p: $90$ cazuri posibile; 3p: $110\\le n+100\\le 199$, pătrate perfecte $121,144,169,196$, deci $n\\in\\{21,44,69,96\\}$, $p=\\frac{4}{90}=\\frac{2}{45}$",
+   "trap": "Missing one of the four perfect squares or using the wrong count of two-digit numbers."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,4)$, $B(4,6)$ și $C(4,2)$. Determinați coordonatele punctului $D$, știind că $\\overrightarrow{OD}=\\frac{1}{2}\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$.",
+   "kind": "answer",
+   "answer": "D(3,0)",
+   "accepted": [
+    "(3,0)",
+    "3,0"
+   ],
+   "solution": "$\\overrightarrow{AB}=3\\vec{i}+2\\vec{j}$ and $\\overrightarrow{AC}=3\\vec{i}-2\\vec{j}$. Their sum is $6\\vec{i}$, so $\\overrightarrow{OD}=\\frac{1}{2}\\cdot 6\\vec{i}=3\\vec{i}$. Hence $D(3,0)$.",
+   "barem": "3p: $\\overrightarrow{OD}=\\frac{1}{2}\\left(3\\vec{i}+2\\vec{j}+3\\vec{i}-2\\vec{j}\\right)=3\\vec{i}$; 2p: $x_D=3$, $y_D=0$",
+   "trap": "Using $\\overrightarrow{AB}=B-O$ instead of $B-A$."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Se consideră expresia $E(x)=\\operatorname{tg}x-4\\cos\\frac{x}{2}\\cdot\\cos x$, unde $x\\in\\left(0,\\frac{\\pi}{2}\\right)$. Arătați că $E\\left(\\frac{\\pi}{3}\\right)=0$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$\\operatorname{tg}\\frac{\\pi}{3}=\\sqrt{3}$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$ and $\\cos\\frac{\\pi}{3}=\\frac{1}{2}$. Then $E\\left(\\frac{\\pi}{3}\\right)=\\sqrt{3}-4\\cdot\\frac{\\sqrt{3}}{2}\\cdot\\frac{1}{2}=\\sqrt{3}-\\sqrt{3}=0$.",
+   "barem": "3p: $\\operatorname{tg}\\frac{\\pi}{3}=\\sqrt{3}$, $\\cos\\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}$, $\\cos\\frac{\\pi}{3}=\\frac{1}{2}$; 2p: $E\\left(\\frac{\\pi}{3}\\right)=\\sqrt{3}-\\sqrt{3}=0$",
+   "trap": "Using $\\cos\\frac{x}{2}$ with the wrong half-angle value, for example $\\cos\\frac{\\pi}{3}$ instead of $\\cos\\frac{\\pi}{6}$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 1 & -1 & x \\\\ -1 & 0 & 0 \\\\ x & 0 & -1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(0)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(0)=\\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 0 & 0 \\\\ 0 & 0 & -1 \\end{pmatrix}$. Expanding along the third row: $\\det A(0)=-1\\cdot\\det\\begin{pmatrix} 1 & -1 \\\\ -1 & 0 \\end{pmatrix}=-1\\cdot(0-1)=1$.",
+   "barem": "2p: matricea $A(0)$ și dezvoltarea determinantului; 3p: $\\det\\left(A(0)\\right)=1$",
+   "trap": "Sign error when expanding along the row with the $-1$ entry."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 1 & -1 & x \\\\ -1 & 0 & 0 \\\\ x & 0 & -1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(A(x)\\cdot A(x)-I_3\\right)\\le 0$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$A(x)\\cdot A(x)=\\begin{pmatrix} 2+x^2 & -1 & 0 \\\\ -1 & 1 & -x \\\\ 0 & -x & x^2+1 \\end{pmatrix}$, so $A(x)\\cdot A(x)-I_3=\\begin{pmatrix} 1+x^2 & -1 & 0 \\\\ -1 & 0 & -x \\\\ 0 & -x & x^2 \\end{pmatrix}$. Its determinant is $-x^2(1+x^2)-x^2=-x^2(2+x^2)$, which is $\\le 0$ for all real $x$.",
+   "barem": "3p: $A(x)\\cdot A(x)-I_3=\\begin{pmatrix} 1+x^2 & -1 & 0 \\\\ -1 & 0 & -x \\\\ 0 & -x & x^2 \\end{pmatrix}$; 2p: $\\det=-x^2(1+x^2)-x^2=-x^2(2+x^2)\\le 0$",
+   "trap": "Forgetting to subtract $I_3$ before computing the determinant, or a sign error in the cofactor expansion."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricele $I_3=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ și $A(x)=\\begin{pmatrix} 1 & -1 & x \\\\ -1 & 0 & 0 \\\\ x & 0 & -1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Se consideră matricea $B\\in\\mathcal{M}_{2,3}(\\mathbb{R})$, $B=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\end{pmatrix}$. Determinați matricea $X\\in\\mathcal{M}_{2,3}(\\mathbb{R})$ pentru care $X\\cdot\\left(A(0)\\right)^{-1}=B\\cdot A(0)$, unde $\\left(A(0)\\right)^{-1}$ este inversa matricei $A(0)$.",
+   "kind": "answer",
+   "answer": "X=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}",
+   "accepted": [],
+   "solution": "Multiplying on the right by $A(0)$ gives $X=B\\cdot A(0)\\cdot A(0)=B\\cdot A(0)^2$. Here $A(0)^2=\\begin{pmatrix} 2 & -1 & 0 \\\\ -1 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Then $B\\cdot A(0)^2=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}$.",
+   "barem": "2p: $X=B\\cdot A(0)\\cdot A(0)$; 3p: $X=\\begin{pmatrix} 2 & -1 & 1 \\\\ -1 & 1 & 0 \\end{pmatrix}$",
+   "trap": "Multiplying by $A(0)^{-1}$ on the wrong side, or forgetting to multiply $A(0)$ twice."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{x^2+y^2+x+y}{x+y+1}$.",
+   "statement": "Arătați că $1*2=2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$1*2=\\frac{1^2+2^2+1+2}{1+2+1}=\\frac{8}{4}=2$.",
+   "barem": "3p: $1*2=\\frac{1^2+2^2+1+2}{1+2+1}$; 2p: $=\\frac{8}{4}=2$",
+   "trap": "Arithmetic slip in $1^2+2^2+1+2=8$ or in the denominator $1+2+1=4$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{x^2+y^2+x+y}{x+y+1}$.",
+   "statement": "Arătați că $e=0$ este elementul neutru al legii de compoziție „$*$”.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$x*0=\\frac{x^2+x}{x+1}=\\frac{x(x+1)}{x+1}=x$ for all $x\\in M$. By commutativity, $0*x=\\frac{x^2+x}{x+1}=x$ too. So $e=0$ is the neutral element.",
+   "barem": "2p: $x*0=\\frac{x(x+1)}{x+1}=x$, pentru orice $x\\in M$; 3p: $0*x=x$, deci $e=0$ este elementul neutru",
+   "trap": "Checking only $x*0=x$ and not the other side, or cancelling $x+1$ without noting $x+1\\neq 0$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $M=[0,+\\infty)$ se definește legea de compoziție $x*y=\\frac{x^2+y^2+x+y}{x+y+1}$.",
+   "statement": "Determinați perechile $(m,n)$ de numere naturale pentru care $m*n=5$.",
+   "kind": "answer",
+   "answer": "(m,n)\\in\\{(0,5),(4,5),(5,0),(5,4)\\}",
+   "accepted": [
+    "(0,5),(4,5),(5,0),(5,4)"
+   ],
+   "solution": "$m*n=5$ gives $m^2+n^2+m+n=5(m+n+1)$, i.e. $m^2-4m+n^2-4n=5$. Completing squares: $(m-2)^2+(n-2)^2=13$. Since $13=4+9$, one of $|m-2|,|n-2|$ is $2$ and the other is $3$. With $m,n$ natural, this gives $m\\in\\{0,4,5\\}$ and $n\\in\\{0,4,5\\}$ with the pairing constraint, so the pairs are $(0,5),(4,5),(5,0),(5,4)$.",
+   "barem": "3p: $m^2+n^2+m+n=5(m+n+1)$, de unde $(m-2)^2+(n-2)^2=13$; 2p: $(0,5),(4,5),(5,0),(5,4)$",
+   "trap": "Missing some pairs by not checking all combinations of $|m-2|=2,|n-2|=3$ and $|m-2|=3,|n-2|=2$."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x+6)\\sqrt{x^2+4}$.",
+   "statement": "Arătați că $f'(x)=\\frac{2\\left(x^2+3x+2\\right)}{\\sqrt{x^2+4}}$, $x\\in\\mathbb{R}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Product rule: $f'(x)=\\sqrt{x^2+4}+(x+6)\\cdot\\frac{2x}{2\\sqrt{x^2+4}}$. Over the common denominator $\\sqrt{x^2+4}$: $f'(x)=\\frac{x^2+4+x^2+6x}{\\sqrt{x^2+4}}=\\frac{2x^2+6x+4}{\\sqrt{x^2+4}}=\\frac{2\\left(x^2+3x+2\\right)}{\\sqrt{x^2+4}}$.",
+   "barem": "3p: $f'(x)=\\sqrt{x^2+4}+(x+6)\\cdot\\frac{2x}{2\\sqrt{x^2+4}}$; 2p: $=\\frac{2x^2+6x+4}{\\sqrt{x^2+4}}=\\frac{2\\left(x^2+3x+2\\right)}{\\sqrt{x^2+4}}$",
+   "trap": "Forgetting the factor from the derivative of $\\sqrt{x^2+4}$, which is $\\frac{2x}{2\\sqrt{x^2+4}}$."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x+6)\\sqrt{x^2+4}$.",
+   "statement": "Determinați intervalele de monotonie a funcției $f$.",
+   "kind": "answer",
+   "answer": "f \\text{ este crescătoare pe } (-\\infty,-2] \\text{ și pe } [-1,+\\infty), \\ f \\text{ este descrescătoare pe } [-2,-1]",
+   "accepted": [],
+   "solution": "$f'(x)=\\frac{2(x+1)(x+2)}{\\sqrt{x^2+4}}$. Since the denominator is positive, $f'(x)\\ge 0$ for $x\\le -2$ or $x\\ge -1$, and $f'(x)\\le 0$ for $-2\\le x\\le -1$. So $f$ is increasing on $(-\\infty,-2]$ and on $[-1,+\\infty)$, and decreasing on $[-2,-1]$.",
+   "barem": "2p: $f'(x)=0\\Leftrightarrow x=-2$ sau $x=-1$; 3p: $f$ crescătoare pe $(-\\infty,-2]$, descrescătoare pe $[-2,-1]$, crescătoare pe $[-1,+\\infty)$",
+   "trap": "Giving closed or open endpoints inconsistently, or mixing up the sign of $f'$ on the middle interval."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=(x+6)\\sqrt{x^2+4}$.",
+   "statement": "Demonstrați că ecuația $f(x)=m$ are soluție unică, pentru orice număr întreg $m$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "We have $\\lim_{x\\to-\\infty}f(x)=-\\infty$, $f(-2)=\\sqrt{128}$, $f(-1)=\\sqrt{125}$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$. Since $11<\\sqrt{125}<\\sqrt{128}<12$, no integer lies in $[\\sqrt{125},\\sqrt{128}]$. On $(-\\infty,-2]$, $f$ increases from $-\\infty$ to $\\sqrt{128}$; on $[-2,-1]$ it decreases from $\\sqrt{128}$ to $\\sqrt{125}$; on $[-1,+\\infty)$ it increases from $\\sqrt{125}$ to $+\\infty$. By continuity and strict monotonicity on each piece, $f(x)=m$ has exactly one solution for every integer $m$: in $(-\\infty,-2)$ if $m<\\sqrt{125}$ (that is, $m\\le 11$), and in $(-1,+\\infty)$ if $m>\\sqrt{128}$ (that is, $m\\ge 12$).",
+   "barem": "3p: limits, $f(-2)=\\sqrt{128}$, $f(-1)=\\sqrt{125}$ and $11<\\sqrt{125}<\\sqrt{128}<12$; 2p: monotonicity intervals and conclusion for every integer $m$",
+   "trap": "Forgetting that the value $m$ on the middle piece may give extra solutions, or not using $11<\\sqrt{125}<\\sqrt{128}<12$ to exclude integers in between."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+1}{e^x}$.",
+   "statement": "Arătați că $\\int_0^4 e^x f(x)\\,dx=12$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$e^x f(x)=x+1$, so $\\int_0^4(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_0^4=8+4=12$.",
+   "barem": "3p: $\\int_0^4(x+1)\\,dx=\\left.\\left(\\frac{x^2}{2}+x\\right)\\right|_0^4$; 2p: $=8+4=12$",
+   "trap": "Not simplifying $e^xf(x)$ first, which makes the integral look harder than it is."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+1}{e^x}$.",
+   "statement": "Arătați că $\\int_0^1 f(x)\\,dx=\\frac{2e-3}{e}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $f(x)=(x+1)\\cdot\\left(-e^{-x}\\right)'$: $\\int_0^1 f(x)\\,dx=\\left.(x+1)\\left(-e^{-x}\\right)\\right|_0^1+\\int_0^1 e^{-x}\\,dx=-\\frac{2}{e}+1+\\left(1-\\frac{1}{e}\\right)=\\frac{2e-3}{e}$.",
+   "barem": "3p: $\\int_0^1(x+1)\\left(-e^{-x}\\right)'dx=\\left.(x+1)\\left(-e^{-x}\\right)\\right|_0^1-\\int_0^1\\left(-e^{-x}\\right)dx$ (integrare prin părți); 2p: $-\\frac{2}{e}+1-\\frac{1}{e}+1=\\frac{2e-3}{e}$",
+   "trap": "Sign error in the integration-by-parts formula, or evaluating $(x+1)e^{-x}$ at $0$ incorrectly."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\frac{x+1}{e^x}$.",
+   "statement": "Pentru fiecare număr natural $n$, $n\\ge 2$, se consideră numărul $I_n=\\int_0^1\\frac{x^{n-1}}{f\\left(x^n\\right)}\\,dx$. Demonstrați că $\\frac{\\ln 2}{n}\\le I_n\\le\\frac{e-1}{n}$, pentru orice număr natural $n$, $n\\ge 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $\\frac{1}{f(x^n)}=\\frac{e^{x^n}}{x^n+1}$, substitute $t=x^n$, so $dt=n x^{n-1}dx$: $I_n=\\frac{1}{n}\\int_0^1\\frac{e^t}{t+1}\\,dt$. For $t\\in[0,1]$, $1\\le e^t$ gives $I_n\\ge\\frac{1}{n}\\int_0^1\\frac{1}{t+1}\\,dt=\\frac{\\ln 2}{n}$. Also $\\frac{1}{t+1}\\le 1$ gives $I_n\\le\\frac{1}{n}\\int_0^1 e^t\\,dt=\\frac{e-1}{n}$.",
+   "barem": "3p: $I_n=\\frac{1}{n}\\int_0^1\\frac{e^t}{t+1}\\,dt$; 2p: $I_n\\ge\\frac{1}{n}\\ln(t+1)\\big|_0^1=\\frac{\\ln 2}{n}$ and $I_n\\le\\frac{1}{n}\\int_0^1 e^t\\,dt=\\frac{e-1}{n}$",
+   "trap": "Forgetting the factor $\\frac{1}{n}$ after the substitution $t=x^n$, or reversing the inequalities when bounding $e^t$ and $\\frac{1}{t+1}$."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2022 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Dezvoltăm: $2i(3-i)-6i=6i-2i^2-6i=-2i^2$. Deoarece $i^2=-1$, aceasta este egală cu $-2\\cdot(-1)=2$.",
+   "trap_ro": "Pierderea semnului lui $-2i^2$, astfel încât rezultatul devine $-2$ în loc de $2$.",
+   "barem_ro": "3p: $6i-2i^2-6i=-2i^2$; 2p: $-2\\cdot(-1)=2$"
+  },
+  "I.2": {
+   "solution_ro": "$f(-1)=1+m$ și $f(1)=1-m$. Condiția $1+m=1-m$ dă $2m=0$, deci $m=0$.",
+   "trap_ro": "Eroare de semn în $f(-1)=1+m$, deoarece $-m\\cdot(-1)=+m$.",
+   "barem_ro": "2p: $f(-1)=1+m$ și $f(1)=1-m$; 3p: $1+m=1-m$, deci $m=0$"
+  },
+  "I.3": {
+   "solution_ro": "Scriem $27^{x-1}=3^{3x-3}$ și $9^x=3^{2x}$. Bazele egale dau $3x-3=2x$, deci $x=3$.",
+   "trap_ro": "Scrierea lui $27=3^2$ în loc de $3^3$.",
+   "barem_ro": "3p: $3^{3x-3}=3^{2x}$, deci $3x-3=2x$; 2p: $x=3$"
+  },
+  "I.4": {
+   "solution_ro": "Există $90$ de numere naturale de două cifre. Pentru ca ambele cifre să fie cel mult $3$, cifra zecilor este $1,2,3$ (3 alegeri), iar cifra unităților este $0,1,2,3$ (4 alegeri), deci $12$ numere. Prin urmare $p=\\frac{12}{90}=\\frac{2}{15}$.",
+   "trap_ro": "Uitarea faptului că cifra zecilor nu poate fi $0$, deci există doar 3 alegeri pentru ea.",
+   "barem_ro": "2p: $90$ de numere de două cifre; 3p: $3\\cdot 4=12$ cazuri favorabile, deci $p=\\frac{12}{90}=\\frac{2}{15}$"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AC}=2\\overrightarrow{BC}$ înseamnă că $B$ este mijlocul segmentului $AC$. Atunci $x_C=2\\cdot 1-3=-1$ și $y_C=2\\cdot(-1)-2=-4$, deci $C(-1,-4)$.",
+   "trap_ro": "Interpretarea relației $\\overrightarrow{AC}=2\\overrightarrow{BC}$ ca fiind $C$ mijlocul lui $AB$, sau folosirea unei relații vectoriale greșite.",
+   "barem_ro": "3p: $B$ este mijlocul lui $AC$, deci $\\frac{x_C+3}{2}=1$ și $\\frac{y_C+2}{2}=-1$; 2p: $x_C=-1$, $y_C=-4$"
+  },
+  "I.6": {
+   "solution_ro": "La $x=\\frac{\\pi}{4}$: $\\sin\\frac{\\pi}{2}=1$, $\\tg\\frac{\\pi}{4}=1$ și $\\sin\\frac{\\pi}{6}=\\frac{1}{2}$. Deci $E\\left(\\frac{\\pi}{4}\\right)=1-2\\cdot 1\\cdot\\frac{1}{2}=0$.",
+   "trap_ro": "Calcularea greșită a lui $\\sin\\frac{2x}{3}$, de exemplu ca $\\sin\\frac{\\pi}{4}$ în loc de $\\sin\\frac{\\pi}{6}$.",
+   "barem_ro": "3p: $\\sin\\frac{\\pi}{2}=1$, $\\tg\\frac{\\pi}{4}=1$, $\\sin\\frac{\\pi}{6}=\\frac{1}{2}$; 2p: $E\\left(\\frac{\\pi}{4}\\right)=1-2\\cdot 1\\cdot\\frac{1}{2}=0$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Dezvoltând, obținem $0+1+1-0-0-0=2$.",
+   "trap_ro": "Greșeli de semn la dezvoltarea determinantului $3\\times 3$ cu diagonala principală nulă.",
+   "barem_ro": "2p: $A(0)$ și determinantul scris corect; 3p: $0+1+1-0-0-0=2$"
+  },
+  "II.1b": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$, deci $A(1)\\cdot A(x)=\\begin{pmatrix} x+1 & 2-x & 1 \\\\ 2-x & x+1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$. De asemenea, $A(x-1)=\\begin{pmatrix} x-1 & 2-x & 1 \\\\ 2-x & x-1 & 1 \\\\ 1 & 1 & 0 \\end{pmatrix}$. Scăzând, obținem $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}=2I_3$.",
+   "trap_ro": "Calcularea produsului $A(1)\\cdot A(x)$ cu elementul greșit din colțul dreapta-jos (este $2$, nu $0$).",
+   "barem_ro": "3p: $A(1)\\cdot A(x)=\\begin{pmatrix} x+1 & 2-x & 1 \\\\ 2-x & x+1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$; 2p: $A(x-1)$ și diferența este egală cu $2I_3$"
+  },
+  "II.1c": {
+   "solution_ro": "Conform punctului b), $A(1)\\cdot A(x)=A(x-1)+2I_3$. Deci $A(1)\\cdot A(1)\\cdot A(x)=A(1)\\cdot A(x-1)+2A(1)=A(x-2)+2I_3+2A(1)$. Ecuația devine $A(x-2)+2I_3+2A(1)=3A(1)+2I_3$, adică $A(x-2)=A(1)$. Comparând elementele, obținem $x-2=1$, deci $x=3$.",
+   "trap_ro": "Folosirea punctului b) cu un decalaj greșit, de exemplu $A(1)\\cdot A(x)=A(x+1)+2I_3$.",
+   "barem_ro": "3p: $A(1)\\cdot A(1)\\cdot A(x)=A(x-2)+2I_3+2A(1)$; 2p: $A(x-2)=A(1)$, deci $x-2=1$ și $x=3$"
+  },
+  "II.2a": {
+   "solution_ro": "$1*3=\\frac{1\\cdot 3\\cdot(1+3)}{1\\cdot 3+1}=\\frac{12}{4}=3$.",
+   "trap_ro": "Erori de calcul la $1\\cdot 3\\cdot(1+3)$ sau la numitorul $1\\cdot 3+1$.",
+   "barem_ro": "3p: $1*3=\\frac{1\\cdot 3\\,(1+3)}{1\\cdot 3+1}$; 2p: $=\\frac{3\\cdot 4}{4}=3$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*1=\\frac{x\\cdot 1\\cdot(x+1)}{x\\cdot 1+1}=\\frac{x(x+1)}{x+1}=x$ pentru orice $x\\in M$. Deoarece legea este comutativă, $1*x=x$ la fel. Deci $e=1$ este elementul neutru.",
+   "trap_ro": "Verificarea doar a unei părți a proprietății de element neutru.",
+   "barem_ro": "2p: $x*1=\\frac{x(x+1)}{x+1}=x$ pentru orice $x\\in M$; 3p: $1*x=\\frac{x(x+1)}{x+1}=x$, deci $e=1$ este neutru"
+  },
+  "II.2c": {
+   "solution_ro": "Calculăm $\\frac{1}{m}*\\frac{1}{n}=\\frac{m+n}{mn(mn+1)}$ și $m*n=\\frac{mn(m+n)}{mn+1}$. Ecuația devine $\\frac{m+n}{mn(mn+1)}=\\frac{mn(m+n)}{16(mn+1)}$. Simplificând prin $\\frac{m+n}{mn+1}$, obținem $\\frac{1}{mn}=\\frac{mn}{16}$, deci $(mn)^2=16$ și $mn=4$. Cu $m\\le n$, perechile sunt $(1,4)$ și $(2,2)$.",
+   "trap_ro": "Uitarea faptului că $m\\le n$ elimină perechea simetrică $(4,1)$, sau pierderea factorului $\\frac{1}{16}$.",
+   "barem_ro": "3p: $\\frac{1}{m}*\\frac{1}{n}=\\frac{m+n}{mn(mn+1)}$ și $\\frac{1}{16}(m*n)=\\frac{mn(m+n)}{16(mn+1)}$, deci $m^2n^2=16$; 2p: $mn=4$ cu $m\\le n$ dă $(1,4)$ și $(2,2)$"
+  },
+  "III.1a": {
+   "solution_ro": "Conform regulii câtului, $f'(x)=\\frac{(2x-3)e^x-(x^2-3x+1)e^x}{(e^x)^2}=\\frac{-x^2+5x-4}{e^x}$. Deoarece $-x^2+5x-4=(x-1)(4-x)$, rezultatul urmează.",
+   "trap_ro": "Greșeală de semn la scăderea lui $(x^2-3x+1)e^x$ din numărător.",
+   "barem_ro": "3p: $f'(x)=\\frac{(2x-3)e^x-(x^2-3x+1)e^x}{(e^x)^2}$; 2p: $=\\frac{-x^2+5x-4}{e^x}=\\frac{(x-1)(4-x)}{e^x}$"
+  },
+  "III.1b": {
+   "solution_ro": "Calculăm $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{x^2-3x+1}{e^x}$. Aplicând de două ori regula lui l'Hôpital, obținem $\\lim_{x\\to+\\infty}\\frac{2x-3}{e^x}=\\lim_{x\\to+\\infty}\\frac{2}{e^x}=0$. Deci dreapta $y=0$, adică axa $Ox$, este asimptotă orizontală spre $+\\infty$.",
+   "trap_ro": "Oprirea după o singură aplicare a regulii lui l'Hôpital sau neidentificarea dreptei $y=0$ cu axa $Ox$.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\frac{2x-3}{e^x}=\\lim_{x\\to+\\infty}\\frac{2}{e^x}$; 2p: $=0$, deci $y=0$ (axa $Ox$) este asimptotă orizontală"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=\\frac{(x-1)(4-x)}{e^x}$, $f$ este strict descrescătoare pe $(-\\infty,1)$, strict crescătoare pe $(1,4)$ și strict descrescătoare pe $(4,+\\infty)$. Pe $(-\\infty,1)$, $f$ ia toate valorile din $\\left(-\\frac{1}{e},+\\infty\\right)$, care conține pe $n$ exact o dată. Pe $[1,+\\infty)$, $f\\le f(4)=\\frac{5}{e^4}<1\\le n$, deci nu există soluții acolo. Prin urmare, $f(x)=n$ are soluție unică.",
+   "trap_ro": "Uitarea faptului că $f(4)=\\frac{5}{e^4}<1$ este necesar pentru a exclude soluțiile de pe $(1,+\\infty)$, sau omiterea limitei în $-\\infty$.",
+   "barem_ro": "3p: semnul lui $f'$ și monotonia lui $f$ pe $(-\\infty,1)$, $(1,4)$, $(4,+\\infty)$; 2p: $\\lim_{x\\to-\\infty}f(x)=+\\infty$ și $f(4)=\\frac{5}{e^4}<1$, deci $f(x)=n$ are soluție unică"
+  },
+  "III.2a": {
+   "solution_ro": "$\\frac{f(x)}{\\sqrt{x^2+4}}=x$. Deci $\\int_0^2 x\\,dx=\\frac{x^2}{2}\\Big|_0^2=\\frac{4}{2}-0=2$.",
+   "trap_ro": "Neefectuarea simplificării lui $\\frac{x\\sqrt{x^2+4}}{\\sqrt{x^2+4}}$ la $x$ înainte de integrare.",
+   "barem_ro": "3p: $\\frac{f(x)}{\\sqrt{x^2+4}}=x$ și $\\int_0^2 x\\,dx=\\frac{x^2}{2}\\Big|_0^2$; 2p: $=\\frac{4}{2}-0=2$"
+  },
+  "III.2b": {
+   "solution_ro": "Observăm că $x\\,dx=\\frac{1}{2}d(x^2+4)$. Deci $\\int_0^{\\sqrt5}x\\sqrt{x^2+4}\\,dx=\\frac{1}{2}\\int_0^{\\sqrt5}(x^2+4)^{1/2}(x^2+4)'\\,dx=\\frac{1}{3}(x^2+4)^{3/2}\\Big|_0^{\\sqrt5}=\\frac{1}{3}(27-8)=\\frac{19}{3}$.",
+   "trap_ro": "Folosirea unei puteri greșite după integrarea lui $\\sqrt{x^2+4}$, de exemplu scrierea $(x^2+4)^{1/2}$ în loc de $\\frac{1}{3}(x^2+4)^{3/2}$.",
+   "barem_ro": "3p: $\\int_0^{\\sqrt5}x\\sqrt{x^2+4}\\,dx=\\frac{1}{3}\\left(x^2+4\\right)\\sqrt{x^2+4}\\Big|_0^{\\sqrt5}$; 2p: $=\\frac{1}{3}(27-8)=\\frac{19}{3}$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $f^2(x)=x^2(x^2+4)$, avem $\\frac{x^n}{f^2(x)}=\\frac{x^{n-2}}{x^2+4}$. Atunci $I_{n+2}+4I_n=\\int_1^2\\frac{x^{n}(x^2+4)}{x^2(x^2+4)}\\,dx=\\int_1^2 x^{n-2}\\,dx=\\frac{2^{n-1}-1}{n-1}$. Ecuația $\\frac{2^{n-1}-1}{n-1}=\\frac{3}{n-1}$ dă $2^{n-1}=4$, deci $n=3$.",
+   "trap_ro": "Uitarea faptului că $f^2(x)=x^2(x^2+4)$, deci factorul comun $x^2+4$ se simplifică abia după ce se ține cont de $x^2$.",
+   "barem_ro": "2p: $I_n=\\int_1^2\\frac{x^{n-2}}{x^2+4}\\,dx$ și $I_{n+2}+4I_n=\\int_1^2 x^{n-2}\\,dx$; 3p: $\\frac{2^{n-1}-1}{n-1}=\\frac{3}{n-1}$, deci $2^{n-1}=4$ și $n=3$"
+  }
+ }
+}

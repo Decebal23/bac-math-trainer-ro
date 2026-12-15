@@ -1,0 +1,95 @@
+{
+ "paper": "2014 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "Rația este $r=a_2-a_1=6$, deci $a_3=a_2+r=18$. Apoi $a_1+a_2+a_3=6+12+18=36$.",
+   "trap_ro": "Însumarea doar a primilor doi termeni, sau calculul greșit al rației $r$.",
+   "barem_ro": "2p: $a_3=18$; 3p: $a_1+a_2+a_3=36$"
+  },
+  "I.2": {
+   "solution_ro": "Pentru $f(x)=ax^2+bx+c$, abscisa vârfului este $x_V=-\\frac{b}{2a}=-\\frac{2}{2}=-1$. Apoi $y_V=f(-1)=1-2+4=3$.",
+   "trap_ro": "Folosirea lui $y_V=-\\frac{\\Delta}{4a}$ cu semnul greșit, sau inversarea coordonatelor.",
+   "barem_ro": "2p: $x_V=-1$; 3p: $y_V=3$"
+  },
+  "I.3": {
+   "solution_ro": "Produsul este zero când $3^x=1$ sau $3^x=3$. Acestea dau $x=0$ și $x=1$.",
+   "trap_ro": "Eliminarea unuia dintre cei doi factori, sau scrierea lui $3^x=3$ ca $x=3$.",
+   "barem_ro": "2p: $3^x=1$ sau $3^x=3$; 3p: $x=0$ sau $x=1$"
+  },
+  "I.4": {
+   "solution_ro": "Numerele de două cifre care conțin cifra $1$ sunt $10,\\dots,19$ (10 numere) și $21,31,\\dots,91$ (8 numere), deci sunt 18 cazuri favorabile. Sunt $90$ de numere de două cifre, deci $p=\\frac{18}{90}=\\frac{1}{5}$.",
+   "trap_ro": "Numărarea lui $11$ de două ori, ceea ce dă 19 în loc de 18.",
+   "barem_ro": "2p: 18 numere de două cifre care conțin cifra 1; 1p: 90 de cazuri posibile; 2p: $p=\\frac{18}{90}=\\frac{1}{5}$"
+  },
+  "I.5": {
+   "solution_ro": "Conform regulii triunghiului, $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$. Într-un triunghi echilateral $AC=AB=2$, deci lungimea este $2$.",
+   "trap_ro": "Gândirea că lungimea este $AB+BC=4$, în loc de lungimea vectorului sumă.",
+   "barem_ro": "2p: $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$; 3p: triunghiul echilateral $\\Rightarrow AC=2$"
+  },
+  "I.6": {
+   "solution_ro": "Unghiul $A=\\frac{\\pi}{2}$ și triunghiul este isoscel, deci $AB=AC=4$. Aria este $\\frac{AB\\cdot AC}{2}=\\frac{4\\cdot 4}{2}=8$.",
+   "trap_ro": "Presupunerea că $BC=4$ în loc de $AB=4$, ceea ce pune laturile egale în poziția greșită.",
+   "barem_ro": "2p: triunghi dreptunghic isoscel $\\Rightarrow AB=4$; 3p: $\\mathcal{A}_{ABC}=\\frac{4\\cdot 4}{2}=8$"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim $a=0$: $A(0)=\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 2 \\\\ 0 & 0 & 2 \\end{pmatrix}$, care este triunghiulară superior. Deci $\\det A(0)=2\\cdot 2\\cdot 2=8$.",
+   "trap_ro": "Dezvoltarea fără observarea structurii triunghiulare, cu o eroare de semn.",
+   "barem_ro": "2p: determinantul lui $A(0)$ scris; 3p: $\\det(A(0))=8+0+0-0-0-0=8$"
+  },
+  "II.1b": {
+   "solution_ro": "$\\det A(a)=(a-2)^2(a+2)$. Este zero când $a=2$ sau $a=-2$.",
+   "trap_ro": "Obținerea doar a lui $a=-2$ și omiterea rădăcinii duble $a=2$.",
+   "barem_ro": "3p: $\\det(A(a))=(a-2)^2(a+2)$; 2p: $(a-2)^2(a+2)=0\\Leftrightarrow a=-2$ sau $a=2$"
+  },
+  "II.1c": {
+   "solution_ro": "Cu $A(1)=\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 2 \\\\ 1 & 1 & 2 \\end{pmatrix}$, produsul dă $2x+y+z=4$, $x+2y+2z=5$, $x+y+2z=4$. Scăzând ultimele două ecuații se obține $y=1$, apoi $z=1$, deci $x=1$. Verificare: $2+1+1=4$, $1+2+2=5$, $1+1+2=4$.",
+   "trap_ro": "Eroare de calcul aritmetic la rezolvarea prin eliminare a sistemului liniar de ordinul 3.",
+   "barem_ro": "2p: sistemul $2x+y+z=4$, $x+2y+2z=5$, $x+y+2z=4$; 3p: $X=\\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(1)=1^3-2\\cdot 1^2+3\\cdot 1+m=1-2+3+m=m+2$.",
+   "trap_ro": "Eroare de semn la calculul lui $-2\\cdot 1^2$, sau omiterea lui $m$.",
+   "barem_ro": "2p: $f(1)=1^3-2\\cdot 1^2+3\\cdot 1+m$; 3p: $f(1)=m+2$"
+  },
+  "II.2b": {
+   "solution_ro": "Conform relațiilor lui Viète, $x_1+x_2+x_3=2$ și $x_1x_2+x_1x_3+x_2x_3=3$. Apoi $x_1^2+x_2^2+x_3^2=(x_1+x_2+x_3)^2-2(x_1x_2+x_1x_3+x_2x_3)=4-6=-2$.",
+   "trap_ro": "Folosirea semnului greșit în relațiile lui Viète, de exemplu $-2$ în loc de $2$ pentru suma rădăcinilor.",
+   "barem_ro": "2p: relațiile lui Viète; 3p: $x_1^2+x_2^2+x_3^2=2^2-2\\cdot 3=-2$"
+  },
+  "II.2c": {
+   "solution_ro": "Folosind $x_1+x_2+x_3=2$, $x_1x_2+x_1x_3+x_2x_3=3$ și $x_1x_2x_3=-m$: $x_1^3+x_2^3+x_3^3=(\\sum x_i)^3-3(\\sum x_i)(\\sum x_ix_j)+3x_1x_2x_3=8-18-3m$. Egalând cu $8$ se obține $-3m-10=8$, deci $m=-6$.",
+   "trap_ro": "Semnul greșit al lui $x_1x_2x_3=-m$, care schimbă semnul lui $m$.",
+   "barem_ro": "2p: $(x_1^3+x_2^3+x_3^3)-2(x_1^2+x_2^2+x_3^2)+3(x_1+x_2+x_3)+3m=0$; 3p: $x_1^3+x_2^3+x_3^3=-3m-10$, deci $m=-6$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula câtului: $f'(x)=\\frac{\\frac{1}{x}\\cdot x-\\ln x\\cdot 1}{x^2}=\\frac{1-\\ln x}{x^2}$.",
+   "trap_ro": "Folosirea lui $(\\ln x)'=x$ în loc de $\\frac{1}{x}$.",
+   "barem_ro": "2p: $f'(x)=\\frac{(\\ln x)'\\cdot x-\\ln x\\cdot x'}{x^2}$; 3p: $f'(x)=\\frac{1-\\ln x}{x^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$\\lim_{x\\to+\\infty}\\frac{\\ln x}{x}=0$, deoarece $\\ln x$ crește mai lent decât $x$. Deci asimptota orizontală spre $+\\infty$ este $y=0$.",
+   "trap_ro": "Enunțarea limitei fără justificare, sau considerarea asimptotei ca oblică.",
+   "barem_ro": "3p: $\\lim_{x\\to+\\infty}\\frac{\\ln x}{x}=\\lim_{x\\to+\\infty}\\frac{1}{x}=0$; 2p: dreapta $y=0$ este asimptotă orizontală spre $+\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "Din $f'(x)=\\frac{1-\\ln x}{x^2}$: $f'(x)>0$ pe $(0,e)$ și $f'(x)<0$ pe $(e,+\\infty)$. Deci $f$ are maxim în $x=e$, cu $f(e)=\\frac{1}{e}$. Prin urmare $f(x)\\leq f(e)=\\frac{1}{e}$ pentru orice $x>0$.",
+   "trap_ro": "Verificarea semnului lui $f'$ doar pe o parte a lui $x=e$.",
+   "barem_ro": "3p: $f'(e)=0$, $f'(x)>0$ pe $(0,e)$ și $f'(x)<0$ pe $(e,+\\infty)$; 2p: $f(x)\\leq f(e)=\\frac{1}{e}$"
+  },
+  "III.2a": {
+   "solution_ro": "$\\int_0^1(x^2+x+1)\\,dx=\\left.\\left(\\frac{x^3}{3}+\\frac{x^2}{2}+x\\right)\\right|_0^1=\\frac{1}{3}+\\frac{1}{2}+1=\\frac{11}{6}$.",
+   "trap_ro": "Omiterea unuia dintre cei trei termeni la integrare.",
+   "barem_ro": "3p: $\\int_0^1(x^2+x+1)\\,dx=\\left.\\left(\\frac{x^3}{3}+\\frac{x^2}{2}+x\\right)\\right|_0^1$; 2p: $\\frac{1}{3}+\\frac{1}{2}+1=\\frac{11}{6}$"
+  },
+  "III.2b": {
+   "solution_ro": "$I_{n+1}-I_n=\\int_0^1\\frac{x^n(x-1)}{x^2+x+1}\\,dx$. Pentru $x\\in[0,1]$: $x^n\\geq 0$, $x-1\\leq 0$ și $x^2+x+1>0$. Deci funcția integrată este $\\leq 0$ și $I_{n+1}-I_n\\leq 0$.",
+   "trap_ro": "Nejustificarea semnului funcției integrate pe întregul interval $[0,1]$.",
+   "barem_ro": "2p: $I_{n+1}-I_n=\\int_0^1\\frac{x^n(x-1)}{x^2+x+1}\\,dx$; 3p: pentru $x\\in[0,1]$, $x^n\\geq 0$, $x-1\\leq 0$ și $x^2+x+1>0$, deci $I_{n+1}\\leq I_n$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $(x^2+x+1)'=2x+1$, integrala este $\\left.\\ln(x^2+x+1)\\right|_0^a=\\ln(a^2+a+1)$. Din $\\ln(a^2+a+1)=\\ln 3$ rezultă $a^2+a-2=0$, deci $a=1$ sau $a=-2$. Soluția pozitivă este $a=1$.",
+   "trap_ro": "Păstrarea rădăcinii $a=-2$, care este exclusă deoarece problema cere $a$ pozitiv.",
+   "barem_ro": "3p: $\\int_0^a\\frac{2x+1}{x^2+x+1}\\,dx=\\left.\\ln(x^2+x+1)\\right|_0^a=\\ln(a^2+a+1)$; 2p: $a^2+a+1=3$, care are soluția pozitivă $a=1$"
+  }
+ }
+}

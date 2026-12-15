@@ -1,0 +1,95 @@
+{
+ "paper": "2026 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Raportul este $q=\\frac{b_2}{b_1}=5$. Atunci $b_3=b_1q^2=2\\cdot25=50$.",
+   "trap_ro": "Calcularea lui $b_3=b_2\\cdot q$ cu un raport greșit, sau folosirea lui $b_3=b_1\\cdot q$.",
+   "barem_ro": "3p: $q=\\frac{b_2}{b_1}=5$; 2p: $b_3=b_1q^2=50$"
+  },
+  "I.2": {
+   "solution_ro": "$g(2)=2a-1$, deci $(f\\circ g)(2)=f(2a-1)=2a-6$. Egalând $2a-6=2$ rezultă $a=4$.",
+   "trap_ro": "Calcularea lui $(g\\circ f)(2)$ în loc de $(f\\circ g)(2)$.",
+   "barem_ro": "3p: $g(2)=2a-1$, $(f\\circ g)(2)=2a-6$; 2p: $2a-6=2$, de unde $a=4$"
+  },
+  "I.3": {
+   "solution_ro": "Domeniu: $0<x<8$. Ecuația este $\\log_8\\left(x(8-x)\\right)=\\log_8(6+x)$, deci $8x-x^2=6+x$, adică $x^2-7x+6=0$, de unde $x=1$ sau $x=6$. Ambele aparțin domeniului și verifică ecuația.",
+   "trap_ro": "Uitarea verificării condițiilor de domeniu $0<x<8$ și $6+x>0$, sau pierderea unei rădăcini.",
+   "barem_ro": "2p: $\\log_8\\left(8x-x^2\\right)=\\log_8(6+x)$, de unde $x^2-7x+6=0$; 3p: $x=1$ sau $x=6$, care convin"
+  },
+  "I.4": {
+   "solution_ro": "Cifra unităților trebuie să fie pară: $2,4,6,8$, deci $4$ alegeri. Cifra zecilor poate fi oricare dintre cele $5$ cifre ale lui $A$, deci există $4\\cdot5=20$ de numere.",
+   "trap_ro": "Luarea cifrei $1$ ca cifră a unităților (impară), sau interzicerea cifrelor repetate, ceea ce baremul nu face.",
+   "barem_ro": "2p: cifra unităților se poate alege în 4 moduri; 3p: cifra zecilor se poate alege în 5 moduri, deci se pot forma $4\\cdot5=20$ de numere"
+  },
+  "I.5": {
+   "solution_ro": "$m_{AC}=\\frac{6-3}{4-1}=1$, deci $m_d=1$. Dreapta prin $B(2,2)$ cu panta $1$ este $y-2=x-2$, adică $y=x$.",
+   "trap_ro": "Folosirea pantei lui $AB$ în loc de $AC$, sau scrierea dreptei prin $B$ cu punctul $A$.",
+   "barem_ro": "3p: $m_{AC}=1$, deci $m_d=1$; 2p: ecuația dreptei $d$ este $y-2=x-2$, adică $y=x$"
+  },
+  "I.6": {
+   "solution_ro": "$E\\left(\\frac{\\pi}{2}\\right)=3\\,\\mathrm{tg}\\frac{\\pi}{6}+\\sin\\frac{\\pi}{2}-2\\sin\\frac{\\pi}{3}=3\\cdot\\frac{1}{\\sqrt{3}}+1-2\\cdot\\frac{\\sqrt{3}}{2}=\\sqrt{3}+1-\\sqrt{3}=1$.",
+   "trap_ro": "Folosirea lui $\\mathrm{tg}\\frac{\\pi}{6}=\\sqrt{3}$ sau a lui $\\sin\\frac{\\pi}{3}=\\frac{1}{2}$ (valori standard greșite).",
+   "barem_ro": "3p: $\\mathrm{tg}\\frac{\\pi}{6}=\\frac{1}{\\sqrt{3}}$, $\\sin\\frac{\\pi}{2}=1$, $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt{3}}{2}$; 2p: $E\\left(\\frac{\\pi}{2}\\right)=3\\cdot\\frac{1}{\\sqrt{3}}+1-2\\cdot\\frac{\\sqrt{3}}{2}=\\sqrt{3}+1-\\sqrt{3}=1$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(2)=\\begin{pmatrix} 1 & 2 & -4 \\\\ 2 & -1 & -2 \\\\ 1 & -2 & 0 \\end{pmatrix}$. Dezvoltând după prima linie: $\\det A(2)=1\\cdot(0-4)-2\\cdot(0+2)+(-4)\\cdot(-4+1)=-4-4+12=4$.",
+   "trap_ro": "Eroare de semn la termenul $(-4)$ înmulțit cu minorul de ordinul $2$, sau în $(-2)(-2)$ din minor.",
+   "barem_ro": "2p: $\\det A(2)=\\begin{vmatrix} 1 & 2 & -4 \\\\ 2 & -1 & -2 \\\\ 1 & -2 & 0 \\end{vmatrix}$; 3p: $=0+16-4-4-0-0=4$"
+  },
+  "II.1b": {
+   "solution_ro": "Pentru $a=1$, matricea sistemului are $\\det=0$, iar minorul $\\begin{vmatrix} 1 & 1 \\\\ 2 & -1 \\end{vmatrix}=-3\\neq0$, deci rangul este $2$. Determinantul matricei extinse $\\begin{vmatrix} 1 & 1 & -1 \\\\ 2 & -1 & 1 \\\\ 1 & -1 & 1 \\end{vmatrix}$ este și el $0$, deci sistemul este compatibil de rang $2$ și are o infinitate de soluții (de fapt $y=x-1$, $z=x$).",
+   "trap_ro": "Verificarea doar a determinantului matricei sistemului și nu a determinantului matricei extinse, care este necesar pentru a concluziona compatibilitatea sistemului.",
+   "barem_ro": "2p: $\\begin{vmatrix} 1 & 1 & -2 \\\\ 2 & -1 & -1 \\\\ 1 & -1 & 0 \\end{vmatrix}=0$; 3p: $\\begin{vmatrix} 1 & 1 \\\\ 2 & -1 \\end{vmatrix}\\neq0$ și $\\begin{vmatrix} 1 & 1 & -1 \\\\ 2 & -1 & 1 \\\\ 1 & -1 & 1 \\end{vmatrix}=0$, deci sistemul are o infinitate de soluții"
+  },
+  "II.1c": {
+   "solution_ro": "$\\det A(a)=2a^2-2a=2a(a-1)\\neq0$ pentru $a\\notin\\{0,1\\}$, deci sistemul (Cramer) are soluție unică. Verificând $x_0=\\frac{a}{2}$, $y_0=-\\frac{1}{2}$, $z_0=\\frac{1}{2a}$ în cele trei ecuații se obțin identități, deci $4x_0z_0=4\\cdot\\frac{a}{2}\\cdot\\frac{1}{2a}=1$.",
+   "trap_ro": "Calcularea incorectă a lui $z_0$, de exemplu ca $\\frac{1}{a}$, ceea ce dă $4x_0z_0=2$.",
+   "barem_ro": "2p: $\\det A(a)=2a^2-2a$, deoarece $a\\in\\mathbb{R}\\setminus\\{0,1\\}$, $\\det A(a)\\neq0$, soluție unică; 3p: $x_0=\\frac{a}{2}$, $z_0=\\frac{1}{2a}$, deci $4x_0z_0=1$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(0)=0^3+0^2+a\\cdot0+8=8$ pentru orice număr real $a$.",
+   "trap_ro": "Confundarea lui $f(0)$ cu coeficientul lui $X$ (care este $a$).",
+   "barem_ro": "3p: $f(0)=0^3+0^2+a\\cdot0+8$; 2p: $=8$"
+  },
+  "II.2b": {
+   "solution_ro": "$g=X+2$ divide $f$ dacă și numai dacă $f(-2)=0$. $f(-2)=-8+4-2a+8=4-2a=0$, deci $a=2$.",
+   "trap_ro": "Calcularea valorii în $x=2$ în loc de $x=-2$, care este rădăcina lui $X+2$.",
+   "barem_ro": "3p: $f(-2)=4-2a$; 2p: $4-2a=0$, de unde $a=2$"
+  },
+  "II.2c": {
+   "solution_ro": "Fie rădăcinile $x_1,x_2=2x_1,x_3$. Relațiile lui Vieta dau $x_1+x_2+x_3=-1$ și $x_1x_2x_3=-8$, deci $3x_1^3+x_1^2-4=0$, adică $(x_1-1)(3x_1^2+4x_1+4)=0$. Factorul de gradul doi nu are rădăcini reale, deci $x_1=1$ (reală, deoarece $f$ are coeficienți reali, iar $x_2=2x_1$ trebuie să fie reală). Atunci $f(1)=0$ dă $a=-10$. Verificare: $f=(X-1)(X-2)(X+4)$, și $\\frac{2}{1}=2$.",
+   "trap_ro": "Ignorarea relațiilor lui Vieta și potrivirea doar a unei rădăcini, sau neverificarea faptului că factorul pătratic rămas nu are rădăcini reale.",
+   "barem_ro": "3p: $\\frac{x_2}{x_1}=2$, $x_1+x_2+x_3=-1$, $x_1x_2x_3=-8$, de unde $3x_1^3+x_1^2-4=0$; 2p: $(x_1-1)(3x_1^2+4x_1+4)=0$, deci $x_1=1$, $f(1)=0$, $a=-10$"
+  },
+  "III.1a": {
+   "solution_ro": "$f'(x)=4x-4-2e^{2x}-2(2x-3)e^{2x}=4(x-1)-e^{2x}(4x-4)=4(x-1)\\left(1-e^{2x}\\right)$.",
+   "trap_ro": "Uitarea factorului $2$ din derivata lui $e^{2x}$ din termenul produs.",
+   "barem_ro": "3p: $f'(x)=4x-4-2e^{2x}-(2x-3)\\cdot2e^{2x}$; 2p: $=4(x-1)-4(x-1)e^{2x}=4(x-1)\\left(1-e^{2x}\\right)$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=0$ și limita este de tipul $\\frac{0}{0}$. Conform regulii lui l'Hôpital, $\\lim_{x\\to0}\\frac{f(x)}{x^2}=\\lim_{x\\to0}\\frac{4(x-1)\\left(1-e^{2x}\\right)}{2x}=4\\cdot(-1)\\cdot(-1)=4$, deoarece $\\lim_{x\\to0}\\frac{1-e^{2x}}{2x}=-1$.",
+   "trap_ro": "Uitarea verificării lui $f(0)=0$ înainte de aplicarea regulii lui l'Hôpital, sau derivarea lui $x^2$ ca $x$.",
+   "barem_ro": "3p: $\\lim_{x\\to0}\\frac{f(x)}{x^2}=\\lim_{x\\to0}\\frac{f'(x)}{(x^2)'}=\\lim_{x\\to0}\\frac{4(x-1)(1-e^{2x})}{2x}$; 2p: $\\lim_{x\\to0}\\frac{1-e^{2x}}{2x}=-1$, deci limita este $4(-1)(-1)=4$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=0$ dacă și numai dacă $x=0$ sau $x=1$. $f$ este descrescătoare pe $(-\\infty,0]$, crescătoare pe $[0,1]$ și descrescătoare pe $[1,+\\infty)$. Deoarece $f(0)=0$ și $f(1)=e^2-5>0$: pe $(-\\infty,0]$ și pe $[0,1]$ valorile lui $f$ sunt toate $\\ge0$, deci $f(x)=-n<0$ nu are soluții acolo. Pe $[1,+\\infty)$, $f$ scade de la $f(1)>0$ la $\\lim_{x\\to+\\infty}f(x)=-\\infty$, deci $f(x)=-n$ are exact o soluție.",
+   "trap_ro": "Afirmarea existenței unei soluții pe $(-\\infty,0]$ fără a observa că $f\\ge0$ acolo, sau ignorarea semnului lui $f(1)$.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=0$ sau $x=1$, monotonia lui $f$; 3p: $f(0)=0$, $\\lim_{x\\to+\\infty}f(x)=-\\infty$ și $f$ continuă, deci ecuația $f(x)+n=0$ are soluție unică"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)\\sqrt{x^2-4x+5}=x-2$, deci $\\int_2^4(x-2)\\,dx=\\left.\\left(\\frac{x^2}{2}-2x\\right)\\right|_2^4=0-(-2)=2$.",
+   "trap_ro": "Eroare aritmetică la capetele intervalului: $\\frac{16}{2}-8=0$ și $\\frac{4}{2}-4=-2$.",
+   "barem_ro": "3p: $\\int_2^4(x-2)\\,dx=\\left.\\left(\\frac{x^2}{2}-2x\\right)\\right|_2^4$; 2p: $=0-(-2)=2$"
+  },
+  "III.2b": {
+   "solution_ro": "$f(x)=\\frac{1}{2}\\cdot\\frac{\\left(x^2-4x+5\\right)'}{\\sqrt{x^2-4x+5}}$, adică $\\frac{1}{2}\\cdot\\frac{(\\cdot)'}{\\sqrt{\\cdot}}$ cu primitiva $\\sqrt{x^2-4x+5}$. Deci $\\int_1^3f(x)\\,dx=\\left.\\sqrt{x^2-4x+5}\\right|_1^3=\\sqrt{2}-\\sqrt{2}=0$.",
+   "trap_ro": "Uitarea factorului $\\frac{1}{2}$ necesar pentru a recunoaște forma $\\frac{u'}{2\\sqrt{u}}$ cu $u=x^2-4x+5$.",
+   "barem_ro": "3p: $\\int_1^3\\frac{\\left(x^2-4x+5\\right)'}{2\\sqrt{x^2-4x+5}}\\,dx=\\left.\\sqrt{x^2-4x+5}\\right|_1^3$; 2p: $=\\sqrt{2}-\\sqrt{2}=0$"
+  },
+  "III.2c": {
+   "solution_ro": "$f^2(x)=\\frac{(x-2)^2}{(x-2)^2+1}=1-\\frac{1}{(x-2)^2+1}$. Deci $V=\\pi\\int_2^3f^2(x)\\,dx=\\pi\\left(x-\\arctan(x-2)\\right)\\Big|_2^3=\\pi\\left(1-\\frac{\\pi}{4}\\right)$. Comparând cu $\\pi\\left(1-\\frac{\\pi}{m}\\right)$ rezultă $m=4$.",
+   "trap_ro": "Integrarea incorectă a lui $f^2$ prin eliminarea termenului $-1$, sau luarea lui $\\arctan(1)=\\frac{\\pi}{2}$ în loc de $\\frac{\\pi}{4}$.",
+   "barem_ro": "3p: $V=\\pi\\int_2^3f^2(x)\\,dx=\\pi\\int_2^3\\left(1-\\frac{1}{(x-2)^2+1}\\right)dx=\\pi\\left(x-\\arctan(x-2)\\right)\\Big|_2^3$; 2p: $=\\pi\\left(1-\\frac{\\pi}{4}\\right)$, deci $m=4$"
+  }
+ }
+}

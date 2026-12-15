@@ -1,0 +1,226 @@
+{
+ "paper": "2015 June",
+ "no_barem": false,
+ "notes": "Variant 8, Proba E. c) M_mate-info. Subject and barem (pages 1-2) read in full.",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Arătați că $\\left(\\sqrt{5}+1\\right)^2+\\left(\\sqrt{5}-1\\right)^2=12$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Dezvoltăm pătratele: $(\\sqrt{5}+1)^2=6+2\\sqrt{5}$ și $(\\sqrt{5}-1)^2=6-2\\sqrt{5}$. Adunând, obținem $12$.",
+   "barem": "2p: $(\\sqrt{5}+1)^2=6+2\\sqrt{5}$; 3p: suma $=12$",
+   "trap": "Greșeală de semn în dezvoltarea lui $(\\sqrt{5}-1)^2$ (termenul dublu produs este $-2\\sqrt{5}$)."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Calculați produsul $f(1)f(2)f(3)f(4)$, unde $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x-3$.",
+   "kind": "answer",
+   "answer": "0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Avem $f(3)=3-3=0$, deci produsul $f(1)f(2)f(3)f(4)$ este zero.",
+   "barem": "3p: $f(3)=0$; 2p: produsul $f(1)f(2)f(3)f(4)=0$",
+   "trap": "Calculul fiecărui factor fără a observa că $f(3)=0$ anulează produsul."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2\\left(x^2-4x+4\\right)=0$.",
+   "kind": "answer",
+   "answer": "S=\\{1,3\\}",
+   "accepted": [
+    "1,3"
+   ],
+   "solution": "Ecuația devine $x^2-4x+4=2^0=1$, adică $x^2-4x+3=0$. Rădăcinile sunt $x_1=1$ și $x_2=3$, care verifică ecuația.",
+   "barem": "2p: $x^2-4x+4=1 \\Leftrightarrow x^2-4x+3=0$; 3p: $x_1=1$ și $x_2=3$ care verifică ecuația",
+   "trap": "Scrierea $\\log_2 (\\cdot)=0$ ca $x^2-4x+4=0$ în loc de $=1$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați câte numere naturale impare, de trei cifre distincte, se pot forma cu cifrele $2$, $3$ și $4$.",
+   "kind": "answer",
+   "answer": "2",
+   "accepted": [
+    "2"
+   ],
+   "solution": "Numărul trebuie să se termine în $3$, deci ultima cifră este fixată. Primele două cifre se ordonează din $\\{2,4\\}$ în $2$ moduri. Avem $2$ numere: $243$ și $423$.",
+   "barem": "2p: ultima cifră este $3$; 3p: cifra unităților este $3$ și se obțin $243$, $423$",
+   "trap": "Uitarea că numărul trebuie să fie impar (ultima cifră trebuie să fie $3$)."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(2,3)$. Determinați ecuația dreptei $d$ care trece prin punctul $A$ și este perpendiculară pe dreapta $AB$.",
+   "kind": "answer",
+   "answer": "y=-x+3",
+   "accepted": [
+    "y=-x+3"
+   ],
+   "solution": "Panta dreptei $AB$ este $m_{AB}=\\frac{3-2}{2-1}=1$. Din perpendicularitate, $m_d\\cdot m_{AB}=-1$, deci $m_d=-1$. Dreapta $d$ trece prin $A(1,2)$: $y-2=-(x-1)$, adică $y=-x+3$.",
+   "barem": "3p: $m_{AB}=1$ și $m_d=-1$; 2p: ecuația dreptei $d$ este $y=-x+3$",
+   "trap": "Folosirea pantei $m_{AB}$ în loc de $-\\frac{1}{m_{AB}}$, sau eroare la calculul pantei."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Arătați că $\\sin(\\pi-x)+\\sin(\\pi+x)=0$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Avem $\\sin(\\pi-x)=\\sin x$ și $\\sin(\\pi+x)=-\\sin x$. Suma este $\\sin x-\\sin x=0$.",
+   "barem": "2p: $\\sin(\\pi-x)=\\sin x$; 3p: $\\sin(\\pi+x)=-\\sin x$ și suma este $0$",
+   "trap": "Greșeală de semn la $\\sin(\\pi+x)$."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $B(x)=\\begin{pmatrix} 1 & 0 & x \\\\ 0 & 1 & 0 \\\\ 3x & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $\\det\\left(B(0)\\right)=1$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Pentru $x=0$, $B(0)=I_3$, deci $\\det B(0)=1$. Direct: dezvoltând după a doua linie, determinantul este $1\\cdot(1\\cdot 1-0)=1$.",
+   "barem": "2p: $\\det B(0)$ dezvoltat; 3p: $=1+0+0-0-0-0=1$",
+   "trap": "Greșeli la regula lui Sarrus, în special la termenii cu $3x$."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $B(x)=\\begin{pmatrix} 1 & 0 & x \\\\ 0 & 1 & 0 \\\\ 3x & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Arătați că $B(x)+B(y)=2B\\left(\\frac{x+y}{2}\\right)$, pentru orice numere reale $x$ și $y$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Adunând matricele: $B(x)+B(y)=\\begin{pmatrix} 2 & 0 & x+y \\\\ 0 & 2 & 0 \\\\ 3x+3y & 0 & 2 \\end{pmatrix}$. Pe de altă parte $2B\\left(\\frac{x+y}{2}\\right)$ are aceeași formă, cu $x+y$ în locul lui $2\\cdot\\frac{x+y}{2}$ și $3\\cdot\\frac{x+y}{2}\\cdot 2=3(x+y)$. Egalitatea este verificată element cu element.",
+   "barem": "3p: suma $B(x)+B(y)=\\begin{pmatrix} 2 & 0 & x+y \\\\ 0 & 2 & 0 \\\\ 3x+3y & 0 & 2 \\end{pmatrix}$; 2p: egalitatea cu $2B\\left(\\frac{x+y}{2}\\right)$",
+   "trap": "Uitarea factorului $2$ din fața matricei $B$ sau a factorului $3$ în elementul $(3,1)$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $B(x)=\\begin{pmatrix} 1 & 0 & x \\\\ 0 & 1 & 0 \\\\ 3x & 0 & 1 \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$ pentru care $B\\left(x^2+1\\right)B(x)=B\\left(x^2+x+1\\right)$.",
+   "kind": "answer",
+   "answer": "x=0",
+   "accepted": [
+    "0"
+   ],
+   "solution": "Calculând produsul, elementul $(1,1)$ este $1+3x(x^2+1)=3x^3+3x+1$, iar elementul $(1,1)$ din membrul drept este $1$. Deci $3x^3+3x=0$, adică $x(x^2+1)=0$. Singura soluție reală este $x=0$. Elementul $(1,3)$ este $x^2+x+1$ în ambii membri, deci nu adaugă restricții.",
+   "barem": "3p: calculul produsului și al matricelor; 2p: $3x^3+3x+1=1 \\Leftrightarrow x=0$",
+   "trap": "Ignorarea soluțiilor complexe $x^2=-1$ (nu sunt reale), sau eroare la elementul $(1,1)$ al produsului."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=\\frac{1}{2}(x-3)(y-3)+3$.",
+   "statement": "Arătați că $(-3)\\circ 3=3$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "$(-3)\\circ 3=\\frac{1}{2}(-3-3)(3-3)+3=\\frac{1}{2}\\cdot(-6)\\cdot 0+3=0+3=3$.",
+   "barem": "3p: $\\frac{1}{2}(-3-3)(3-3)+3$; 2p: $=0+3=3$",
+   "trap": "Eroare de calcul în $(-3-3)$."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=\\frac{1}{2}(x-3)(y-3)+3$.",
+   "statement": "Determinați numerele naturale $n$ pentru care $n\\circ n=11$.",
+   "kind": "answer",
+   "answer": "n=7",
+   "accepted": [
+    "7"
+   ],
+   "solution": "$n\\circ n=\\frac{1}{2}(n-3)^2+3=11$ dă $(n-3)^2=16$, deci $n-3=\\pm 4$. Soluțiile sunt $n=7$ și $n=-1$. Doar $n=7$ este număr natural.",
+   "barem": "2p: $n\\circ n=\\frac{1}{2}(n-3)^2+3$; 3p: $(n-3)^2=16$, $n_1=-1$ (nu convine) și $n_2=7$ (convine)",
+   "trap": "Includerea lui $n=-1$, care nu este număr natural."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea numerelor reale se definește legea de compoziție asociativă $x\\circ y=\\frac{1}{2}(x-3)(y-3)+3$.",
+   "statement": "Calculați $1\\circ 2\\circ 3\\circ\\dots\\circ 2015$.",
+   "kind": "answer",
+   "answer": "3",
+   "accepted": [
+    "3"
+   ],
+   "solution": "Pentru orice $x$ avem $x\\circ 3=3$ și $3\\circ y=3$, deci $3$ este element absorbant. Legea fiind asociativă, grupăm $4\\circ 5\\circ\\dots\\circ 2015$ și obținem $3\\circ(\\dots)=3$, deci $1\\circ 2\\circ 3\\circ\\dots\\circ 2015=(1\\circ 2)\\circ 3\\circ(4\\circ\\dots)=3$.",
+   "barem": "2p: $x\\circ 3=3$ și $3\\circ y=3$; 3p: $1\\circ 2\\circ 3\\circ\\dots\\circ 2015=3$",
+   "trap": "Calculul expresiei fără a observa că $3$ este absorbant."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x+2}{x-1}$.",
+   "statement": "Arătați că $f'(x)=-\\frac{3}{(x-1)^2}$, $x\\in(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Regula câtului: $f'(x)=\\frac{1\\cdot(x-1)-(x+2)\\cdot 1}{(x-1)^2}=\\frac{-3}{(x-1)^2}$.",
+   "barem": "3p: $f'(x)=\\frac{1\\cdot(x-1)-(x+2)\\cdot 1}{(x-1)^2}$; 2p: $=-\\frac{3}{(x-1)^2}$",
+   "trap": "Eroare de semn la scăderea numărătorului."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x+2}{x-1}$.",
+   "statement": "Arătați că funcția $f$ este convexă pe intervalul $(1,+\\infty)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Derivata a doua este $f''(x)=\\frac{6}{(x-1)^3}$. Pe $(1,+\\infty)$ avem $(x-1)^3>0$, deci $f''(x)>0$ și funcția este convexă pe $(1,+\\infty)$.",
+   "barem": "3p: $f''(x)=\\frac{6}{(x-1)^3}$; 2p: $f''(x)>0$ pe $(1,+\\infty)$, deci convexă",
+   "trap": "Lipsa justificării semnului lui $(x-1)^3$ pe intervalul dat."
+  },
+  "III.1c": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(1,+\\infty)\\to\\mathbb{R}$, $f(x)=\\frac{x+2}{x-1}$.",
+   "statement": "Determinați coordonatele punctului situat pe graficul funcției $f$, în care tangenta la graficul funcției $f$ este paralelă cu dreapta de ecuație $y=-3x$.",
+   "kind": "answer",
+   "answer": "(2,4)",
+   "accepted": [
+    "(2,4)"
+   ],
+   "solution": "Paralelismul cu $y=-3x$ cere $f'(x)=-3$. Din $-\\frac{3}{(x-1)^2}=-3$ rezultă $(x-1)^2=1$, deci $x=2$ (singura soluție din $(1,+\\infty)$). Atunci $f(2)=\\frac{4}{1}=4$.",
+   "barem": "3p: $f'(x)=-3 \\Leftrightarrow (x-1)^2=1$; 2p: $x=2$ și $y=4$",
+   "trap": "Pierderea soluției $x=0$ care nu aparține intervalului, sau calculul greșit al lui $f(2)$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=xe^x$.",
+   "statement": "Arătați că $\\int_1^2\\frac{1}{x}f(x)\\,dx=e(e-1)$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Pe $[1,2]$, $\\frac{1}{x}f(x)=e^x$. Atunci $\\int_1^2 e^x\\,dx=e^2-e=e(e-1)$.",
+   "barem": "3p: $\\int_1^2 e^x\\,dx=e^x\\Big|_1^2$; 2p: $=e^2-e=e(e-1)$",
+   "trap": "Neobservarea simplificării $\\frac{1}{x}\\cdot xe^x=e^x$."
+  },
+  "III.2b": {
+   "category": "Antiderivatives",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=xe^x$.",
+   "statement": "Determinați primitiva $F$ a funcției $f$ pentru care $F(1)=0$.",
+   "kind": "answer",
+   "answer": "F(x)=(x-1)e^x",
+   "accepted": [
+    "(x-1)e^x",
+    "(x-1)*e^x",
+    "e^x(x-1)",
+    "xe^x-e^x"
+   ],
+   "solution": "Integrând prin părți, $\\int xe^x\\,dx=(x-1)e^x+c$. Din $F(1)=0$ rezultă $c=0$, deci $F(x)=(x-1)e^x$.",
+   "barem": "3p: $F(x)=(x-1)e^x+c$; 2p: $F(1)=0 \\Rightarrow c=0$",
+   "trap": "Eroare la integrarea prin părți (uitarea derivatei lui $x$ sau a semnului)."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=xe^x$.",
+   "statement": "Pentru fiecare număr natural nenul $n$ se consideră numărul $I_n=\\int_0^1 x^n f(x)\\,dx$. Arătați că $I_n+(n+1)I_{n-1}=e$, pentru orice număr natural $n$, $n\\geq 2$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrăm prin părți: $I_n=\\int_0^1 x^{n+1}e^x\\,dx=\\left.x^{n+1}e^x\\right|_0^1-(n+1)\\int_0^1 x^ne^x\\,dx=e-(n+1)I_{n-1}$. Deci $I_n+(n+1)I_{n-1}=e$.",
+   "barem": "3p: integrare prin părți $I_n=e-(n+1)I_{n-1}$; 2p: concluzia $I_n+(n+1)I_{n-1}=e$",
+   "trap": "Greșeală în exponentul lui $x$ după integrarea prin părți (trebuie $x^n$ în integrala $I_{n-1}$)."
+  }
+ }
+}

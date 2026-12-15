@@ -1,0 +1,95 @@
+{
+ "paper": "2026 June",
+ "items": {
+  "I.1": {
+   "solution_ro": "$z+2i=3+i$, deci $z(z+2i)=(3-i)(3+i)=9-i^2=9+1=10$.",
+   "trap_ro": "Scrierea lui $i^2=1$, ceea ce dă $8$ în loc de $10$.",
+   "barem_ro": "2p: $z(z+2i)=(3-i)(3+i)=9-i^2$; 3p: $=9-(-1)=10$"
+  },
+  "I.2": {
+   "solution_ro": "$f(a)+f(-2a)=(3a-4)+(-6a-4)=-3a-8$. Egalând cu $a$ rezultă $-4a=8$, deci $a=-2$.",
+   "trap_ro": "Calcularea lui $f(-2a)$ ca $-6a+4$ (eroare de semn la termenul liber).",
+   "barem_ro": "3p: $f(a)=3a-4$, $f(-2a)=-6a-4$, $3a-4-6a-4=a$; 2p: $a=-2$"
+  },
+  "I.3": {
+   "solution_ro": "Ridicând la pătrat (cu $x\\ge-1$): $x^2+7=4(x+1)$, deci $x^2-4x+3=0$ și $x=1$ sau $x=3$. Ambele verifică ecuația inițială: pentru $x=1$, $\\sqrt{8}=2\\sqrt{2}$; pentru $x=3$, $\\sqrt{16}=2\\cdot2$.",
+   "trap_ro": "Ridicarea la pătrat fără verificarea faptului că ambele rădăcini verifică ecuația inițială și condiția $x\\ge-1$.",
+   "barem_ro": "2p: $x^2+7=4(x+1)$, de unde $x^2-4x+3=0$; 3p: $x=1$ sau $x=3$, care convin"
+  },
+  "I.4": {
+   "solution_ro": "O submulțime cu trei elemente care conține $5$ este formată din $\\{5\\}$ și din două elemente ale lui $A\\setminus\\{5\\}=\\{1,2,3,7\\}$. Există $\\binom{4}{2}=6$ astfel de submulțimi.",
+   "trap_ro": "Numărarea submulțimilor lui $A$ cu trei elemente fără a impune prezența lui $5$ (ceea ce dă $\\binom{5}{3}=10$).",
+   "barem_ro": "3p: numărul submulțimilor cu exact trei elemente care conțin $5$ este egal cu numărul submulțimilor cu exact două elemente ale lui $A\\setminus\\{5\\}$; 2p: $\\binom{4}{2}=6$"
+  },
+  "I.5": {
+   "solution_ro": "$m_{OA}=\\frac{6-0}{3-0}=2$ și $m_{BC}=\\frac{a-1}{5-4}=a-1$. Dreptele paralele au pante egale: $a-1=2$, deci $a=3$.",
+   "trap_ro": "Calcularea lui $m_{OA}$ ca $\\frac{1}{2}$ (inversarea coordonatelor) sau a lui $m_{BC}$ cu numitorul greșit.",
+   "barem_ro": "2p: $m_{OA}=2$; 3p: $m_{BC}=a-1$, $m_{OA}=m_{BC}$, de unde $a=3$"
+  },
+  "I.6": {
+   "solution_ro": "$\\mathrm{tg}\\frac{\\pi}{3}=\\sqrt{3}$, $\\sin\\frac{\\pi}{6}=\\frac{1}{2}$, $\\cos\\pi=-1$. Deci $E\\left(\\frac{\\pi}{3}\\right)=(1+3)\\cdot\\frac{1}{2}-1=2-1=1$.",
+   "trap_ro": "Folosirea lui $\\sin\\frac{\\pi}{3}$ în loc de $\\sin\\frac{\\pi}{6}$ (argumentul este $\\frac{x}{2}=\\frac{\\pi}{6}$).",
+   "barem_ro": "3p: $\\mathrm{tg}\\frac{\\pi}{3}=\\sqrt{3}$, $\\sin\\frac{\\pi}{6}=\\frac{1}{2}$, $\\cos\\pi=-1$; 2p: $E\\left(\\frac{\\pi}{3}\\right)=\\left(1+(\\sqrt3)^2\\right)\\cdot\\frac12+(-1)=4\\cdot\\frac12-1=1$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(1)=\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 3 & 1 \\\\ 0 & 2 & 1 \\end{pmatrix}$, iar prin regula lui Sarrus $\\det A(1)=3+2+0-0-2-1=2$.",
+   "trap_ro": "Eroare de semn la unul dintre termenii regulii lui Sarrus, de exemplu $-2$ din $1\\cdot1\\cdot2$.",
+   "barem_ro": "2p: $\\det A(1)=\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 3 & 1 \\\\ 0 & 2 & 1 \\end{vmatrix}$; 3p: $=3+2+0-0-2-1=2$"
+  },
+  "II.1b": {
+   "solution_ro": "$\\det A(a)=a^2-2a+3=(a-1)^2+2\\neq0$ pentru orice număr real $a$, deci, conform regulii lui Cramer, sistemul are soluție unică.",
+   "trap_ro": "Dezvoltarea greșită a lui $\\det A(a)$, de exemplu cu termenul $3-2a$ omis sau cu semnul lui $a^2$ inversat.",
+   "barem_ro": "3p: $\\det A(a)=a^2-2a+3$; 2p: $\\det A(a)=(a-1)^2+2\\neq0$, pentru orice număr real $a$, deci soluție unică"
+  },
+  "II.1c": {
+   "solution_ro": "Din $z=-2y$, $x=1+ay$ și $y(a^2-2a+3)=-a$, obținem $x_0=\\frac{3-2a}{a^2-2a+3}$ și $z_0=\\frac{2a}{a^2-2a+3}$. Condiția $z_0=nx_0$ dă $2a=n(3-2a)$. Deoarece $a$ este număr natural nenul, $n\\ge1$ și $3-2a>0$, deci $a=1$ (și atunci $n=2$).",
+   "trap_ro": "Uitarea faptului că $3-2a$ trebuie să fie pozitiv, ceea ce exclude $a\\ge2$.",
+   "barem_ro": "3p: $2a=n(3-2a)$, unde $a$ și $n$ sunt numere naturale, $a$ nenul; 2p: $3-2a>0$, de unde $a=1$, care convine"
+  },
+  "II.2a": {
+   "solution_ro": "$0*2=\\frac{2}{3}(0-3)(2-3)+3=\\frac{2}{3}\\cdot3+3=2+3=5$.",
+   "trap_ro": "Eroare de semn în $(0-3)(2-3)=(-3)(-1)=3$.",
+   "barem_ro": "3p: $0*2=\\frac{2}{3}(0-3)(2-3)+3$; 2p: $=2+3=5$"
+  },
+  "II.2b": {
+   "solution_ro": "$x*\\frac{3x}{2}=\\frac{2}{3}(x-3)\\cdot\\frac{3}{2}(x-2)+3=(x-3)(x-2)+3=x^2-5x+9$. Ecuația $x^2-5x+9=5x$ devine $x^2-10x+9=0$, deci $x=1$ sau $x=9$.",
+   "trap_ro": "Calcularea incorectă a lui $\\frac{3x}{2}-3$ ca $\\frac{3x-3}{2}$ în loc de $\\frac{3(x-2)}{2}$.",
+   "barem_ro": "2p: $x*\\frac{3x}{2}=x^2-5x+9$, pentru orice număr real $x$; 3p: $x^2-5x+9=5x$, de unde $x=1$ sau $x=9$"
+  },
+  "II.2c": {
+   "solution_ro": "$m*m=\\frac{2}{3}(m-3)^2+3$ și $m*m*n=\\frac{4}{9}(m-3)^2(n-3)+3$. Egalând cu $-1$ rezultă $(m-3)^2(n-3)=-9$. Deoarece $(m-3)^2$ este un pătrat perfect nenul care divide $9$: dacă $(m-3)^2=1$ atunci $n-3=-9$, $n=-6$ (nu este număr natural); dacă $(m-3)^2=9$ atunci $n-3=-1$, $n=2$, cu $m\\in\\{0,6\\}$.",
+   "trap_ro": "Acceptarea lui $n=-6$ din cazul $(m-3)^2=1$, care nu este număr natural.",
+   "barem_ro": "2p: $m*m=\\frac{2}{3}(m-3)^2+3$, $m*m*n=\\frac{4}{9}(m-3)^2(n-3)+3$; 3p: $(m-3)^2(n-3)=-9$, de unde $(m,n)=(0,2)$ și $(6,2)$"
+  },
+  "III.1a": {
+   "solution_ro": "Conform regulii câtului, numărătorul este $(3x^2-4)(x^2+5)-(x^3-4x)\\cdot2x=3x^4+11x^2-20-2x^4+8x^2=x^4+19x^2-20=(x^2-1)(x^2+20)$.",
+   "trap_ro": "Eroare de calcul la dezvoltarea lui $(3x^2-4)(x^2+5)$, care dă $3x^4+11x^2-20$.",
+   "barem_ro": "3p: $f'(x)=\\frac{(3x^2-4)(x^2+5)-(x^3-4x)\\cdot2x}{(x^2+5)^2}$; 2p: $=\\frac{x^4+19x^2-20}{(x^2+5)^2}=\\frac{(x^2-1)(x^2+20)}{(x^2+5)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(x)-x=\\frac{x^3-4x-x^3-5x}{x^2+5}=\\frac{-9x}{x^2+5}$, iar $\\lim_{x\\to+\\infty}\\frac{-9x}{x^2+5}=0$. Deci $y=x$ este asimptota oblică spre $+\\infty$.",
+   "trap_ro": "Uitarea calculării și a limitei $\\lim\\frac{f(x)}{x}$ (panta $m=1$), sau scăderea incorectă a lui $x$.",
+   "barem_ro": "2p: $\\lim_{x\\to+\\infty}\\left(f(x)-x\\right)=\\lim_{x\\to+\\infty}\\frac{-9x}{x^2+5}$; 3p: $=0$, deci dreapta $y=x$ este asimptota oblică spre $+\\infty$"
+  },
+  "III.1c": {
+   "solution_ro": "$f'(x)=0$ dacă și numai dacă $x=\\pm1$. $f$ crește pe $(-\\infty,-1]$, descrește pe $[-1,1]$ și crește pe $[1,+\\infty)$, cu $\\lim_{x\\to-\\infty}f=-\\infty$, $f(-1)=\\frac{1}{2}$, $f(1)=-\\frac{1}{2}$ și $\\lim_{x\\to+\\infty}f=+\\infty$. Dreapta orizontală $y=m$ intersectează graficul în exact trei puncte dacă și numai dacă $-\\frac{1}{2}<m<\\frac{1}{2}$.",
+   "trap_ro": "Includerea capetelor $m=\\pm\\frac{1}{2}$, unde ecuația are doar două soluții.",
+   "barem_ro": "2p: $f'(x)=0\\Leftrightarrow x=-1$ sau $x=1$, monotonia lui $f$; 3p: $f(-1)=\\frac{1}{2}$, $f(1)=-\\frac{1}{2}$, limitele la $\\pm\\infty$, deci $m\\in\\left(-\\frac{1}{2},\\frac{1}{2}\\right)$"
+  },
+  "III.2a": {
+   "solution_ro": "$f(x)\\,x\\ln x=x^2-4$, deci $\\int_2^3(x^2-4)\\,dx=\\left.\\left(\\frac{x^3}{3}-4x\\right)\\right|_2^3=\\left(9-12\\right)-\\left(\\frac{8}{3}-8\\right)=-3+\\frac{16}{3}=\\frac{7}{3}$.",
+   "trap_ro": "Eroare de semn la limita inferioară: $\\frac{8}{3}-8$ este negativ, deci scăderea lui adaugă $\\frac{16}{3}$.",
+   "barem_ro": "3p: $\\int_2^3(x^2-4)\\,dx=\\left.\\left(\\frac{x^3}{3}-4x\\right)\\right|_2^3$; 2p: $=-3+\\frac{16}{3}=\\frac{7}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "$\\frac{f(x)}{x^2-4}=\\frac{1}{x\\ln x}=\\frac{(\\ln x)'}{\\ln x}$, deci $\\int_e^{e^2}\\frac{dx}{x\\ln x}=\\left.\\ln(\\ln x)\\right|_e^{e^2}=\\ln2-\\ln1=\\ln2$.",
+   "trap_ro": "Nesimplificarea prealabilă a lui $\\frac{f(x)}{x^2-4}$ la $\\frac{1}{x\\ln x}$.",
+   "barem_ro": "3p: $\\int_e^{e^2}\\frac{1}{x\\ln x}\\,dx=\\int_e^{e^2}\\frac{(\\ln x)'}{\\ln x}\\,dx=\\left.\\ln(\\ln x)\\right|_e^{e^2}$; 2p: $=\\ln2-\\ln1=\\ln2$"
+  },
+  "III.2c": {
+   "solution_ro": "În $x=2$ limita este de tipul $\\frac{0}{0}$. Conform regulii lui l'Hôpital, ea este egală cu $\\lim_{x\\to2}\\frac{(x-2)F(x)}{2F(x)f(x)}=\\lim_{x\\to2}\\frac{x-2}{2f(x)}=\\lim_{x\\to2}\\frac{x\\ln x}{2(x+2)}=\\frac{2\\ln2}{8}=\\frac{\\ln2}{4}$, folosind $F(x)\\neq0$ în vecinătatea lui $2$ și $f(x)=\\frac{(x-2)(x+2)}{x\\ln x}$.",
+   "trap_ro": "Derivarea lui $F^2(x)$ ca $F(x)$ în loc de $2F(x)f(x)$, sau simplificarea lui $F(x)$ fără verificarea faptului că $F(x)\\neq0$ în vecinătatea lui $x=2$.",
+   "barem_ro": "3p: $\\lim_{x\\to2}\\frac{\\left(\\int_2^x(t-2)F(t)\\,dt\\right)'}{\\left(F^2(x)\\right)'}=\\lim_{x\\to2}\\frac{(x-2)F(x)}{2F(x)f(x)}$; 2p: $=\\lim_{x\\to2}\\frac{x-2}{2f(x)}=\\lim_{x\\to2}\\frac{x\\ln x}{2(x+2)}=\\frac{\\ln2}{4}$"
+  }
+ }
+}

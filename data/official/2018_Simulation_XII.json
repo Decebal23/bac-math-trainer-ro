@@ -1,0 +1,231 @@
+{
+ "paper": "2018 Simulation XII",
+ "no_barem": false,
+ "notes": "Barem III.1 b) split is 1p/2p/2p/... as printed; III.2 a) integrand is f(tg x) with limits 0 to 1 and dx, transcribed as printed. II.2 c) asks for an example, so answer is one valid pair (barem uses a=1, b=2).",
+ "items": {
+  "I.1": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Calculați partea întreagă a numărului real $a=\\sqrt[3]{125}+\\sqrt{5}$.",
+   "kind": "answer",
+   "answer": "7",
+   "accepted": [
+    "7"
+   ],
+   "solution": "$\\sqrt[3]{125}=5$, so $a=5+\\sqrt{5}$. Since $2<\\sqrt{5}<3$, we have $[\\sqrt{5}]=2$. Hence $[a]=5+[\\sqrt{5}]=7$.",
+   "barem": "2p: $a=5+\\sqrt{5}$; 3p: $[a]=5+[\\sqrt{5}]=7$",
+   "trap": "Forgetting that the cube root of 125 is exactly 5, or taking $[\\sqrt{5}]$ as 2.236 type rounding instead of the integer part 2."
+  },
+  "I.2": {
+   "category": "Functions",
+   "stem": "",
+   "statement": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x+m$, unde $m$ este număr real. Determinați numărul real $m$, știind că $(f\\circ f)(x)=f(x+1)$, pentru orice număr real $x$.",
+   "kind": "answer",
+   "answer": "m=1",
+   "accepted": [
+    "1",
+    "m=1"
+   ],
+   "solution": "$(f\\circ f)(x)=f(x+m)=x+2m$. Also $f(x+1)=x+1+m$. Equating gives $x+2m=x+1+m$, so $m=1$.",
+   "barem": "2p: $(f\\circ f)(x)=x+2m$ and $f(x+1)=x+1+m$; 3p: $m=1$",
+   "trap": "Computing $f\\circ f$ wrongly as $x+m^2$ or mixing up $f(x+1)$ with $f(x)+1$."
+  },
+  "I.3": {
+   "category": "Exponentials and logarithms",
+   "stem": "",
+   "statement": "Rezolvați în mulțimea numerelor reale inecuația $\\left(\\frac{2}{3}\\right)^{4x+1}\\le\\left(\\frac{2}{3}\\right)^{3x+5}$.",
+   "kind": "answer",
+   "answer": "x\\in[4,+\\infty)",
+   "accepted": [
+    "[4,inf)",
+    "x>=4"
+   ],
+   "solution": "The base $\\frac{2}{3}$ is in $(0,1)$, so the exponential is decreasing and the inequality reverses: $4x+1\\ge 3x+5$. Hence $x\\ge 4$, i.e. $x\\in[4,+\\infty)$.",
+   "barem": "3p: $4x+1\\ge 3x+5$ (inequality of exponents with base in (0,1)); 2p: $x\\in[4,+\\infty)$",
+   "trap": "Not reversing the inequality when passing from the powers to the exponents, which gives $x\\le 4$."
+  },
+  "I.4": {
+   "category": "Combinatorics and probability",
+   "stem": "",
+   "statement": "Determinați numărul de submulțimi cu cel puțin trei elemente ale mulțimii $A=\\{0,1,2,\\ldots,9\\}$.",
+   "kind": "answer",
+   "answer": "968",
+   "accepted": [
+    "968"
+   ],
+   "solution": "$A$ has 10 elements. Subsets with at least 3 elements are all subsets minus those with 0, 1 or 2 elements: $2^{10}-C_{10}^0-C_{10}^1-C_{10}^2=1024-1-10-45=968$.",
+   "barem": "3p: $C_{10}^3+C_{10}^4+\\cdots+C_{10}^{10}=2^{10}-C_{10}^0-C_{10}^1-C_{10}^2$; 2p: $=1024-1-10-45=968$",
+   "trap": "Forgetting to subtract the empty set, or subtracting only the 1 and 2 element subsets."
+  },
+  "I.5": {
+   "category": "Vectors and analytic geometry",
+   "stem": "",
+   "statement": "Se consideră triunghiul $MNP$ cu $MN=6$, $MP=8$ și $m(\\sphericalangle M)=90^\\circ$. Calculați lungimea vectorului $\\vec{u}=\\overrightarrow{MN}+\\overrightarrow{MP}$.",
+   "kind": "answer",
+   "answer": "10",
+   "accepted": [
+    "10"
+   ],
+   "solution": "Let $Q$ be the fourth vertex of the parallelogram $MNQP$, so $\\vec u=\\overrightarrow{MQ}$. Angle $M$ is right, so $MNQP$ is a rectangle with diagonal $MQ=NP=\\sqrt{6^2+8^2}=10$.",
+   "barem": "2p: $\\vec u=\\overrightarrow{MN}+\\overrightarrow{MP}=\\overrightarrow{MQ}$, $MNQP$ parallelogram; 3p: $MNQP$ rectangle, $MQ=NP=10$",
+   "trap": "Computing $|MN|+|MP|=14$ instead of the length of the vector sum, or using $\\sqrt{6^2+8^2}$ incorrectly as 14."
+  },
+  "I.6": {
+   "category": "Trigonometry",
+   "stem": "",
+   "statement": "Determinați numărul real $x$, știind că $\\operatorname{tg}x+\\operatorname{ctg}x+2=0$ și $x\\in\\left(\\frac{\\pi}{2},\\pi\\right)$.",
+   "kind": "answer",
+   "answer": "x=\\frac{3\\pi}{4}",
+   "accepted": [
+    "3pi/4",
+    "3*pi/4"
+   ],
+   "solution": "Write $\\operatorname{ctg}x=\\frac{1}{\\operatorname{tg}x}$, so $\\operatorname{tg}x+\\frac{1}{\\operatorname{tg}x}+2=\\frac{(\\operatorname{tg}x+1)^2}{\\operatorname{tg}x}=0$. Hence $\\operatorname{tg}x=-1$. On $(\\frac{\\pi}{2},\\pi)$ this gives $x=\\frac{3\\pi}{4}$.",
+   "barem": "2p: $\\frac{(\\operatorname{tg}x+1)^2}{\\operatorname{tg}x}=0$; 3p: $\\operatorname{tg}x=-1$ and $x=\\frac{3\\pi}{4}$",
+   "trap": "Finding $\\operatorname{tg}x=-1$ and giving $x=-\\frac{\\pi}{4}$ or $\\frac{7\\pi}{4}$ without checking the interval."
+  },
+  "II.1a": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & 0 & 2x-1 \\\\ 0 & \\frac{1}{2} & 0 \\\\ 2x-1 & 0 & x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numerele reale $x$ pentru care $\\det(A(x))=0$.",
+   "kind": "answer",
+   "answer": "x\\in\\left\\{\\frac{1}{3},1\\right\\}",
+   "accepted": [
+    "1/3,1"
+   ],
+   "solution": "Expanding, $\\det A(x)=\\frac{1}{2}\\left(x^2-(2x-1)^2\\right)=\\frac{-3x^2+4x-1}{2}$. Setting this to zero gives $3x^2-4x+1=0$, so $x=1$ or $x=\\frac{1}{3}$.",
+   "barem": "3p: $\\det A(x)=\\frac{-3x^2+4x-1}{2}$; 2p: $x=\\frac{1}{3}$ or $x=1$",
+   "trap": "Dropping the middle entry $\\frac{1}{2}$ factor or mis-expanding $(2x-1)^2$, which gives wrong roots."
+  },
+  "II.1b": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & 0 & 2x-1 \\\\ 0 & \\frac{1}{2} & 0 \\\\ 2x-1 & 0 & x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Demonstrați că $A(x)+A(1-x)=2A\\left(\\frac{1}{2}\\right)$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Compute $A(1-x)$: its diagonal entries are $1-x$ and its off-diagonal corner entries are $1-2x$. Adding $A(x)$ entrywise, the corners give $(2x-1)+(1-2x)=0$, the diagonal entries give $x+(1-x)=1$, and the middle gives $\\frac{1}{2}+\\frac{1}{2}=1$. So the sum is $I_3$. Also $2A\\left(\\frac{1}{2}\\right)=2\\cdot\\frac{1}{2}I_3=I_3$.",
+   "barem": "3p: $A(x)+A(1-x)=I_3$; 2p: $I_3=2A\\left(\\frac{1}{2}\\right)$",
+   "trap": "Making a sign error in $A(1-x)$ corners, such as $2x-1$ instead of $1-2x$."
+  },
+  "II.1c": {
+   "category": "Matrices and determinants",
+   "stem": "Se consideră matricea $A(x)=\\begin{pmatrix} x & 0 & 2x-1 \\\\ 0 & \\frac{1}{2} & 0 \\\\ 2x-1 & 0 & x \\end{pmatrix}$, unde $x$ este număr real.",
+   "statement": "Determinați numărul real $x$ pentru care $A(x)\\cdot A(1-x)=\\frac{1}{2}A\\left(\\frac{1}{2}\\right)$.",
+   "kind": "answer",
+   "answer": "x=\\frac{1}{2}",
+   "accepted": [
+    "1/2",
+    "0.5"
+   ],
+   "solution": "The product $A(x)A(1-x)$ has diagonal entries $-5x^2+5x-1$ (corners $-4x^2+4x-1$ in the off-diagonal), and $\\frac{1}{2}A\\left(\\frac{1}{2}\\right)=\\operatorname{diag}\\left(\\frac{1}{4},\\frac{1}{4},\\frac{1}{4}\\right)$. Matching entries gives $-4x^2+4x-1=0$, so $x=\\frac{1}{2}$.",
+   "barem": "3p: product equals $\\operatorname{diag}\\left(\\frac{1}{4},\\frac{1}{4},\\frac{1}{4}\\right)$ entrywise system; 2p: $x=\\frac{1}{2}$",
+   "trap": "Checking only the diagonal entries and missing that the corner entries force the same value."
+  },
+  "II.2a": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{Z}_{20}=\\{\\hat{0},\\hat{1},\\hat{2},\\ldots,\\hat{19}\\}$ se definește legea de compoziție $x\\circ y=xy+\\hat{3}x+\\hat{3}y+\\hat{9}$.",
+   "statement": "Demonstrați că $x\\circ y=(x+\\hat{3})(y+\\hat{3})$, pentru orice $x,y\\in\\mathbb{Z}_{20}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Write $x\\circ y=xy+\\hat{3}x+\\hat{3}y+\\hat{9}=x(y+\\hat{3})+\\hat{3}(y+\\hat{3})$, since $\\hat{3}\\cdot\\hat{3}=\\hat{9}$. Factor $(y+\\hat{3})$ to get $(x+\\hat{3})(y+\\hat{3})$.",
+   "barem": "2p: $x\\circ y=(xy+\\hat{3}x)+(\\hat{3}y+\\hat{9})$; 3p: $=(x+\\hat{3})(y+\\hat{3})$",
+   "trap": "Forgetting that $\\hat{3}\\cdot\\hat{3}=\\hat{9}$ is the constant term needed for the factorisation."
+  },
+  "II.2b": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{Z}_{20}=\\{\\hat{0},\\hat{1},\\hat{2},\\ldots,\\hat{19}\\}$ se definește legea de compoziție $x\\circ y=xy+\\hat{3}x+\\hat{3}y+\\hat{9}$.",
+   "statement": "Determinați $a\\in\\mathbb{Z}_{20}$, știind că $a\\circ x=\\hat{0}$ pentru orice $x\\in\\mathbb{Z}_{20}$.",
+   "kind": "answer",
+   "answer": "a=\\hat{17}",
+   "accepted": [
+    "17"
+   ],
+   "solution": "By II.2a, $a\\circ x=(a+\\hat{3})(x+\\hat{3})$. This is $\\hat{0}$ for all $x$ exactly when $a+\\hat{3}=\\hat{0}$, so $a=\\hat{17}$.",
+   "barem": "2p: $(a+\\hat{3})(x+\\hat{3})=\\hat{0}$ for all $x$; 3p: $a+\\hat{3}=\\hat{0}$, $a=\\hat{17}$",
+   "trap": "Taking $a=\\hat{0}$ or $a=\\hat{3}$ without checking the product for all $x$."
+  },
+  "II.2c": {
+   "category": "Laws of composition and groups",
+   "stem": "Pe mulțimea $\\mathbb{Z}_{20}=\\{\\hat{0},\\hat{1},\\hat{2},\\ldots,\\hat{19}\\}$ se definește legea de compoziție $x\\circ y=xy+\\hat{3}x+\\hat{3}y+\\hat{9}$.",
+   "statement": "Dați exemplu de $a,b\\in\\mathbb{Z}_{20}\\setminus\\{\\hat{17}\\}$ pentru care $a\\circ b=\\hat{0}$.",
+   "kind": "answer",
+   "answer": "\\text{exemplu: }a=\\hat{1},\\ b=\\hat{2}",
+   "accepted": [],
+   "solution": "By II.2a, $a\\circ b=(a+\\hat{3})(b+\\hat{3})$. Take $a=\\hat{1}$, $b=\\hat{2}$: $\\hat{4}\\cdot\\hat{5}=\\hat{20}=\\hat{0}$, and neither equals $\\hat{17}$.",
+   "barem": "2p: $(a+\\hat{3})(b+\\hat{3})=\\hat{0}$; 3p: example $a=\\hat{1}$, $b=\\hat{2}$ with $a+\\hat{3}=\\hat{4}$, $b+\\hat{3}=\\hat{5}$",
+   "trap": "Choosing $a$ or $b$ equal to $\\hat{17}$, which the statement excludes, or picking a pair where $a+\\hat{3}$ and $b+\\hat{3}$ do not multiply to a multiple of 20."
+  },
+  "III.1a": {
+   "category": "Derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=2x^2-\\sqrt{x}$.",
+   "statement": "Arătați că $\\lim_{x\\to1}\\frac{f(x)-1}{x-1}=\\frac{7}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $f(1)=1$, the limit is $\\lim_{x\\to1}\\frac{f(x)-f(1)}{x-1}=f'(1)$. With $f'(x)=4x-\\frac{1}{2\\sqrt{x}}$, we get $f'(1)=4-\\frac{1}{2}=\\frac{7}{2}$.",
+   "barem": "2p: $f'(x)=4x-\\frac{1}{2\\sqrt{x}}$; 3p: limit equals $f'(1)=\\frac{7}{2}$",
+   "trap": "Forgetting that $f(1)=1$ so the numerator is the difference quotient at 1."
+  },
+  "III.1b": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=2x^2-\\sqrt{x}$.",
+   "statement": "Determinați imaginea funcției $f$.",
+   "kind": "answer",
+   "answer": "\\operatorname{Im}f=\\left[-\\frac{3}{8},+\\infty\\right)",
+   "accepted": [
+    "[-3/8,inf)"
+   ],
+   "solution": "$f'(x)=0$ gives $x=\\frac{1}{4}$. $f$ decreases on $(0,\\frac{1}{4}]$ and increases on $[\\frac{1}{4},+\\infty)$, so $f(x)\\ge f(\\frac{1}{4})=-\\frac{3}{8}$. Also $\\lim_{x\\to0}f(x)=0$ and $\\lim_{x\\to+\\infty}f(x)=+\\infty$, and $f$ is continuous, so the image is $[-\\frac{3}{8},+\\infty)$.",
+   "barem": "1p: $f'(x)=0\\Leftrightarrow x=\\frac{1}{4}$; 2p: monotonicity on both intervals; 2p: limits, $f\\left(\\frac{1}{4}\\right)=-\\frac{3}{8}$, $\\operatorname{Im}f=\\left[-\\frac{3}{8},+\\infty\\right)$",
+   "trap": "Writing the image as an open interval $(-\\frac{3}{8},+\\infty)$, since the minimum value is attained at $x=\\frac{1}{4}$."
+  },
+  "III.1c": {
+   "category": "Function study with derivatives",
+   "stem": "Se consideră funcția $f:(0,+\\infty)\\to\\mathbb{R}$, $f(x)=2x^2-\\sqrt{x}$.",
+   "statement": "Demonstrați că $2e^{2x}-e^{\\frac{x}{2}}+\\frac{3}{8}\\ge0$, pentru orice număr real $x$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Since $e^x>0$, part b) gives $f(e^x)\\ge-\\frac{3}{8}$. Now $f(e^x)=2(e^x)^2-\\sqrt{e^x}=2e^{2x}-e^{\\frac{x}{2}}$, so $2e^{2x}-e^{\\frac{x}{2}}+\\frac{3}{8}\\ge0$.",
+   "barem": "3p: $e^x>0$, so $f(e^x)\\ge-\\frac{3}{8}$; 2p: $2(e^x)^2-\\sqrt{e^x}\\ge-\\frac{3}{8}$, hence the inequality",
+   "trap": "Not using the range from III.1 b), or writing $\\sqrt{e^x}$ as $e^x$."
+  },
+  "III.2a": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}x$.",
+   "statement": "Arătați că $\\int_0^1 f(\\operatorname{tg}x)\\,dx=\\frac{1}{2}$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "For $x\\in[0,1]\\subset(-\\frac{\\pi}{2},\\frac{\\pi}{2})$ we have $\\operatorname{arctg}(\\operatorname{tg}x)=x$. So $\\int_0^1 f(\\operatorname{tg}x)\\,dx=\\int_0^1 x\\,dx=\\left.\\frac{x^2}{2}\\right|_0^1=\\frac{1}{2}$.",
+   "barem": "3p: $\\int_0^1\\operatorname{arctg}(\\operatorname{tg}x)\\,dx=\\int_0^1 x\\,dx$; 2p: $=\\frac{1}{2}$",
+   "trap": "Using $\\operatorname{arctg}(\\operatorname{tg}x)=x$ without checking that $x$ lies in $(-\\frac{\\pi}{2},\\frac{\\pi}{2})$."
+  },
+  "III.2b": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}x$.",
+   "statement": "Calculați $\\int_0^1\\frac{f(x)}{x^2+1}\\,dx$.",
+   "kind": "answer",
+   "answer": "\\frac{\\pi^2}{32}",
+   "accepted": [
+    "pi^2/32"
+   ],
+   "solution": "Since $\\frac{1}{x^2+1}=(\\operatorname{arctg}x)'$, the integrand is $(\\operatorname{arctg}x)'\\operatorname{arctg}x$. Its primitive is $\\frac{1}{2}\\operatorname{arctg}^2x$, so the integral is $\\frac{1}{2}\\left(\\frac{\\pi}{4}\\right)^2=\\frac{\\pi^2}{32}$.",
+   "barem": "3p: $\\int_0^1(\\operatorname{arctg}x)'\\operatorname{arctg}x\\,dx=\\left.\\frac{1}{2}\\operatorname{arctg}^2x\\right|_0^1$; 2p: $=\\frac{1}{2}\\left(\\frac{\\pi}{4}\\right)^2=\\frac{\\pi^2}{32}$",
+   "trap": "Forgetting the factor $\\frac{1}{2}$ in the primitive, which doubles the answer to $\\frac{\\pi^2}{16}$."
+  },
+  "III.2c": {
+   "category": "Definite integrals",
+   "stem": "Se consideră funcția $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=\\operatorname{arctg}x$.",
+   "statement": "Demonstrați că $\\frac{\\pi}{4}-\\frac{1}{n+2}\\le(n+1)\\int_0^1x^nf(x)\\,dx\\le\\frac{\\pi}{4}-\\frac{1}{2(n+2)}$, pentru orice număr natural nenul $n$.",
+   "kind": "proof",
+   "answer": "",
+   "accepted": [],
+   "solution": "Integrate by parts with $(x^{n+1})'=(n+1)x^n$: $(n+1)\\int_0^1x^nf(x)\\,dx=\\frac{\\pi}{4}-\\int_0^1\\frac{x^{n+1}}{x^2+1}\\,dx$. For $x\\in[0,1]$, $\\frac{1}{2}\\le\\frac{1}{x^2+1}\\le1$, so $\\frac{1}{2}\\int_0^1x^{n+1}\\,dx\\le\\int_0^1\\frac{x^{n+1}}{x^2+1}\\,dx\\le\\int_0^1x^{n+1}\\,dx$. Since $\\int_0^1x^{n+1}\\,dx=\\frac{1}{n+2}$, the claim follows.",
+   "barem": "2p: integration by parts giving $\\frac{\\pi}{4}-\\int_0^1\\frac{x^{n+1}}{x^2+1}\\,dx$; 3p: bounds $\\frac{1}{2}\\le\\frac{1}{x^2+1}\\le1$ on $[0,1]$ and $\\int_0^1x^{n+1}\\,dx=\\frac{1}{n+2}$",
+   "trap": "Swapping the two bounds, or using $\\frac{1}{x^2+1}\\ge\\frac{1}{2}$ with the wrong direction of the inequality."
+  }
+ }
+}

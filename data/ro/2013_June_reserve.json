@@ -1,0 +1,95 @@
+{
+ "paper": "2013 June reserve",
+ "items": {
+  "I.1": {
+   "solution_ro": "$\\left(\\sqrt{3}-1\\right)^2=3-2\\sqrt{3}+1=4-2\\sqrt{3}$. Adunând $2\\sqrt{3}$ rezultă $n=4\\in\\mathbb{N}$.",
+   "trap_ro": "Dezvoltarea lui $\\left(\\sqrt{3}-1\\right)^2$ ca $3-1$, uitând termenul dublu $-2\\sqrt{3}$.",
+   "barem_ro": "3p: $\\left(\\sqrt{3}-1\\right)^2=4-2\\sqrt{3}$; 2p: $n=4\\in\\mathbb{N}$"
+  },
+  "I.2": {
+   "solution_ro": "Impunem $f(x)=g(x)$: $x+1=2x-1$, deci $x=2$. Apoi $y=f(2)=3$, deci punctul este $(2,3)$.",
+   "trap_ro": "Indicarea doar a abscisei în loc de punctul complet $(2,3)$.",
+   "barem_ro": "2p: $f(x)=g(x)\\Leftrightarrow x+1=2x-1$; 3p: $x=2$, $y=3$"
+  },
+  "I.3": {
+   "solution_ro": "Bazele egale dau $6-x^2=x$, adică $x^2+x-6=0$. Rădăcinile sunt $x=-3$ și $x=2$.",
+   "trap_ro": "Rezolvarea ecuației $x^2+x-6=0$ cu o eroare de semn în rădăcini (de exemplu $x=3$ sau $x=-2$).",
+   "barem_ro": "3p: $6-x^2=x \\Leftrightarrow x^2+x-6=0$; 2p: $x=-3$ sau $x=2$"
+  },
+  "I.4": {
+   "solution_ro": "Numerele de trei cifre $\\overline{abc}$ cu $a+b+c=2$ și $a\\geq 1$ sunt $101$, $110$ și $200$, deci există 3 cazuri favorabile. Există $900$ de numere de trei cifre, deci $p=\\frac{3}{900}=\\frac{1}{300}$.",
+   "trap_ro": "Uitarea faptului că prima cifră trebuie să fie nenulă sau omiterea unuia dintre cele trei numere.",
+   "barem_ro": "2p: 3 cazuri favorabile (101, 110, 200); 1p: 900 de cazuri posibile; 2p: $p=\\frac{1}{300}$"
+  },
+  "I.5": {
+   "solution_ro": "Mijlocul lui $AB$ este $M(2,2)$, iar panta lui $AB$ este $m_{AB}=\\frac{1-3}{3-1}=-1$. Mediatoarea are panta $1$ prin $M$, deci $y-2=x-2$, adică $y=x$.",
+   "trap_ro": "Folosirea pantei lui $AB$ în loc de opusul inversului ei pentru mediatoare.",
+   "barem_ro": "2p: mijlocul $M(2,2)$; 2p: panta lui $AB$ este $-1$, deci mediatoarea are panta $1$; 1p: $y=x$"
+  },
+  "I.6": {
+   "solution_ro": "Într-un triunghi dreptunghic ipotenuza este diametru al cercului circumscris. Deci $R=\\frac{BC}{2}=4$.",
+   "trap_ro": "Folosirea lui $R=BC$ (diametrul) în loc de jumătatea acestuia.",
+   "barem_ro": "3p: $R=\\frac{BC}{2}$ (ipotenuza este diametru); 2p: $R=4$"
+  },
+  "II.1a": {
+   "solution_ro": "$A(0)=\\begin{pmatrix}1&0&1\\\\1&-1&1\\\\0&-1&1\\end{pmatrix}$ și $A(1)=\\begin{pmatrix}1&1&1\\\\1&-1&1\\\\1&-1&1\\end{pmatrix}$. Înmulțirea linie cu coloană dă $\\begin{pmatrix}2&0&2\\\\1&1&1\\\\0&0&0\\end{pmatrix}$.",
+   "trap_ro": "Înmulțirea liniilor din $A(0)$ cu liniile (nu coloanele) din $A(1)$.",
+   "barem_ro": "2p: produsul celor două matrice scris; 3p: $\\begin{pmatrix}2&0&2\\\\1&1&1\\\\0&0&0\\end{pmatrix}$"
+  },
+  "II.1b": {
+   "solution_ro": "Dezvoltând după prima linie: $\\det(A(x))=1\\cdot(-1+1)-x\\cdot(1-x)+1\\cdot(-1+x)=x^2-x+x-1=x^2-1$.",
+   "trap_ro": "Eroare de semn la cofactorul din mijloc, care contribuie cu $-x(1-x)$.",
+   "barem_ro": "3p: dezvoltarea după cofactori $-1+1+x^2+x-x+1$ (termeni dezvoltați); 2p: $=x^2-1$"
+  },
+  "II.1c": {
+   "solution_ro": "Dacă $A(x)^{-1}$ are elemente întregi, atunci $\\det(A(x))$ și $\\det(A(x)^{-1})$ sunt numere întregi cu produsul $1$, deci $\\det(A(x))=\\pm 1$. Deoarece $\\det(A(x))=x^2-1$ și $x\\in\\mathbb{Z}$, $x^2-1=\\pm 1$ dă $x=0$. Verificare: $A(0)^{-1}$ are elemente întregi.",
+   "trap_ro": "Uitarea verificării reciproce că $A(0)^{-1}$ are, într-adevăr, elemente întregi.",
+   "barem_ro": "1p: $\\det(A(x))\\cdot\\det(A(x)^{-1})=1$; 1p: $\\det(A(x))\\in\\mathbb{Z}$; 1p: $\\det(A(x)^{-1})\\in\\mathbb{Z}$; 2p: $\\det(A(x))=\\pm 1 \\Rightarrow x=0$"
+  },
+  "II.2a": {
+   "solution_ro": "$2\\circ 3=\\sqrt{4\\cdot 9+4+9}=\\sqrt{49}=7$.",
+   "trap_ro": "Adunarea greșită a termenilor de sub radical (de exemplu $4\\cdot 9$ ca $36$, dar uitând $+4$ sau $+9$).",
+   "barem_ro": "3p: $\\sqrt{4\\cdot 9+4+9}$; 2p: $7$"
+  },
+  "II.2b": {
+   "solution_ro": "Scriem $x^2y^2+x^2+y^2=x^2(y^2+1)+(y^2+1)-1=(x^2+1)(y^2+1)-1$. Deci $x\\circ y=\\sqrt{(x^2+1)(y^2+1)-1}$.",
+   "trap_ro": "Dezvoltarea lui $(x^2+1)(y^2+1)$ fără scăderea constantei $1$.",
+   "barem_ro": "2p: $x^2(y^2+1)+y^2$ rescris cu $(y^2+1)-1$; 3p: $\\sqrt{(x^2+1)(y^2+1)-1}$"
+  },
+  "II.2c": {
+   "solution_ro": "Din II.2b, $x\\circ x\\circ x=\\sqrt{(x^2+1)^3-1}$. Egalând cu $x$ și ridicând la pătrat rezultă $(x^2+1)^3-1=x^2$. Deoarece $x\\geq 0$ și membrul stâng este cel puțin $(x^2+1)^3-1\\geq x^2$, cu egalitate doar pentru $x=0$, singura soluție este $x=0$.",
+   "trap_ro": "Neverificarea faptului că $x=0$ satisface ecuația inițială sau omiterea condiției de semn $x\\geq 0$ introdusă de radical.",
+   "barem_ro": "2p: $x\\circ x\\circ x=\\sqrt{(x^2+1)^3-1}$; 3p: $\\sqrt{(x^2+1)^3-1}=x\\Rightarrow x=0$, care verifică ecuația"
+  },
+  "III.1a": {
+   "solution_ro": "$g'(x)=2x+2$, deci $g'(2)=2\\cdot 2+2=6$.",
+   "trap_ro": "Calculul lui $g(2)$ în loc de $g'(2)$.",
+   "barem_ro": "3p: $g'(x)=2x+2$; 2p: $g'(2)=6$"
+  },
+  "III.1b": {
+   "solution_ro": "Numărătorul $2e^x-x^2-2x-2$ și numitorul $2x^3$ tind amândouă la $0$. Aplicând de două ori regula lui L'Hôpital: $\\lim_{x\\to 0}\\frac{2e^x-2x-2}{6x^2}=\\lim_{x\\to 0}\\frac{2e^x-2}{12x}=\\lim_{x\\to 0}\\frac{e^x-1}{6x}=\\frac{1}{6}$.",
+   "trap_ro": "Aplicarea regulii lui L'Hôpital fără verificarea formei $\\frac{0}{0}$ la fiecare pas sau derivarea greșită a numitorului ($2x^3$ dă $6x^2$).",
+   "barem_ro": "2p: $\\lim_{x\\to 0}\\frac{2e^x-2x-2}{6x^2}$; 3p: $\\lim_{x\\to 0}\\frac{e^x-1}{6x}=\\frac{1}{6}$"
+  },
+  "III.1c": {
+   "solution_ro": "Fie $h(x)=2f(x)-g(x)=2e^x-x^2-2x-2$ pe $[0,+\\infty)$. Atunci $h'(x)=2e^x-2x-2$ și $h''(x)=2e^x-2\\geq 0$ pentru $x\\geq 0$. Deci $h'$ este crescătoare și $h'(x)\\geq h'(0)=0$. Prin urmare $h$ este crescătoare și $h(x)\\geq h(0)=0$, adică $2f(x)\\geq g(x)$.",
+   "trap_ro": "Verificarea greșită a lui $h'(0)$ (trebuie să fie $0$), astfel încât argumentul de monotonie eșuează.",
+   "barem_ro": "2p: $h''(x)=2e^x-2\\geq 0$; 1p: $h'$ crescătoare, deci $h'(x)\\geq h'(0)=0$; 2p: $h(x)\\geq h(0)=0$"
+  },
+  "III.2a": {
+   "solution_ro": "$(x+2)f(x)=x^2+4x+5$. Apoi $\\int_0^1(x^2+4x+5)\\,dx=\\left.\\left(\\frac{x^3}{3}+2x^2+5x\\right)\\right|_0^1=\\frac{1}{3}+2+5=\\frac{22}{3}$.",
+   "trap_ro": "Calculul greșit al lui $(x+2)f(x)$; termenul liber este $5$, nu $4$.",
+   "barem_ro": "1p: $(x+2)f(x)=x^2+4x+5$; 2p: primitiva $\\frac{x^3}{3}+2x^2+5x$; 2p: $\\frac{22}{3}$"
+  },
+  "III.2b": {
+   "solution_ro": "$F'(x)=x+2+\\frac{1}{x+2}=f(x)$ pentru orice $x\\in(-2,+\\infty)$. Deci $F$ este o primitivă a lui $f$.",
+   "trap_ro": "Omiterea termenului $\\frac{1}{x+2}$ la derivarea lui $\\ln(x+2)$.",
+   "barem_ro": "3p: $F'(x)=x+2+\\frac{1}{x+2}$; 2p: $F'(x)=f(x)$, deci $F$ este o primitivă a lui $f$"
+  },
+  "III.2c": {
+   "solution_ro": "Deoarece $f=F'$, $\\int_{-1}^0 F(x)f(x)\\,dx=\\left.\\frac{F^2(x)}{2}\\right|_{-1}^0=\\frac{F^2(0)-F^2(-1)}{2}$. Aici $F(0)=\\ln 2$ și $F(-1)=-\\frac{3}{2}$, deci rezultatul este $\\frac{1}{2}\\left(\\ln^2 2-\\frac{9}{4}\\right)$.",
+   "trap_ro": "Calculul greșit al lui $F(-1)=\\frac{1}{2}-2+\\ln 1=-\\frac{3}{2}$ sau ridicarea greșită la pătrat a acestuia.",
+   "barem_ro": "2p: $\\int_{-1}^0 F(x)F'(x)\\,dx$ și $\\left.\\frac{F^2(x)}{2}\\right|_{-1}^0$; 3p: $\\frac{1}{2}\\left(\\ln^2 2-\\frac{9}{4}\\right)$"
+  }
+ }
+}

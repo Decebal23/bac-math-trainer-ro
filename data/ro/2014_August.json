@@ -1,0 +1,95 @@
+{
+ "paper": "2014 August",
+ "items": {
+  "I.1": {
+   "solution_ro": "Folosim $i^2=-1$: $z=1+2i-3=-2+2i$. Partea reală este $-2$.",
+   "trap_ro": "Uitarea faptului că $3i^2=-3$, deci partea reală nu este $4$.",
+   "barem_ro": "2p: $z=-2+2i$; 3p: partea reală este $-2$"
+  },
+  "I.2": {
+   "solution_ro": "În punctul de intersecție $f(x)=g(x)$, deci $x-1=3x-5$, de unde $x=2$. Apoi $y=f(2)=1$. Punctul este $(2,1)$.",
+   "trap_ro": "Scrierea doar a abscisei $x$, sau rezolvarea greșită a ecuației.",
+   "barem_ro": "3p: $f(x)=g(x)\\Leftrightarrow x-1=3x-5$; 2p: $x=2$ și $y=1$"
+  },
+  "I.3": {
+   "solution_ro": "Deoarece baza $3$ este aceeași în ambii membri, $x^2-x=2x$, deci $x^2-3x=0$ și $x(x-3)=0$. Prin urmare $x\\in\\{0,3\\}$.",
+   "trap_ro": "Eliminarea uneia dintre cele două rădăcini la factorizarea lui $x^2-3x=0$.",
+   "barem_ro": "3p: $x^2-x=2x\\Leftrightarrow x^2-3x=0$; 2p: $x_1=0$ și $x_2=3$"
+  },
+  "I.4": {
+   "solution_ro": "Cifra unităților este pară: $0$ sau $2$, deci 2 alegeri. Cifra zecilor trebuie să fie nenulă, deci are 3 alegeri din $\\{1,2,3\\}$. Total $2\\cdot 3=6$ numere, așa cum le numără baremul (cifrele se pot repeta).",
+   "trap_ro": "Admiterea lui $0$ ca cifră a zecilor, sau uitarea ipotezei de repetare a cifrelor din care rezultă numărul 6.",
+   "barem_ro": "2p: cifra unităților poate fi $0$ sau $2$; 2p: cifra zecilor poate fi aleasă în 3 moduri; 1p: se pot forma $2\\cdot 3=6$ numere"
+  },
+  "I.5": {
+   "solution_ro": "$\\overrightarrow{AC}=2\\overrightarrow{AB}$ dă $(m+1)\\vec{i}+4\\vec{j}=6\\vec{i}+4\\vec{j}$. Comparând coeficienții, $m+1=6$, deci $m=5$.",
+   "trap_ro": "Dublarea doar a coeficientului lui $\\vec{j}$, sau egalarea $m+1=3$ în loc de $6$.",
+   "barem_ro": "2p: $(m+1)\\vec{i}+4\\vec{j}=2(3\\vec{i}+2\\vec{j})$; 3p: $m=5$"
+  },
+  "I.6": {
+   "solution_ro": "Deoarece $AB^2+AC^2=9+9=18=BC^2$, triunghiul este dreptunghic în $A$. Este isoscel, deci $\\angle C=45^\\circ$ și $\\cos C=\\frac{\\sqrt{2}}{2}$. Verificare: $\\cos C=\\frac{AC}{BC}=\\frac{3}{3\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$.",
+   "trap_ro": "Folosirea teoremei cosinusului cu laturile greșite, sau nesimplificarea fracției $\\frac{3}{3\\sqrt{2}}$.",
+   "barem_ro": "3p: triunghiul este dreptunghic isoscel; 2p: $\\cos C=\\frac{\\sqrt{2}}{2}$"
+  },
+  "II.1a": {
+   "solution_ro": "Înlocuim $x=0$: $A(0)=\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}=I_3$. Deci $\\det A(0)=1$.",
+   "trap_ro": "Dezvoltarea determinantului cu erori de semn, deși $A(0)$ este doar $I_3$.",
+   "barem_ro": "2p: determinantul lui $A(0)$ scris; 3p: $\\det(A(0))=1+0+0-0-0-0=1$"
+  },
+  "II.1b": {
+   "solution_ro": "Înmulțim linii cu coloane. Elementele $(2,1)$ și $(2,2)$ dau $x+y$, $1$. Elementul $(3,1)$ este $(2x^2-2x)+4xy+(2y^2-2y)=2(x+y)^2-2(x+y)$. Elementul $(3,2)$ este $4x+4y$. Acestea coincid, element cu element, cu $A(x+y)$.",
+   "trap_ro": "Omiterea termenului mixt $4xy$ sau $2xy$ la dezvoltarea elementului $(3,1)$.",
+   "barem_ro": "2p: $A(x+y)$ scris; 3p: $A(x)\\cdot A(y)$ calculat și egal cu $A(x+y)$"
+  },
+  "II.1c": {
+   "solution_ro": "Din partea b), $A(x)\\cdot A(x)\\cdot A(x)=A(3x)$. Deci $A(x^2+2)=A(3x)$ dă $x^2+2=3x$, adică $x^2-3x+2=0$, deci $x\\in\\{1,2\\}$.",
+   "trap_ro": "Găsirea doar a unei rădăcini a ecuației $x^2-3x+2=0$.",
+   "barem_ro": "2p: $A(x)A(x)A(x)=A(3x)$; 3p: $x^2+2=3x$, deci $x_1=1$ și $x_2=2$"
+  },
+  "II.2a": {
+   "solution_ro": "$f(2)=2^3-3\\cdot 2^2+2a-2=8-12+2a-2=2a-6=2(a-3)$.",
+   "trap_ro": "Eroare de calcul aritmetic în $8-12-2$.",
+   "barem_ro": "2p: $f(2)=2^3-3\\cdot 2^2+a\\cdot 2-2$; 3p: $f(2)=2a-6=2(a-3)$"
+  },
+  "II.2b": {
+   "solution_ro": "Împărțim: $f=(X-2)(X^2-X+1)+(a-3)X$. Restul $(a-3)X$ trebuie să fie nul, deci $a=3$.",
+   "trap_ro": "Calculul greșit al câtului, astfel încât restul nu mai este $(a-3)X$.",
+   "barem_ro": "3p: $f=(X-2)(X^2-X+1)+(a-3)X$; 2p: $a=3$"
+  },
+  "II.2c": {
+   "solution_ro": "Pentru $a=3$, $f=(X-2)(X^2-X+1)$. Factorul $X^2-X+1$ are discriminantul $-3<0$, deci nu are rădăcini reale. Atunci $f(2^x)=0$ înseamnă $2^x=2$, deci $x=1$.",
+   "trap_ro": "Uitarea verificării faptului că $2^{2x}-2^x+1$ nu are rădăcini reale.",
+   "barem_ro": "3p: $f=(X-2)(X^2-X+1)$ și $(2^x-2)(2^{2x}-2^x+1)=0$; 2p: $x=1$"
+  },
+  "III.1a": {
+   "solution_ro": "Regula câtului: $f'(x)=\\frac{(xe^x)'(x+2)-xe^x\\cdot 1}{(x+2)^2}$, cu $(xe^x)'=(x+1)e^x$. Numărătorul este $(x+1)e^x(x+2)-xe^x=(x^2+2x+2)e^x$.",
+   "trap_ro": "Uitarea regulii produsului pentru $xe^x$, care dă $(x+1)e^x$.",
+   "barem_ro": "2p: $f'(x)$ prin regula câtului; 3p: $f'(x)=\\frac{(x^2+2x+2)e^x}{(x+2)^2}$"
+  },
+  "III.1b": {
+   "solution_ro": "$f(0)=0$ și $f'(0)=\\frac{2}{4}=\\frac{1}{2}$. Tangenta are ecuația $y-f(0)=f'(0)(x-0)$, adică $y=\\frac{1}{2}x$.",
+   "trap_ro": "Calculul lui $f'(0)$ cu numărătorul greșit, de exemplu $2e^0=2$ în loc de $\\frac{2}{4}$.",
+   "barem_ro": "2p: $y-f(0)=f'(0)(x-0)$; 3p: $f(0)=0$, $f'(0)=\\frac{1}{2}$, deci $y=\\frac{1}{2}x$"
+  },
+  "III.1c": {
+   "solution_ro": "Fie $g(x)=f(x)-1$, continuă pe $[1,2]$. $g(1)=\\frac{e}{3}-1=\\frac{e-3}{3}$ și $g(2)=\\frac{e^2}{2}-1=\\frac{e^2-2}{2}$. Produsul lor este negativ, deoarece $e-3<0$ și $e^2-2>0$. Conform teoremei lui Bolzano (a valorilor intermediare) există $c\\in(1,2)$ cu $g(c)=0$, adică $f(c)=1$.",
+   "trap_ro": "Evaluarea greșită a lui $f(1)$ sau $f(2)$, care sunt $f(1)=\\frac{e}{3}$ și $f(2)=\\frac{e^2}{2}$.",
+   "barem_ro": "2p: $g(x)=f(x)-1$ continuă pe $[1,2]$; 3p: $g(1)\\cdot g(2)<0$, deci există $c\\in(1,2)$ cu $g(c)=0$"
+  },
+  "III.2a": {
+   "solution_ro": "$\\frac{x}{1+x}=1-\\frac{1}{1+x}$, deci $I_1=\\int_0^1\\left(1-\\frac{1}{1+x}\\right)dx=\\left.\\left(x-\\ln(1+x)\\right)\\right|_0^1=1-\\ln 2$.",
+   "trap_ro": "Integrarea lui $\\frac{1}{1+x}$ ca $\\ln(1+x)$ fără semnul sau limitele corecte.",
+   "barem_ro": "2p: $I_1=\\int_0^1\\left(1-\\frac{1}{1+x}\\right)dx$; 3p: $I_1=\\left.\\left(x-\\ln(1+x)\\right)\\right|_0^1=1-\\ln 2$"
+  },
+  "III.2b": {
+   "solution_ro": "$I_{n+1}-I_n=\\int_0^1\\frac{x^n(x-1)}{(1+x^n)(1+x^{n+1})}\\,dx$. Pe $[0,1]$, $x-1\\leq 0$, $x^n\\geq 0$ și ambii numitori sunt pozitivi. Deci funcția integrată este $\\leq 0$ și $I_{n+1}-I_n\\leq 0$.",
+   "trap_ro": "Nejustificarea semnului funcției integrate pe întregul interval $[0,1]$.",
+   "barem_ro": "2p: $I_{n+1}-I_n=\\int_0^1\\frac{x^n(x-1)}{(1+x^n)(1+x^{n+1})}\\,dx$; 3p: integrandul este $\\leq 0$ pe $[0,1]$, deci $I_{n+1}-I_n\\leq 0$"
+  },
+  "III.2c": {
+   "solution_ro": "Pentru $x\\in[0,1]$, $0\\leq\\frac{x^n}{1+x^n}\\leq x^n$. Integrând, $0\\leq I_n\\leq\\int_0^1 x^n\\,dx=\\frac{1}{n+1}$. Deoarece $\\frac{1}{n+1}\\to 0$, teorema cleștelui dă $\\lim_{n\\to\\infty}I_n=0$.",
+   "trap_ro": "Uitarea integrării inegalității sau nefolosirea teoremei cleștelui.",
+   "barem_ro": "2p: $0\\leq\\frac{x^n}{1+x^n}\\leq x^n$ pentru $x\\in[0,1]$; 3p: $0\\leq I_n\\leq\\frac{1}{n+1}$, deci $\\lim I_n=0$"
+  }
+ }
+}
