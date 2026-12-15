@@ -7,7 +7,7 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = MD.esc;
   const APP_VERSION = "1.0.1";
-  const KEY = "bacmath.progress";
+  const KEY = "bacmathro.progress";
   const SCHEMA = 1;
 
   // ------------------------------------------------------------------ dates
@@ -52,11 +52,11 @@
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { console.warn(e); } }
 
   // ------------------------------------------------------------------ levels
-  const TIERS = ["Grade 5", "Grade 5.5", "Grade 6", "Grade 6.5", "Grade 7", "Grade 7.5", "Grade 8", "Grade 8.5", "Grade 9", "Grade 9.5"];
+  const TIERS = ["Nota 5", "Nota 5.5", "Nota 6", "Nota 6.5", "Nota 7", "Nota 7.5", "Nota 8", "Nota 8.5", "Nota 9", "Nota 9.5"];
   const MAXL = 21;
   const lvlXP = (L) => Math.round(60 * Math.pow(L - 1, 1.8));
   function levelOf(xp) { let L = 1; while (L < MAXL && xp >= lvlXP(L + 1)) L++; return L; }
-  function levelTitle(L) { return L >= MAXL ? "Perfect 10" : TIERS[Math.floor((L - 1) / 2)] + " · " + (L % 2 ? "I" : "II"); }
+  function levelTitle(L) { return L >= MAXL ? "10 perfect" : TIERS[Math.floor((L - 1) / 2)] + " · " + (L % 2 ? "I" : "II"); }
 
   // ------------------------------------------------------------------ mastery & grade
   const BOXDAYS = [0, 1, 2, 4, 8, 16, 35];
@@ -121,11 +121,11 @@
       for (let d = st.last + 1; d < t; d++) st.frozen.push(d);
       st.last = t - 1;
       save();
-      setTimeout(() => toast("🧊", `Streak freeze used for ${missed} missed day${missed > 1 ? "s" : ""}. Your ${st.n}-day streak is safe.`), 600);
+      setTimeout(() => toast("🧊", `Îngheț de serie folosit pentru ${missed} ${missed > 1 ? "zile" : "zi"} ratate. Seria ta de ${st.n} zile este în siguranță.`), 600);
     } else {
       const was = st.n;
       st.n = 0; save();
-      setTimeout(() => toast("🌱", `Fresh start today. Your best streak is ${Math.max(st.best, was)} days — beat it.`), 600);
+      setTimeout(() => toast("🌱", `Început nou azi. Cea mai bună serie a ta este de ${Math.max(st.best, was)} zile — doboară-o.`), 600);
     }
   }
   const streakNow = () => (S.streak.last !== null && TODAY() - S.streak.last <= 1 ? S.streak.n : 0);
@@ -133,27 +133,27 @@
 
   // ------------------------------------------------------------------ badges
   const BADGES = [
-    { id: "first", e: "🎯", n: "First blood", d: "First correct answer" },
-    { id: "placed", e: "🧭", n: "Calibrated", d: "Finish the placement quiz" },
-    { id: "q100", e: "💯", n: "Century", d: "Answer 100 questions" },
-    { id: "q500", e: "🏋️", n: "Grinder", d: "Answer 500 questions" },
-    { id: "qall", e: "🗺️", n: "Seen it all", d: "Try every item in the bank" },
-    { id: "combo10", e: "🔥", n: "On fire", d: "10 correct in a row" },
-    { id: "perfect", e: "✨", n: "Flawless", d: "A perfect quick round" },
-    { id: "s3", e: "📅", n: "Habit", d: "3-day streak" },
-    { id: "s7", e: "🗓️", n: "Week warrior", d: "7-day streak" },
-    { id: "s30", e: "🏔️", n: "Unbreakable", d: "30-day streak" },
-    { id: "rev50", e: "♻️", n: "Recall pro", d: "Clear 50 review items" },
-    { id: "theory", e: "📚", n: "Theory done", d: "Learn every lesson card" },
-    { id: "cat1", e: "🏅", n: "Specialist", d: "Master a category" },
-    { id: "subj1", e: "🥇", n: "Subject I locked", d: "Master every Subject I category" },
-    { id: "allcats", e: "🧠", n: "Complete", d: "Master every category" },
-    { id: "paper1", e: "📝", n: "Full paper", d: "Finish your first full paper" },
-    { id: "paper9", e: "🚀", n: "Nine plus", d: "Grade ≥ 9 on a full paper" },
-    { id: "paper10", e: "👑", n: "Perfect 10", d: "A 10 on a full paper" },
-    { id: "boss", e: "🐉", n: "Boss slayer", d: "Beat a weekly boss (≥ 8.5)" },
-    { id: "chal7", e: "⚡", n: "Challenger", d: "Win 7 daily challenges" },
-    { id: "ready", e: "🎓", n: "Exam ready", d: "Reach the last roadmap stage" },
+    { id: "first", e: "🎯", n: "Primul sânge", d: "Primul răspuns corect" },
+    { id: "placed", e: "🧭", n: "Calibrat", d: "Încheie testul de plasare" },
+    { id: "q100", e: "💯", n: "Centurie", d: "Răspunde la 100 de întrebări" },
+    { id: "q500", e: "🏋️", n: "Muncitorul", d: "Răspunde la 500 de întrebări" },
+    { id: "qall", e: "🗺️", n: "Ai văzut tot", d: "Încearcă fiecare item din bancă" },
+    { id: "combo10", e: "🔥", n: "În flăcări", d: "10 corecte la rând" },
+    { id: "perfect", e: "✨", n: "Fără greșeli", d: "O rundă rapidă perfectă" },
+    { id: "s3", e: "📅", n: "Obișnuință", d: "Serie de 3 zile" },
+    { id: "s7", e: "🗓️", n: "Războinicul săptămânii", d: "Serie de 7 zile" },
+    { id: "s30", e: "🏔️", n: "De neclintit", d: "Serie de 30 de zile" },
+    { id: "rev50", e: "♻️", n: "Expert în recapitulare", d: "Termină 50 de iteme de recapitulare" },
+    { id: "theory", e: "📚", n: "Teorie gata", d: "Învață fiecare fișă de teorie" },
+    { id: "cat1", e: "🏅", n: "Specialist", d: "Stăpânește o categorie" },
+    { id: "subj1", e: "🥇", n: "Subiectul I stăpânit", d: "Stăpânește toate categoriile de la Subiectul I" },
+    { id: "allcats", e: "🧠", n: "Complet", d: "Stăpânește toate categoriile" },
+    { id: "paper1", e: "📝", n: "Lucrare completă", d: "Termină prima ta lucrare completă" },
+    { id: "paper9", e: "🚀", n: "Peste nouă", d: "Notă ≥ 9 la o lucrare completă" },
+    { id: "paper10", e: "👑", n: "10 perfect", d: "Nota 10 la o lucrare completă" },
+    { id: "boss", e: "🐉", n: "Ucigașul bossului", d: "Învinge un boss săptămânal (≥ 8.5)" },
+    { id: "chal7", e: "⚡", n: "Provocatorul", d: "Câștigă 7 provocări zilnice" },
+    { id: "ready", e: "🎓", n: "Pregătit pentru examen", d: "Atinge ultima etapă din traseu" },
   ];
   function checkBadges(ctx = {}) {
     const got = [];
@@ -195,10 +195,10 @@
     const last3avg = last3.length === 3 ? last3.reduce((a, p) => a + p.g, 0) / 3 : 0;
     const high = ms.filter((m) => m.mastery >= 85).length;
     const st = [
-      { id: "theory", n: "Theory cards", d: `Learn the ${CATS.length} “what you must master” cards: the rules the barem scores.`, prog: cards / CATS.length, label: `${cards}/${CATS.length} cards`, unlock: true, go: "#/skills" },
-      { id: "drills", n: "Category drills", d: "Drill every category to 60% mastery, biggest first.", prog: drilled / CATS.length, label: `${drilled}/${CATS.length} categories ≥ 60%`, unlockRule: "Unlocks after 8 theory cards", unlockOk: cards >= 8, go: "#/practice" },
-      { id: "papers", n: "Full papers, newest first", d: "Exam conditions, strict barem. 2027 Model first, then 2026, 2025… Goal: 5 papers at grade ≥ 9.", prog: Math.min(1, goodPapers / 5), label: `${goodPapers}/5 papers ≥ 9`, unlockRule: "Unlocks at 60% average mastery", unlockOk: avg >= 60, go: "#/papers" },
-      { id: "ready", n: "Exam ready", d: "Every category ≥ 85% and your last 3 papers average ≥ 9.5. This is what a 10 looks like.", prog: (Math.min(1, high / CATS.length) + Math.min(1, last3avg / 9.5)) / 2, label: `${high}/${CATS.length} at 85% · last 3 papers ${last3avg ? last3avg.toFixed(2) : "–"}`, unlockRule: "Unlocks after stage 3", unlockOk: goodPapers >= 5, go: "#/papers" },
+      { id: "theory", n: "Fișe de teorie", d: `Învață cele ${CATS.length} fișe „ce trebuie să stăpânești”: regulile pe care le punctează baremul.`, prog: cards / CATS.length, label: `${cards}/${CATS.length} fișe`, unlock: true, go: "#/skills" },
+      { id: "drills", n: "Exersări pe categorii", d: "Exersează fiecare categorie până la 60% stăpânire, începând cu cea mai mare.", prog: drilled / CATS.length, label: `${drilled}/${CATS.length} categorii ≥ 60%`, unlockRule: "Se deblochează după 8 fișe de teorie", unlockOk: cards >= 8, go: "#/practice" },
+      { id: "papers", n: "Lucrări complete, cele mai noi primele", d: "Condiții de examen, barem strict. Mai întâi Modelul 2027, apoi 2026, 2025… Obiectiv: 5 lucrări cu notă ≥ 9.", prog: Math.min(1, goodPapers / 5), label: `${goodPapers}/5 lucrări ≥ 9`, unlockRule: "Se deblochează la 60% stăpânire medie", unlockOk: avg >= 60, go: "#/papers" },
+      { id: "ready", n: "Pregătit pentru examen", d: "Fiecare categorie ≥ 85% și media ultimelor 3 lucrări ≥ 9.5. Asta înseamnă un 10.", prog: (Math.min(1, high / CATS.length) + Math.min(1, last3avg / 9.5)) / 2, label: `${high}/${CATS.length} la 85% · ultimele 3 lucrări ${last3avg ? last3avg.toFixed(2) : "–"}`, unlockRule: "Se deblochează după etapa 3", unlockOk: goodPapers >= 5, go: "#/papers" },
     ];
     st[0].done = cards >= CATS.length;
     st[1].done = drilled === CATS.length;
@@ -406,15 +406,15 @@
     const mult = result === 1 ? (combo >= 6 ? 2 : combo >= 3 ? 1.5 : 1) : 1;
     let xp = result === 1 ? q.points * 2 : result === 0.5 ? q.points : 2;
     const parts = [];
-    if (firstTry && result === 1) { xp = Math.round(xp * 1.5); parts.push("first try ×1.5"); }
+    if (firstTry && result === 1) { xp = Math.round(xp * 1.5); parts.push("prima încercare ×1.5"); }
     xp = Math.round(xp * mult);
     if (mult > 1) parts.push(`combo ×${mult}`);
     let chest = 0;
     if (wasDue && result === 1) {
-      xp += 5; parts.push("review +5"); S.totals.reviewsCleared++;
+      xp += 5; parts.push("recapitulare +5"); S.totals.reviewsCleared++;
       if (Math.random() < 0.22) { chest = 10 + Math.floor(Math.random() * 6) * 10; S.totals.chests++; }
     }
-    if (SES && SES.type === "challenge") { xp *= 2; parts.push("challenge ×2"); S.chal[dayKey(t)] = result === 1 ? 2 : 1; }
+    if (SES && SES.type === "challenge") { xp *= 2; parts.push("provocare ×2"); S.chal[dayKey(t)] = result === 1 ? 2 : 1; }
     award(xp);
     if (SES) { SES.xp += xp; SES.results.push({ id, r: result, xp }); }
     // daily goal + streak
@@ -426,11 +426,11 @@
         st.n = st.last === t - 1 ? st.n + 1 : 1;
         st.last = t;
         st.best = Math.max(st.best, st.n);
-        if (st.n % 7 === 0 && st.freezes < 3) { st.freezes++; setTimeout(() => toast("🧊", `<b>Streak freeze earned!</b> ${st.n} days in a row. You now hold ${st.freezes}.`, 4200), 1500); }
+        if (st.n % 7 === 0 && st.freezes < 3) { st.freezes++; setTimeout(() => toast("🧊", `<b>Îngheț de serie câștigat!</b> ${st.n} zile la rând. Acum ai ${st.freezes}.`, 4200), 1500); }
       }
       const bonus = award(20 + 5 * Math.min(10, S.streak.n));
       if (SES) SES.xp += bonus;
-      setTimeout(() => { SFX.goal(); buzz([20, 40, 20]); toast("🎯", `<b>Daily goal done!</b> +${bonus} XP streak bonus · 🔥 ${S.streak.n} day${S.streak.n > 1 ? "s" : ""}`, 4200); }, 900);
+      setTimeout(() => { SFX.goal(); buzz([20, 40, 20]); toast("🎯", `<b>Obiectiv zilnic îndeplinit!</b> +${bonus} XP bonus de serie · 🔥 ${S.streak.n} ${S.streak.n > 1 ? "zile" : "zi"}`, 4200); }, 900);
     }
     if (chest) { award(chest); if (SES) SES.xp += chest; }
     S.gradeHist[dayKey(t)] = +predictedGrade().toFixed(2);
@@ -446,7 +446,7 @@
       delay += 300;
       setTimeout(() => {
         SFX.chest(); buzz([15, 30, 15, 30, 40]);
-        const m = modal(`<div class="emoji">🎁</div><div class="bigt">Bonus chest!</div><p class="muted">You remembered a review item. Spaced recall is how it sticks.</p><div class="bigt num" style="color:var(--volt)">+<span id="chx">0</span> XP</div><button class="btn volt block" data-close style="margin-top:16px">Nice</button>`);
+        const m = modal(`<div class="emoji">🎁</div><div class="bigt">Cufăr bonus!</div><p class="muted">Ai reținut un item de recapitulare. Reactivarea eșalonată face ca el să rămână.</p><div class="bigt num" style="color:var(--volt)">+<span id="chx">0</span> XP</div><button class="btn volt block" data-close style="margin-top:16px">Super</button>`);
         countUp($("#chx", m.el), 0, res.chest, 700);
       }, delay);
     }
@@ -454,15 +454,15 @@
       setTimeout(() => {
         SFX.level(); buzz([30, 50, 30, 50, 80]); confetti(1.2);
         const L = res.levelUp;
-        modal(`<div class="emoji">🏆</div><div class="upper">Level up</div><div class="bigt">Level ${L}</div><p style="font-size:20px;font-weight:800;margin:6px 0;background:linear-gradient(90deg,var(--brand2),var(--volt));-webkit-background-clip:text;background-clip:text;color:transparent">${levelTitle(L)}</p><p class="muted small">${L < MAXL ? `${lvlXP(L + 1) - S.xp} XP to Level ${L + 1}` : "Top of the ladder."}</p><button class="btn primary block" data-close style="margin-top:12px">Keep going</button>`);
+        modal(`<div class="emoji">🏆</div><div class="upper">Nivel nou</div><div class="bigt">Nivelul ${L}</div><p style="font-size:20px;font-weight:800;margin:6px 0;background:linear-gradient(90deg,var(--brand2),var(--volt));-webkit-background-clip:text;background-clip:text;color:transparent">${levelTitle(L)}</p><p class="muted small">${L < MAXL ? `${lvlXP(L + 1) - S.xp} XP până la nivelul ${L + 1}` : "Vârful scării."}</p><button class="btn primary block" data-close style="margin-top:12px">Continuă</button>`);
       }, delay + (res.chest ? 1800 : 300));
     }
-    res.newBadges.forEach((b, i) => setTimeout(() => { buzz(30); toast(b.e, `<b>Badge unlocked: ${b.n}</b><br><span class="muted small">${b.d}</span>`, 4000); }, 500 + i * 700));
+    res.newBadges.forEach((b, i) => setTimeout(() => { buzz(30); toast(b.e, `<b>Insignă deblocată: ${b.n}</b><br><span class="muted small">${b.d}</span>`, 4000); }, 500 + i * 700));
   }
 
   // ------------------------------------------------------------------ sessions
   function startSession(type, queue, opts = {}) {
-    if (!queue.length) { toast("🤷", "Nothing to practise with these settings."); return; }
+    if (!queue.length) { toast("🤷", "Nimic de exersat cu aceste setări."); return; }
     SES = { type, queue, idx: 0, startTs: Date.now(), results: [], combo: 0, bestCombo: 0, xp: 0, revealed: false, chosen: null,
       before: masterySnapshot(), levelBefore: levelOf(S.xp), badgesBefore: Object.keys(S.badges).length, gradeBefore: predictedGrade(), ...opts };
     location.hash = "#/q";
@@ -527,7 +527,7 @@
   function renderNav(active) {
     const nav = $("#nav");
     const due = S.onboarded ? dueItems().length : 0;
-    const tabs = [["home", "Home"], ["practice", "Practice"], ["skills", "Skills"], ["papers", "Papers"], ["me", "Me"]];
+    const tabs = [["home", "Acasă"], ["practice", "Exersare"], ["skills", "Abilități"], ["papers", "Lucrări"], ["me", "Eu"]];
     const map = { skill: "skills", guide: "me", mistakes: "me", settings: "me", road: "home" };
     const act = map[active] || active;
     nav.innerHTML = `<div class="nav-in">` + tabs.map(([k, l]) => `<button data-go="#/${k}" class="${act === k ? "on" : ""}" aria-label="${l}">${ICONS[k]}<span>${l}</span>${k === "home" && due ? `<span class="dot">${due > 99 ? "99+" : due}</span>` : ""}</button>`).join("") + `</div>`;
@@ -541,8 +541,8 @@
     const L = levelOf(S.xp), a = lvlXP(L), b = lvlXP(Math.min(MAXL, L + 1));
     const pct = L >= MAXL ? 100 : ((S.xp - a) / (b - a)) * 100;
     const sn = streakNow();
-    return `<div class="topbar"><div class="lvl-badge" title="Level">${L}</div><div class="xpwrap"><div class="xpline"><b>${levelTitle(L)}</b><span class="num">${L >= MAXL ? "MAX" : `${b - S.xp} XP to Lv ${L + 1}`}</span></div><div class="xpbar"><i style="width:${pct}%"></i></div></div>` +
-      `<span class="chip ${sn ? "flame" : "dim"}" title="Daily streak">🔥 <span class="num">${sn}</span></span>${S.streak.freezes ? `<span class="chip" title="Streak freezes">🧊 ${S.streak.freezes}</span>` : ""}</div>`;
+    return `<div class="topbar"><div class="lvl-badge" title="Nivel">${L}</div><div class="xpwrap"><div class="xpline"><b>${levelTitle(L)}</b><span class="num">${L >= MAXL ? "MAX" : `${b - S.xp} XP până la nv. ${L + 1}`}</span></div><div class="xpbar"><i style="width:${pct}%"></i></div></div>` +
+      `<span class="chip ${sn ? "flame" : "dim"}" title="Serie zilnică">🔥 <span class="num">${sn}</span></span>${S.streak.freezes ? `<span class="chip" title="Înghețuri de serie">🧊 ${S.streak.freezes}</span>` : ""}</div>`;
   }
   const catPill = (c) => `<span class="pill cat" style="background:${CATBY[c].color}">${esc(CATBY[c].name)}</span>`;
 
@@ -563,84 +563,84 @@
     const stage = currentStage();
     const L = levelOf(S.xp);
     const near = [];
-    if (L < MAXL) near.push(["⬆️", `<b>${lvlXP(L + 1) - S.xp} XP</b> to Level ${L + 1} · ${levelTitle(L + 1)}`]);
-    if (d.a < goal) near.push(["🎯", `<b>${goal - d.a} question${goal - d.a > 1 ? "s" : ""}</b> to today's goal${streakNow() ? " — keep the 🔥 " + streakNow() : ""}`]);
+    if (L < MAXL) near.push(["⬆️", `<b>${lvlXP(L + 1) - S.xp} XP</b> până la nivelul ${L + 1} · ${levelTitle(L + 1)}`]);
+    if (d.a < goal) near.push(["🎯", `<b>${goal - d.a} întrebare${goal - d.a > 1 ? "ări" : ""}</b> până la obiectivul de azi${streakNow() ? " — păstrează 🔥 " + streakNow() : ""}`]);
     const closeCats = CATS.map((c) => ({ c, s: catStats(c.id) })).filter((x) => !x.s.mastered && x.s.n >= 8).map((x) => ({ ...x, k: correctToMaster(x.c.id) })).filter((x) => x.k <= 8).sort((a, b) => a.k - b.k);
-    closeCats.slice(0, 2).forEach((x) => near.push(["🏅", `<b>${x.k} more correct</b> in a row to master ${esc(x.c.name)}`]));
+    closeCats.slice(0, 2).forEach((x) => near.push(["🏅", `<b>${x.k} corecte</b> la rând ca să stăpânești ${esc(x.c.name)}`]));
     const sn = streakNow();
-    if (sn > 0 && sn % 7 !== 0) near.push(["🧊", `<b>${7 - (sn % 7)} more day${7 - (sn % 7) > 1 ? "s" : ""}</b> of streak to earn a freeze`]);
+    if (sn > 0 && sn % 7 !== 0) near.push(["🧊", `<b>${7 - (sn % 7)} ${7 - (sn % 7) > 1 ? "zile" : "zi"}</b> din serie ca să câștigi un îngheț`]);
     const weakest = weakestCats(3);
     v.innerHTML = topbar() + `
       <div class="hero">
-        <div class="row between"><span class="upper">Predicted bac grade</span><span class="tiny muted">target 10</span></div>
+        <div class="row between"><span class="upper">Nota de bac estimată</span><span class="tiny muted">țintă 10</span></div>
         <div class="row" style="align-items:flex-end;gap:10px;margin-top:6px"><div class="grade num"><span id="hg">${g.toFixed(2)}</span><small> /10</small></div>
-        ${Math.abs(delta) >= 0.01 ? `<div class="delta ${delta < 0 ? "neg" : ""}" style="margin-bottom:10px">${delta > 0 ? "▲" : "▼"} ${Math.abs(delta).toFixed(2)} this week</div>` : ""}</div>
-        ${(() => { const best = Math.max(0, ...Object.values(S.gradeHist)); return best > g + 0.005 ? `<div class="tiny muted">Personal best ${best.toFixed(2)}: win it back with a quick round.</div>` : best ? `<div class="tiny" style="color:var(--volt)">Personal best right now ✦</div>` : ""; })()}
+        ${Math.abs(delta) >= 0.01 ? `<div class="delta ${delta < 0 ? "neg" : ""}" style="margin-bottom:10px">${delta > 0 ? "▲" : "▼"} ${Math.abs(delta).toFixed(2)} în această săptămână</div>` : ""}</div>
+        ${(() => { const best = Math.max(0, ...Object.values(S.gradeHist)); return best > g + 0.005 ? `<div class="tiny muted">Cel mai bun scor personal ${best.toFixed(2)}: recâștig-o cu o rundă rapidă.</div>` : best ? `<div class="tiny" style="color:var(--volt)">Cel mai bun scor personal chiar acum ✦</div>` : ""; })()}
         <div class="ladder">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((k) => `<i class="${g >= k ? "on" : ""}"></i>`).join("")}</div>
         <div class="ladder-l"><span>1</span><span>5</span><span>10</span></div>
-        ${(() => { const L = levers()[0]; return L && L.gain > 0.05 ? `<button class="near" style="width:100%;margin-top:12px;text-align:left" data-go="#/skill/${L.c.id}"><span class="ic">🎯</span><span class="grow">Biggest lever: <b>${esc(L.c.name)}</b>, worth up to <b style="color:var(--volt)">+${L.gain.toFixed(2)}</b> on your grade</span><span>›</span></button>` : ""; })()}
-        <div class="tiny muted" style="margin-top:8px">From your accuracy in each category, weighted by its real share of the exam's points.</div>
+        ${(() => { const L = levers()[0]; return L && L.gain > 0.05 ? `<button class="near" style="width:100%;margin-top:12px;text-align:left" data-go="#/skill/${L.c.id}"><span class="ic">🎯</span><span class="grow">Cea mai mare pârghie: <b>${esc(L.c.name)}</b>, valorează până la <b style="color:var(--volt)">+${L.gain.toFixed(2)}</b> la nota ta</span><span>›</span></button>` : ""; })()}
+        <div class="tiny muted" style="margin-top:8px">Din acuratețea ta pe fiecare categorie, ponderată după ponderea reală din punctajul examenului.</div>
       </div>
       <div class="card row">
         <div class="goalring">${ring(d.a / goal, "var(--volt)", 74, 8, `<span class="num">${d.a}/${goal}</span>`)}</div>
-        <div class="grow"><b>${d.a >= goal ? "Daily goal done ✓" : "Today's goal"}</b><div class="small muted">${d.a >= goal ? `+${d.xp} XP today. Tomorrow: ${tomorrowPreview()} review${tomorrowPreview() === 1 ? "" : "s"}, a new challenge, streak → ${streakNow() + 1}.` : `${goal - d.a} to go · ${d.xp} XP today`}</div>
-        <div class="small" style="margin-top:4px">${sn ? `🔥 <b>${sn}-day streak</b>` : `Start a streak today`}${S.streak.freezes ? ` · 🧊 ${S.streak.freezes} freeze${S.streak.freezes > 1 ? "s" : ""}` : ""}</div></div>
+        <div class="grow"><b>${d.a >= goal ? "Obiectiv zilnic îndeplinit ✓" : "Obiectivul de azi"}</b><div class="small muted">${d.a >= goal ? `+${d.xp} XP azi. Mâine: ${tomorrowPreview()} recapitular${tomorrowPreview() === 1 ? "e" : "ări"}, o provocare nouă, seria → ${streakNow() + 1}.` : `${goal - d.a} rămase · ${d.xp} XP azi`}</div>
+        <div class="small" style="margin-top:4px">${sn ? `🔥 <b>serie de ${sn} zile</b>` : `Începe o serie azi`}${S.streak.freezes ? ` · 🧊 ${S.streak.freezes} ${S.streak.freezes > 1 ? "înghețuri" : "îngheț"}` : ""}</div></div>
       </div>
-      <button class="cta-big" id="qr"><span class="ic">⚡</span><span class="grow"><b>Quick round</b><span>10 questions · ~5 min · your weakest topics${due ? ` + ${Math.min(4, due)} reviews` : ""}</span></span><span style="font-size:24px">›</span></button>
+      <button class="cta-big" id="qr"><span class="ic">⚡</span><span class="grow"><b>Rundă rapidă</b><span>10 întrebări · ~5 min · cele mai slabe subiecte${due ? ` + ${Math.min(4, due)} recapitulări` : ""}</span></span><span style="font-size:24px">›</span></button>
       <div class="grid2" style="margin-top:12px">
-        <button class="tile ${due ? "hot" : "done"}" id="rv"><span class="ic">♻️</span><span class="big num">${due}</span><b>Review due</b><span class="small muted">${due ? "Missed items are back. Bonus chests inside." : "All clear. Come back tomorrow."}</span></button>
-        <button class="tile ${chalDone ? "done" : ""}" id="ch">${chalDone ? "" : '<span class="tag">2× XP</span>'}<span class="ic">⚡</span><b>Daily challenge</b><span class="small muted">${chalDone ? (chalDone === 2 ? `Won today ✓ · next in ${hoursLeft()}h` : `Done · next in ${hoursLeft()}h`) : `One hard ${esc(CATBY[BYID[chalId].category].name)} item`}</span></button>
-        <button class="tile ${bossDone >= 8.5 ? "done" : ""}" id="bs">${bossDone >= 8.5 ? "" : '<span class="tag">+150 XP</span>'}<span class="ic">🐉</span><b>Weekly boss</b><span class="small muted">${bossDone ? `Best this week: ${bossDone.toFixed(2)}` : "Full paper: " + esc(boss)} · ${bossDaysLeft()}d left</span></button>
-        <button class="tile" data-go="#/road"><span class="ic">🧭</span><b>Roadmap</b><span class="small muted">Stage ${roadmap().indexOf(stage) + 1}: ${esc(stage.n)}</span><div class="pbar"><i style="width:${Math.round(stage.prog * 100)}%"></i></div></button>
+        <button class="tile ${due ? "hot" : "done"}" id="rv"><span class="ic">♻️</span><span class="big num">${due}</span><b>Recapitulări scadente</b><span class="small muted">${due ? "Itemele greșite revin. Cuferele bonus sunt înăuntru." : "Totul la zi. Revino mâine."}</span></button>
+        <button class="tile ${chalDone ? "done" : ""}" id="ch">${chalDone ? "" : '<span class="tag">2× XP</span>'}<span class="ic">⚡</span><b>Provocarea zilei</b><span class="small muted">${chalDone ? (chalDone === 2 ? `Câștigată azi ✓ · următoarea peste ${hoursLeft()}h` : `Gata · următoarea peste ${hoursLeft()}h`) : `Un item greu la ${esc(CATBY[BYID[chalId].category].name)}`}</span></button>
+        <button class="tile ${bossDone >= 8.5 ? "done" : ""}" id="bs">${bossDone >= 8.5 ? "" : '<span class="tag">+150 XP</span>'}<span class="ic">🐉</span><b>Bossul săptămânii</b><span class="small muted">${bossDone ? `Cel mai bun în această săptămână: ${bossDone.toFixed(2)}` : "Lucrare completă: " + esc(boss)} · ${bossDaysLeft()}z rămase</span></button>
+        <button class="tile" data-go="#/road"><span class="ic">🧭</span><b>Traseu</b><span class="small muted">Etapa ${roadmap().indexOf(stage) + 1}: ${esc(stage.n)}</span><div class="pbar"><i style="width:${Math.round(stage.prog * 100)}%"></i></div></button>
       </div>
-      ${near.length ? `<h3 class="section-t">Within reach</h3>` + near.slice(0, 4).map(([i, t]) => `<div class="near"><span class="ic">${i}</span><span>${t}</span></div>`).join("") : ""}
-      <div class="row between section-t"><h3 style="margin:0">Weakest skills</h3><button class="btn sm ghost" data-go="#/skills">Skill map ›</button></div>
+      ${near.length ? `<h3 class="section-t">La un pas</h3>` + near.slice(0, 4).map(([i, t]) => `<div class="near"><span class="ic">${i}</span><span>${t}</span></div>`).join("") : ""}
+      <div class="row between section-t"><h3 style="margin:0">Cele mai slabe abilități</h3><button class="btn sm ghost" data-go="#/skills">Harta abilităților ›</button></div>
       <div class="skills">${weakest.map((c) => skillTile(c)).join("")}</div>
     `;
     $("#qr", v).onclick = () => startSession("quick", quickRoundQueue());
-    $("#rv", v).onclick = () => due ? startSession("review", dueItems().slice(0, 20)) : toast("✅", "No reviews due. Items you miss come back here tomorrow.");
-    $("#ch", v).onclick = () => chalDone ? toast("⚡", "Today's challenge is done. A new one unlocks tomorrow.") : startSession("challenge", [chalId]);
+    $("#rv", v).onclick = () => due ? startSession("review", dueItems().slice(0, 20)) : toast("✅", "Nicio recapitulare scadentă. Itemele greșite revin aici mâine.");
+    $("#ch", v).onclick = () => chalDone ? toast("⚡", "Provocarea de azi e gata. Una nouă se deblochează mâine.") : startSession("challenge", [chalId]);
     $("#bs", v).onclick = () => openPaper(boss, true);
   };
   function skillTile(c) {
     const s = catStats(c), C = CATBY[c];
-    return `<button class="skill" data-go="#/skill/${c}">${s.mastered ? '<span class="crown">👑</span>' : ""}<div class="ring">${ring(s.mastery / 100, C.color, 78, 8, `<span class="num">${s.mastery}%</span>`)}</div><div class="nm">${esc(C.name)}</div><div class="tiny muted">${s.n ? `${Math.round(s.last20acc * 100)}% of last ${s.n}` : "not started"}</div></button>`;
+    return `<button class="skill" data-go="#/skill/${c}">${s.mastered ? '<span class="crown">👑</span>' : ""}<div class="ring">${ring(s.mastery / 100, C.color, 78, 8, `<span class="num">${s.mastery}%</span>`)}</div><div class="nm">${esc(C.name)}</div><div class="tiny muted">${s.n ? `${Math.round(s.last20acc * 100)}% din ultimele ${s.n}` : "neînceput"}</div></button>`;
   }
 
   // ---------------- roadmap
   routes.road = (v) => {
     const r = roadmap();
     const cur = r.find((s) => !s.done);
-    v.innerHTML = topbar() + `<h2>Roadmap to a 10</h2><p class="muted small">The plan from the Perfect 10 guide. Stages unlock as your mastery grows; you can skip ahead any time.</p><div class="road">` +
-      r.map((s, i) => `<div class="stage ${s.done ? "done" : s === cur ? "cur" : ""} ${s.unlocked ? "" : "locked"}"><div class="dotx">${s.done ? "✓" : i + 1}</div><div class="card"><div class="row between"><b style="font-size:17px">${esc(s.n)}</b><span class="tiny muted">${s.done ? "done" : s.unlocked ? (s.skipped && !s.unlockOk ? "skipped ahead" : "open") : "🔒 locked"}</span></div><p class="small muted" style="margin:6px 0">${esc(s.d)}</p><div class="small"><b>${esc(s.label)}</b></div><div class="pbar"><i style="width:${Math.round(s.prog * 100)}%"></i></div>` +
-        (s.unlocked ? `<button class="btn sm primary" style="margin-top:10px" data-go="${s.go}">${s.done ? "Revisit" : "Go"} ›</button>` : `<div class="row" style="margin-top:10px;gap:8px"><span class="tiny muted grow">${esc(s.unlockRule || "")}</span><button class="btn sm" data-skip="${s.id}">Skip ahead</button></div>`) + `</div></div>`).join("") + `</div>`;
-    $$("[data-skip]", v).forEach((b) => b.onclick = () => { S.road.skip[b.dataset.skip] = true; save(); toast("⏭️", "Stage opened. Come back to the earlier ones when you can."); render(); });
+    v.innerHTML = topbar() + `<h2>Traseu spre un 10</h2><p class="muted small">Planul din ghidul 10 perfect. Etapele se deblochează pe măsură ce crește stăpânirea; poți sări înainte oricând.</p><div class="road">` +
+      r.map((s, i) => `<div class="stage ${s.done ? "done" : s === cur ? "cur" : ""} ${s.unlocked ? "" : "locked"}"><div class="dotx">${s.done ? "✓" : i + 1}</div><div class="card"><div class="row between"><b style="font-size:17px">${esc(s.n)}</b><span class="tiny muted">${s.done ? "gata" : s.unlocked ? (s.skipped && !s.unlockOk ? "sărită" : "deschisă") : "🔒 blocată"}</span></div><p class="small muted" style="margin:6px 0">${esc(s.d)}</p><div class="small"><b>${esc(s.label)}</b></div><div class="pbar"><i style="width:${Math.round(s.prog * 100)}%"></i></div>` +
+        (s.unlocked ? `<button class="btn sm primary" style="margin-top:10px" data-go="${s.go}">${s.done ? "Revizuiește" : "Mergi"} ›</button>` : `<div class="row" style="margin-top:10px;gap:8px"><span class="tiny muted grow">${esc(s.unlockRule || "")}</span><button class="btn sm" data-skip="${s.id}">Sari înainte</button></div>`) + `</div></div>`).join("") + `</div>`;
+    $$("[data-skip]", v).forEach((b) => b.onclick = () => { S.road.skip[b.dataset.skip] = true; save(); toast("⏭️", "Etapa a fost deschisă. Revino la cele anterioare când poți."); render(); });
   };
 
   // ---------------- practice
   let F = { cats: [], y0: 0, y1: 9999, subj: "all", order: "smart", unseen: false }; // years are clamped to the data at boot
-  try { F = Object.assign(F, JSON.parse(localStorage.getItem("bacmath.filters") || "{}")); } catch (e) { }
+  try { F = Object.assign(F, JSON.parse(localStorage.getItem("bacmathro.filters") || "{}")); } catch (e) { }
   const filtered = () => Q.filter((q) => (!F.cats.length || F.cats.includes(q.category)) && q.year >= F.y0 && q.year <= F.y1 && (F.subj === "all" || q.subject === F.subj) && (!F.unseen || !S.items[q.id]));
   routes.practice = (v) => {
     const pool = filtered();
     const years = []; for (let y = YMIN; y <= YMAX; y++) years.push(y);
     const mk = mistakes().length;
-    const SUBJ = [["I", "6 short items · 30 p"], ["II", "2 problems × 3 · 30 p"], ["III", "2 problems × 3 · 30 p"]];
-    v.innerHTML = topbar() + `<h2>Practice</h2>
-      <div class="upper">By subject</div><div class="grid3" style="margin:6px 0 14px">${SUBJ.map(([k, d]) => { const all = Q.filter((q) => q.subject === k), seen = all.filter((q) => S.items[q.id]).length; return `<button class="tile" data-subj="${k}"><span class="big">${k}</span><b>Subject ${k}</b><span class="small muted">${d}</span><span class="tiny muted num">${seen}/${all.length} seen</span></button>`; }).join("")}</div>
-      <div class="card"><div class="upper">Categories ${F.cats.length ? `<button class="btn sm ghost" id="clr" style="min-height:24px;padding:0 6px">clear</button>` : "· all"}</div>
+    const SUBJ = [["I", "6 iteme scurte · 30 p"], ["II", "2 probleme × 3 · 30 p"], ["III", "2 probleme × 3 · 30 p"]];
+    v.innerHTML = topbar() + `<h2>Exersare</h2>
+      <div class="upper">Pe subiect</div><div class="grid3" style="margin:6px 0 14px">${SUBJ.map(([k, d]) => { const all = Q.filter((q) => q.subject === k), seen = all.filter((q) => S.items[q.id]).length; return `<button class="tile" data-subj="${k}"><span class="big">${k}</span><b>Subiectul ${k}</b><span class="small muted">${d}</span><span class="tiny muted num">${seen}/${all.length} văzute</span></button>`; }).join("")}</div>
+      <div class="card"><div class="upper">Categorii ${F.cats.length ? `<button class="btn sm ghost" id="clr" style="min-height:24px;padding:0 6px">golește</button>` : "· toate"}</div>
       <div class="catchips" style="margin-top:8px">${CATS.map((c) => `<button data-c="${c.id}" class="${F.cats.includes(c.id) ? "on" : ""}" style="${F.cats.includes(c.id) ? "color:" + c.color : ""}"><i style="background:${c.color}"></i>${esc(c.name)} <span class="muted tiny">${c.count}</span></button>`).join("")}</div>
-      <div class="range2" style="margin-top:8px"><label class="fld">From<select id="y0">${years.map((y) => `<option ${y === F.y0 ? "selected" : ""}>${y}</option>`).join("")}</select></label><label class="fld">To<select id="y1">${years.map((y) => `<option ${y === F.y1 ? "selected" : ""}>${y}</option>`).join("")}</select></label></div>
-      <div class="upper">Subject</div><div class="seg" id="subj" style="margin:6px 0 12px">${[["all", "All"], ["I", "I"], ["II", "II"], ["III", "III"]].map(([k, l]) => `<button data-v="${k}" class="${F.subj === k ? "on" : ""}">${l}</button>`).join("")}</div>
-      <div class="upper">Order</div><div class="seg" id="ord" style="margin:6px 0 12px">${[["smart", "Smart (due → new)"], ["shuffle", "Shuffle"], ["exam", "Exam order"]].map(([k, l]) => `<button data-v="${k}" class="${F.order === k ? "on" : ""}">${l}</button>`).join("")}</div>
-      <div class="switch"><span>Only questions I haven't seen</span><button class="tog ${F.unseen ? "on" : ""}" id="uns" aria-label="only unseen"></button></div>
+      <div class="range2" style="margin-top:8px"><label class="fld">De la<select id="y0">${years.map((y) => `<option ${y === F.y0 ? "selected" : ""}>${y}</option>`).join("")}</select></label><label class="fld">Până la<select id="y1">${years.map((y) => `<option ${y === F.y1 ? "selected" : ""}>${y}</option>`).join("")}</select></label></div>
+      <div class="upper">Subiect</div><div class="seg" id="subj" style="margin:6px 0 12px">${[["all", "Toate"], ["I", "I"], ["II", "II"], ["III", "III"]].map(([k, l]) => `<button data-v="${k}" class="${F.subj === k ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div class="upper">Ordine</div><div class="seg" id="ord" style="margin:6px 0 12px">${[["smart", "Inteligentă (scadente → noi)"], ["shuffle", "Amestecat"], ["exam", "Ordinea examenului"]].map(([k, l]) => `<button data-v="${k}" class="${F.order === k ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div class="switch"><span>Doar întrebările pe care nu le-am văzut</span><button class="tog ${F.unseen ? "on" : ""}" id="uns" aria-label="doar nevăzute"></button></div>
       </div>
-      <div class="dock" style="position:sticky"><button class="btn primary block" id="go" ${pool.length ? "" : "disabled"}>Start · ${Math.min(20, pool.length)} of ${pool.length} matching</button></div>
+      <div class="dock" style="position:sticky"><button class="btn primary block" id="go" ${pool.length ? "" : "disabled"}>Începe · ${Math.min(20, pool.length)} din ${pool.length} potrivite</button></div>
       <div class="grid2" style="margin-top:4px">
-        <button class="tile" data-go="#/mistakes"><span class="ic">📕</span><span class="big num">${mk}</span><b>Mistakes log</b><span class="small muted">Retry everything you missed</span></button>
-        <button class="tile" data-go="#/guide"><span class="ic">📘</span><b>Perfect 10 guide</b><span class="small muted">The whole strategy on one page</span></button>
+        <button class="tile" data-go="#/mistakes"><span class="ic">📕</span><span class="big num">${mk}</span><b>Jurnalul greșelilor</b><span class="small muted">Reia tot ce ai greșit</span></button>
+        <button class="tile" data-go="#/guide"><span class="ic">📘</span><b>Ghidul 10 perfect</b><span class="small muted">Toată strategia pe o pagină</span></button>
       </div>`;
-    const persist = () => { localStorage.setItem("bacmath.filters", JSON.stringify(F)); render(); };
+    const persist = () => { localStorage.setItem("bacmathro.filters", JSON.stringify(F)); render(); };
     $$("[data-c]", v).forEach((b) => b.onclick = () => { const c = b.dataset.c; F.cats = F.cats.includes(c) ? F.cats.filter((x) => x !== c) : [...F.cats, c]; persist(); });
     const clr = $("#clr", v); if (clr) clr.onclick = () => { F.cats = []; persist(); };
     $("#y0", v).onchange = (e) => { F.y0 = +e.target.value; if (F.y1 < F.y0) F.y1 = F.y0; persist(); };
@@ -666,28 +666,28 @@
     const pct = (s.idx / s.queue.length) * 100;
     const it = S.items[id];
     const isDue = it && it.d <= TODAY() && it.b < 6;
-    const labels = { quick: "Quick round", practice: "Practice", review: "Review", challenge: "Daily challenge", paper: s.paper, placement: "Placement", mistakes: "Mistakes" };
-    v.innerHTML = `<div class="qtop"><button class="x" id="quit" aria-label="Quit">✕</button><div class="qprog"><i style="width:${pct}%"></i></div><span class="chip" style="color:var(--volt);padding:4px 8px;font-size:13px">+<span id="sxp" class="num">${s.xp}</span></span><span class="combo ${s.combo >= 3 ? "" : "off"}" id="combo">🔥${s.combo >= 3 ? "×" + (s.combo >= 6 ? 2 : 1.5) : s.combo}</span><span class="tiny muted num">${s.idx + 1}/${s.queue.length}</span></div>
-      <div class="meta">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${q.points} p</span>${s.type === "challenge" ? '<span class="pill xp2">2× XP</span>' : ""}${isDue ? '<span class="pill">♻️ review</span>' : ""}${!it ? '<span class="pill">new</span>' : ""}<span class="pill">${esc(labels[s.type] || "")}</span></div>
+    const labels = { quick: "Rundă rapidă", practice: "Exersare", review: "Recapitulare", challenge: "Provocarea zilei", paper: s.paper, placement: "Plasare", mistakes: "Greșeli" };
+    v.innerHTML = `<div class="qtop"><button class="x" id="quit" aria-label="Ieși">✕</button><div class="qprog"><i style="width:${pct}%"></i></div><span class="chip" style="color:var(--volt);padding:4px 8px;font-size:13px">+<span id="sxp" class="num">${s.xp}</span></span><span class="combo ${s.combo >= 3 ? "" : "off"}" id="combo">🔥${s.combo >= 3 ? "×" + (s.combo >= 6 ? 2 : 1.5) : s.combo}</span><span class="tiny muted num">${s.idx + 1}/${s.queue.length}</span></div>
+      <div class="meta">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${q.points} p</span>${s.type === "challenge" ? '<span class="pill xp2">2× XP</span>' : ""}${isDue ? '<span class="pill">♻️ recapitulare</span>' : ""}${!it ? '<span class="pill">nou</span>' : ""}<span class="pill">${esc(labels[s.type] || "")}</span></div>
       <div class="qcard" id="qc" style="border-top:4px solid ${CATBY[q.category].color}">
         ${q.statement ? "" : `<div class="qtitle md">${MD.inline(q.title)}</div>`}
-        ${q.statement ? `<div class="md stmt" lang="ro">${MD.render(q.statement)}</div>${q.asked && !q.thin ? `<details class="skillhint"><summary>English summary (may hint the method)</summary><div class="small muted md" style="margin-top:4px">${MD.render(q.asked)}</div></details>` : ""}` : `
+        ${q.statement ? `<div class="md stmt" lang="ro">${MD.render(q.statement)}</div>${q.asked && !q.thin ? `<details class="skillhint"><summary>Rezumat în engleză (poate sugera metoda)</summary><div class="small muted md" style="margin-top:4px">${MD.render(q.asked)}</div></details>` : ""}` : `
         ${q.thin ? "" : `<div class="md">${MD.render(q.asked)}</div>`}
         ${q.prompt ? `<div class="prompt md">${MD.inline(q.prompt)}</div>` : ""}
-        ${q.thin && q.skill ? `<div class="prompt md">Task (summary): ${MD.inline(q.skill)}</div>` : ""}
-        ${q.partial ? `<div class="note">Statement summarised from the dissected solution; the full text is in the official PDF for ${esc(q.paper)}.</div>` : ""}`}
-        ${q.skill && !q.prompt && !q.thin && s.type !== "paper" ? `<details class="skillhint"><summary>Hint: what it tests</summary><div class="small muted" style="margin-top:4px">${MD.inline(q.skill)}</div></details>` : ""}
+        ${q.thin && q.skill ? `<div class="prompt md">Cerința (rezumat): ${MD.inline(q.skill)}</div>` : ""}
+        ${q.partial ? `<div class="note">Enunțul este rezumat din rezolvarea disecată; textul integral se află în PDF-ul oficial pentru ${esc(q.paper)}.</div>` : ""}`}
+        ${q.skill && !q.prompt && !q.thin && s.type !== "paper" ? `<details class="skillhint"><summary>Indiciu: ce verifică</summary><div class="small muted" style="margin-top:4px">${MD.inline(q.skill)}</div></details>` : ""}
         ${q.kind === "mcq" ? `<div class="opts">${q.options.map((o) => `<button class="opt" data-l="${o.letter.toUpperCase()}"><span class="l">${o.letter.toUpperCase()}</span><span class="md grow">${MD.inline(o.text)}</span></button>`).join("")}</div>` : ""}
         <div id="rev"></div>
       </div>
       <div class="dock" id="dock"></div>`;
     $("#quit", v).onclick = () => {
-      if (s.results.length && s.type !== "placement") { if (confirm("End this session? Your answers so far are saved.")) endSession(); }
-      else if (s.type === "placement") { if (confirm("Skip the rest of the placement? You can still use the app; your grade estimate will be rougher.")) finishPlacement(); }
+      if (s.results.length && s.type !== "placement") { if (confirm("Încheiem sesiunea? Răspunsurile tale de până acum sunt salvate.")) endSession(); }
+      else if (s.type === "placement") { if (confirm("Sărim peste restul testului de plasare? Poți folosi în continuare aplicația, dar estimarea notei va fi mai aproximativă.")) finishPlacement(); }
       else { SES = null; location.hash = "#/home"; }
     };
     if (q.kind === "mcq") {
-      $("#dock", v).innerHTML = `<div class="hint">Tap an option</div>`;
+      $("#dock", v).innerHTML = `<div class="hint">Apasă o opțiune</div>`;
       $$(".opt", v).forEach((b) => b.onclick = () => {
         if (s.revealed) return;
         const ok = b.dataset.l === q.correct;
@@ -697,7 +697,7 @@
         submit(v, ok ? 1 : 0, b);
       });
     } else if (q.kind === "typed") {
-      $("#dock", v).innerHTML = `<div class="hint">Type your answer, then check. Several values? Separate them with commas.</div><form class="typed" id="tf" autocomplete="off"><input id="ta" class="tin" inputmode="text" placeholder="Your answer" autocapitalize="off" spellcheck="false"><button class="btn primary" type="submit">Check</button></form><button class="btn ghost block tiny" id="show" type="button" style="margin-top:6px">I don't know, show me</button>`;
+      $("#dock", v).innerHTML = `<div class="hint">Scrie răspunsul, apoi verifică. Mai multe valori? Desparte-le prin virgule.</div><form class="typed" id="tf" autocomplete="off"><input id="ta" class="tin" inputmode="text" placeholder="Răspunsul tău" autocapitalize="off" spellcheck="false"><button class="btn primary" type="submit">Verifică</button></form><button class="btn ghost block tiny" id="show" type="button" style="margin-top:6px">Nu știu, arată-mi</button>`;
       const inp = $("#ta", v); setTimeout(() => inp.focus({ preventScroll: true }), 60);
       $("#show", v).onclick = () => showGrades(v, q);
       $("#tf", v).onsubmit = (e) => {
@@ -708,20 +708,20 @@
         if (ok) { inp.classList.add("right"); reveal(v, q); submit(v, 1, inp); }
         else {
           inp.classList.add("wrong");
-          showGrades(v, q, `Not an exact match for <b>${esc(q.typed[0])}</b>. If yours means the same (format only), grade it yourself.`);
+          showGrades(v, q, `Nu este o potrivire exactă cu <b>${esc(q.typed[0])}</b>. Dacă al tău înseamnă același lucru (doar forma diferă), notează-te singur.`);
         }
       };
     } else {
-      $("#dock", v).innerHTML = `<div class="hint">${q.kind === "mcq-open" ? "Work it out (the answer is one of the options A–D in the official paper), then check." : "Solve it on paper or in your head first. Be as strict as the barem."}</div><button class="btn primary block" id="show">Show answer <span class="kbd tiny" style="opacity:.7">space</span></button>`;
+      $("#dock", v).innerHTML = `<div class="hint">${q.kind === "mcq-open" ? "Rezolvă (răspunsul este una dintre opțiunile A–D din lucrarea oficială), apoi verifică." : "Rezolvă mai întâi pe hârtie sau mental. Fii la fel de strict ca baremul."}</div><button class="btn primary block" id="show">Arată răspunsul <span class="kbd tiny" style="opacity:.7">spațiu</span></button>`;
       $("#show", v).onclick = () => showGrades(v, q);
     }
   };
   function reveal(v, q) {
     SES.revealed = true;
     // the title names the trick ("fast exponentiation"), so with an official statement it only shows after answering
-    $("#rev", v).innerHTML = `<div class="reveal">${q.statement ? `<div class="qtitle md" style="font-size:16px">${MD.inline(q.title)}</div>` : ""}<div class="ans-box"><div class="h">Answer${q.correct ? ` · ${q.correct}` : ""}</div><div class="md">${MD.render(q.answer)}</div></div>` +
-      (q.trap && q.trap !== "-" ? `<div class="trap-box"><div class="h">⚠️ Key idea / trap</div><div class="md">${MD.render(q.trap)}</div></div>` : "") +
-      (q.study ? `<div class="note">Study: ${esc(q.study)}</div>` : "") + `</div>`;
+    $("#rev", v).innerHTML = `<div class="reveal">${q.statement ? `<div class="qtitle md" style="font-size:16px">${MD.inline(q.title)}</div>` : ""}<div class="ans-box"><div class="h">Răspuns${q.correct ? ` · ${q.correct}` : ""}</div><div class="md">${MD.render(q.answer)}</div></div>` +
+      (q.trap && q.trap !== "-" ? `<div class="trap-box"><div class="h">⚠️ Idee cheie / capcană</div><div class="md">${MD.render(q.trap)}</div></div>` : "") +
+      (q.study ? `<div class="note">De studiat: ${esc(q.study)}</div>` : "") + `</div>`;
     renderMath($("#rev", v));
   }
   // "write three numbers that…": typed holds each valid value; accept enough distinct valid ones, comma- or space-separated
@@ -784,7 +784,7 @@
   function normAns(x) { return String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[`"'„”]/g, "").replace(/[,;]+/g, " ").replace(/\s+/g, " ").trim(); }
   function showGrades(v, q, msg) {
     reveal(v, q);
-    $("#dock", v).innerHTML = `${msg ? `<div class="hint">${msg}</div>` : ""}<div class="hint">How did you do? Be honest — misses come back for review, and that is how you get to a 10.</div><div class="grades"><button class="btn bad" data-r="0">✗ Missed <span class="kbd tiny" style="opacity:.6">1</span></button><button class="btn mid" data-r="0.5">½ Partly <span class="kbd tiny" style="opacity:.6">2</span></button><button class="btn ok" data-r="1">✓ Got it <span class="kbd tiny" style="opacity:.6">3</span></button></div>`;
+    $("#dock", v).innerHTML = `${msg ? `<div class="hint">${msg}</div>` : ""}<div class="hint">Cum ai reușit? Fii sincer — greșelile revin la recapitulare, și așa ajungi la un 10.</div><div class="grades"><button class="btn bad" data-r="0">✗ Greșit <span class="kbd tiny" style="opacity:.6">1</span></button><button class="btn mid" data-r="0.5">½ Parțial <span class="kbd tiny" style="opacity:.6">2</span></button><button class="btn ok" data-r="1">✓ Corect <span class="kbd tiny" style="opacity:.6">3</span></button></div>`;
     $$("[data-r]", v).forEach((b) => b.onclick = () => submit(v, +b.dataset.r, b));
     setTimeout(() => $("#rev", v).scrollIntoView({ behavior: "smooth", block: "start" }), 50);
   }
@@ -822,13 +822,13 @@
     const mb = document.createElement("div");
     mb.className = "mbar";
     mb.style.margin = "0 0 10px";
-    mb.innerHTML = `<div class="t"><span>${esc(C.name)} mastery</span><span class="num" style="color:${mAfter > mBefore ? "var(--ok)" : mAfter < mBefore ? "var(--bad)" : "var(--tx3)"}">${mBefore}% → ${mAfter}%${mAfter > mBefore ? " ▲" : mAfter < mBefore ? " ▼" : ""}</span></div><div class="b"><i class="gain" style="width:${Math.min(mBefore, mAfter)}%"></i><i style="width:${Math.min(mBefore, mAfter)}%;background:${C.color}"></i></div>`;
+    mb.innerHTML = `<div class="t"><span>Stăpânire · ${esc(C.name)}</span><span class="num" style="color:${mAfter > mBefore ? "var(--ok)" : mAfter < mBefore ? "var(--bad)" : "var(--tx3)"}">${mBefore}% → ${mAfter}%${mAfter > mBefore ? " ▲" : mAfter < mBefore ? " ▼" : ""}</span></div><div class="b"><i class="gain" style="width:${Math.min(mBefore, mAfter)}%"></i><i style="width:${Math.min(mBefore, mAfter)}%;background:${C.color}"></i></div>`;
     dock.appendChild(mb);
     requestAnimationFrame(() => setTimeout(() => { const g = mb.querySelector(".gain"); if (g) g.style.width = mAfter + "%"; }, 60));
     const nb = document.createElement("button");
     nb.className = "btn " + (r === 1 ? "ok" : "primary") + " block";
     nb.id = "next";
-    nb.innerHTML = (s.idx + 1 >= s.queue.length ? "Finish" : "Continue") + ' <span class="kbd tiny" style="opacity:.7">enter</span>';
+    nb.innerHTML = (s.idx + 1 >= s.queue.length ? "Încheie" : "Continuă") + ' <span class="kbd tiny" style="opacity:.7">enter</span>';
     nb.onclick = () => { s.auto && clearTimeout(s.auto); next(); };
     dock.appendChild(nb);
     if (!q_isMcq(id) && !(BYID[id].kind === "typed" && r === 1)) {
@@ -843,7 +843,7 @@
     if (S.settings.sound !== null || S.settings.soundOffered) return;
     if (S.totals.correct < 3) return;
     S.settings.soundOffered = true; save();
-    setTimeout(() => toast("🔊", "Want sound effects for correct answers and level-ups?", 7000, { label: "Turn on", fn: () => { S.settings.sound = true; save(); SFX.right(); } }), 1200);
+    setTimeout(() => toast("🔊", "Vrei efecte sonore pentru răspunsurile corecte și pentru nivelurile noi?", 7000, { label: "Activează", fn: () => { S.settings.sound = true; save(); SFX.right(); } }), 1200);
   }
   document.addEventListener("keydown", (e) => {
     if (!SES || !location.hash.startsWith("#/q") || e.target.matches("input,select,textarea")) return;
@@ -864,18 +864,18 @@
     const gNow = predictedGrade();
     const newB = Object.entries(S.badges).filter(([, t]) => t >= s.startTs).map(([id]) => BADGES.find((b) => b.id === id));
     const isPaper = s.type === "paper";
-    const title = isPaper ? (s.paperGrade >= 9.995 ? "A perfect 10" : s.paperGrade >= 9 ? "Excellent paper" : s.paperGrade >= 7 ? "Solid paper" : "Paper done") : s.perfect ? "Flawless round" : acc >= 0.8 ? "Great round" : acc >= 0.5 ? "Good work" : "Tough one — that's how you learn";
+    const title = isPaper ? (s.paperGrade >= 9.995 ? "Un 10 perfect" : s.paperGrade >= 9 ? "Lucrare excelentă" : s.paperGrade >= 7 ? "Lucrare solidă" : "Lucrare încheiată") : s.perfect ? "Rundă fără greșeli" : acc >= 0.8 ? "Rundă foarte bună" : acc >= 0.5 ? "Treabă bună" : "Una grea — așa se învață";
     v.innerHTML = `<div style="text-align:center;padding-top:20px"><div class="emoji" style="font-size:60px">${isPaper ? (s.paperGrade >= 9 ? "🏆" : "📝") : s.perfect ? "✨" : acc >= 0.8 ? "🔥" : acc >= 0.5 ? "💪" : "🧠"}</div><h1 style="margin-top:8px">${title}</h1>
-      ${isPaper ? `<div class="hero" style="margin:12px 0;text-align:center"><div class="upper">${esc(s.paper)} · your grade</div><div class="grade num" id="pg">0.00</div><div class="small muted">${fmt(s.paperEarned)} / ${s.paperMax} barem points (+ 10 oficiu)</div>${s.bossWon ? '<div style="margin-top:6px;font-weight:800;color:var(--volt)">🐉 Weekly boss defeated · +150 XP</div>' : ""}</div>` : ""}
-      <div class="stat3"><div><b class="num" style="color:var(--volt)">+<span id="sx">0</span></b><span>XP gained</span></div><div><b class="num">${Math.round(acc * 100)}%</b><span>accuracy</span></div><div><b class="num">${s.bestCombo}</b><span>best combo</span></div></div>
-      ${s.perfect ? `<div class="near" style="justify-content:center">✨ Perfect session bonus <b>+30 XP</b></div>` : ""}
-      <div class="card" style="text-align:left"><div class="upper">Mastery</div>${touched.map((c) => { const b = s.before[c], a = after[c]; return `<div class="mbar"><div class="t"><span>${esc(CATBY[c].name)}</span><span class="num" style="color:${a > b ? "var(--ok)" : a < b ? "var(--bad)" : "var(--tx3)"}">${b}% → ${a}%${a > b ? " ▲" : a < b ? " ▼" : ""}</span></div><div class="b"><i class="gain" data-w="${a}" style="width:${Math.min(a, b)}%"></i><i style="width:${Math.min(a, b)}%;background:${CATBY[c].color}"></i></div></div>`; }).join("")}
-      <div class="row between small" style="margin-top:10px"><span class="muted">Predicted grade</span><b class="num">${s.gradeBefore.toFixed(2)} → ${gNow.toFixed(2)}</b></div></div>
-      ${newB.length ? `<div class="card"><div class="upper">New badges</div><div class="badges" style="margin-top:8px">${newB.map((b) => `<div class="badge got"><div class="e">${b.e}</div><b>${b.n}</b><span>${b.d}</span></div>`).join("")}</div></div>` : ""}
-      ${s.results.some((r) => r.r < 1) ? `<p class="small muted">${s.results.filter((r) => r.r < 1).length} item(s) went to your review queue: missed ones come back later today, partly-right ones tomorrow.</p>` : ""}
-      <div class="near" style="text-align:left"><span class="ic">📅</span><span>${todayRec().a >= S.settings.goal ? `Goal done today${streakNow() ? ` · 🔥 ${streakNow()}` : ""}. Tomorrow: <b>${tomorrowPreview()} reviews</b> + a fresh 2× challenge.` : `<b>${S.settings.goal - todayRec().a} more</b> today to hit your goal${streakNow() ? " and keep the 🔥 " + streakNow() : " and start a streak"}.`}</span></div>
+      ${isPaper ? `<div class="hero" style="margin:12px 0;text-align:center"><div class="upper">${esc(s.paper)} · nota ta</div><div class="grade num" id="pg">0.00</div><div class="small muted">${fmt(s.paperEarned)} / ${s.paperMax} puncte din barem (+ 10 oficiu)</div>${s.bossWon ? '<div style="margin-top:6px;font-weight:800;color:var(--volt)">🐉 Bossul săptămânii învins · +150 XP</div>' : ""}</div>` : ""}
+      <div class="stat3"><div><b class="num" style="color:var(--volt)">+<span id="sx">0</span></b><span>XP câștigat</span></div><div><b class="num">${Math.round(acc * 100)}%</b><span>acuratețe</span></div><div><b class="num">${s.bestCombo}</b><span>cel mai bun combo</span></div></div>
+      ${s.perfect ? `<div class="near" style="justify-content:center">✨ Bonus de sesiune perfectă <b>+30 XP</b></div>` : ""}
+      <div class="card" style="text-align:left"><div class="upper">Stăpânire</div>${touched.map((c) => { const b = s.before[c], a = after[c]; return `<div class="mbar"><div class="t"><span>${esc(CATBY[c].name)}</span><span class="num" style="color:${a > b ? "var(--ok)" : a < b ? "var(--bad)" : "var(--tx3)"}">${b}% → ${a}%${a > b ? " ▲" : a < b ? " ▼" : ""}</span></div><div class="b"><i class="gain" data-w="${a}" style="width:${Math.min(a, b)}%"></i><i style="width:${Math.min(a, b)}%;background:${CATBY[c].color}"></i></div></div>`; }).join("")}
+      <div class="row between small" style="margin-top:10px"><span class="muted">Nota estimată</span><b class="num">${s.gradeBefore.toFixed(2)} → ${gNow.toFixed(2)}</b></div></div>
+      ${newB.length ? `<div class="card"><div class="upper">Insigne noi</div><div class="badges" style="margin-top:8px">${newB.map((b) => `<div class="badge got"><div class="e">${b.e}</div><b>${b.n}</b><span>${b.d}</span></div>`).join("")}</div></div>` : ""}
+      ${s.results.some((r) => r.r < 1) ? `<p class="small muted">${s.results.filter((r) => r.r < 1).length} item(i) au intrat în coada de recapitulare: cele greșite revin mai târziu azi, cele parțial corecte mâine.</p>` : ""}
+      <div class="near" style="text-align:left"><span class="ic">📅</span><span>${todayRec().a >= S.settings.goal ? `Obiectiv îndeplinit azi${streakNow() ? ` · 🔥 ${streakNow()}` : ""}. Mâine: <b>${tomorrowPreview()} recapitulări</b> + o provocare nouă 2×.` : `<b>Încă ${S.settings.goal - todayRec().a}</b> azi ca să-ți atingi obiectivul${streakNow() ? " și să păstrezi 🔥 " + streakNow() : " și să începi o serie"}.`}</span></div>
       </div>
-      <div class="dock"><div class="grades" style="grid-template-columns:1fr 1.6fr"><button class="btn" id="home">Home</button><button class="btn volt" id="again">${isPaper ? "Review mistakes" : "⚡ One more round"}</button></div></div>`;
+      <div class="dock"><div class="grades" style="grid-template-columns:1fr 1.6fr"><button class="btn" id="home">Acasă</button><button class="btn volt" id="again">${isPaper ? "Recapitulează greșelile" : "⚡ Încă o rundă"}</button></div></div>`;
     countUp($("#sx", v), 0, s.xp, 1000);
     if (isPaper) { countUp($("#pg", v), 1, s.paperGrade, 1400, 2); if (s.paperGrade >= 9) setTimeout(() => confetti(1.4), 600); }
     else if (acc >= 0.8 && n >= 5) setTimeout(() => confetti(0.7), 400);
@@ -894,9 +894,9 @@
   routes.skills = (v) => {
     const ms = CATS.map((c) => catStats(c.id));
     const mastered = ms.filter((m) => m.mastered).length;
-    v.innerHTML = topbar() + `<h2>Skill map</h2><p class="muted small">${mastered}/${CATS.length} mastered. Mastered = at least 90% over your last 20 answers in that category. Bigger categories are worth more points on the exam.</p>
+    v.innerHTML = topbar() + `<h2>Harta abilităților</h2><p class="muted small">${mastered}/${CATS.length} stăpânite. Stăpânită = cel puțin 90% din ultimele 20 de răspunsuri din categoria respectivă. Categoriile mai mari valorează mai multe puncte la examen.</p>
       <div class="skills">${CATS.slice().sort((a, b) => b.weight - a.weight).map((c) => skillTile(c.id)).join("")}</div>
-      <button class="btn block" style="margin-top:14px" data-go="#/road">🧭 Roadmap</button>`;
+      <button class="btn block" style="margin-top:14px" data-go="#/road">🧭 Traseu</button>`;
   };
   routes.skill = (v, c) => {
     const C = CATBY[c]; if (!C) { location.hash = "#/skills"; return; }
@@ -905,13 +905,13 @@
     const mk = items.filter((q) => S.items[q.id] && S.items[q.id].r < 1).map((q) => q.id);
     const k = correctToMaster(c);
     const share = Math.round(100 * C.weight / CATS.reduce((a, x) => a + x.weight, 0));
-    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/skills">‹ Skill map</button>
+    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/skills">‹ Harta abilităților</button>
       <div class="row" style="margin:8px 0"><div class="skill" style="border:0;background:none;padding:0"><div class="ring" style="width:96px;height:96px">${ring(s.mastery / 100, C.color, 96, 10, `<span class="num" style="font-size:20px">${s.mastery}%</span>`)}</div></div>
-      <div class="grow"><h2 style="margin:0">${esc(C.name)} ${s.mastered ? "👑" : ""}</h2><div class="small muted">${items.length} items · ~${share}% of the exam's points · seen ${s.seen}</div>
-      <div class="small" style="margin-top:4px">${s.mastered ? "Mastered. Keep it fresh with reviews." : s.n >= 8 && k <= 20 ? `<b>${k} more correct</b> in a row to master it` : `Answer ${Math.max(0, 20 - s.n)} more to unlock mastery`}</div></div></div>
-      <div class="grid2"><button class="btn primary" id="drill">Drill 10</button><button class="btn" id="mk" ${mk.length ? "" : "disabled"}>Retry ${mk.length} missed</button></div>
-      <div class="card lesson" style="--c:${C.color}"><div class="row between"><div class="upper">Lesson card · what you must master</div>${S.cards[c] ? '<span class="tiny" style="color:var(--ok)">✓ learned</span>' : ""}</div><div class="md"><ul>${C.master.map((m) => `<li>${MD.inline(m)}</li>`).join("")}</ul></div>
-      ${S.cards[c] ? "" : `<button class="btn okl block" id="learn">✓ I've got these rules (+10 XP)</button>`}</div>`;
+      <div class="grow"><h2 style="margin:0">${esc(C.name)} ${s.mastered ? "👑" : ""}</h2><div class="small muted">${items.length} iteme · ~${share}% din punctajul examenului · văzute ${s.seen}</div>
+      <div class="small" style="margin-top:4px">${s.mastered ? "Stăpânită. Păstreaz-o proaspătă cu recapitulări." : s.n >= 8 && k <= 20 ? `<b>${k} corecte</b> la rând ca s-o stăpânești` : `Mai răspunde la ${Math.max(0, 20 - s.n)} întrebări ca să deblochezi stăpânirea`}</div></div></div>
+      <div class="grid2"><button class="btn primary" id="drill">Exersează 10</button><button class="btn" id="mk" ${mk.length ? "" : "disabled"}>Reia ${mk.length} greșite</button></div>
+      <div class="card lesson" style="--c:${C.color}"><div class="row between"><div class="upper">Fișă de lecție · ce trebuie să stăpânești</div>${S.cards[c] ? '<span class="tiny" style="color:var(--ok)">✓ învățat</span>' : ""}</div><div class="md"><ul>${C.master.map((m) => `<li>${MD.inline(m)}</li>`).join("")}</ul></div>
+      ${S.cards[c] ? "" : `<button class="btn okl block" id="learn">✓ Am înțeles regulile (+10 XP)</button>`}</div>`;
     $("#drill", v).onclick = () => {
       const pool = items.slice(); F.order = "smart";
       startSession("practice", orderPool(pool).slice(0, 10).map((q) => q.id));
@@ -930,7 +930,7 @@
   // ---------------- papers
   function openPaper(name, boss = false) {
     const p = PAPERS.find((x) => x.paper === name);
-    const m = modal(`<div class="emoji">${boss ? "🐉" : "📝"}</div><div class="bigt">${esc(p.paper)}</div><p class="muted small">${p.items.length} items · ${p.points} barem points · ${p.layoutOld ? "old 30/30/30 format" : "current format"}.<br>Go through it in exam order. Grade each item strictly; your score becomes a bac grade.${boss ? "<br><b>Weekly boss:</b> score ≥ 8.5 for +150 XP." : ""}</p>${roadmap()[2].unlocked ? "" : '<p class="small" style="color:var(--mid)">Roadmap tip: full papers work best after the category drills. Starting anyway is fine.</p>'}<div class="grid2" style="margin-top:14px"><button class="btn" data-close>Not now</button><button class="btn primary" id="st">Start</button></div>`);
+    const m = modal(`<div class="emoji">${boss ? "🐉" : "📝"}</div><div class="bigt">${esc(p.paper)}</div><p class="muted small">${p.items.length} iteme · ${p.points} puncte din barem · ${p.layoutOld ? "format vechi 30/30/30" : "format actual"}.<br>Parcurge-o în ordinea examenului. Notează fiecare item strict; scorul tău devine nota de bacalaureat.${boss ? "<br><b>Bossul săptămânii:</b> scor ≥ 8.5 pentru +150 XP." : ""}</p>${roadmap()[2].unlocked ? "" : '<p class="small" style="color:var(--mid)">Sfat de traseu: lucrările complete merg cel mai bine după exersările pe categorii. Poți începe și acum.</p>'}<div class="grid2" style="margin-top:14px"><button class="btn" data-close>Nu acum</button><button class="btn primary" id="st">Începe</button></div>`);
     $("#st", m.el).onclick = () => { m.close(); startSession("paper", p.items.slice(), { paper: p.paper, boss }); };
   }
   routes.papers = (v) => {
@@ -940,10 +940,10 @@
     const groups = {};
     PAPERS.forEach((p) => (groups[p.year] ||= []).push(p));
     const years = Object.keys(groups).sort((a, b) => b - a);
-    v.innerHTML = topbar() + `<h2>Full papers</h2><p class="muted small">Newest first, the order the guide recommends. The 2027 Model is the format you will sit.</p>
-      ${st.unlocked ? "" : `<div class="card flat small">🔒 Stage 3 of the roadmap. ${esc(st.unlockRule)} — you can still open any paper.</div>`}
-      ${S.papers.length ? `<div class="card"><div class="upper">History</div><div class="list" style="margin-top:8px">${S.papers.slice(-5).reverse().map((h) => `<div class="li"><div class="grow"><b>${esc(h.p)}</b><span class="tiny muted">${h.d} · ${fmt(h.e)}/${h.m} p</span></div><span class="grade-pill num ${h.g >= 9.995 ? "g10" : ""}">${h.g.toFixed(2)}</span></div>`).join("")}</div></div>` : ""}
-      ${years.map((y) => `<h3 class="section-t">${y}</h3><div class="list">${groups[y].map((p) => `<button class="li" data-p="${esc(p.paper)}"><div class="grow"><b>${esc(p.paper)}${p.paper === weeklyBoss() ? " 🐉" : ""}</b><span class="tiny muted">${p.items.length} items · ${p.points} p${p.layoutOld ? " · old format" : ""}</span></div>${best[p.paper] ? `<span class="grade-pill num ${best[p.paper] >= 9.995 ? "g10" : ""}">${best[p.paper].toFixed(2)}</span>` : '<span class="muted">›</span>'}</button>`).join("")}</div>`).join("")}`;
+    v.innerHTML = topbar() + `<h2>Lucrări complete</h2><p class="muted small">Cele mai noi primele, ordinea recomandată de ghid. Modelul 2027 este formatul pe care îl vei susține.</p>
+      ${st.unlocked ? "" : `<div class="card flat small">🔒 Etapa 3 din traseu. ${esc(st.unlockRule)} — poți deschide oricând orice lucrare.</div>`}
+      ${S.papers.length ? `<div class="card"><div class="upper">Istoric</div><div class="list" style="margin-top:8px">${S.papers.slice(-5).reverse().map((h) => `<div class="li"><div class="grow"><b>${esc(h.p)}</b><span class="tiny muted">${h.d} · ${fmt(h.e)}/${h.m} p</span></div><span class="grade-pill num ${h.g >= 9.995 ? "g10" : ""}">${h.g.toFixed(2)}</span></div>`).join("")}</div></div>` : ""}
+      ${years.map((y) => `<h3 class="section-t">${y}</h3><div class="list">${groups[y].map((p) => `<button class="li" data-p="${esc(p.paper)}"><div class="grow"><b>${esc(p.paper)}${p.paper === weeklyBoss() ? " 🐉" : ""}</b><span class="tiny muted">${p.items.length} iteme · ${p.points} p${p.layoutOld ? " · format vechi" : ""}</span></div>${best[p.paper] ? `<span class="grade-pill num ${best[p.paper] >= 9.995 ? "g10" : ""}">${best[p.paper].toFixed(2)}</span>` : '<span class="muted">›</span>'}</button>`).join("")}</div>`).join("")}`;
     $$("[data-p]", v).forEach((b) => b.onclick = () => openPaper(b.dataset.p, b.dataset.p === weeklyBoss()));
   };
 
@@ -956,51 +956,51 @@
       const r = S.days[dayKey(d)];
       const a = r ? r.a : 0;
       const lv = S.streak.frozen.includes(d) ? "fz" : a === 0 ? "" : a < S.settings.goal / 2 ? "l1" : a < S.settings.goal ? "l2" : a < S.settings.goal * 2 ? "l3" : "l4";
-      h += `<i class="${lv} ${d === t ? "today" : ""}" title="${dayKey(d)}: ${a} answered"></i>`;
+      h += `<i class="${lv} ${d === t ? "today" : ""}" title="${dayKey(d)}: ${a} răspunsuri"></i>`;
     }
     return `<div class="heat">${h}</div>`;
   }
   routes.me = (v) => {
     const T = S.totals;
     const L = levelOf(S.xp);
-    v.innerHTML = topbar() + `<h2>You</h2>
-      <div class="grid2"><div class="card"><div class="upper">Level</div><div style="font-family:var(--display);font-size:28px;font-weight:850">${L}</div><div class="small muted">${levelTitle(L)} · ${S.xp} XP</div></div>
-      <div class="card"><div class="upper">Answered</div><div style="font-family:var(--display);font-size:28px;font-weight:850" class="num">${T.answered}</div><div class="small muted">${Object.keys(S.items).length}/${Q.length} items seen · ${T.answered ? Math.round(100 * T.correct / T.answered) : 0}% correct</div></div></div>
-      <div class="card"><div class="row between"><div class="upper">Streak calendar</div><span class="small">🔥 ${streakNow()} now · best ${S.streak.best} · 🧊 ${S.streak.freezes}</span></div><div style="margin-top:10px">${heatmap()}</div><div class="tiny muted" style="margin-top:6px">A day counts when you hit your daily goal. Every 7-day streak earns a 🧊 freeze (max 3) that covers a missed day automatically.</div></div>
-      <div class="card"><div class="row between"><div class="upper">Badges</div><span class="small muted">${Object.keys(S.badges).length}/${BADGES.length}</span></div><div class="badges" style="margin-top:10px">${BADGES.map((b) => `<div class="badge ${S.badges[b.id] ? "got" : ""}"><div class="e">${b.e}</div><b>${b.n}</b><span>${b.d}</span></div>`).join("")}</div></div>
-      <div class="list"><button class="li" data-go="#/mistakes"><span>📕</span><div class="grow"><b>Mistakes log</b><span class="tiny muted">${mistakes().length} items with their traps</span></div>›</button>
-      <button class="li" data-go="#/road"><span>🧭</span><div class="grow"><b>Roadmap</b></div>›</button>
-      <button class="li" data-go="#/guide"><span>📘</span><div class="grow"><b>Perfect 10 guide</b></div>›</button>
-      <button class="li" data-go="#/settings"><span>⚙️</span><div class="grow"><b>Settings & data</b><span class="tiny muted">Daily goal, sound, export / import, reset</span></div>›</button></div>
-      <p class="tiny muted" style="text-align:center;margin-top:20px">bac-math-trainer v${APP_VERSION} · ${Q.length} items from ${PAPERS.length} papers</p>`;
+    v.innerHTML = topbar() + `<h2>Tu</h2>
+      <div class="grid2"><div class="card"><div class="upper">Nivel</div><div style="font-family:var(--display);font-size:28px;font-weight:850">${L}</div><div class="small muted">${levelTitle(L)} · ${S.xp} XP</div></div>
+      <div class="card"><div class="upper">Răspunse</div><div style="font-family:var(--display);font-size:28px;font-weight:850" class="num">${T.answered}</div><div class="small muted">${Object.keys(S.items).length}/${Q.length} iteme văzute · ${T.answered ? Math.round(100 * T.correct / T.answered) : 0}% corecte</div></div></div>
+      <div class="card"><div class="row between"><div class="upper">Calendarul seriei</div><span class="small">🔥 ${streakNow()} acum · cel mai bun ${S.streak.best} · 🧊 ${S.streak.freezes}</span></div><div style="margin-top:10px">${heatmap()}</div><div class="tiny muted" style="margin-top:6px">O zi contează când îți atingi obiectivul zilnic. Fiecare serie de 7 zile aduce un 🧊 îngheț (maximum 3), care acoperă automat o zi ratată.</div></div>
+      <div class="card"><div class="row between"><div class="upper">Insigne</div><span class="small muted">${Object.keys(S.badges).length}/${BADGES.length}</span></div><div class="badges" style="margin-top:10px">${BADGES.map((b) => `<div class="badge ${S.badges[b.id] ? "got" : ""}"><div class="e">${b.e}</div><b>${b.n}</b><span>${b.d}</span></div>`).join("")}</div></div>
+      <div class="list"><button class="li" data-go="#/mistakes"><span>📕</span><div class="grow"><b>Jurnalul greșelilor</b><span class="tiny muted">${mistakes().length} iteme cu capcanele lor</span></div>›</button>
+      <button class="li" data-go="#/road"><span>🧭</span><div class="grow"><b>Traseu</b></div>›</button>
+      <button class="li" data-go="#/guide"><span>📘</span><div class="grow"><b>Ghidul 10 perfect</b></div>›</button>
+      <button class="li" data-go="#/settings"><span>⚙️</span><div class="grow"><b>Setări și date</b><span class="tiny muted">Obiectiv zilnic, sunet, export / import, resetare</span></div>›</button></div>
+      <p class="tiny muted" style="text-align:center;margin-top:20px">bac-math-trainer-ro v${APP_VERSION} · ${Q.length} iteme din ${PAPERS.length} lucrări</p>`;
   };
   routes.mistakes = (v) => {
     const m = mistakes();
-    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/me">‹ Back</button><h2>Mistakes log</h2>` +
-      (m.length ? `<button class="btn primary block" id="retry">Retry these ${Math.min(20, m.length)}${m.length > 20 ? ` (of ${m.length})` : ""}</button><div class="list" style="margin-top:12px">${m.map((id) => { const q = BYID[id], it = S.items[id]; return `<div class="card" style="margin:0"><div class="meta" style="margin:0 0 6px">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${it.r === 0.5 ? "partly" : "missed"}</span></div><b>${esc(q.title)}</b>${q.trap && q.trap !== "-" ? `<div class="trap-box md small">${MD.render(q.trap)}</div>` : ""}</div>`; }).join("")}</div>`
-        : `<div class="empty"><div class="e">🧹</div><p>No mistakes logged. Items you miss or get partly right land here with their traps.</p></div>`);
+    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/me">‹ Înapoi</button><h2>Jurnalul greșelilor</h2>` +
+      (m.length ? `<button class="btn primary block" id="retry">Reia aceste ${Math.min(20, m.length)}${m.length > 20 ? ` (din ${m.length})` : ""}</button><div class="list" style="margin-top:12px">${m.map((id) => { const q = BYID[id], it = S.items[id]; return `<div class="card" style="margin:0"><div class="meta" style="margin:0 0 6px">${catPill(q.category)}<span class="pill">${esc(q.paper)} · ${q.item}</span><span class="pill">${it.r === 0.5 ? "parțial" : "greșit"}</span></div><b>${esc(q.title)}</b>${q.trap && q.trap !== "-" ? `<div class="trap-box md small">${MD.render(q.trap)}</div>` : ""}</div>`; }).join("")}</div>`
+        : `<div class="empty"><div class="e">🧹</div><p>Nicio greșeală înregistrată. Itemele greșite sau parțial corecte apar aici, cu capcanele lor.</p></div>`);
     const r = $("#retry", v); if (r) r.onclick = () => startSession("mistakes", m.slice(0, 20));
   };
   routes.guide = (v) => {
-    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/me">‹ Back</button><div class="card md">${MD.render(GUIDE.replace(/^# .*\n/, "## Perfect 10 guide\n"))}</div>`;
+    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/me">‹ Înapoi</button><div class="card md">${MD.render(GUIDE.replace(/^# .*\n/, "## Ghidul 10 perfect\n"))}</div>`;
   };
   routes.settings = (v) => {
-    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/me">‹ Back</button><h2>Settings</h2>
-      <div class="card"><div class="upper">Daily goal (questions)</div><div class="seg" style="margin-top:8px" id="goal">${[10, 20, 30, 50].map((g) => `<button data-v="${g}" class="${S.settings.goal === g ? "on" : ""}">${g}</button>`).join("")}</div>
-      <div class="switch" style="margin-top:8px"><span>Sound effects</span><button class="tog ${S.settings.sound ? "on" : ""}" id="snd" aria-label="sound"></button></div>
-      <div class="switch"><span>Vibration (phones)</span><button class="tog ${S.settings.haptics ? "on" : ""}" id="hap" aria-label="haptics"></button></div></div>
-      <div class="card"><div class="upper">Your data</div><p class="small muted">Progress is stored only in this browser. Export it to move to another device or as a backup.</p>
-      <div class="grid2"><button class="btn" id="exp">⬇️ Export</button><label class="btn" style="cursor:pointer">⬆️ Import<input type="file" id="imp" accept="application/json,.json" hidden></label></div>
-      <button class="btn bad block" id="rst" style="margin-top:10px">Reset all progress</button></div>
-      <div class="card small muted">Install: open this page on your phone, then <b>Share → Add to Home Screen</b> (iPhone) or <b>⋮ → Install app</b> (Android). It works offline after the first load.</div>`;
+    v.innerHTML = topbar() + `<button class="btn sm ghost" data-go="#/me">‹ Înapoi</button><h2>Setări</h2>
+      <div class="card"><div class="upper">Obiectiv zilnic (întrebări)</div><div class="seg" style="margin-top:8px" id="goal">${[10, 20, 30, 50].map((g) => `<button data-v="${g}" class="${S.settings.goal === g ? "on" : ""}">${g}</button>`).join("")}</div>
+      <div class="switch" style="margin-top:8px"><span>Efecte sonore</span><button class="tog ${S.settings.sound ? "on" : ""}" id="snd" aria-label="sunet"></button></div>
+      <div class="switch"><span>Vibrații (telefoane)</span><button class="tog ${S.settings.haptics ? "on" : ""}" id="hap" aria-label="vibrații"></button></div></div>
+      <div class="card"><div class="upper">Datele tale</div><p class="small muted">Progresul este salvat doar în acest browser. Exportă-l ca să-l muți pe alt dispozitiv sau ca rezervă.</p>
+      <div class="grid2"><button class="btn" id="exp">⬇️ Exportă</button><label class="btn" style="cursor:pointer">⬆️ Importă<input type="file" id="imp" accept="application/json,.json" hidden></label></div>
+      <button class="btn bad block" id="rst" style="margin-top:10px">Resetează tot progresul</button></div>
+      <div class="card small muted">Instalare: deschide această pagină pe telefon, apoi <b>Partajează → Adaugă pe ecranul principal</b> (iPhone) sau <b>⋮ → Instalează aplicația</b> (Android). Funcționează offline după prima încărcare.</div>`;
     $$("#goal button", v).forEach((b) => b.onclick = () => { S.settings.goal = +b.dataset.v; save(); render(); });
     $("#snd", v).onclick = () => { S.settings.sound = !S.settings.sound; S.settings.soundOffered = true; save(); if (S.settings.sound) SFX.right(); render(); };
     $("#hap", v).onclick = () => { S.settings.haptics = !S.settings.haptics; save(); buzz(20); render(); };
     $("#exp", v).onclick = exportData;
     $("#imp", v).onchange = (e) => importData(e.target.files[0]);
     $("#rst", v).onclick = () => {
-      if (!confirm("Reset ALL progress (XP, streak, mastery, history)? Export first if you want a backup.")) return;
-      if (!confirm("Really reset? This cannot be undone.")) return;
+      if (!confirm("Resetezi TOT progresul (XP, serie, stăpânire, istoric)? Exportă-l înainte dacă vrei o copie de rezervă.")) return;
+      if (!confirm("Sigur resetezi? Nu se poate anula.")) return;
       localStorage.removeItem(KEY); S = fresh(); SES = null; location.hash = "#/onboard"; render();
     };
   };
@@ -1008,9 +1008,9 @@
     const blob = new Blob([JSON.stringify({ app: "bac-math-trainer", exported: new Date().toISOString(), progress: S }, null, 1)], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = `bac-math-progress-${dayKey(TODAY())}.json`;
+    a.download = `bac-math-progres-${dayKey(TODAY())}.json`;
     document.body.appendChild(a); a.click(); a.remove();
-    toast("💾", "Progress exported.");
+    toast("💾", "Progres exportat.");
   }
   function importData(file) {
     if (!file) return;
@@ -1020,8 +1020,8 @@
         const o = JSON.parse(rd.result);
         const p = o.progress || o;
         if (typeof p.xp !== "number" || typeof p.items !== "object") throw new Error("not a progress file");
-        S = migrate(p); save(); toast("✅", "Progress imported."); location.hash = "#/home"; render();
-      } catch (e) { toast("⚠️", "That file is not a bac-math-trainer export."); }
+        S = migrate(p); save(); toast("✅", "Progres importat."); location.hash = "#/home"; render();
+      } catch (e) { toast("⚠️", "Fișierul nu este un export valid al aplicației."); }
     };
     rd.readAsText(file);
   }
@@ -1043,18 +1043,18 @@
   let onbStep = 0;
   routes.onboard = (v) => {
     if (onbStep === 0) {
-      v.innerHTML = `<div class="onb"><img class="logo" src="icons/icon.svg" alt=""><h1>Train for a <em>10</em>.</h1><p class="muted" style="font-size:18px;margin:0">Bac Matematică, M_mate-info. Every item from <b>${PAPERS.length} official papers</b> (${YMIN}–${YMAX}), ${Q.length.toLocaleString("en")} questions, with the barem's traps.</p>
-        <div class="stat3" style="margin:0"><div><b class="num">${PAPERS.length}</b><span>official papers</span></div><div><b class="num">${Q.length.toLocaleString("en")}</b><span>dissected items</span></div><div><b class="num">${CATS.length}</b><span>skills to master</span></div></div>
-        <div class="near"><span class="ic">⚡</span><span>Short rounds, XP, streaks — and a <b>predicted bac grade</b> that only goes up when you actually get better.</span></div>
-        <button class="btn primary block" id="n1" style="min-height:58px;font-size:18px">Let's go</button><button class="btn ghost small" id="imp0">I have a progress file</button><input type="file" id="impf" accept=".json" hidden></div>`;
+      v.innerHTML = `<div class="onb"><img class="logo" src="icons/icon.svg" alt=""><h1>Antrenează-te pentru un <em>10</em>.</h1><p class="muted" style="font-size:18px;margin:0">Bac Matematică, M_mate-info. Fiecare item din <b>${PAPERS.length} lucrări oficiale</b> (${YMIN}–${YMAX}), ${Q.length.toLocaleString("en")} întrebări, cu capcanele baremului.</p>
+        <div class="stat3" style="margin:0"><div><b class="num">${PAPERS.length}</b><span>lucrări oficiale</span></div><div><b class="num">${Q.length.toLocaleString("en")}</b><span>iteme disecate</span></div><div><b class="num">${CATS.length}</b><span>abilități de stăpânit</span></div></div>
+        <div class="near"><span class="ic">⚡</span><span>Runde scurte, XP, serii — și o <b>notă de bac estimată</b>, care crește doar când chiar devii mai bun.</span></div>
+        <button class="btn primary block" id="n1" style="min-height:58px;font-size:18px">Hai să începem</button><button class="btn ghost small" id="imp0">Am un fișier de progres</button><input type="file" id="impf" accept=".json" hidden></div>`;
       $("#n1", v).onclick = () => { onbStep = 1; render(); };
       $("#imp0", v).onclick = () => $("#impf", v).click();
       $("#impf", v).onchange = (e) => importData(e.target.files[0]);
     } else if (onbStep === 1) {
-      const opts = [[10, "Chill", "~5 min/day"], [20, "Regular", "~10 min/day"], [30, "Serious", "~15 min/day"], [50, "Beast mode", "~25 min/day"]];
-      v.innerHTML = `<div class="onb"><div class="upper">Step 1 of 2</div><h1>Daily goal</h1><p class="muted" style="margin:0">Questions per day. Hitting it keeps your streak alive. You can change it any time.</p>
+      const opts = [[10, "Relaxat", "~5 min/zi"], [20, "Regulat", "~10 min/zi"], [30, "Serios", "~15 min/zi"], [50, "Mod maxim", "~25 min/zi"]];
+      v.innerHTML = `<div class="onb"><div class="upper">Pasul 1 din 2</div><h1>Obiectiv zilnic</h1><p class="muted" style="margin:0">Întrebări pe zi. Atingerea lui păstrează seria. Îl poți schimba oricând.</p>
         <div class="goalpick">${opts.map(([g, n, t]) => `<button data-g="${g}" class="${S.settings.goal === g ? "on" : ""}"><b>${n} · ${g}</b><span>${t}</span></button>`).join("")}</div>
-        <button class="btn primary block" id="n2" style="min-height:58px;font-size:18px">Next: 10-question placement</button><p class="small muted" style="text-align:center;margin:0">The placement seeds your skill map and your predicted grade.</p></div>`;
+        <button class="btn primary block" id="n2" style="min-height:58px;font-size:18px">Urmează: test de plasare cu 10 întrebări</button><p class="small muted" style="text-align:center;margin:0">Testul de plasare stabilește harta abilităților și nota ta estimată.</p></div>`;
       $$("[data-g]", v).forEach((b) => b.onclick = () => { S.settings.goal = +b.dataset.g; $$("[data-g]", v).forEach((x) => x.classList.toggle("on", x === b)); });
       $("#n2", v).onclick = () => { save(); onbStep = 2; startSession("placement", placementQueue()); };
     } else {
@@ -1078,7 +1078,7 @@
     SES = null;
     location.hash = "#/home";
     render();
-    const m = modal(`<div class="upper">Your starting point</div><div class="bigt" style="font-size:20px;margin-top:6px">Predicted bac grade</div><div class="grade num" style="font-family:var(--display);font-weight:850;font-size:72px;line-height:1" id="pgx">1.00</div><p class="muted small">${all.filter((x) => x === 1).length}/${all.length} placement items right. This number climbs as your accuracy in each category climbs — weighted by how many exam points each category is worth.</p><p class="small">Next: a quick round on your weakest topics.</p><button class="btn volt block" id="firstqr">⚡ Start my first quick round</button><button class="btn ghost block small" data-close style="margin-top:6px">Look around first</button>`);
+    const m = modal(`<div class="upper">Punctul tău de plecare</div><div class="bigt" style="font-size:20px;margin-top:6px">Nota de bac estimată</div><div class="grade num" style="font-family:var(--display);font-weight:850;font-size:72px;line-height:1" id="pgx">1.00</div><p class="muted small">${all.filter((x) => x === 1).length}/${all.length} itemuri de plasare corecte. Cifra crește pe măsură ce acuratețea din fiecare categorie crește — ponderată după punctajul fiecărei categorii la examen.</p><p class="small">Urmează: o rundă rapidă pe cele mai slabe subiecte.</p><button class="btn volt block" id="firstqr">⚡ Începe prima rundă rapidă</button><button class="btn ghost block small" data-close style="margin-top:6px">Mai întâi mă uit pe aici</button>`);
     $("#firstqr", m.el).onclick = () => { m.close(); startSession("quick", quickRoundQueue()); };
     countUp($("#pgx", m.el), 1, g, 1300, 2);
     setTimeout(() => confetti(0.8), 900);
@@ -1097,7 +1097,7 @@
       if (!(F.y0 >= YMIN && F.y0 <= YMAX)) F.y0 = YMIN;
       if (!(F.y1 >= F.y0 && F.y1 <= YMAX)) F.y1 = YMAX;
     } catch (e) {
-      $("#app").innerHTML = `<div class="empty"><div class="e">📡</div><p>Could not load the question data. Check your connection and reload.</p></div>`;
+      $("#app").innerHTML = `<div class="empty"><div class="e">📡</div><p>Nu am putut încărca datele cu întrebări. Verifică conexiunea și reîncarcă pagina.</p></div>`;
       return;
     }
     S.startTs = Date.now();

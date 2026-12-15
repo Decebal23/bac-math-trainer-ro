@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION on every deploy so phones pick up new code and data.
-const VERSION = "bmt-v1.0.1";
+const VERSION = "bmtro-v1.0.0";
 const SHELL = ["./", "index.html", "css/app.css", "js/md.js", "js/app.js", "data/questions.json", "data/categories.json",
   "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png",
   // KaTeX (vendored, 0.16.11)

@@ -1,7 +1,7 @@
 {
-  "name": "Bac Math Trainer",
-  "short_name": "Bac Math",
-  "description": "Train for a 10 on the Romanian Bac in Matematică (M_mate-info): every item from the official papers.",
+  "name": "Bac Matematică Ro",
+  "short_name": "Bac Mate",
+  "description": "Antrenament pentru un 10 la Bacalaureatul la Matematică (M_mate-info): fiecare item din lucrările oficiale.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

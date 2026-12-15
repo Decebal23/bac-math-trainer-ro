@@ -2,14 +2,14 @@
  "categories": [
   {
    "id": "complex",
-   "name": "Complex numbers",
+   "name": "Numere complexe",
    "color": "#8b6bff",
    "note": "Bac category - Complex numbers",
    "master": [
-    "$z=a+bi$: $\\overline{z}$, $|z|^2=z\\cdot\\overline{z}$ and $i^2=-1$. Powers of $i$ repeat every four: $i^{4k+r}=i^r$.",
-    "Roots of unity: $z^n=1$ gives $z_k=\\cos\\frac{2k\\pi}{n}+i\\sin\\frac{2k\\pi}{n}$. Cube roots: $1+\\varepsilon+\\varepsilon^2=0$.",
-    "Modulus is multiplicative: $|z_1z_2|=|z_1||z_2|$; $|z|=\\sqrt{a^2+b^2}$. Write the form the statement asks for.",
-    "Geometry: $|z-z_0|=r$ is a circle, $|z-a|=|z-b|$ is the perpendicular bisector of $[AB]$."
+    "$z=a+bi$: $\\overline{z}$, $|z|^2=z\\cdot\\overline{z}$ și $i^2=-1$. Puterile lui $i$ se repetă din patru în patru: $i^{4k+r}=i^r$.",
+    "Rădăcinile unității: $z^n=1$ dă $z_k=\\cos\\frac{2k\\pi}{n}+i\\sin\\frac{2k\\pi}{n}$. Rădăcini cubice: $1+\\varepsilon+\\varepsilon^2=0$.",
+    "Modulul este multiplicativ: $|z_1z_2|=|z_1||z_2|$; $|z|=\\sqrt{a^2+b^2}$. Scrie forma pe care o cere enunțul.",
+    "Geometrie: $|z-z_0|=r$ este un cerc, iar $|z-a|=|z-b|$ este mediatoarea segmentului $[AB]$."
    ],
    "weight": 270,
    "count": 54,
@@ -18,14 +18,14 @@
   },
   {
    "id": "exp-log",
-   "name": "Exponentials and logarithms",
+   "name": "Exponențiale și logaritmi",
    "color": "#f59e0b",
    "note": "Bac category - Exponentials and logarithms",
    "master": [
-    "Exponent laws: $a^{m}a^{n}=a^{m+n}$, $(a^m)^n=a^{mn}$. Solve $a^{f(x)}=a^{g(x)}$ by $f(x)=g(x)$ only when $a>0$, $a\\neq 1$.",
-    "Logarithms exist only for positive arguments: state the domain before you solve $\\log_a f(x)=\\log_a g(x)$.",
-    "Substitution $t=a^x$ turns $a^{2x}+ba^x+c=0$ into a quadratic; discard roots with $t\\le 0$.",
-    "Monotonicity: for $a>1$, $a^x$ is increasing; for $0<a<1$ it is decreasing. Use it to compare numbers."
+    "Legile exponenților: $a^{m}a^{n}=a^{m+n}$, $(a^m)^n=a^{mn}$. Rezolvă $a^{f(x)}=a^{g(x)}$ prin $f(x)=g(x)$ doar dacă $a>0$, $a\\neq 1$.",
+    "Logaritmii există doar pentru argumente pozitive: stabilește domeniul înainte de a rezolva $\\log_a f(x)=\\log_a g(x)$.",
+    "Substituția $t=a^x$ transformă $a^{2x}+ba^x+c=0$ într-o ecuație de gradul doi; elimină rădăcinile cu $t\\le 0$.",
+    "Monotonie: pentru $a>1$, $a^x$ este crescătoare; pentru $0<a<1$ este descrescătoare. Folosește-o pentru a compara numere."
    ],
    "weight": 415,
    "count": 83,
@@ -34,14 +34,14 @@
   },
   {
    "id": "quadratic",
-   "name": "Quadratic functions and equations",
+   "name": "Funcții și ecuații de gradul al doilea",
    "color": "#ef4444",
    "note": "Bac category - Quadratic functions and equations",
    "master": [
-    "Vieta: $x_1+x_2=-\\frac{b}{a}$, $x_1x_2=\\frac{c}{a}$. Compute $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$ instead of finding the roots.",
-    "Discriminant $\\Delta=b^2-4ac$ decides the number of real roots; $\\Delta\\ge 0$ is needed for any real-root argument.",
-    "Vertex $x_V=-\\frac{b}{2a}$. The sign of $a$ decides whether the parabola has a minimum or a maximum.",
-    "Sign table: $ax^2+bx+c\\ge 0$ on $\\mathbb{R}$ requires $a>0$ and $\\Delta\\le 0$."
+    "Relațiile lui Viète: $x_1+x_2=-\\frac{b}{a}$, $x_1x_2=\\frac{c}{a}$. Calculează $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$ în loc să afli rădăcinile.",
+    "Discriminantul $\\Delta=b^2-4ac$ decide numărul de rădăcini reale; $\\Delta\\ge 0$ este necesar pentru orice argument cu rădăcini reale.",
+    "Vârful $x_V=-\\frac{b}{2a}$. Semnul lui $a$ decide dacă parabola are un minim sau un maxim.",
+    "Tabel de semn: $ax^2+bx+c\\ge 0$ pe $\\mathbb{R}$ cere $a>0$ și $\\Delta\\le 0$."
    ],
    "weight": 270,
    "count": 54,
@@ -50,14 +50,14 @@
   },
   {
    "id": "progressions",
-   "name": "Progressions",
+   "name": "Progresii",
    "color": "#10b981",
    "note": "Bac category - Progressions",
    "master": [
-    "Arithmetic: $a_n=a_1+(n-1)r$, $S_n=\\frac{n(a_1+a_n)}{2}$. Geometric: $a_n=a_1q^{n-1}$, $S_n=a_1\\frac{q^n-1}{q-1}$, $q\\neq 1$.",
-    "Three numbers in progression: write them as $a-r,\\ a,\\ a+r$ (or $a/q,\\ a,\\ aq$) to save steps.",
-    "Recognise the progression from a condition on $a_k$ and $S_k$, then solve the system for $a_1$ and $r$ (or $q$).",
-    "A sum of terms in a given progression: check the number of terms $n$ (off-by-one is the usual loss)."
+    "Aritmetică: $a_n=a_1+(n-1)r$, $S_n=\\frac{n(a_1+a_n)}{2}$. Geometrică: $a_n=a_1q^{n-1}$, $S_n=a_1\\frac{q^n-1}{q-1}$, $q\\neq 1$.",
+    "Trei numere în progresie: scrie-le ca $a-r,\\ a,\\ a+r$ (sau $a/q,\\ a,\\ aq$) ca să economisești pași.",
+    "Recunoaște progresia dintr-o condiție asupra lui $a_k$ și $S_k$, apoi rezolvă sistemul pentru $a_1$ și $r$ (sau $q$).",
+    "Suma unor termeni dintr-o progresie: verifică numărul de termeni $n$ (greșeala de o unitate este cea mai frecventă)."
    ],
    "weight": 150,
    "count": 30,
@@ -66,14 +66,14 @@
   },
   {
    "id": "combinatorics",
-   "name": "Combinatorics and probability",
+   "name": "Combinatorică și probabilități",
    "color": "#3b82f6",
    "note": "Bac category - Combinatorics and probability",
    "master": [
-    "Counting: $A_n^k=\\frac{n!}{(n-k)!}$, $C_n^k=\\frac{n!}{k!(n-k)!}$. Choose the right one: order matters for $A$, not for $C$.",
-    "Probability: $P(A)=\\frac{\\text{favourable}}{\\text{possible}}$ with equally likely outcomes; $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.",
-    "Binomial: $(a+b)^n=\\sum_{k=0}^{n}C_n^k a^{n-k}b^k$. General term $T_{k+1}=C_n^k a^{n-k}b^k$.",
-    "Complementary counting and the complement event: $P(\\bar A)=1-P(A)$ often saves a whole case analysis."
+    "Numărare: $A_n^k=\\frac{n!}{(n-k)!}$, $C_n^k=\\frac{n!}{k!(n-k)!}$. Alege formula potrivită: ordinea contează pentru $A$, nu pentru $C$.",
+    "Probabilitate: $P(A)=\\frac{\\text{favourable}}{\\text{possible}}$ pentru cazuri egal probabile; $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$.",
+    "Binomul: $(a+b)^n=\\sum_{k=0}^{n}C_n^k a^{n-k}b^k$. Termenul general $T_{k+1}=C_n^k a^{n-k}b^k$.",
+    "Numărare prin complementară și evenimentul contrar: $P(\\bar A)=1-P(A)$ economisește adesea o analiză de cazuri întreagă."
    ],
    "weight": 495,
    "count": 99,
@@ -82,14 +82,14 @@
   },
   {
    "id": "vectors",
-   "name": "Vectors and analytic geometry",
+   "name": "Vectori și geometrie analitică",
    "color": "#06b6d4",
    "note": "Bac category - Vectors and analytic geometry",
    "master": [
-    "Vectors: $\\overrightarrow{AB}=B-A$; $\\vec u\\cdot\\vec v=x_1x_2+y_1y_2$; collinearity $\\frac{x_1}{x_2}=\\frac{y_1}{y_2}$ (or the determinant form).",
-    "Line through $A(x_0,y_0)$ with direction $(m,n)$; the equation $ax+by+c=0$ gives the normal $(a,b)$. Parallel lines share the direction.",
-    "Distance from $M(x_0,y_0)$ to $ax+by+c=0$ is $d=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$.",
-    "Area of a triangle: $\\frac{1}{2}\\left|\\det(\\overrightarrow{AB},\\overrightarrow{AC})\\right|$. Midpoint: $M=\\left(\\frac{x_A+x_B}{2},\\frac{y_A+y_B}{2}\\right)$."
+    "Vectori: $\\overrightarrow{AB}=B-A$; $\\vec u\\cdot\\vec v=x_1x_2+y_1y_2$; coliniaritate $\\frac{x_1}{x_2}=\\frac{y_1}{y_2}$ (sau forma cu determinant).",
+    "Dreapta prin $A(x_0,y_0)$ cu direcția $(m,n)$; ecuația $ax+by+c=0$ dă normala $(a,b)$. Dreptele paralele au aceeași direcție.",
+    "Distanța de la $M(x_0,y_0)$ la $ax+by+c=0$ este $d=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$.",
+    "Aria unui triunghi: $\\frac{1}{2}\\left|\\det(\\overrightarrow{AB},\\overrightarrow{AC})\\right|$. Mijlocul: $M=\\left(\\frac{x_A+x_B}{2},\\frac{y_A+y_B}{2}\\right)$."
    ],
    "weight": 545,
    "count": 109,
@@ -98,14 +98,14 @@
   },
   {
    "id": "trig",
-   "name": "Trigonometry",
+   "name": "Trigonometrie",
    "color": "#ec4899",
    "note": "Bac category - Trigonometry",
    "master": [
-    "Fundamental identity: $\\sin^2x+\\cos^2x=1$; $\\tan x=\\frac{\\sin x}{\\cos x}$. Know the special values for $\\frac{\\pi}{6},\\frac{\\pi}{4},\\frac{\\pi}{3}$.",
-    "Addition formulas and double angle: $\\sin 2x=2\\sin x\\cos x$, $\\cos 2x=\\cos^2x-\\sin^2x$.",
-    "Triangle relations: law of sines $\\frac{a}{\\sin A}=2R$, law of cosines $a^2=b^2+c^2-2bc\\cos A$.",
-    "Equations: list all solutions in the given interval and check the domain (for $\\tan$, $\\cos x\\neq 0$)."
+    "Identitatea fundamentală: $\\sin^2x+\\cos^2x=1$; $\\tan x=\\frac{\\sin x}{\\cos x}$. Cunoaște valorile speciale pentru $\\frac{\\pi}{6},\\frac{\\pi}{4},\\frac{\\pi}{3}$.",
+    "Formule de adunare și de unghi dublu: $\\sin 2x=2\\sin x\\cos x$, $\\cos 2x=\\cos^2x-\\sin^2x$.",
+    "Relații în triunghi: teorema sinusurilor $\\frac{a}{\\sin A}=2R$, teorema cosinusului $a^2=b^2+c^2-2bc\\cos A$.",
+    "Ecuații: enumeră toate soluțiile din intervalul dat și verifică domeniul (pentru $\\tan$, $\\cos x\\neq 0$)."
    ],
    "weight": 475,
    "count": 95,
@@ -114,14 +114,14 @@
   },
   {
    "id": "functions",
-   "name": "Functions",
+   "name": "Funcții",
    "color": "#84cc16",
    "note": "Bac category - Functions",
    "master": [
-    "Injective: $f(x_1)=f(x_2)\\Rightarrow x_1=x_2$. Surjective: every $y$ in the codomain has a preimage. Prove both for bijectivity.",
-    "Inverse: $f^{-1}(t)=x \\iff f(x)=t$ within the domain. Check $f\\circ f^{-1}=\\mathrm{id}$ on the right set.",
-    "Composition $(g\\circ f)(x)=g(f(x))$: compute the inner function first, and keep its domain.",
-    "Equations with radicals or modulus: isolate the root, square with the domain condition, and check every solution back in the original equation."
+    "Injectivă: $f(x_1)=f(x_2)\\Rightarrow x_1=x_2$. Surjectivă: fiecare $y$ din codomeniu are o preimagine. Demonstrează ambele pentru bijectivitate.",
+    "Inversa: $f^{-1}(t)=x \\iff f(x)=t$ în domeniu. Verifică $f\\circ f^{-1}=\\mathrm{id}$ pe mulțimea potrivită.",
+    "Compunerea $(g\\circ f)(x)=g(f(x))$: calculează mai întâi funcția interioară și păstrează domeniul ei.",
+    "Ecuații cu radicali sau modul: izolează radicalul, ridică la pătrat cu condiția de domeniu și verifică fiecare soluție în ecuația inițială."
    ],
    "weight": 425,
    "count": 85,
@@ -130,14 +130,14 @@
   },
   {
    "id": "matrices",
-   "name": "Matrices and determinants",
+   "name": "Matrice și determinanți",
    "color": "#f97316",
    "note": "Bac category - Matrices and determinants",
    "master": [
-    "$2\\times 2$ determinant: $\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$. For $3\\times 3$ use the expansion along a row with the sign $(-1)^{i+j}$.",
-    "Matrix product is not commutative: $AB\\neq BA$ in general. $\\det(AB)=\\det A\\cdot\\det B$, $\\det(A^T)=\\det A$.",
-    "Inverse of $2\\times 2$: $A^{-1}=\\frac{1}{\\det A}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$, exists iff $\\det A\\neq 0$.",
-    "Powers and identities: $A^n$ by finding $A^2$ and a pattern, or by $A=I+N$ with $N^2=0$ when the statement suggests it."
+    "Determinant $2\\times 2$: $\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$. Pentru $3\\times 3$ folosește dezvoltarea după o linie, cu semnul $(-1)^{i+j}$.",
+    "Produsul de matrice nu este comutativ: $AB\\neq BA$ în general. $\\det(AB)=\\det A\\cdot\\det B$, $\\det(A^T)=\\det A$.",
+    "Inversa unei matrice $2\\times 2$: $A^{-1}=\\frac{1}{\\det A}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$, există dacă și numai dacă $\\det A\\neq 0$.",
+    "Puteri și identități: $A^n$ se află calculând $A^2$ și găsind o regularitate sau scriind $A=I+N$ cu $N^2=0$, când enunțul sugerează asta."
    ],
    "weight": 1355,
    "count": 271,
@@ -146,14 +146,14 @@
   },
   {
    "id": "systems",
-   "name": "Systems of linear equations",
+   "name": "Sisteme de ecuații liniare",
    "color": "#a855f7",
    "note": "Bac category - Systems of linear equations",
    "master": [
-    "Cramer: if $\\Delta=\\det(A)\\neq 0$, then $x_i=\\frac{\\Delta_i}{\\Delta}$. If $\\Delta=0$, discuss the parameter separately.",
-    "Rouché-Capelli: compare $\\operatorname{rank}(A)$ with $\\operatorname{rank}(A|B)$ to decide compatibility and the number of solutions.",
-    "Gauss elimination: keep an equivalent system at each step and write the final solution set with parameters.",
-    "Homogeneous systems always have $x=0$; they have nonzero solutions iff $\\det A=0$."
+    "Cramer: dacă $\\Delta=\\det(A)\\neq 0$, atunci $x_i=\\frac{\\Delta_i}{\\Delta}$. Dacă $\\Delta=0$, discută parametrul separat.",
+    "Rouché-Capelli: compară $\\operatorname{rank}(A)$ cu $\\operatorname{rank}(A|B)$ pentru a decide compatibilitatea și numărul de soluții.",
+    "Eliminarea Gauss: păstrează la fiecare pas un sistem echivalent și scrie mulțimea finală de soluții cu parametri.",
+    "Sistemele omogene au mereu soluția $x=0$; au soluții nenule dacă și numai dacă $\\det A=0$."
    ],
    "weight": 255,
    "count": 51,
@@ -162,14 +162,14 @@
   },
   {
    "id": "groups",
-   "name": "Laws of composition and groups",
+   "name": "Legi de compoziție și grupuri",
    "color": "#14b8a6",
    "note": "Bac category - Laws of composition and groups",
    "master": [
-    "Associative, commutative, identity $e$ and inverses: prove each property from the definition $x*y=\\ldots$ with explicit algebra.",
-    "Group test: closure, associativity, identity and inverse for every element. Show the inverse explicitly.",
-    "Morphisms and finite groups: order of an element $x^n=e$; a subgroup needs $e$ and closure under the operation and inverses.",
-    "Monoid or group? A set with an operation is a group only if every element has an inverse in the same set."
+    "Asociativitate, comutativitate, element neutru $e$ și simetrice: demonstrează fiecare proprietate din definiția $x*y=\\ldots$, cu calcul algebric explicit.",
+    "Testul de grup: parte stabilă, asociativitate, element neutru și simetric pentru fiecare element. Arată explicit simetricul.",
+    "Morfisme și grupuri finite: ordinul unui element $x^n=e$; un subgrup trebuie să conțină $e$ și să fie stabil la operație și la simetrice.",
+    "Monoid sau grup? O mulțime cu operație este grup doar dacă fiecare element are simetric în aceeași mulțime."
    ],
    "weight": 775,
    "count": 155,
@@ -178,14 +178,14 @@
   },
   {
    "id": "polynomials",
-   "name": "Polynomials",
+   "name": "Polinoame",
    "color": "#eab308",
    "note": "Bac category - Polynomials",
    "master": [
-    "Remainder theorem: $f(a)$ is the remainder of $f$ divided by $x-a$. Use it to find unknown coefficients.",
-    "Vieta for cubics: $x_1+x_2+x_3=-\\frac{b}{a}$, $x_1x_2+x_1x_3+x_2x_3=\\frac{c}{a}$, $x_1x_2x_3=-\\frac{d}{a}$.",
-    "Division and roots: a root $\\alpha$ gives $(x-\\alpha)\\mid f(x)$. Factor first, then solve.",
-    "Rational roots: the candidates are $\\pm\\frac{p}{q}$ with $p\\mid d$ and $q\\mid a$."
+    "Teorema restului: $f(a)$ este restul împărțirii lui $f$ la $x-a$. Folosește-o pentru a afla coeficienții necunoscuți.",
+    "Relațiile lui Viète pentru ecuații de gradul trei: $x_1+x_2+x_3=-\\frac{b}{a}$, $x_1x_2+x_1x_3+x_2x_3=\\frac{c}{a}$, $x_1x_2x_3=-\\frac{d}{a}$.",
+    "Împărțire și rădăcini: o rădăcină $\\alpha$ dă $(x-\\alpha)\\mid f(x)$. Descompune mai întâi, apoi rezolvă.",
+    "Rădăcini raționale: candidații sunt $\\pm\\frac{p}{q}$ cu $p\\mid d$ și $q\\mid a$."
    ],
    "weight": 595,
    "count": 119,
@@ -194,14 +194,14 @@
   },
   {
    "id": "limits",
-   "name": "Limits of functions",
+   "name": "Limite de funcții",
    "color": "#0ea5e9",
    "note": "Bac category - Limits of functions",
    "master": [
-    "Indeterminate forms $\\frac{0}{0}$ and $\\frac{\\infty}{\\infty}$: factor, simplify or divide by the highest power before you conclude.",
-    "Standard limits: $\\lim_{x\\to 0}\\frac{\\sin x}{x}=1$, $\\lim_{x\\to\\infty}\\left(1+\\frac{1}{x}\\right)^x=e$.",
-    "One-sided limits for piecewise functions and for $|x|$, $\\frac{1}{x}$ at $0$. Compare left and right limits.",
-    "Asymptotes: $\\lim_{x\\to\\infty} f(x)=L$ gives $y=L$; a vertical asymptote needs an infinite one-sided limit."
+    "Forme nedeterminate $\\frac{0}{0}$ și $\\frac{\\infty}{\\infty}$: factorizează, simplifică sau împarte la cea mai mare putere înainte de a concluziona.",
+    "Limite standard: $\\lim_{x\\to 0}\\frac{\\sin x}{x}=1$, $\\lim_{x\\to\\infty}\\left(1+\\frac{1}{x}\\right)^x=e$.",
+    "Limite laterale pentru funcții definite pe porțiuni și pentru $|x|$, $\\frac{1}{x}$ în $0$. Compară limitele la stânga și la dreapta.",
+    "Asimptote: $\\lim_{x\\to\\infty} f(x)=L$ dă $y=L$; o asimptotă verticală cere o limită laterală infinită."
    ],
    "weight": 380,
    "count": 76,
@@ -210,14 +210,14 @@
   },
   {
    "id": "sequences",
-   "name": "Sequences and their limits",
+   "name": "Șiruri și limitele lor",
    "color": "#22c55e",
    "note": "Bac category - Sequences and their limits",
    "master": [
-    "Monotonic sequence: study $a_{n+1}-a_n$ (or $\\frac{a_{n+1}}{a_n}$ for positive terms) for the sign.",
-    "Bounded: give explicit bounds with proof. A monotonic bounded sequence converges; state the theorem you use.",
-    "Recurrent sequences: prove a closed form by induction, then compute the limit from the formula.",
-    "Squeeze theorem: sandwich $a_n$ between two sequences with the same limit."
+    "Șir monoton: studiază semnul lui $a_{n+1}-a_n$ (sau $\\frac{a_{n+1}}{a_n}$ pentru termeni pozitivi).",
+    "Șir mărginit: dă margini explicite, cu demonstrație. Un șir monoton și mărginit este convergent; enunță teorema folosită.",
+    "Șiruri recurente: demonstrează o formă închisă prin inducție, apoi calculează limita din formulă.",
+    "Teorema cleștelui: prinde $a_n$ între două șiruri cu aceeași limită."
    ],
    "weight": 140,
    "count": 28,
@@ -226,14 +226,14 @@
   },
   {
    "id": "derivatives",
-   "name": "Derivatives",
+   "name": "Derivate",
    "color": "#f43f5e",
    "note": "Bac category - Derivatives",
    "master": [
-    "Rules: $(uv)'=u'v+uv'$, $\\left(\\frac{u}{v}\\right)'=\\frac{u'v-uv'}{v^2}$, $(f\\circ g)'=(f'\\circ g)\\cdot g'$.",
-    "Tangent line at $x_0$: $y=f'(x_0)(x-x_0)+f(x_0)$. Check that $x_0$ is in the domain of $f$.",
-    "L'Hôpital for $\\frac{0}{0}$ and $\\frac{\\infty}{\\infty}$: differentiate numerator and denominator, then recheck the form.",
-    "Derivative of $|x|$ or piecewise functions at a junction point: compare the one-sided derivatives."
+    "Reguli: $(uv)'=u'v+uv'$, $\\left(\\frac{u}{v}\\right)'=\\frac{u'v-uv'}{v^2}$, $(f\\circ g)'=(f'\\circ g)\\cdot g'$.",
+    "Tangenta în $x_0$: $y=f'(x_0)(x-x_0)+f(x_0)$. Verifică faptul că $x_0$ aparține domeniului lui $f$.",
+    "Regula lui L'Hôpital pentru $\\frac{0}{0}$ și $\\frac{\\infty}{\\infty}$: derivează numărătorul și numitorul, apoi reverifică forma.",
+    "Derivata lui $|x|$ sau a funcțiilor definite pe porțiuni într-un punct de joncțiune: compară derivatele laterale."
    ],
    "weight": 615,
    "count": 123,
@@ -242,14 +242,14 @@
   },
   {
    "id": "study",
-   "name": "Function study with derivatives",
+   "name": "Studiul funcțiilor cu ajutorul derivatelor",
    "color": "#6366f1",
    "note": "Bac category - Function study with derivatives",
    "master": [
-    "Monotonicity: $f'\\ge 0$ on an interval means increasing; the sign table of $f'$ gives the intervals and the extremes.",
-    "Extremes: local extremes where $f'$ changes sign; convexity from $f''$. Inflection points where $f''$ changes sign.",
-    "Inequalities by derivatives: study $g(x)=f(x)-h(x)$ and show $g\\ge 0$ through its minimum.",
-    "Number of solutions of $f(x)=m$: read the variation table and count the crossings with the horizontal line $y=m$."
+    "Monotonie: $f'\\ge 0$ pe un interval înseamnă crescătoare; tabelul de semn al lui $f'$ dă intervalele și extremele.",
+    "Extreme: extreme locale acolo unde $f'$ își schimbă semnul; convexitatea din $f''$. Puncte de inflexiune acolo unde $f''$ își schimbă semnul.",
+    "Inegalități prin derivate: studiază $g(x)=f(x)-h(x)$ și arată că $g\\ge 0$ prin minimul său.",
+    "Numărul de soluții ale lui $f(x)=m$: citește tabelul de variație și numără intersecțiile cu dreapta orizontală $y=m$."
    ],
    "weight": 575,
    "count": 115,
@@ -258,14 +258,14 @@
   },
   {
    "id": "antiderivatives",
-   "name": "Antiderivatives",
+   "name": "Primitive",
    "color": "#d946ef",
    "note": "Bac category - Antiderivatives",
    "master": [
-    "Primitive: $F'=f$ on an interval. Standard: $\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C$ for $n\\neq -1$, $\\int\\frac{dx}{x}=\\ln|x|+C$.",
-    "Integration by parts: $\\int u\\,dv=uv-\\int v\\,du$. Choose $u$ as the factor that becomes simpler when differentiated.",
-    "Substitution $t=g(x)$: rewrite $dx$ in terms of $dt$ and change the integration variable consistently.",
-    "Rational functions: decompose into partial fractions; never forget the constant $C$."
+    "Primitivă: $F'=f$ pe un interval. Standard: $\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C$ pentru $n\\neq -1$, $\\int\\frac{dx}{x}=\\ln|x|+C$.",
+    "Integrare prin părți: $\\int u\\,dv=uv-\\int v\\,du$. Alege $u$ ca fiind factorul care se simplifică prin derivare.",
+    "Substituția $t=g(x)$: exprimă $dx$ în funcție de $dt$ și schimbă consecvent variabila de integrare.",
+    "Funcții raționale: descompune în fracții simple; nu uita niciodată constanta $C$."
    ],
    "weight": 80,
    "count": 16,
@@ -274,14 +274,14 @@
   },
   {
    "id": "integrals",
-   "name": "Definite integrals",
+   "name": "Integrale definite",
    "color": "#64748b",
    "note": "Bac category - Definite integrals",
    "master": [
-    "Newton-Leibniz: $\\int_a^b f(x)\\,dx=F(b)-F(a)$. Apply it only to a continuous $f$ on $[a,b]$.",
-    "Area between curves: $A=\\int_a^b|f(x)-g(x)|\\,dx$; find the intersection points first.",
-    "Properties: $\\int_a^a f=0$, $\\int_a^b f=-\\int_b^a f$, and additivity over intervals. Use symmetry of even or odd integrands.",
-    "Limits of integrals and inequalities: compare $f$ with a simpler bound before you integrate."
+    "Newton-Leibniz: $\\int_a^b f(x)\\,dx=F(b)-F(a)$. Aplic-o doar pentru $f$ continuă pe $[a,b]$.",
+    "Aria dintre curbe: $A=\\int_a^b|f(x)-g(x)|\\,dx$; află mai întâi punctele de intersecție.",
+    "Proprietăți: $\\int_a^a f=0$, $\\int_a^b f=-\\int_b^a f$ și aditivitatea pe intervale. Folosește simetria integranzilor pari sau impari.",
+    "Limite de integrale și inegalități: compară $f$ cu o margine mai simplă înainte de a integra."
    ],
    "weight": 1185,
    "count": 237,
@@ -289,5 +289,5 @@
    "vaultPoints": 1185
   }
  ],
- "guide": "# Perfect 10 guide: Bac math\n\n## The paper you will sit (M_mate-info)\n\n| Part | Items | Points | Notes |\n|---|---|---|---|\n| Oficiu | - | 10 | free |\n| **I** | 6 short items × 5 p | 30 | final answers only, but write the key step |\n| **II** | 2 problems × 3 items × 5 p | 30 | algebra, analysis, geometry, with proofs |\n| **III** | 2 problems × 3 items × 5 p | 30 | matrices, groups, limits, integrals |\n\nEvery item is worth 5 points. The barem gives partial credit for each step, so a correct method with a small slip still scores most of the points.\n\n## Tips that cost points when missed\n\n- **Write every step the barem scores.** Partial credit is given for the correct setup, not only for the final answer.\n- **Check domain conditions**: denominators, square roots, logarithms, and $a>0$, $a\\neq 1$ for exponentials.\n- **Simplify final answers** and give them in the form the statement asks: intervals, sets, exact values such as $\\frac{\\pi}{4}$ or $\\sqrt{2}$.\n- **Verify** a solution by substitution when the statement allows it, especially for equations with radicals or modulus.\n- **Watch the notation**: $(3,+\\infty)$ is an open interval, $\\{-1,2\\}$ is a set, and $z_3$ is not $z^3$.\n"
+ "guide": "# Ghid Perfect 10: Bac matematică\n\n## Lucrarea pe care o vei susține (M_mate-info)\n\n| Parte | Subiecte | Puncte | Observații |\n|---|---|---|---|\n| Oficiu | - | 10 | gratuit |\n| **I** | 6 itemi scurți × 5 p | 30 | doar răspunsuri finale, dar scrie și pasul-cheie |\n| **II** | 2 probleme × 3 itemi × 5 p | 30 | algebră, analiză, geometrie, cu demonstrații |\n| **III** | 2 probleme × 3 itemi × 5 p | 30 | matrice, grupuri, limite, integrale |\n\nFiecare item valorează 5 puncte. Baremul acordă punctaj parțial pentru fiecare pas, așa că o metodă corectă cu o mică greșeală de calcul obține în continuare cea mai mare parte din punctaj.\n\n## Sfaturi a căror omitere costă puncte\n\n- **Scrie fiecare pas notat de barem.** Punctajul parțial se acordă pentru rezolvarea corectă, nu doar pentru răspunsul final.\n- **Verifică condițiile de domeniu**: numitori, radicali, logaritmi, și $a>0$, $a\\neq 1$ pentru exponențiale.\n- **Simplifică răspunsurile finale** și prezintă-le în forma cerută de enunț: intervale, mulțimi, valori exacte precum $\\frac{\\pi}{4}$ sau $\\sqrt{2}$.\n- **Verifică** soluția prin substituție, atunci când enunțul o permite, mai ales la ecuațiile cu radicali sau modul.\n- **Atenție la notație**: $(3,+\\infty)$ este interval deschis, $\\{-1,2\\}$ este mulțime, iar $z_3$ nu este $z^3$.\n"
 }
