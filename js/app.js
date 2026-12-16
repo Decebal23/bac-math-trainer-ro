@@ -6,7 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = MD.esc;
-  const APP_VERSION = "1.0.1";
+  const APP_VERSION = "1.0.2";
   const KEY = "bacmathro.progress";
   const SCHEMA = 1;
 
@@ -351,6 +351,8 @@
   }
   function countUp(el, from, to, ms = 900, dec = 0) {
     const t0 = performance.now();
+    // shortcut: rAF pauses in hidden tabs, so always land on the final value; upgrade if animation is ever needed in background
+    setTimeout(() => { el.textContent = Number(to).toFixed(dec); }, ms + 80);
     (function step(t) {
       const k = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - k, 3);
       el.textContent = (from + (to - from) * e).toFixed(dec);
@@ -740,7 +742,9 @@
       .replace(/^\s*[a-z][a-z0-9_]*\s*(∈|\bin\b)\s*/, ""); // "x ∈ {1,3}" -> "{1,3}"
     const pm = x.replace(/\+-/g, "±");
     if (pm.split("±").length === 2) x = pm.replace("±", "-") + "," + pm.replace("±", "+"); // "1±sqrt(2)" -> both values
-    return x.replace(/\s+/g, "").replace(/[{}]/g, "")
+    x = x.replace(/\s+/g, "").replace(/(\d)(lei|ron)\.?$/g, "$1") // "2000 lei" -> "2000"
+      .replace(/^[a-z]\((-?[\d.]+),(-?[\d.]+)\)$/, "($1,$2)"); // "M(2,1)" -> "(2,1)"
+    return x.replace(/[{}]/g, "")
       .replace(/−/g, "-").replace(/[×·]/g, "*").replace(/÷/g, "/").replace(/²/g, "^2").replace(/³/g, "^3")
       .replace(/π/g, "pi").replace(/∞/g, "inf").replace(/√(\d+(?:\.\d+)?)/g, "sqrt($1)").replace(/√/g, "sqrt")
       .replace(/(sqrt|ln|log)(\d+(?:\.\d+)?)/g, "$1($2)");
@@ -765,6 +769,10 @@
   function mathEq(input, accepted) {
     const a = mnorm(input), b = mnorm(accepted);
     if (!a || !b) return false;
+    if (a.includes("∪") || b.includes("∪")) { // unions: same pieces in any order
+      const A = a.split("∪").sort(), B = b.split("∪").sort();
+      return A.length === B.length && A.every((q, i) => mathEq(q, B[i]));
+    }
     const isIv = (s) => /^[(\[].*[)\]]$/.test(s) && (s.match(/,/g) || []).length === 1;
     if (isIv(a) || isIv(b)) {
       if (!(isIv(a) && isIv(b)) || a[0] !== b[0] || a[a.length - 1] !== b[b.length - 1]) return false;

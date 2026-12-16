@@ -59,5 +59,10 @@ t("+-2", "-2,2", true);
 t("1±sqrt(2)", "1-sqrt(2),1+sqrt(2)", true);
 t("±2", "2", false);
 
+t("V(3, -1)", "V(3,-1)", true);
+t("M(2, 1)", "(2,1)", true);
+t("2000 lei", "2000", true);
+t("m ∈ (-∞; -4) ∪ (4; +∞)", "(-∞,-4)∪(4,+∞)", true);
+t("m ∈ (4; +∞) ∪ (-∞; -4)", "(-∞,-4)∪(4,+∞)", true);
 console.log(fail ? fail + " of " + n + " failed" : "all ok (" + n + " checks)");
 process.exit(fail ? 1 : 0);
